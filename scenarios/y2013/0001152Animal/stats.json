@@ -1,0 +1,2090 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ]
+      ],
+      "opposition": 0.12240987453018386,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ],
+        [
+          0.934812534824466,
+          0.8732788746261544
+        ],
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ],
+        [
+          0.8166335204262531,
+          0.9614062162575103
+        ],
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ],
+        [
+          0.7152722752850242,
+          0.9832077230587734
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -3.421138828918011e-49,
+          0.9999999999999999
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7204039008756953,
+      "max_welfare": 0.8504472832025732,
+      "modified_kalai_dist": 0.9044498181361076,
+      "nash_dist": 0.7204039008756953,
+      "pareto_dist": 0.7204039008756953
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.49059751649755445,
+      "max_welfare_optimality": 0.46499062351462495,
+      "modified_kalai_optimality": 0.36045740035301865,
+      "nash_optimality": 0.49059751649755445,
+      "pareto_optimality": 0.49059751649755445
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.10069444444444445,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      0.9999999999999999
+    ],
+    "mins": [
+      0.0,
+      -3.421138828918011e-49
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.859375,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ]
+      ],
+      "opposition": 0.024444666389459583,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ],
+        [
+          0.9592013888888888,
+          0.9947916666666666
+        ],
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ],
+        [
+          0.9982638888888888,
+          0.9227430555555556
+        ],
+        [
+          0.8689236111111112,
+          0.9991319444444444
+        ],
+        [
+          0.859375,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0008680555555555555,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.10069444444444445,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0008680555555555555,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.8643920097492372,
+      "max_welfare": 0.9001736101111112,
+      "modified_kalai_dist": 0.9951907719656151,
+      "nash_dist": 0.9582484120870542,
+      "pareto_dist": 0.8643920097492372
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.3885172054049635,
+      "max_welfare_optimality": 0.45702952791890705,
+      "modified_kalai_optimality": 0.2959883623018843,
+      "nash_optimality": 0.322121895701888,
+      "pareto_optimality": 0.3885172054049635
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.8504472842025732
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.8504472842025732
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ]
+      ],
+      "opposition": 0.12240987453018386,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ],
+        [
+          0.934812534824466,
+          0.8732788746261544
+        ],
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ],
+        [
+          0.8166335204262531,
+          0.9614062162575103
+        ],
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ],
+        [
+          0.7152722752850242,
+          0.9832077230587734
+        ],
+        [
+          0.9663215713587321,
+          0.6500306888262438
+        ],
+        [
+          1.0,
+          0.5954879010773411
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -3.421138828918011e-49,
+          0.9999999999999999
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.8636128924663474,
+      "max_welfare": 0.5007891593344752,
+      "modified_kalai_dist": 0.9971957866577151,
+      "nash_dist": 0.9368404584819354,
+      "pareto_dist": 0.8627526290211682
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.389333467416917,
+      "max_welfare_optimality": 0.2738115201819459,
+      "modified_kalai_optimality": 0.2948760970836758,
+      "nash_optimality": 0.33755375891750916,
+      "pareto_optimality": 0.3899417655326102
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      0.9999999999999999
+    ],
+    "mins": [
+      0.0,
+      -3.421138828918011e-49
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.859375,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ]
+      ],
+      "opposition": 0.024444666389459583,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ],
+        [
+          0.9592013888888888,
+          0.9947916666666666
+        ],
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ],
+        [
+          0.9982638888888888,
+          0.9227430555555556
+        ],
+        [
+          0.8689236111111112,
+          0.9991319444444444
+        ],
+        [
+          0.859375,
+          1.0
+        ],
+        [
+          0.9991319444444444,
+          0.7630208333333334
+        ],
+        [
+          1.0,
+          0.6701388888888888
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0008680555555555555,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0008680555555555555,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.9934959362656448,
+      "max_welfare": 0.5008680545555556,
+      "modified_kalai_dist": 1.1007033449330819,
+      "nash_dist": 1.0755064716225229,
+      "pareto_dist": 0.9934959362656448
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.29718731238299156,
+      "max_welfare_optimality": 0.2542970466496254,
+      "modified_kalai_optimality": 0.2213473172027094,
+      "nash_optimality": 0.23917193188357322,
+      "pareto_optimality": 0.29718731238299156
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.5007891603344752
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.5007891603344752
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "opposition": 0.12240987453018386,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ],
+        [
+          0.934812534824466,
+          0.8732788746261544
+        ],
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ],
+        [
+          0.8166335204262531,
+          0.9614062162575103
+        ],
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ],
+        [
+          0.7152722752850242,
+          0.9832077230587734
+        ],
+        [
+          0.9663215713587321,
+          0.6500306888262438
+        ],
+        [
+          1.0,
+          0.5954879010773411
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -3.421138828918011e-49,
+          0.9999999999999999
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.107914512133363,
+      "max_welfare": 0.2181167908975123,
+      "modified_kalai_dist": 1.147049991198469,
+      "nash_dist": 1.147049991198469,
+      "pareto_dist": 1.0473674437212404
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.21658613549551353,
+      "max_welfare_optimality": 0.11925755376219471,
+      "modified_kalai_optimality": 0.18891317286359277,
+      "nash_optimality": 0.18891317286359277,
+      "pareto_optimality": 0.25939937815069125
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9001736111111112,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      0.9999999999999999
+    ],
+    "mins": [
+      0.0,
+      -3.421138828918011e-49
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "opposition": 0.024444666389459583,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ],
+        [
+          0.9592013888888888,
+          0.9947916666666666
+        ],
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ],
+        [
+          0.9982638888888888,
+          0.9227430555555556
+        ],
+        [
+          0.8689236111111112,
+          0.9991319444444444
+        ],
+        [
+          0.859375,
+          1.0
+        ],
+        [
+          0.9991319444444444,
+          0.7630208333333334
+        ],
+        [
+          1.0,
+          0.6701388888888888
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0008680555555555555,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9001736111111112,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0008680555555555555,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.309823350279533,
+      "max_welfare": 0.10069444344444445,
+      "modified_kalai_dist": 1.3240476749977168,
+      "nash_dist": 1.3240476749977168,
+      "pareto_dist": 1.1504438239496313
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.07341294965565937,
+      "max_welfare_optimality": 0.05112384259497571,
+      "modified_kalai_optimality": 0.06335046674073097,
+      "nash_optimality": 0.06335046674073097,
+      "pareto_optimality": 0.18616021832802288
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.2181167918975123
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.2181167918975123
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "opposition": 0.12240987453018386,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ],
+        [
+          0.934812534824466,
+          0.8732788746261544
+        ],
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ],
+        [
+          0.8166335204262531,
+          0.9614062162575103
+        ],
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ],
+        [
+          0.7152722752850242,
+          0.9832077230587734
+        ],
+        [
+          0.9663215713587321,
+          0.6500306888262438
+        ],
+        [
+          1.0,
+          0.5954879010773411
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -3.421138828918011e-49,
+          0.9999999999999999
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.2934047000675841,
+      "max_welfare": -2e-09,
+      "modified_kalai_dist": 1.2934047000675841,
+      "nash_dist": 1.2934047000675841,
+      "pareto_dist": 1.163875355663343
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.08542476576365854,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.08542476576365854,
+      "nash_optimality": 0.08542476576365854,
+      "pareto_optimality": 0.17701584355454525
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      0.9999999999999999
+    ],
+    "mins": [
+      0.0,
+      -3.421138828918011e-49
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "opposition": 0.024444666389459583,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ],
+        [
+          0.9592013888888888,
+          0.9947916666666666
+        ],
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ],
+        [
+          0.9982638888888888,
+          0.9227430555555556
+        ],
+        [
+          0.8689236111111112,
+          0.9991319444444444
+        ],
+        [
+          0.859375,
+          1.0
+        ],
+        [
+          0.9991319444444444,
+          0.7630208333333334
+        ],
+        [
+          1.0,
+          0.6701388888888888
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0008680555555555555,
+          1.0
+        ],
+        [
+          0.0008680555555555555,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0008680555555555555,
+      0.0008680555555555555
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3915515398330622,
+      "max_welfare": 0.001736109111111111,
+      "modified_kalai_dist": 1.3915515398330622,
+      "nash_dist": 1.3915515398330622,
+      "pareto_dist": 1.2025756084740935
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.015169582298093287,
+      "max_welfare_optimality": 0.0008814445553108063,
+      "modified_kalai_optimality": 0.015169582298093287,
+      "nash_optimality": 0.015169582298093287,
+      "pareto_optimality": 0.1489118405533547
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      -1e-09
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ]
+      ],
+      "opposition": 0.12240987453018386,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9011341061831981,
+          0.9278216623750573
+        ],
+        [
+          0.934812534824466,
+          0.8732788746261544
+        ],
+        [
+          0.806070947206635,
+          0.9781984931987369
+        ],
+        [
+          0.8166335204262531,
+          0.9614062162575103
+        ],
+        [
+          0.7047097020654061,
+          0.9999999999999999
+        ],
+        [
+          0.7152722752850242,
+          0.9832077230587734
+        ],
+        [
+          0.9663215713587321,
+          0.6500306888262438
+        ],
+        [
+          1.0,
+          0.5954879010773411
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -3.421138828918011e-49,
+          0.9999999999999999
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.2934046986535213,
+      "max_welfare": -3.0814879110195763e-33,
+      "modified_kalai_dist": 1.2934046986535213,
+      "nash_dist": 1.2934046986535213,
+      "pareto_dist": 1.163875354292502
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.08542476676355204,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.08542476676355204,
+      "nash_optimality": 0.08542476676355204,
+      "pareto_optimality": 0.1770158445238762
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      0.9999999999999999
+    ],
+    "mins": [
+      0.0,
+      -3.421138828918011e-49
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ]
+      ],
+      "opposition": 0.024444666389459583,
+      "pareto_outcomes": [
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Penguin",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Snake",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Kangaroo",
+          "Penguin",
+          "Lizard",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Salamander",
+          "Human"
+        ],
+        [
+          "Lion",
+          "Pelican",
+          "Crocodile",
+          "Newt",
+          "Human"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9930555555555556,
+          0.9765625
+        ],
+        [
+          0.9592013888888888,
+          0.9947916666666666
+        ],
+        [
+          0.9539930555555556,
+          0.9982638888888888
+        ],
+        [
+          0.9982638888888888,
+          0.9227430555555556
+        ],
+        [
+          0.8689236111111112,
+          0.9991319444444444
+        ],
+        [
+          0.859375,
+          1.0
+        ],
+        [
+          0.9991319444444444,
+          0.7630208333333334
+        ],
+        [
+          1.0,
+          0.6701388888888888
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0008680555555555555,
+          1.0
+        ],
+        [
+          0.0008680555555555555,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0008680555555555555,
+      0.0008680555555555555
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3915515384188986,
+      "max_welfare": 0.001736111111111111,
+      "modified_kalai_dist": 1.3915515384188986,
+      "nash_dist": 1.3915515384188986,
+      "pareto_dist": 1.2025756070867355
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.015169583298926814,
+      "max_welfare_optimality": 0.0008814455707359947,
+      "modified_kalai_optimality": 0.015169583298926814,
+      "nash_optimality": 0.015169583298926814,
+      "pareto_optimality": 0.1489118415352172
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      -3.0814879110195763e-33
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      0.0,
+      -3.0814879110195763e-33
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 1152,
+  "n_ufuns": 2,
+  "name": "0001152Animal",
+  "path": "/data/yasser/aaai2023code/scenarios/y2013/0001152Animal",
+  "year": 2013
+}

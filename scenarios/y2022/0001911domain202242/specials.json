@@ -1,0 +1,138 @@
+{
+  "size": 1911,
+  "opposition": 0.19110084126278185,
+  "nash": {
+    "bid": {
+      "issueA": "valueB",
+      "issueB": "valueA",
+      "issueC": "valueA",
+      "issueD": "valueA"
+    },
+    "utility": [
+      0.998856598,
+      0.861735898
+    ]
+  },
+  "kalai": {
+    "bid": {
+      "issueA": "valueB",
+      "issueB": "valueA",
+      "issueC": "valueA",
+      "issueD": "valueK"
+    },
+    "utility": [
+      0.8598990174000001,
+      0.8700336728
+    ]
+  },
+  "pareto_front": [
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueA",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.481246598,
+        1.0
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueA",
+        "issueD": "valueH"
+      },
+      "utility": [
+        0.5114957264000001,
+        0.9714006427999999
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueA",
+        "issueD": "valueJ"
+      },
+      "utility": [
+        0.6109958967,
+        0.9471200451999999
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueA",
+        "issueD": "valueD"
+      },
+      "utility": [
+        0.6531241746,
+        0.9296803271999999
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueB",
+        "issueD": "valueD"
+      },
+      "utility": [
+        0.6542675766,
+        0.8923712676
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueA",
+        "issueD": "valueM"
+      },
+      "utility": [
+        0.7016087033,
+        0.8741729168
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueA",
+        "issueD": "valueK"
+      },
+      "utility": [
+        0.8598990174000001,
+        0.8700336728
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueA",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.998856598,
+        0.861735898
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueA",
+        "issueC": "valueB",
+        "issueD": "valueA"
+      },
+      "utility": [
+        1.0,
+        0.8244268384
+      ]
+    }
+  ]
+}

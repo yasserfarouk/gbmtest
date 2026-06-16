@@ -1,0 +1,1892 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.752640143031625,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8601015927760876,
+          0.9885802298044912
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8601015927760876,
+          0.9885802298044912
+        ]
+      ],
+      "opposition": 0.05151979233228904,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ],
+        [
+          0.8601015927760876,
+          0.9885802298044912
+        ],
+        [
+          0.8759971312346871,
+          0.9626276554766442
+        ],
+        [
+          0.752640143031625,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.4535085374883794e-18,
+          1.0
+        ],
+        [
+          4.811147140404426e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7958971678865114,
+      "max_welfare": 0.7411851705186616,
+      "modified_kalai_dist": 1.005634288777284,
+      "nash_dist": 0.8949743384479887,
+      "pareto_dist": 0.7958971678865114
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.4372157154602797,
+      "max_welfare_optimality": 0.3831074675891676,
+      "modified_kalai_optimality": 0.28890917501187174,
+      "nash_optimality": 0.36715757629548296,
+      "pareto_optimality": 0.4372157154602797
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      1.4535085374883794e-18,
+      4.811147140404426e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "opposition": 0.06478835438717002,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ],
+        [
+          0.8555555555555555,
+          0.9555555555555556
+        ],
+        [
+          0.837037037037037,
+          0.9666666666666667
+        ],
+        [
+          0.8,
+          0.9777777777777777
+        ],
+        [
+          0.7074074074074074,
+          0.9888888888888889
+        ],
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.007407407407407408,
+          1.0
+        ],
+        [
+          0.003703703703703704,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.007407407407407408,
+      0.003703703703703704
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.6885129410185901,
+      "max_welfare": 0.9092592582592594,
+      "modified_kalai_dist": 0.960204383106482,
+      "nash_dist": 0.6885129410185901,
+      "pareto_dist": 0.6885129410185901
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.5104288348101523,
+      "max_welfare_optimality": 0.4757751932751939,
+      "modified_kalai_optimality": 0.3172410413050657,
+      "nash_optimality": 0.5104288348101523,
+      "pareto_optimality": 0.5104288348101523
+    },
+    "ordinal_reserved_values": [
+      -9.999999985464915e-10,
+      0.7411851715186616
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999985464915e-10,
+      0.7411851715186616
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.752640143031625,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "opposition": 0.05151979233228904,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ],
+        [
+          0.8601015927760876,
+          0.9885802298044912
+        ],
+        [
+          0.8759971312346871,
+          0.9626276554766442
+        ],
+        [
+          0.752640143031625,
+          1.0
+        ],
+        [
+          1.0,
+          0.7167891141592293
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.4535085374883794e-18,
+          1.0
+        ],
+        [
+          4.811147140404426e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0393525968530206,
+      "max_welfare": 0.2832108848407709,
+      "modified_kalai_dist": 1.1888695360424415,
+      "nash_dist": 1.1888695360424415,
+      "pareto_dist": 1.0393525968530206
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.2650667307213812,
+      "max_welfare_optimality": 0.14638744702502549,
+      "modified_kalai_optimality": 0.15934228911828507,
+      "nash_optimality": 0.15934228911828507,
+      "pareto_optimality": 0.2650667307213812
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5111111111111111,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      1.4535085374883794e-18,
+      4.811147140404426e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "opposition": 0.06478835438717002,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ],
+        [
+          1.0,
+          0.8777777777777778
+        ],
+        [
+          0.8555555555555555,
+          0.9555555555555556
+        ],
+        [
+          0.837037037037037,
+          0.9666666666666667
+        ],
+        [
+          0.8,
+          0.9777777777777777
+        ],
+        [
+          0.7074074074074074,
+          0.9888888888888889
+        ],
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.007407407407407408,
+          1.0
+        ],
+        [
+          0.003703703703703704,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.007407407407407408,
+      0.003703703703703704
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.8419574333700802,
+      "max_welfare": 0.512962961962963,
+      "modified_kalai_dist": 1.0548942056828563,
+      "nash_dist": 1.0548942056828563,
+      "pareto_dist": 0.8419574333700802
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.40132122849363516,
+      "max_welfare_optimality": 0.26841085218992256,
+      "modified_kalai_optimality": 0.24991128755816572,
+      "nash_optimality": 0.24991128755816572,
+      "pareto_optimality": 0.40132122849363516
+    },
+    "ordinal_reserved_values": [
+      -9.999999985464915e-10,
+      0.28321088584077087
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999985464915e-10,
+      0.28321088584077087
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "opposition": 0.05151979233228904,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ],
+        [
+          0.8601015927760876,
+          0.9885802298044912
+        ],
+        [
+          0.8759971312346871,
+          0.9626276554766442
+        ],
+        [
+          0.752640143031625,
+          1.0
+        ],
+        [
+          1.0,
+          0.7167891141592293
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.4535085374883794e-18,
+          1.0
+        ],
+        [
+          4.811147140404426e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.3602913231086329,
+      "max_welfare": 0.011419769195508878,
+      "modified_kalai_dist": 1.3602913231086329,
+      "nash_dist": 1.3602913231086329,
+      "pareto_dist": 1.2237425846164747
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.03812878104066475,
+      "max_welfare_optimality": 0.0059027069495773965,
+      "modified_kalai_optimality": 0.03812878104066475,
+      "nash_optimality": 0.03812878104066475,
+      "pareto_optimality": 0.1346833199909384
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9111111111111111,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      1.4535085374883794e-18,
+      4.811147140404426e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "numb",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8555555555555555,
+          0.9555555555555556
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "opposition": 0.06478835438717002,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ],
+        [
+          1.0,
+          0.8777777777777778
+        ],
+        [
+          0.8555555555555555,
+          0.9555555555555556
+        ],
+        [
+          0.837037037037037,
+          0.9666666666666667
+        ],
+        [
+          0.8,
+          0.9777777777777777
+        ],
+        [
+          0.7074074074074074,
+          0.9888888888888889
+        ],
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.007407407407407408,
+          1.0
+        ],
+        [
+          0.003703703703703704,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.007407407407407408,
+      0.003703703703703704
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.2007727857106978,
+      "max_welfare": 0.11296296196296296,
+      "modified_kalai_dist": 1.2743284099063223,
+      "nash_dist": 1.2743284099063223,
+      "pareto_dist": 1.124476711703132
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.14618346757730283,
+      "max_welfare_optimality": 0.05910852660852717,
+      "modified_kalai_optimality": 0.09388130955185747,
+      "nash_optimality": 0.09388130955185747,
+      "pareto_optimality": 0.200434238515661
+    },
+    "ordinal_reserved_values": [
+      -9.999999985464915e-10,
+      0.011419770195508876
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999985464915e-10,
+      0.011419770195508876
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "opposition": 0.05151979233228904,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ],
+        [
+          0.8601015927760876,
+          0.9885802298044912
+        ],
+        [
+          0.8759971312346871,
+          0.9626276554766442
+        ],
+        [
+          0.752640143031625,
+          1.0
+        ],
+        [
+          1.0,
+          0.7167891141592293
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.4535085374883794e-18,
+          1.0
+        ],
+        [
+          4.811147140404426e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.3682058417474563,
+      "max_welfare": -1.999999998065377e-09,
+      "modified_kalai_dist": 1.3682058417474563,
+      "nash_dist": 1.3682058417474563,
+      "pareto_dist": 1.2303603690020055
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.032532371241325464,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.032532371241325464,
+      "nash_optimality": 0.032532371241325464,
+      "pareto_optimality": 0.13000383977549912
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      1.4535085374883794e-18,
+      4.811147140404426e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "opposition": 0.06478835438717002,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ],
+        [
+          1.0,
+          0.8777777777777778
+        ],
+        [
+          0.8555555555555555,
+          0.9555555555555556
+        ],
+        [
+          0.837037037037037,
+          0.9666666666666667
+        ],
+        [
+          0.8,
+          0.9777777777777777
+        ],
+        [
+          0.7074074074074074,
+          0.9888888888888889
+        ],
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.007407407407407408,
+          1.0
+        ],
+        [
+          0.007407407407407408,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.007407407407407408,
+      0.007407407407407408
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3409760396988324,
+      "max_welfare": 0.014814812814814815,
+      "modified_kalai_dist": 1.3409760396988324,
+      "nash_dist": 1.3409760396988324,
+      "pareto_dist": 1.2040170546217472
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.04471053062863495,
+      "max_welfare_optimality": 0.007751936937984483,
+      "modified_kalai_optimality": 0.04471053062863495,
+      "nash_optimality": 0.04471053062863495,
+      "pareto_optimality": 0.14227787881877374
+    },
+    "ordinal_reserved_values": [
+      -9.999999985464915e-10,
+      -9.999999995188853e-10
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999985464915e-10,
+      -9.999999995188853e-10
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ]
+      ],
+      "opposition": 0.05151979233228904,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9834585809791497,
+          0.9512078852811354
+        ],
+        [
+          0.8601015927760876,
+          0.9885802298044912
+        ],
+        [
+          0.8759971312346871,
+          0.9626276554766442
+        ],
+        [
+          0.752640143031625,
+          1.0
+        ],
+        [
+          1.0,
+          0.7167891141592293
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.4535085374883794e-18,
+          1.0
+        ],
+        [
+          4.811147140404426e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.8189136542584285,
+      "max_welfare": -0.637589458070333,
+      "modified_kalai_dist": 1.8189136542584285,
+      "nash_dist": 1.8189136542584285,
+      "pareto_dist": 1.6728000021600313
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0,
+      "nash_optimality": 0,
+      "pareto_optimality": 0
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      1.4535085374883794e-18,
+      4.811147140404426e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ]
+      ],
+      "opposition": 0.06478835438717002,
+      "pareto_outcomes": [
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Small",
+          "Playful",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Playful",
+          "Independent",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Needy",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "numb",
+          "White"
+        ],
+        [
+          "Short_fur",
+          "Big",
+          "Calm",
+          "Independent",
+          "White"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9666666666666667,
+          0.9444444444444444
+        ],
+        [
+          1.0,
+          0.8777777777777778
+        ],
+        [
+          0.8555555555555555,
+          0.9555555555555556
+        ],
+        [
+          0.837037037037037,
+          0.9666666666666667
+        ],
+        [
+          0.8,
+          0.9777777777777777
+        ],
+        [
+          0.7074074074074074,
+          0.9888888888888889
+        ],
+        [
+          0.6888888888888889,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.007407407407407408,
+          1.0
+        ],
+        [
+          0.007407407407407408,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.007407407407407408,
+      0.007407407407407408
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3514509806450323,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 1.3514509806450323,
+      "nash_dist": 1.3514509806450323,
+      "pareto_dist": 1.2143178748723777
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.03724835346666344,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.03724835346666344,
+      "nash_optimality": 0.03724835346666344,
+      "pareto_optimality": 0.1349397424017169
+    },
+    "ordinal_reserved_values": [
+      -0.29275445504501085,
+      -0.34483500302532205
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.29275445504501085,
+      -0.34483500302532205
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 270,
+  "n_ufuns": 2,
+  "name": "0000270DogChoosing",
+  "path": "/data/yasser/aaai2023code/scenarios/y2013/0000270DogChoosing",
+  "year": 2013
+}

@@ -1,0 +1,1275 @@
+{default: null, mapping: {? !!python/tuple [Baguette, Apples, Chocolate bars, Cheese, Beans] : 0.374375,
+    ? !!python/tuple [Baguette, Apples, Chocolate bars, Cheese, Broccoli] : 0.4325, ? !!python/tuple [Baguette,
+      Apples, Chocolate bars, Cheese, Leek] : 0.6375, ? !!python/tuple [Baguette, Apples, Chocolate
+        bars, Cheese, Potatoes] : 0.495625, ? !!python/tuple [Baguette, Apples, Chocolate bars, Cheese,
+      Spinach] : 0.87875, ? !!python/tuple [Baguette, Apples, Chocolate bars, Jam, Beans] : 0.403125,
+    ? !!python/tuple [Baguette, Apples, Chocolate bars, Jam, Broccoli] : 0.461875, ? !!python/tuple [Baguette, Apples,
+      Chocolate bars, Jam, Leek] : 0.665, ? !!python/tuple [Baguette, Apples, Chocolate bars, Jam,
+      Potatoes] : 0.53125, ? !!python/tuple [Baguette, Apples, Chocolate bars, Jam, Spinach] : 0.89,
+    ? !!python/tuple [Baguette, Apples, Chocolate bars, Peanut butter, Beans] : 0.665625, ? !!python/tuple [Baguette,
+      Apples, Chocolate bars, Peanut butter, Broccoli] : 0.71625, ? !!python/tuple [Baguette, Apples,
+      Chocolate bars, Peanut butter, Leek] : 0.86125, ? !!python/tuple [Baguette, Apples, Chocolate
+        bars, Peanut butter, Potatoes] : 0.77, ? !!python/tuple [Baguette, Apples, Chocolate bars,
+      Peanut butter, Spinach] : 0.97, ? !!python/tuple [Baguette, Apples, Chocolate bars, Sandwichspread,
+      Beans] : 0.49625, ? !!python/tuple [Baguette, Apples, Chocolate bars, Sandwichspread, Broccoli]
+    : 0.565625, ? !!python/tuple [Baguette, Apples, Chocolate bars, Sandwichspread, Leek] : 0.744375,
+    ? !!python/tuple [Baguette, Apples, Chocolate bars, Sandwichspread, Potatoes] : 0.635, ? !!python/tuple [Baguette,
+      Apples, Chocolate bars, Sandwichspread, Spinach] : 0.926875, ? !!python/tuple [Baguette, Apples,
+      Doughnuts, Cheese, Beans] : 0.383125, ? !!python/tuple [Baguette, Apples, Doughnuts, Cheese,
+      Broccoli] : 0.44625, ? !!python/tuple [Baguette, Apples, Doughnuts, Cheese, Leek] : 0.646875,
+    ? !!python/tuple [Baguette, Apples, Doughnuts, Cheese, Potatoes] : 0.51, ? !!python/tuple [Baguette, Apples,
+      Doughnuts, Cheese, Spinach] : 0.8825, ? !!python/tuple [Baguette, Apples, Doughnuts, Jam, Beans]
+    : 0.413125, ? !!python/tuple [Baguette, Apples, Doughnuts, Jam, Broccoli] : 0.475, ? !!python/tuple [Baguette,
+      Apples, Doughnuts, Jam, Leek] : 0.675, ? !!python/tuple [Baguette, Apples, Doughnuts, Jam,
+      Potatoes] : 0.5475, ? !!python/tuple [Baguette, Apples, Doughnuts, Jam, Spinach] : 0.893125,
+    ? !!python/tuple [Baguette, Apples, Doughnuts, Peanut butter, Beans] : 0.675625, ? !!python/tuple [Baguette,
+      Apples, Doughnuts, Peanut butter, Broccoli] : 0.7275, ? !!python/tuple [Baguette, Apples, Doughnuts,
+      Peanut butter, Leek] : 0.86625, ? !!python/tuple [Baguette, Apples, Doughnuts, Peanut butter,
+      Potatoes] : 0.779375, ? !!python/tuple [Baguette, Apples, Doughnuts, Peanut butter, Spinach]
+    : 0.971875, ? !!python/tuple [Baguette, Apples, Doughnuts, Sandwichspread, Beans] : 0.510625,
+    ? !!python/tuple [Baguette, Apples, Doughnuts, Sandwichspread, Broccoli] : 0.58, ? !!python/tuple [Baguette,
+      Apples, Doughnuts, Sandwichspread, Leek] : 0.75875, ? !!python/tuple [Baguette, Apples, Doughnuts,
+      Sandwichspread, Potatoes] : 0.64625, ? !!python/tuple [Baguette, Apples, Doughnuts, Sandwichspread,
+      Spinach] : 0.93125, ? !!python/tuple [Baguette, Apples, Nachos, Cheese, Beans] : 0.41375, ? !!python/tuple [
+      Baguette, Apples, Nachos, Cheese, Broccoli] : 0.475625, ? !!python/tuple [Baguette, Apples,
+      Nachos, Cheese, Leek] : 0.67625, ? !!python/tuple [Baguette, Apples, Nachos, Cheese, Potatoes]
+    : 0.548125, ? !!python/tuple [Baguette, Apples, Nachos, Cheese, Spinach] : 0.89375, ? !!python/tuple [Baguette,
+      Apples, Nachos, Jam, Beans] : 0.446875, ? !!python/tuple [Baguette, Apples, Nachos, Jam, Broccoli]
+    : 0.51125, ? !!python/tuple [Baguette, Apples, Nachos, Jam, Leek] : 0.701875, ? !!python/tuple [Baguette, Apples,
+      Nachos, Jam, Potatoes] : 0.580625, ? !!python/tuple [Baguette, Apples, Nachos, Jam, Spinach]
+    : 0.906875, ? !!python/tuple [Baguette, Apples, Nachos, Peanut butter, Beans] : 0.7025, ? !!python/tuple [Baguette,
+      Apples, Nachos, Peanut butter, Broccoli] : 0.759375, ? !!python/tuple [Baguette, Apples, Nachos,
+      Peanut butter, Leek] : 0.883125, ? !!python/tuple [Baguette, Apples, Nachos, Peanut butter,
+      Potatoes] : 0.80375, ? !!python/tuple [Baguette, Apples, Nachos, Peanut butter, Spinach] : 0.975625,
+    ? !!python/tuple [Baguette, Apples, Nachos, Sandwichspread, Beans] : 0.54875, ? !!python/tuple [Baguette, Apples,
+      Nachos, Sandwichspread, Broccoli] : 0.61625, ? !!python/tuple [Baguette, Apples, Nachos, Sandwichspread,
+      Leek] : 0.78, ? !!python/tuple [Baguette, Apples, Nachos, Sandwichspread, Potatoes] : 0.676875,
+    ? !!python/tuple [Baguette, Apples, Nachos, Sandwichspread, Spinach] : 0.94375, ? !!python/tuple [Baguette,
+      Apples, Popcorn, Cheese, Beans] : 0.4625, ? !!python/tuple [Baguette, Apples, Popcorn, Cheese,
+      Broccoli] : 0.531875, ? !!python/tuple [Baguette, Apples, Popcorn, Cheese, Leek] : 0.716875,
+    ? !!python/tuple [Baguette, Apples, Popcorn, Cheese, Potatoes] : 0.6025, ? !!python/tuple [Baguette, Apples,
+      Popcorn, Cheese, Spinach] : 0.9125, ? !!python/tuple [Baguette, Apples, Popcorn, Jam, Beans]
+    : 0.496875, ? !!python/tuple [Baguette, Apples, Popcorn, Jam, Broccoli] : 0.56625, ? !!python/tuple [Baguette,
+      Apples, Popcorn, Jam, Leek] : 0.745, ? !!python/tuple [Baguette, Apples, Popcorn, Jam, Potatoes]
+    : 0.635625, ? !!python/tuple [Baguette, Apples, Popcorn, Jam, Spinach] : 0.9275, ? !!python/tuple [Baguette,
+      Apples, Popcorn, Peanut butter, Beans] : 0.745625, ? !!python/tuple [Baguette, Apples, Popcorn,
+      Peanut butter, Broccoli] : 0.79625, ? !!python/tuple [Baguette, Apples, Popcorn, Peanut butter,
+      Leek] : 0.900625, ? !!python/tuple [Baguette, Apples, Popcorn, Peanut butter, Potatoes] : 0.841875,
+    ? !!python/tuple [Baguette, Apples, Popcorn, Peanut butter, Spinach] : 0.98125, ? !!python/tuple [Baguette,
+      Apples, Popcorn, Sandwichspread, Beans] : 0.603125, ? !!python/tuple [Baguette, Apples, Popcorn,
+      Sandwichspread, Broccoli] : 0.66625, ? !!python/tuple [Baguette, Apples, Popcorn, Sandwichspread,
+      Leek] : 0.824375, ? !!python/tuple [Baguette, Apples, Popcorn, Sandwichspread, Potatoes] : 0.7175,
+    ? !!python/tuple [Baguette, Apples, Popcorn, Sandwichspread, Spinach] : 0.96, ? !!python/tuple [Baguette, Bananas,
+      Chocolate bars, Cheese, Beans] : 0.55125, ? !!python/tuple [Baguette, Bananas, Chocolate bars,
+      Cheese, Broccoli] : 0.618125, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Cheese,
+      Leek] : 0.78125, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Cheese, Potatoes] : 0.67875,
+    ? !!python/tuple [Baguette, Bananas, Chocolate bars, Cheese, Spinach] : 0.944375, ? !!python/tuple [Baguette,
+      Bananas, Chocolate bars, Jam, Beans] : 0.58125, ? !!python/tuple [Baguette, Bananas, Chocolate
+        bars, Jam, Broccoli] : 0.6475, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Jam,
+      Leek] : 0.804375, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Jam, Potatoes] : 0.703125,
+    ? !!python/tuple [Baguette, Bananas, Chocolate bars, Jam, Spinach] : 0.953125, ? !!python/tuple [Baguette, Bananas,
+      Chocolate bars, Peanut butter, Beans] : 0.805, ? !!python/tuple [Baguette, Bananas, Chocolate
+        bars, Peanut butter, Broccoli] : 0.850625, ? !!python/tuple [Baguette, Bananas, Chocolate
+        bars, Peanut butter, Leek] : 0.931875, ? !!python/tuple [Baguette, Bananas, Chocolate bars,
+      Peanut butter, Potatoes] : 0.88375, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Peanut
+        butter, Spinach] : 0.990625, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Sandwichspread,
+      Beans] : 0.679375, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Sandwichspread, Broccoli]
+    : 0.728125, ? !!python/tuple [Baguette, Bananas, Chocolate bars, Sandwichspread, Leek] : 0.868125,
+    ? !!python/tuple [Baguette, Bananas, Chocolate bars, Sandwichspread, Potatoes] : 0.781875, ? !!python/tuple [
+      Baguette, Bananas, Chocolate bars, Sandwichspread, Spinach] : 0.9725, ? !!python/tuple [Baguette,
+      Bananas, Doughnuts, Cheese, Beans] : 0.55625, ? !!python/tuple [Baguette, Bananas, Doughnuts,
+      Cheese, Broccoli] : 0.625625, ? !!python/tuple [Baguette, Bananas, Doughnuts, Cheese, Leek]
+    : 0.7875, ? !!python/tuple [Baguette, Bananas, Doughnuts, Cheese, Potatoes] : 0.685625, ? !!python/tuple [Baguette,
+      Bananas, Doughnuts, Cheese, Spinach] : 0.94625, ? !!python/tuple [Baguette, Bananas, Doughnuts,
+      Jam, Beans] : 0.59, ? !!python/tuple [Baguette, Bananas, Doughnuts, Jam, Broccoli] : 0.655,
+    ? !!python/tuple [Baguette, Bananas, Doughnuts, Jam, Leek] : 0.8125, ? !!python/tuple [Baguette, Bananas, Doughnuts,
+      Jam, Potatoes] : 0.70875, ? !!python/tuple [Baguette, Bananas, Doughnuts, Jam, Spinach] : 0.95625,
+    ? !!python/tuple [Baguette, Bananas, Doughnuts, Peanut butter, Beans] : 0.813125, ? !!python/tuple [Baguette,
+      Bananas, Doughnuts, Peanut butter, Broccoli] : 0.8575, ? !!python/tuple [Baguette, Bananas,
+      Doughnuts, Peanut butter, Leek] : 0.935625, ? !!python/tuple [Baguette, Bananas, Doughnuts,
+      Peanut butter, Potatoes] : 0.886875, ? !!python/tuple [Baguette, Bananas, Doughnuts, Peanut
+        butter, Spinach] : 0.991875, ? !!python/tuple [Baguette, Bananas, Doughnuts, Sandwichspread,
+      Beans] : 0.68625, ? !!python/tuple [Baguette, Bananas, Doughnuts, Sandwichspread, Broccoli]
+    : 0.735, ? !!python/tuple [Baguette, Bananas, Doughnuts, Sandwichspread, Leek] : 0.87375, ? !!python/tuple [
+      Baguette, Bananas, Doughnuts, Sandwichspread, Potatoes] : 0.788125, ? !!python/tuple [Baguette,
+      Bananas, Doughnuts, Sandwichspread, Spinach] : 0.97375, ? !!python/tuple [Baguette, Bananas,
+      Nachos, Cheese, Beans] : 0.590625, ? !!python/tuple [Baguette, Bananas, Nachos, Cheese, Broccoli]
+    : 0.655625, ? !!python/tuple [Baguette, Bananas, Nachos, Cheese, Leek] : 0.81375, ? !!python/tuple [Baguette,
+      Bananas, Nachos, Cheese, Potatoes] : 0.709375, ? !!python/tuple [Baguette, Bananas, Nachos,
+      Cheese, Spinach] : 0.956875, ? !!python/tuple [Baguette, Bananas, Nachos, Jam, Beans] : 0.62625,
+    ? !!python/tuple [Baguette, Bananas, Nachos, Jam, Broccoli] : 0.686875, ? !!python/tuple [Baguette, Bananas,
+      Nachos, Jam, Leek] : 0.838125, ? !!python/tuple [Baguette, Bananas, Nachos, Jam, Potatoes]
+    : 0.735625, ? !!python/tuple [Baguette, Bananas, Nachos, Jam, Spinach] : 0.965, ? !!python/tuple [Baguette,
+      Bananas, Nachos, Peanut butter, Beans] : 0.83875, ? !!python/tuple [Baguette, Bananas, Nachos,
+      Peanut butter, Broccoli] : 0.874375, ? !!python/tuple [Baguette, Bananas, Nachos, Peanut butter,
+      Leek] : 0.946875, ? !!python/tuple [Baguette, Bananas, Nachos, Peanut butter, Potatoes] : 0.8975,
+    ? !!python/tuple [Baguette, Bananas, Nachos, Peanut butter, Spinach] : 0.99375, ? !!python/tuple [Baguette,
+      Bananas, Nachos, Sandwichspread, Beans] : 0.71, ? !!python/tuple [Baguette, Bananas, Nachos,
+      Sandwichspread, Broccoli] : 0.766875, ? !!python/tuple [Baguette, Bananas, Nachos, Sandwichspread,
+      Leek] : 0.8875, ? !!python/tuple [Baguette, Bananas, Nachos, Sandwichspread, Potatoes] : 0.814375,
+    ? !!python/tuple [Baguette, Bananas, Nachos, Sandwichspread, Spinach] : 0.97625, ? !!python/tuple [Baguette,
+      Bananas, Popcorn, Cheese, Beans] : 0.648125, ? !!python/tuple [Baguette, Bananas, Popcorn,
+      Cheese, Broccoli] : 0.70375, ? !!python/tuple [Baguette, Bananas, Popcorn, Cheese, Leek] : 0.85125,
+    ? !!python/tuple [Baguette, Bananas, Popcorn, Cheese, Potatoes] : 0.76, ? !!python/tuple [Baguette, Bananas,
+      Popcorn, Cheese, Spinach] : 0.96875, ? !!python/tuple [Baguette, Bananas, Popcorn, Jam, Beans]
+    : 0.68, ? !!python/tuple [Baguette, Bananas, Popcorn, Jam, Broccoli] : 0.72875, ? !!python/tuple [Baguette,
+      Bananas, Popcorn, Jam, Leek] : 0.86875, ? !!python/tuple [Baguette, Bananas, Popcorn, Jam,
+      Potatoes] : 0.7825, ? !!python/tuple [Baguette, Bananas, Popcorn, Jam, Spinach] : 0.9725, ? !!python/tuple [
+      Baguette, Bananas, Popcorn, Peanut butter, Beans] : 0.869375, ? !!python/tuple [Baguette, Bananas,
+      Popcorn, Peanut butter, Broccoli] : 0.894375, ? !!python/tuple [Baguette, Bananas, Popcorn,
+      Peanut butter, Leek] : 0.9625, ? !!python/tuple [Baguette, Bananas, Popcorn, Peanut butter,
+      Potatoes] : 0.920625, ? !!python/tuple [Baguette, Bananas, Popcorn, Peanut butter, Spinach]
+    : 0.996875, ? !!python/tuple [Baguette, Bananas, Popcorn, Sandwichspread, Beans] : 0.760625,
+    ? !!python/tuple [Baguette, Bananas, Popcorn, Sandwichspread, Broccoli] : 0.805625, ? !!python/tuple [Baguette,
+      Bananas, Popcorn, Sandwichspread, Leek] : 0.9075, ? !!python/tuple [Baguette, Bananas, Popcorn,
+      Sandwichspread, Potatoes] : 0.851875, ? !!python/tuple [Baguette, Bananas, Popcorn, Sandwichspread,
+      Spinach] : 0.98375, ? !!python/tuple [Baguette, Cherries, Chocolate bars, Cheese, Beans] : 0.45625,
+    ? !!python/tuple [Baguette, Cherries, Chocolate bars, Cheese, Broccoli] : 0.520625, ? !!python/tuple [Baguette,
+      Cherries, Chocolate bars, Cheese, Leek] : 0.710625, ? !!python/tuple [Baguette, Cherries, Chocolate
+        bars, Cheese, Potatoes] : 0.59125, ? !!python/tuple [Baguette, Cherries, Chocolate bars,
+      Cheese, Spinach] : 0.91125, ? !!python/tuple [Baguette, Cherries, Chocolate bars, Jam, Beans]
+    : 0.48625, ? !!python/tuple [Baguette, Cherries, Chocolate bars, Jam, Broccoli] : 0.556875, ? !!python/tuple [
+      Baguette, Cherries, Chocolate bars, Jam, Leek] : 0.73875, ? !!python/tuple [Baguette, Cherries,
+      Chocolate bars, Jam, Potatoes] : 0.626875, ? !!python/tuple [Baguette, Cherries, Chocolate
+        bars, Jam, Spinach] : 0.925625, ? !!python/tuple [Baguette, Cherries, Chocolate bars, Peanut
+        butter, Beans] : 0.739375, ? !!python/tuple [Baguette, Cherries, Chocolate bars, Peanut butter,
+      Broccoli] : 0.78875, ? !!python/tuple [Baguette, Cherries, Chocolate bars, Peanut butter, Leek]
+    : 0.898125, ? !!python/tuple [Baguette, Cherries, Chocolate bars, Peanut butter, Potatoes] : 0.839375,
+    ? !!python/tuple [Baguette, Cherries, Chocolate bars, Peanut butter, Spinach] : 0.98, ? !!python/tuple [Baguette,
+      Cherries, Chocolate bars, Sandwichspread, Beans] : 0.591875, ? !!python/tuple [Baguette, Cherries,
+      Chocolate bars, Sandwichspread, Broccoli] : 0.65625, ? !!python/tuple [Baguette, Cherries,
+      Chocolate bars, Sandwichspread, Leek] : 0.815, ? !!python/tuple [Baguette, Cherries, Chocolate
+        bars, Sandwichspread, Potatoes] : 0.71125, ? !!python/tuple [Baguette, Cherries, Chocolate
+        bars, Sandwichspread, Spinach] : 0.9575, ? !!python/tuple [Baguette, Cherries, Doughnuts,
+      Cheese, Beans] : 0.463125, ? !!python/tuple [Baguette, Cherries, Doughnuts, Cheese, Broccoli]
+    : 0.5325, ? !!python/tuple [Baguette, Cherries, Doughnuts, Cheese, Leek] : 0.718125, ? !!python/tuple [Baguette,
+      Cherries, Doughnuts, Cheese, Potatoes] : 0.60375, ? !!python/tuple [Baguette, Cherries, Doughnuts,
+      Cheese, Spinach] : 0.913125, ? !!python/tuple [Baguette, Cherries, Doughnuts, Jam, Beans] : 0.4975,
+    ? !!python/tuple [Baguette, Cherries, Doughnuts, Jam, Broccoli] : 0.566875, ? !!python/tuple [Baguette, Cherries,
+      Doughnuts, Jam, Leek] : 0.74625, ? !!python/tuple [Baguette, Cherries, Doughnuts, Jam, Potatoes]
+    : 0.63625, ? !!python/tuple [Baguette, Cherries, Doughnuts, Jam, Spinach] : 0.928125, ? !!python/tuple [Baguette,
+      Cherries, Doughnuts, Peanut butter, Beans] : 0.746875, ? !!python/tuple [Baguette, Cherries,
+      Doughnuts, Peanut butter, Broccoli] : 0.796875, ? !!python/tuple [Baguette, Cherries, Doughnuts,
+      Peanut butter, Leek] : 0.90125, ? !!python/tuple [Baguette, Cherries, Doughnuts, Peanut butter,
+      Potatoes] : 0.8425, ? !!python/tuple [Baguette, Cherries, Doughnuts, Peanut butter, Spinach]
+    : 0.981875, ? !!python/tuple [Baguette, Cherries, Doughnuts, Sandwichspread, Beans] : 0.604375,
+    ? !!python/tuple [Baguette, Cherries, Doughnuts, Sandwichspread, Broccoli] : 0.666875, ? !!python/tuple [Baguette,
+      Cherries, Doughnuts, Sandwichspread, Leek] : 0.825, ? !!python/tuple [Baguette, Cherries, Doughnuts,
+      Sandwichspread, Potatoes] : 0.71875, ? !!python/tuple [Baguette, Cherries, Doughnuts, Sandwichspread,
+      Spinach] : 0.960625, ? !!python/tuple [Baguette, Cherries, Nachos, Cheese, Beans] : 0.5025,
+    ? !!python/tuple [Baguette, Cherries, Nachos, Cheese, Broccoli] : 0.569375, ? !!python/tuple [Baguette, Cherries,
+      Nachos, Cheese, Leek] : 0.7475, ? !!python/tuple [Baguette, Cherries, Nachos, Cheese, Potatoes]
+    : 0.638125, ? !!python/tuple [Baguette, Cherries, Nachos, Cheese, Spinach] : 0.93, ? !!python/tuple [Baguette,
+      Cherries, Nachos, Jam, Beans] : 0.545, ? !!python/tuple [Baguette, Cherries, Nachos, Jam, Broccoli]
+    : 0.61375, ? !!python/tuple [Baguette, Cherries, Nachos, Jam, Leek] : 0.774375, ? !!python/tuple [Baguette,
+      Cherries, Nachos, Jam, Potatoes] : 0.671875, ? !!python/tuple [Baguette, Cherries, Nachos,
+      Jam, Spinach] : 0.939375, ? !!python/tuple [Baguette, Cherries, Nachos, Peanut butter, Beans]
+    : 0.775, ? !!python/tuple [Baguette, Cherries, Nachos, Peanut butter, Broccoli] : 0.82625, ? !!python/tuple [
+      Baguette, Cherries, Nachos, Peanut butter, Leek] : 0.916875, ? !!python/tuple [Baguette, Cherries,
+      Nachos, Peanut butter, Potatoes] : 0.863125, ? !!python/tuple [Baguette, Cherries, Nachos,
+      Peanut butter, Spinach] : 0.98625, ? !!python/tuple [Baguette, Cherries, Nachos, Sandwichspread,
+      Beans] : 0.63875, ? !!python/tuple [Baguette, Cherries, Nachos, Sandwichspread, Broccoli] : 0.694375,
+    ? !!python/tuple [Baguette, Cherries, Nachos, Sandwichspread, Leek] : 0.843125, ? !!python/tuple [Baguette,
+      Cherries, Nachos, Sandwichspread, Potatoes] : 0.748125, ? !!python/tuple [Baguette, Cherries,
+      Nachos, Sandwichspread, Spinach] : 0.96625, ? !!python/tuple [Baguette, Cherries, Popcorn,
+      Cheese, Beans] : 0.5575, ? !!python/tuple [Baguette, Cherries, Popcorn, Cheese, Broccoli] : 0.6275,
+    ? !!python/tuple [Baguette, Cherries, Popcorn, Cheese, Leek] : 0.789375, ? !!python/tuple [Baguette, Cherries,
+      Popcorn, Cheese, Potatoes] : 0.6875, ? !!python/tuple [Baguette, Cherries, Popcorn, Cheese,
+      Spinach] : 0.9475, ? !!python/tuple [Baguette, Cherries, Popcorn, Jam, Beans] : 0.5925, ? !!python/tuple [
+      Baguette, Cherries, Popcorn, Jam, Broccoli] : 0.656875, ? !!python/tuple [Baguette, Cherries,
+      Popcorn, Jam, Leek] : 0.815625, ? !!python/tuple [Baguette, Cherries, Popcorn, Jam, Potatoes]
+    : 0.711875, ? !!python/tuple [Baguette, Cherries, Popcorn, Jam, Spinach] : 0.958125, ? !!python/tuple [Baguette,
+      Cherries, Popcorn, Peanut butter, Beans] : 0.81625, ? !!python/tuple [Baguette, Cherries, Popcorn,
+      Peanut butter, Broccoli] : 0.858125, ? !!python/tuple [Baguette, Cherries, Popcorn, Peanut
+        butter, Leek] : 0.93625, ? !!python/tuple [Baguette, Cherries, Popcorn, Peanut butter, Potatoes]
+    : 0.888125, ? !!python/tuple [Baguette, Cherries, Popcorn, Peanut butter, Spinach] : 0.9925,
+    ? !!python/tuple [Baguette, Cherries, Popcorn, Sandwichspread, Beans] : 0.688125, ? !!python/tuple [Baguette,
+      Cherries, Popcorn, Sandwichspread, Broccoli] : 0.73625, ? !!python/tuple [Baguette, Cherries,
+      Popcorn, Sandwichspread, Leek] : 0.875, ? !!python/tuple [Baguette, Cherries, Popcorn, Sandwichspread,
+      Potatoes] : 0.79, ? !!python/tuple [Baguette, Cherries, Popcorn, Sandwichspread, Spinach] : 0.974375,
+    ? !!python/tuple [Baguette, Grapes, Chocolate bars, Cheese, Beans] : 0.456875, ? !!python/tuple [Baguette, Grapes,
+      Chocolate bars, Cheese, Broccoli] : 0.52125, ? !!python/tuple [Baguette, Grapes, Chocolate
+        bars, Cheese, Leek] : 0.7125, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Cheese,
+      Potatoes] : 0.593125, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Cheese, Spinach]
+    : 0.91125, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Jam, Beans] : 0.486875, ? !!python/tuple [Baguette,
+      Grapes, Chocolate bars, Jam, Broccoli] : 0.558125, ? !!python/tuple [Baguette, Grapes, Chocolate
+        bars, Jam, Leek] : 0.74, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Jam, Potatoes]
+    : 0.628125, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Jam, Spinach] : 0.925625, ? !!python/tuple [
+      Baguette, Grapes, Chocolate bars, Peanut butter, Beans] : 0.740625, ? !!python/tuple [Baguette,
+      Grapes, Chocolate bars, Peanut butter, Broccoli] : 0.790625, ? !!python/tuple [Baguette, Grapes,
+      Chocolate bars, Peanut butter, Leek] : 0.89875, ? !!python/tuple [Baguette, Grapes, Chocolate
+        bars, Peanut butter, Potatoes] : 0.84, ? !!python/tuple [Baguette, Grapes, Chocolate bars,
+      Peanut butter, Spinach] : 0.98, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Sandwichspread,
+      Beans] : 0.59375, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Sandwichspread, Broccoli]
+    : 0.6575, ? !!python/tuple [Baguette, Grapes, Chocolate bars, Sandwichspread, Leek] : 0.816875,
+    ? !!python/tuple [Baguette, Grapes, Chocolate bars, Sandwichspread, Potatoes] : 0.713125, ? !!python/tuple [
+      Baguette, Grapes, Chocolate bars, Sandwichspread, Spinach] : 0.95875, ? !!python/tuple [Baguette,
+      Grapes, Doughnuts, Cheese, Beans] : 0.46375, ? !!python/tuple [Baguette, Grapes, Doughnuts,
+      Cheese, Broccoli] : 0.533125, ? !!python/tuple [Baguette, Grapes, Doughnuts, Cheese, Leek]
+    : 0.719375, ? !!python/tuple [Baguette, Grapes, Doughnuts, Cheese, Potatoes] : 0.605, ? !!python/tuple [Baguette,
+      Grapes, Doughnuts, Cheese, Spinach] : 0.91375, ? !!python/tuple [Baguette, Grapes, Doughnuts,
+      Jam, Beans] : 0.498125, ? !!python/tuple [Baguette, Grapes, Doughnuts, Jam, Broccoli] : 0.5675,
+    ? !!python/tuple [Baguette, Grapes, Doughnuts, Jam, Leek] : 0.74875, ? !!python/tuple [Baguette, Grapes, Doughnuts,
+      Jam, Potatoes] : 0.636875, ? !!python/tuple [Baguette, Grapes, Doughnuts, Jam, Spinach] : 0.92875,
+    ? !!python/tuple [Baguette, Grapes, Doughnuts, Peanut butter, Beans] : 0.749375, ? !!python/tuple [Baguette,
+      Grapes, Doughnuts, Peanut butter, Broccoli] : 0.7975, ? !!python/tuple [Baguette, Grapes, Doughnuts,
+      Peanut butter, Leek] : 0.901875, ? !!python/tuple [Baguette, Grapes, Doughnuts, Peanut butter,
+      Potatoes] : 0.84375, ? !!python/tuple [Baguette, Grapes, Doughnuts, Peanut butter, Spinach]
+    : 0.9825, ? !!python/tuple [Baguette, Grapes, Doughnuts, Sandwichspread, Beans] : 0.605625, ? !!python/tuple [
+      Baguette, Grapes, Doughnuts, Sandwichspread, Broccoli] : 0.6675, ? !!python/tuple [Baguette,
+      Grapes, Doughnuts, Sandwichspread, Leek] : 0.825625, ? !!python/tuple [Baguette, Grapes, Doughnuts,
+      Sandwichspread, Potatoes] : 0.72, ? !!python/tuple [Baguette, Grapes, Doughnuts, Sandwichspread,
+      Spinach] : 0.96125, ? !!python/tuple [Baguette, Grapes, Nachos, Cheese, Beans] : 0.503125,
+    ? !!python/tuple [Baguette, Grapes, Nachos, Cheese, Broccoli] : 0.57, ? !!python/tuple [Baguette, Grapes, Nachos,
+      Cheese, Leek] : 0.75, ? !!python/tuple [Baguette, Grapes, Nachos, Cheese, Potatoes] : 0.639375,
+    ? !!python/tuple [Baguette, Grapes, Nachos, Cheese, Spinach] : 0.93, ? !!python/tuple [Baguette, Grapes, Nachos,
+      Jam, Beans] : 0.545625, ? !!python/tuple [Baguette, Grapes, Nachos, Jam, Broccoli] : 0.614375,
+    ? !!python/tuple [Baguette, Grapes, Nachos, Jam, Leek] : 0.775625, ? !!python/tuple [Baguette, Grapes, Nachos,
+      Jam, Potatoes] : 0.6725, ? !!python/tuple [Baguette, Grapes, Nachos, Jam, Spinach] : 0.94,
+    ? !!python/tuple [Baguette, Grapes, Nachos, Peanut butter, Beans] : 0.77625, ? !!python/tuple [Baguette, Grapes,
+      Nachos, Peanut butter, Broccoli] : 0.826875, ? !!python/tuple [Baguette, Grapes, Nachos, Peanut
+        butter, Leek] : 0.9175, ? !!python/tuple [Baguette, Grapes, Nachos, Peanut butter, Potatoes]
+    : 0.86375, ? !!python/tuple [Baguette, Grapes, Nachos, Peanut butter, Spinach] : 0.986875, ? !!python/tuple [
+      Baguette, Grapes, Nachos, Sandwichspread, Beans] : 0.64, ? !!python/tuple [Baguette, Grapes,
+      Nachos, Sandwichspread, Broccoli] : 0.695, ? !!python/tuple [Baguette, Grapes, Nachos, Sandwichspread,
+      Leek] : 0.844375, ? !!python/tuple [Baguette, Grapes, Nachos, Sandwichspread, Potatoes] : 0.750625,
+    ? !!python/tuple [Baguette, Grapes, Nachos, Sandwichspread, Spinach] : 0.966875, ? !!python/tuple [Baguette,
+      Grapes, Popcorn, Cheese, Beans] : 0.55875, ? !!python/tuple [Baguette, Grapes, Popcorn, Cheese,
+      Broccoli] : 0.62875, ? !!python/tuple [Baguette, Grapes, Popcorn, Cheese, Leek] : 0.79125,
+    ? !!python/tuple [Baguette, Grapes, Popcorn, Cheese, Potatoes] : 0.68875, ? !!python/tuple [Baguette, Grapes,
+      Popcorn, Cheese, Spinach] : 0.948125, ? !!python/tuple [Baguette, Grapes, Popcorn, Jam, Beans]
+    : 0.594375, ? !!python/tuple [Baguette, Grapes, Popcorn, Jam, Broccoli] : 0.658125, ? !!python/tuple [Baguette,
+      Grapes, Popcorn, Jam, Leek] : 0.8175, ? !!python/tuple [Baguette, Grapes, Popcorn, Jam, Potatoes]
+    : 0.71375, ? !!python/tuple [Baguette, Grapes, Popcorn, Jam, Spinach] : 0.95875, ? !!python/tuple [Baguette,
+      Grapes, Popcorn, Peanut butter, Beans] : 0.818125, ? !!python/tuple [Baguette, Grapes, Popcorn,
+      Peanut butter, Broccoli] : 0.85875, ? !!python/tuple [Baguette, Grapes, Popcorn, Peanut butter,
+      Leek] : 0.936875, ? !!python/tuple [Baguette, Grapes, Popcorn, Peanut butter, Potatoes] : 0.88875,
+    ? !!python/tuple [Baguette, Grapes, Popcorn, Peanut butter, Spinach] : 0.9925, ? !!python/tuple [Baguette, Grapes,
+      Popcorn, Sandwichspread, Beans] : 0.689375, ? !!python/tuple [Baguette, Grapes, Popcorn, Sandwichspread,
+      Broccoli] : 0.736875, ? !!python/tuple [Baguette, Grapes, Popcorn, Sandwichspread, Leek] : 0.875625,
+    ? !!python/tuple [Baguette, Grapes, Popcorn, Sandwichspread, Potatoes] : 0.791875, ? !!python/tuple [Baguette,
+      Grapes, Popcorn, Sandwichspread, Spinach] : 0.974375, ? !!python/tuple [Baguette, Pears, Chocolate
+        bars, Cheese, Beans] : 0.75125, ? !!python/tuple [Baguette, Pears, Chocolate bars, Cheese,
+      Broccoli] : 0.798125, ? !!python/tuple [Baguette, Pears, Chocolate bars, Cheese, Leek] : 0.9025,
+    ? !!python/tuple [Baguette, Pears, Chocolate bars, Cheese, Potatoes] : 0.845, ? !!python/tuple [Baguette, Pears,
+      Chocolate bars, Cheese, Spinach] : 0.9825, ? !!python/tuple [Baguette, Pears, Chocolate bars,
+      Jam, Beans] : 0.776875, ? !!python/tuple [Baguette, Pears, Chocolate bars, Jam, Broccoli] : 0.8275,
+    ? !!python/tuple [Baguette, Pears, Chocolate bars, Jam, Leek] : 0.918125, ? !!python/tuple [Baguette, Pears,
+      Chocolate bars, Jam, Potatoes] : 0.864375, ? !!python/tuple [Baguette, Pears, Chocolate bars,
+      Jam, Spinach] : 0.986875, ? !!python/tuple [Baguette, Pears, Chocolate bars, Peanut butter,
+      Beans] : 0.91875, ? !!python/tuple [Baguette, Pears, Chocolate bars, Peanut butter, Broccoli]
+    : 0.940625, ? !!python/tuple [Baguette, Pears, Chocolate bars, Peanut butter, Leek] : 0.9775,
+    ? !!python/tuple [Baguette, Pears, Chocolate bars, Peanut butter, Potatoes] : 0.96125, ? !!python/tuple [Baguette,
+      Pears, Chocolate bars, Peanut butter, Spinach] : 0.998125, ? !!python/tuple [Baguette, Pears,
+      Chocolate bars, Sandwichspread, Beans] : 0.845625, ? !!python/tuple [Baguette, Pears, Chocolate
+        bars, Sandwichspread, Broccoli] : 0.879375, ? !!python/tuple [Baguette, Pears, Chocolate
+        bars, Sandwichspread, Leek] : 0.949375, ? !!python/tuple [Baguette, Pears, Chocolate bars,
+      Sandwichspread, Potatoes] : 0.903125, ? !!python/tuple [Baguette, Pears, Chocolate bars, Sandwichspread,
+      Spinach] : 0.995, ? !!python/tuple [Baguette, Pears, Doughnuts, Cheese, Beans] : 0.76125, ? !!python/tuple [
+      Baguette, Pears, Doughnuts, Cheese, Broccoli] : 0.80625, ? !!python/tuple [Baguette, Pears,
+      Doughnuts, Cheese, Leek] : 0.908125, ? !!python/tuple [Baguette, Pears, Doughnuts, Cheese,
+      Potatoes] : 0.8525, ? !!python/tuple [Baguette, Pears, Doughnuts, Cheese, Spinach] : 0.984375,
+    ? !!python/tuple [Baguette, Pears, Doughnuts, Jam, Beans] : 0.783125, ? !!python/tuple [Baguette, Pears, Doughnuts,
+      Jam, Broccoli] : 0.83375, ? !!python/tuple [Baguette, Pears, Doughnuts, Jam, Leek] : 0.92125,
+    ? !!python/tuple [Baguette, Pears, Doughnuts, Jam, Potatoes] : 0.87, ? !!python/tuple [Baguette, Pears, Doughnuts,
+      Jam, Spinach] : 0.988125, ? !!python/tuple [Baguette, Pears, Doughnuts, Peanut butter, Beans]
+    : 0.921875, ? !!python/tuple [Baguette, Pears, Doughnuts, Peanut butter, Broccoli] : 0.945, ? !!python/tuple [
+      Baguette, Pears, Doughnuts, Peanut butter, Leek] : 0.97875, ? !!python/tuple [Baguette, Pears,
+      Doughnuts, Peanut butter, Potatoes] : 0.963125, ? !!python/tuple [Baguette, Pears, Doughnuts,
+      Peanut butter, Spinach] : 0.99875, ? !!python/tuple [Baguette, Pears, Doughnuts, Sandwichspread,
+      Beans] : 0.853125, ? !!python/tuple [Baguette, Pears, Doughnuts, Sandwichspread, Broccoli]
+    : 0.884375, ? !!python/tuple [Baguette, Pears, Doughnuts, Sandwichspread, Leek] : 0.95375, ? !!python/tuple [
+      Baguette, Pears, Doughnuts, Sandwichspread, Potatoes] : 0.90875, ? !!python/tuple [Baguette,
+      Pears, Doughnuts, Sandwichspread, Spinach] : 0.995625, ? !!python/tuple [Baguette, Pears, Nachos,
+      Cheese, Beans] : 0.78375, ? !!python/tuple [Baguette, Pears, Nachos, Cheese, Broccoli] : 0.834375,
+    ? !!python/tuple [Baguette, Pears, Nachos, Cheese, Leek] : 0.9225, ? !!python/tuple [Baguette, Pears, Nachos,
+      Cheese, Potatoes] : 0.870625, ? !!python/tuple [Baguette, Pears, Nachos, Cheese, Spinach] : 0.988125,
+    ? !!python/tuple [Baguette, Pears, Nachos, Jam, Beans] : 0.81125, ? !!python/tuple [Baguette, Pears, Nachos,
+      Jam, Broccoli] : 0.85625, ? !!python/tuple [Baguette, Pears, Nachos, Jam, Leek] : 0.9325, ? !!python/tuple [
+      Baguette, Pears, Nachos, Jam, Potatoes] : 0.885, ? !!python/tuple [Baguette, Pears, Nachos,
+      Jam, Spinach] : 0.990625, ? !!python/tuple [Baguette, Pears, Nachos, Peanut butter, Beans]
+    : 0.933125, ? !!python/tuple [Baguette, Pears, Nachos, Peanut butter, Broccoli] : 0.955, ? !!python/tuple [
+      Baguette, Pears, Nachos, Peanut butter, Leek] : 0.985, ? !!python/tuple [Baguette, Pears, Nachos,
+      Peanut butter, Potatoes] : 0.96875, ? !!python/tuple [Baguette, Pears, Nachos, Peanut butter,
+      Spinach] : 0.999375, ? !!python/tuple [Baguette, Pears, Nachos, Sandwichspread, Beans] : 0.87125,
+    ? !!python/tuple [Baguette, Pears, Nachos, Sandwichspread, Broccoli] : 0.895, ? !!python/tuple [Baguette, Pears,
+      Nachos, Sandwichspread, Leek] : 0.96375, ? !!python/tuple [Baguette, Pears, Nachos, Sandwichspread,
+      Potatoes] : 0.923125, ? !!python/tuple [Baguette, Pears, Nachos, Sandwichspread, Spinach] : 0.996875,
+    ? !!python/tuple [Baguette, Pears, Popcorn, Cheese, Beans] : 0.828125, ? !!python/tuple [Baguette, Pears, Popcorn,
+      Cheese, Broccoli] : 0.865, ? !!python/tuple [Baguette, Pears, Popcorn, Cheese, Leek] : 0.94125,
+    ? !!python/tuple [Baguette, Pears, Popcorn, Cheese, Potatoes] : 0.890625, ? !!python/tuple [Baguette, Pears,
+      Popcorn, Cheese, Spinach] : 0.993125, ? !!python/tuple [Baguette, Pears, Popcorn, Jam, Beans]
+    : 0.849375, ? !!python/tuple [Baguette, Pears, Popcorn, Jam, Broccoli] : 0.88125, ? !!python/tuple [Baguette,
+      Pears, Popcorn, Jam, Leek] : 0.951875, ? !!python/tuple [Baguette, Pears, Popcorn, Jam, Potatoes]
+    : 0.905625, ? !!python/tuple [Baguette, Pears, Popcorn, Jam, Spinach] : 0.995, ? !!python/tuple [Baguette, Pears,
+      Popcorn, Peanut butter, Beans] : 0.951875, ? !!python/tuple [Baguette, Pears, Popcorn, Peanut
+        butter, Broccoli] : 0.9675, ? !!python/tuple [Baguette, Pears, Popcorn, Peanut butter, Leek]
+    : 0.989375, ? !!python/tuple [Baguette, Pears, Popcorn, Peanut butter, Potatoes] : 0.975, ? !!python/tuple [
+      Baguette, Pears, Popcorn, Peanut butter, Spinach] : 1.0, ? !!python/tuple [Baguette, Pears,
+      Popcorn, Sandwichspread, Beans] : 0.89125, ? !!python/tuple [Baguette, Pears, Popcorn, Sandwichspread,
+      Broccoli] : 0.919375, ? !!python/tuple [Baguette, Pears, Popcorn, Sandwichspread, Leek] : 0.970625,
+    ? !!python/tuple [Baguette, Pears, Popcorn, Sandwichspread, Potatoes] : 0.941875, ? !!python/tuple [Baguette,
+      Pears, Popcorn, Sandwichspread, Spinach] : 0.9975, ? !!python/tuple [Crackers, Apples, Chocolate
+        bars, Cheese, Beans] : 0.004375, ? !!python/tuple [Crackers, Apples, Chocolate bars, Cheese,
+      Broccoli] : 0.015625, ? !!python/tuple [Crackers, Apples, Chocolate bars, Cheese, Leek] : 0.126875,
+    ? !!python/tuple [Crackers, Apples, Chocolate bars, Cheese, Potatoes] : 0.041875, ? !!python/tuple [Crackers,
+      Apples, Chocolate bars, Cheese, Spinach] : 0.433125, ? !!python/tuple [Crackers, Apples, Chocolate
+        bars, Jam, Beans] : 0.00875, ? !!python/tuple [Crackers, Apples, Chocolate bars, Jam, Broccoli]
+    : 0.028125, ? !!python/tuple [Crackers, Apples, Chocolate bars, Jam, Leek] : 0.154375, ? !!python/tuple [Crackers,
+      Apples, Chocolate bars, Jam, Potatoes] : 0.05875, ? !!python/tuple [Crackers, Apples, Chocolate
+        bars, Jam, Spinach] : 0.464375, ? !!python/tuple [Crackers, Apples, Chocolate bars, Peanut
+        butter, Beans] : 0.15125, ? !!python/tuple [Crackers, Apples, Chocolate bars, Peanut butter,
+      Broccoli] : 0.20875, ? !!python/tuple [Crackers, Apples, Chocolate bars, Peanut butter, Leek]
+    : 0.40375, ? !!python/tuple [Crackers, Apples, Chocolate bars, Peanut butter, Potatoes] : 0.276875,
+    ? !!python/tuple [Crackers, Apples, Chocolate bars, Peanut butter, Spinach] : 0.720625, ? !!python/tuple [Crackers,
+      Apples, Chocolate bars, Sandwichspread, Beans] : 0.0425, ? !!python/tuple [Crackers, Apples,
+      Chocolate bars, Sandwichspread, Broccoli] : 0.078125, ? !!python/tuple [Crackers, Apples, Chocolate
+        bars, Sandwichspread, Leek] : 0.2425, ? !!python/tuple [Crackers, Apples, Chocolate bars,
+      Sandwichspread, Potatoes] : 0.129375, ? !!python/tuple [Crackers, Apples, Chocolate bars, Sandwichspread,
+      Spinach] : 0.570625, ? !!python/tuple [Crackers, Apples, Doughnuts, Cheese, Beans] : 0.005625,
+    ? !!python/tuple [Crackers, Apples, Doughnuts, Cheese, Broccoli] : 0.020625, ? !!python/tuple [Crackers, Apples,
+      Doughnuts, Cheese, Leek] : 0.134375, ? !!python/tuple [Crackers, Apples, Doughnuts, Cheese,
+      Potatoes] : 0.049375, ? !!python/tuple [Crackers, Apples, Doughnuts, Cheese, Spinach] : 0.448125,
+    ? !!python/tuple [Crackers, Apples, Doughnuts, Jam, Beans] : 0.011875, ? !!python/tuple [Crackers, Apples, Doughnuts,
+      Jam, Broccoli] : 0.0325, ? !!python/tuple [Crackers, Apples, Doughnuts, Jam, Leek] : 0.1625,
+    ? !!python/tuple [Crackers, Apples, Doughnuts, Jam, Potatoes] : 0.0675, ? !!python/tuple [Crackers, Apples,
+      Doughnuts, Jam, Spinach] : 0.47625, ? !!python/tuple [Crackers, Apples, Doughnuts, Peanut butter,
+      Beans] : 0.163125, ? !!python/tuple [Crackers, Apples, Doughnuts, Peanut butter, Broccoli]
+    : 0.220625, ? !!python/tuple [Crackers, Apples, Doughnuts, Peanut butter, Leek] : 0.414375, ? !!python/tuple [
+      Crackers, Apples, Doughnuts, Peanut butter, Potatoes] : 0.29, ? !!python/tuple [Crackers, Apples,
+      Doughnuts, Peanut butter, Spinach] : 0.729375, ? !!python/tuple [Crackers, Apples, Doughnuts,
+      Sandwichspread, Beans] : 0.05, ? !!python/tuple [Crackers, Apples, Doughnuts, Sandwichspread,
+      Broccoli] : 0.088125, ? !!python/tuple [Crackers, Apples, Doughnuts, Sandwichspread, Leek]
+    : 0.25625, ? !!python/tuple [Crackers, Apples, Doughnuts, Sandwichspread, Potatoes] : 0.135,
+    ? !!python/tuple [Crackers, Apples, Doughnuts, Sandwichspread, Spinach] : 0.581875, ? !!python/tuple [Crackers,
+      Apples, Nachos, Cheese, Beans] : 0.013125, ? !!python/tuple [Crackers, Apples, Nachos, Cheese,
+      Broccoli] : 0.033125, ? !!python/tuple [Crackers, Apples, Nachos, Cheese, Leek] : 0.16375,
+    ? !!python/tuple [Crackers, Apples, Nachos, Cheese, Potatoes] : 0.068125, ? !!python/tuple [Crackers, Apples,
+      Nachos, Cheese, Spinach] : 0.48, ? !!python/tuple [Crackers, Apples, Nachos, Jam, Beans] : 0.0225,
+    ? !!python/tuple [Crackers, Apples, Nachos, Jam, Broccoli] : 0.05125, ? !!python/tuple [Crackers, Apples, Nachos,
+      Jam, Leek] : 0.19375, ? !!python/tuple [Crackers, Apples, Nachos, Jam, Potatoes] : 0.08875,
+    ? !!python/tuple [Crackers, Apples, Nachos, Jam, Spinach] : 0.511875, ? !!python/tuple [Crackers, Apples, Nachos,
+      Peanut butter, Beans] : 0.194375, ? !!python/tuple [Crackers, Apples, Nachos, Peanut butter,
+      Broccoli] : 0.256875, ? !!python/tuple [Crackers, Apples, Nachos, Peanut butter, Leek] : 0.44875,
+    ? !!python/tuple [Crackers, Apples, Nachos, Peanut butter, Potatoes] : 0.32125, ? !!python/tuple [Crackers,
+      Apples, Nachos, Peanut butter, Spinach] : 0.761875, ? !!python/tuple [Crackers, Apples, Nachos,
+      Sandwichspread, Beans] : 0.06875, ? !!python/tuple [Crackers, Apples, Nachos, Sandwichspread,
+      Broccoli] : 0.111875, ? !!python/tuple [Crackers, Apples, Nachos, Sandwichspread, Leek] : 0.290625,
+    ? !!python/tuple [Crackers, Apples, Nachos, Sandwichspread, Potatoes] : 0.164375, ? !!python/tuple [Crackers,
+      Apples, Nachos, Sandwichspread, Spinach] : 0.61875, ? !!python/tuple [Crackers, Apples, Popcorn,
+      Cheese, Beans] : 0.02875, ? !!python/tuple [Crackers, Apples, Popcorn, Cheese, Broccoli] : 0.059375,
+    ? !!python/tuple [Crackers, Apples, Popcorn, Cheese, Leek] : 0.209375, ? !!python/tuple [Crackers, Apples, Popcorn,
+      Cheese, Potatoes] : 0.109375, ? !!python/tuple [Crackers, Apples, Popcorn, Cheese, Spinach]
+    : 0.53375, ? !!python/tuple [Crackers, Apples, Popcorn, Jam, Beans] : 0.043125, ? !!python/tuple [Crackers,
+      Apples, Popcorn, Jam, Broccoli] : 0.07875, ? !!python/tuple [Crackers, Apples, Popcorn, Jam,
+      Leek] : 0.243125, ? !!python/tuple [Crackers, Apples, Popcorn, Jam, Potatoes] : 0.13, ? !!python/tuple [Crackers,
+      Apples, Popcorn, Jam, Spinach] : 0.57125, ? !!python/tuple [Crackers, Apples, Popcorn, Peanut
+        butter, Beans] : 0.24375, ? !!python/tuple [Crackers, Apples, Popcorn, Peanut butter, Broccoli]
+    : 0.308125, ? !!python/tuple [Crackers, Apples, Popcorn, Peanut butter, Leek] : 0.50375, ? !!python/tuple [
+      Crackers, Apples, Popcorn, Peanut butter, Potatoes] : 0.375, ? !!python/tuple [Crackers, Apples,
+      Popcorn, Peanut butter, Spinach] : 0.79875, ? !!python/tuple [Crackers, Apples, Popcorn, Sandwichspread,
+      Beans] : 0.11, ? !!python/tuple [Crackers, Apples, Popcorn, Sandwichspread, Broccoli] : 0.155,
+    ? !!python/tuple [Crackers, Apples, Popcorn, Sandwichspread, Leek] : 0.343125, ? !!python/tuple [Crackers, Apples,
+      Popcorn, Sandwichspread, Potatoes] : 0.21, ? !!python/tuple [Crackers, Apples, Popcorn, Sandwichspread,
+      Spinach] : 0.673125, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Cheese, Beans] : 0.069375,
+    ? !!python/tuple [Crackers, Bananas, Chocolate bars, Cheese, Broccoli] : 0.1125, ? !!python/tuple [Crackers,
+      Bananas, Chocolate bars, Cheese, Leek] : 0.29125, ? !!python/tuple [Crackers, Bananas, Chocolate
+        bars, Cheese, Potatoes] : 0.165, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Cheese,
+      Spinach] : 0.619375, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Jam, Beans] : 0.089375,
+    ? !!python/tuple [Crackers, Bananas, Chocolate bars, Jam, Broccoli] : 0.135625, ? !!python/tuple [Crackers,
+      Bananas, Chocolate bars, Jam, Leek] : 0.324375, ? !!python/tuple [Crackers, Bananas, Chocolate
+        bars, Jam, Potatoes] : 0.195, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Jam, Spinach]
+    : 0.64875, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Peanut butter, Beans] : 0.325,
+    ? !!python/tuple [Crackers, Bananas, Chocolate bars, Peanut butter, Broccoli] : 0.385625, ? !!python/tuple [
+      Crackers, Bananas, Chocolate bars, Peanut butter, Leek] : 0.5825, ? !!python/tuple [Crackers,
+      Bananas, Chocolate bars, Peanut butter, Potatoes] : 0.449375, ? !!python/tuple [Crackers, Bananas,
+      Chocolate bars, Peanut butter, Spinach] : 0.85375, ? !!python/tuple [Crackers, Bananas, Chocolate
+        bars, Sandwichspread, Beans] : 0.165625, ? !!python/tuple [Crackers, Bananas, Chocolate bars,
+      Sandwichspread, Broccoli] : 0.22125, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Sandwichspread,
+      Leek] : 0.415, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Sandwichspread, Potatoes]
+    : 0.291875, ? !!python/tuple [Crackers, Bananas, Chocolate bars, Sandwichspread, Spinach] : 0.73,
+    ? !!python/tuple [Crackers, Bananas, Doughnuts, Cheese, Beans] : 0.07625, ? !!python/tuple [Crackers, Bananas,
+      Doughnuts, Cheese, Broccoli] : 0.12375, ? !!python/tuple [Crackers, Bananas, Doughnuts, Cheese,
+      Leek] : 0.299375, ? !!python/tuple [Crackers, Bananas, Doughnuts, Cheese, Potatoes] : 0.17875,
+    ? !!python/tuple [Crackers, Bananas, Doughnuts, Cheese, Spinach] : 0.630625, ? !!python/tuple [Crackers, Bananas,
+      Doughnuts, Jam, Beans] : 0.099375, ? !!python/tuple [Crackers, Bananas, Doughnuts, Jam, Broccoli]
+    : 0.145625, ? !!python/tuple [Crackers, Bananas, Doughnuts, Jam, Leek] : 0.33125, ? !!python/tuple [Crackers,
+      Bananas, Doughnuts, Jam, Potatoes] : 0.20625, ? !!python/tuple [Crackers, Bananas, Doughnuts,
+      Jam, Spinach] : 0.65875, ? !!python/tuple [Crackers, Bananas, Doughnuts, Peanut butter, Beans]
+    : 0.331875, ? !!python/tuple [Crackers, Bananas, Doughnuts, Peanut butter, Broccoli] : 0.393125,
+    ? !!python/tuple [Crackers, Bananas, Doughnuts, Peanut butter, Leek] : 0.595, ? !!python/tuple [Crackers, Bananas,
+      Doughnuts, Peanut butter, Potatoes] : 0.4575, ? !!python/tuple [Crackers, Bananas, Doughnuts,
+      Peanut butter, Spinach] : 0.859375, ? !!python/tuple [Crackers, Bananas, Doughnuts, Sandwichspread,
+      Beans] : 0.179375, ? !!python/tuple [Crackers, Bananas, Doughnuts, Sandwichspread, Broccoli]
+    : 0.238125, ? !!python/tuple [Crackers, Bananas, Doughnuts, Sandwichspread, Leek] : 0.43125,
+    ? !!python/tuple [Crackers, Bananas, Doughnuts, Sandwichspread, Potatoes] : 0.3, ? !!python/tuple [Crackers,
+      Bananas, Doughnuts, Sandwichspread, Spinach] : 0.74125, ? !!python/tuple [Crackers, Bananas,
+      Nachos, Cheese, Beans] : 0.1, ? !!python/tuple [Crackers, Bananas, Nachos, Cheese, Broccoli]
+    : 0.14625, ? !!python/tuple [Crackers, Bananas, Nachos, Cheese, Leek] : 0.3325, ? !!python/tuple [Crackers,
+      Bananas, Nachos, Cheese, Potatoes] : 0.206875, ? !!python/tuple [Crackers, Bananas, Nachos,
+      Cheese, Spinach] : 0.659375, ? !!python/tuple [Crackers, Bananas, Nachos, Jam, Beans] : 0.124375,
+    ? !!python/tuple [Crackers, Bananas, Nachos, Jam, Broccoli] : 0.17375, ? !!python/tuple [Crackers, Bananas,
+      Nachos, Jam, Leek] : 0.36625, ? !!python/tuple [Crackers, Bananas, Nachos, Jam, Potatoes] : 0.23875,
+    ? !!python/tuple [Crackers, Bananas, Nachos, Jam, Spinach] : 0.69125, ? !!python/tuple [Crackers, Bananas, Nachos,
+      Peanut butter, Beans] : 0.366875, ? !!python/tuple [Crackers, Bananas, Nachos, Peanut butter,
+      Broccoli] : 0.424375, ? !!python/tuple [Crackers, Bananas, Nachos, Peanut butter, Leek] : 0.63125,
+    ? !!python/tuple [Crackers, Bananas, Nachos, Peanut butter, Potatoes] : 0.4875, ? !!python/tuple [Crackers,
+      Bananas, Nachos, Peanut butter, Spinach] : 0.87625, ? !!python/tuple [Crackers, Bananas, Nachos,
+      Sandwichspread, Beans] : 0.2075, ? !!python/tuple [Crackers, Bananas, Nachos, Sandwichspread,
+      Broccoli] : 0.26875, ? !!python/tuple [Crackers, Bananas, Nachos, Sandwichspread, Leek] : 0.458125,
+    ? !!python/tuple [Crackers, Bananas, Nachos, Sandwichspread, Potatoes] : 0.333125, ? !!python/tuple [Crackers,
+      Bananas, Nachos, Sandwichspread, Spinach] : 0.7675, ? !!python/tuple [Crackers, Bananas, Popcorn,
+      Cheese, Beans] : 0.13625, ? !!python/tuple [Crackers, Bananas, Popcorn, Cheese, Broccoli] : 0.195625,
+    ? !!python/tuple [Crackers, Bananas, Popcorn, Cheese, Leek] : 0.38625, ? !!python/tuple [Crackers, Bananas,
+      Popcorn, Cheese, Potatoes] : 0.2575, ? !!python/tuple [Crackers, Bananas, Popcorn, Cheese,
+      Spinach] : 0.704375, ? !!python/tuple [Crackers, Bananas, Popcorn, Jam, Beans] : 0.16625, ? !!python/tuple [
+      Crackers, Bananas, Popcorn, Jam, Broccoli] : 0.221875, ? !!python/tuple [Crackers, Bananas,
+      Popcorn, Jam, Leek] : 0.415625, ? !!python/tuple [Crackers, Bananas, Popcorn, Jam, Potatoes]
+    : 0.2925, ? !!python/tuple [Crackers, Bananas, Popcorn, Jam, Spinach] : 0.730625, ? !!python/tuple [Crackers,
+      Bananas, Popcorn, Peanut butter, Beans] : 0.41625, ? !!python/tuple [Crackers, Bananas, Popcorn,
+      Peanut butter, Broccoli] : 0.476875, ? !!python/tuple [Crackers, Bananas, Popcorn, Peanut butter,
+      Leek] : 0.6775, ? !!python/tuple [Crackers, Bananas, Popcorn, Peanut butter, Potatoes] : 0.549375,
+    ? !!python/tuple [Crackers, Bananas, Popcorn, Peanut butter, Spinach] : 0.895625, ? !!python/tuple [Crackers,
+      Bananas, Popcorn, Sandwichspread, Beans] : 0.258125, ? !!python/tuple [Crackers, Bananas, Popcorn,
+      Sandwichspread, Broccoli] : 0.321875, ? !!python/tuple [Crackers, Bananas, Popcorn, Sandwichspread,
+      Leek] : 0.5125, ? !!python/tuple [Crackers, Bananas, Popcorn, Sandwichspread, Potatoes] : 0.38375,
+    ? !!python/tuple [Crackers, Bananas, Popcorn, Sandwichspread, Spinach] : 0.806875, ? !!python/tuple [Crackers,
+      Cherries, Chocolate bars, Cheese, Beans] : 0.02375, ? !!python/tuple [Crackers, Cherries, Chocolate
+        bars, Cheese, Broccoli] : 0.0525, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Cheese,
+      Leek] : 0.20375, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Cheese, Potatoes] : 0.093125,
+    ? !!python/tuple [Crackers, Cherries, Chocolate bars, Cheese, Spinach] : 0.521875, ? !!python/tuple [Crackers,
+      Cherries, Chocolate bars, Jam, Beans] : 0.03625, ? !!python/tuple [Crackers, Cherries, Chocolate
+        bars, Jam, Broccoli] : 0.07125, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Jam,
+      Leek] : 0.231875, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Jam, Potatoes] : 0.11875,
+    ? !!python/tuple [Crackers, Cherries, Chocolate bars, Jam, Spinach] : 0.559375, ? !!python/tuple [Crackers,
+      Cherries, Chocolate bars, Peanut butter, Beans] : 0.2325, ? !!python/tuple [Crackers, Cherries,
+      Chocolate bars, Peanut butter, Broccoli] : 0.300625, ? !!python/tuple [Crackers, Cherries,
+      Chocolate bars, Peanut butter, Leek] : 0.488125, ? !!python/tuple [Crackers, Cherries, Chocolate
+        bars, Peanut butter, Potatoes] : 0.3675, ? !!python/tuple [Crackers, Cherries, Chocolate
+        bars, Peanut butter, Spinach] : 0.7925, ? !!python/tuple [Crackers, Cherries, Chocolate bars,
+      Sandwichspread, Beans] : 0.09375, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Sandwichspread,
+      Broccoli] : 0.140625, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Sandwichspread,
+      Leek] : 0.33375, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Sandwichspread, Potatoes]
+    : 0.20125, ? !!python/tuple [Crackers, Cherries, Chocolate bars, Sandwichspread, Spinach] : 0.66,
+    ? !!python/tuple [Crackers, Cherries, Doughnuts, Cheese, Beans] : 0.02625, ? !!python/tuple [Crackers, Cherries,
+      Doughnuts, Cheese, Broccoli] : 0.06, ? !!python/tuple [Crackers, Cherries, Doughnuts, Cheese,
+      Leek] : 0.210625, ? !!python/tuple [Crackers, Cherries, Doughnuts, Cheese, Potatoes] : 0.101875,
+    ? !!python/tuple [Crackers, Cherries, Doughnuts, Cheese, Spinach] : 0.534375, ? !!python/tuple [Crackers, Cherries,
+      Doughnuts, Jam, Beans] : 0.040625, ? !!python/tuple [Crackers, Cherries, Doughnuts, Jam, Broccoli]
+    : 0.079375, ? !!python/tuple [Crackers, Cherries, Doughnuts, Jam, Leek] : 0.244375, ? !!python/tuple [Crackers,
+      Cherries, Doughnuts, Jam, Potatoes] : 0.1275, ? !!python/tuple [Crackers, Cherries, Doughnuts,
+      Jam, Spinach] : 0.568125, ? !!python/tuple [Crackers, Cherries, Doughnuts, Peanut butter, Beans]
+    : 0.245, ? !!python/tuple [Crackers, Cherries, Doughnuts, Peanut butter, Broccoli] : 0.30875,
+    ? !!python/tuple [Crackers, Cherries, Doughnuts, Peanut butter, Leek] : 0.504375, ? !!python/tuple [Crackers,
+      Cherries, Doughnuts, Peanut butter, Potatoes] : 0.375625, ? !!python/tuple [Crackers, Cherries,
+      Doughnuts, Peanut butter, Spinach] : 0.799375, ? !!python/tuple [Crackers, Cherries, Doughnuts,
+      Sandwichspread, Beans] : 0.1025, ? !!python/tuple [Crackers, Cherries, Doughnuts, Sandwichspread,
+      Broccoli] : 0.151875, ? !!python/tuple [Crackers, Cherries, Doughnuts, Sandwichspread, Leek]
+    : 0.34375, ? !!python/tuple [Crackers, Cherries, Doughnuts, Sandwichspread, Potatoes] : 0.21125,
+    ? !!python/tuple [Crackers, Cherries, Doughnuts, Sandwichspread, Spinach] : 0.668125, ? !!python/tuple [Crackers,
+      Cherries, Nachos, Cheese, Beans] : 0.04375, ? !!python/tuple [Crackers, Cherries, Nachos, Cheese,
+      Broccoli] : 0.08, ? !!python/tuple [Crackers, Cherries, Nachos, Cheese, Leek] : 0.245625, ? !!python/tuple [
+      Crackers, Cherries, Nachos, Cheese, Potatoes] : 0.130625, ? !!python/tuple [Crackers, Cherries,
+      Nachos, Cheese, Spinach] : 0.571875, ? !!python/tuple [Crackers, Cherries, Nachos, Jam, Beans]
+    : 0.060625, ? !!python/tuple [Crackers, Cherries, Nachos, Jam, Broccoli] : 0.103125, ? !!python/tuple [Crackers,
+      Cherries, Nachos, Jam, Leek] : 0.2775, ? !!python/tuple [Crackers, Cherries, Nachos, Jam, Potatoes]
+    : 0.155625, ? !!python/tuple [Crackers, Cherries, Nachos, Jam, Spinach] : 0.60625, ? !!python/tuple [Crackers,
+      Cherries, Nachos, Peanut butter, Beans] : 0.278125, ? !!python/tuple [Crackers, Cherries, Nachos,
+      Peanut butter, Broccoli] : 0.344375, ? !!python/tuple [Crackers, Cherries, Nachos, Peanut butter,
+      Leek] : 0.535, ? !!python/tuple [Crackers, Cherries, Nachos, Peanut butter, Potatoes] : 0.404375,
+    ? !!python/tuple [Crackers, Cherries, Nachos, Peanut butter, Spinach] : 0.82875, ? !!python/tuple [Crackers,
+      Cherries, Nachos, Sandwichspread, Beans] : 0.13125, ? !!python/tuple [Crackers, Cherries, Nachos,
+      Sandwichspread, Broccoli] : 0.180625, ? !!python/tuple [Crackers, Cherries, Nachos, Sandwichspread,
+      Leek] : 0.381875, ? !!python/tuple [Crackers, Cherries, Nachos, Sandwichspread, Potatoes] : 0.24625,
+    ? !!python/tuple [Crackers, Cherries, Nachos, Sandwichspread, Spinach] : 0.695625, ? !!python/tuple [Crackers,
+      Cherries, Popcorn, Cheese, Beans] : 0.071875, ? !!python/tuple [Crackers, Cherries, Popcorn,
+      Cheese, Broccoli] : 0.119375, ? !!python/tuple [Crackers, Cherries, Popcorn, Cheese, Leek]
+    : 0.296875, ? !!python/tuple [Crackers, Cherries, Popcorn, Cheese, Potatoes] : 0.17, ? !!python/tuple [Crackers,
+      Cherries, Popcorn, Cheese, Spinach] : 0.629375, ? !!python/tuple [Crackers, Cherries, Popcorn,
+      Jam, Beans] : 0.094375, ? !!python/tuple [Crackers, Cherries, Popcorn, Jam, Broccoli] : 0.14125,
+    ? !!python/tuple [Crackers, Cherries, Popcorn, Jam, Leek] : 0.334375, ? !!python/tuple [Crackers, Cherries,
+      Popcorn, Jam, Potatoes] : 0.201875, ? !!python/tuple [Crackers, Cherries, Popcorn, Jam, Spinach]
+    : 0.660625, ? !!python/tuple [Crackers, Cherries, Popcorn, Peanut butter, Beans] : 0.335, ? !!python/tuple [
+      Crackers, Cherries, Popcorn, Peanut butter, Broccoli] : 0.39375, ? !!python/tuple [Crackers,
+      Cherries, Popcorn, Peanut butter, Leek] : 0.595625, ? !!python/tuple [Crackers, Cherries, Popcorn,
+      Peanut butter, Potatoes] : 0.45875, ? !!python/tuple [Crackers, Cherries, Popcorn, Peanut butter,
+      Spinach] : 0.86, ? !!python/tuple [Crackers, Cherries, Popcorn, Sandwichspread, Beans] : 0.170625,
+    ? !!python/tuple [Crackers, Cherries, Popcorn, Sandwichspread, Broccoli] : 0.229375, ? !!python/tuple [Crackers,
+      Cherries, Popcorn, Sandwichspread, Leek] : 0.423125, ? !!python/tuple [Crackers, Cherries,
+      Popcorn, Sandwichspread, Potatoes] : 0.2975, ? !!python/tuple [Crackers, Cherries, Popcorn,
+      Sandwichspread, Spinach] : 0.7375, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Cheese,
+      Beans] : 0.024375, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Cheese, Broccoli] : 0.053125,
+    ? !!python/tuple [Crackers, Grapes, Chocolate bars, Cheese, Leek] : 0.204375, ? !!python/tuple [Crackers, Grapes,
+      Chocolate bars, Cheese, Potatoes] : 0.095, ? !!python/tuple [Crackers, Grapes, Chocolate bars,
+      Cheese, Spinach] : 0.5225, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Jam, Beans]
+    : 0.036875, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Jam, Broccoli] : 0.0725, ? !!python/tuple [
+      Crackers, Grapes, Chocolate bars, Jam, Leek] : 0.233125, ? !!python/tuple [Crackers, Grapes,
+      Chocolate bars, Jam, Potatoes] : 0.12, ? !!python/tuple [Crackers, Grapes, Chocolate bars,
+      Jam, Spinach] : 0.56, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Peanut butter, Beans]
+    : 0.23375, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Peanut butter, Broccoli] : 0.30125,
+    ? !!python/tuple [Crackers, Grapes, Chocolate bars, Peanut butter, Leek] : 0.48875, ? !!python/tuple [Crackers,
+      Grapes, Chocolate bars, Peanut butter, Potatoes] : 0.368125, ? !!python/tuple [Crackers, Grapes,
+      Chocolate bars, Peanut butter, Spinach] : 0.793125, ? !!python/tuple [Crackers, Grapes, Chocolate
+        bars, Sandwichspread, Beans] : 0.095625, ? !!python/tuple [Crackers, Grapes, Chocolate bars,
+      Sandwichspread, Broccoli] : 0.141875, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Sandwichspread,
+      Leek] : 0.335625, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Sandwichspread, Potatoes]
+    : 0.2025, ? !!python/tuple [Crackers, Grapes, Chocolate bars, Sandwichspread, Spinach] : 0.66125,
+    ? !!python/tuple [Crackers, Grapes, Doughnuts, Cheese, Beans] : 0.026875, ? !!python/tuple [Crackers, Grapes,
+      Doughnuts, Cheese, Broccoli] : 0.06125, ? !!python/tuple [Crackers, Grapes, Doughnuts, Cheese,
+      Leek] : 0.211875, ? !!python/tuple [Crackers, Grapes, Doughnuts, Cheese, Potatoes] : 0.10375,
+    ? !!python/tuple [Crackers, Grapes, Doughnuts, Cheese, Spinach] : 0.535625, ? !!python/tuple [Crackers, Grapes,
+      Doughnuts, Jam, Beans] : 0.04125, ? !!python/tuple [Crackers, Grapes, Doughnuts, Jam, Broccoli]
+    : 0.080625, ? !!python/tuple [Crackers, Grapes, Doughnuts, Jam, Leek] : 0.246875, ? !!python/tuple [Crackers,
+      Grapes, Doughnuts, Jam, Potatoes] : 0.128125, ? !!python/tuple [Crackers, Grapes, Doughnuts,
+      Jam, Spinach] : 0.56875, ? !!python/tuple [Crackers, Grapes, Doughnuts, Peanut butter, Beans]
+    : 0.2475, ? !!python/tuple [Crackers, Grapes, Doughnuts, Peanut butter, Broccoli] : 0.309375,
+    ? !!python/tuple [Crackers, Grapes, Doughnuts, Peanut butter, Leek] : 0.505, ? !!python/tuple [Crackers, Grapes,
+      Doughnuts, Peanut butter, Potatoes] : 0.37625, ? !!python/tuple [Crackers, Grapes, Doughnuts,
+      Peanut butter, Spinach] : 0.8, ? !!python/tuple [Crackers, Grapes, Doughnuts, Sandwichspread,
+      Beans] : 0.104375, ? !!python/tuple [Crackers, Grapes, Doughnuts, Sandwichspread, Broccoli]
+    : 0.1525, ? !!python/tuple [Crackers, Grapes, Doughnuts, Sandwichspread, Leek] : 0.345, ? !!python/tuple [Crackers,
+      Grapes, Doughnuts, Sandwichspread, Potatoes] : 0.2125, ? !!python/tuple [Crackers, Grapes,
+      Doughnuts, Sandwichspread, Spinach] : 0.66875, ? !!python/tuple [Crackers, Grapes, Nachos,
+      Cheese, Beans] : 0.044375, ? !!python/tuple [Crackers, Grapes, Nachos, Cheese, Broccoli] : 0.08125,
+    ? !!python/tuple [Crackers, Grapes, Nachos, Cheese, Leek] : 0.248125, ? !!python/tuple [Crackers, Grapes, Nachos,
+      Cheese, Potatoes] : 0.131875, ? !!python/tuple [Crackers, Grapes, Nachos, Cheese, Spinach]
+    : 0.5725, ? !!python/tuple [Crackers, Grapes, Nachos, Jam, Beans] : 0.061875, ? !!python/tuple [Crackers, Grapes,
+      Nachos, Jam, Broccoli] : 0.105, ? !!python/tuple [Crackers, Grapes, Nachos, Jam, Leek] : 0.27875,
+    ? !!python/tuple [Crackers, Grapes, Nachos, Jam, Potatoes] : 0.15625, ? !!python/tuple [Crackers, Grapes, Nachos,
+      Jam, Spinach] : 0.606875, ? !!python/tuple [Crackers, Grapes, Nachos, Peanut butter, Beans]
+    : 0.279375, ? !!python/tuple [Crackers, Grapes, Nachos, Peanut butter, Broccoli] : 0.345625,
+    ? !!python/tuple [Crackers, Grapes, Nachos, Peanut butter, Leek] : 0.53625, ? !!python/tuple [Crackers, Grapes,
+      Nachos, Peanut butter, Potatoes] : 0.405, ? !!python/tuple [Crackers, Grapes, Nachos, Peanut
+        butter, Spinach] : 0.829375, ? !!python/tuple [Crackers, Grapes, Nachos, Sandwichspread,
+      Beans] : 0.1325, ? !!python/tuple [Crackers, Grapes, Nachos, Sandwichspread, Broccoli] : 0.18125,
+    ? !!python/tuple [Crackers, Grapes, Nachos, Sandwichspread, Leek] : 0.381875, ? !!python/tuple [Crackers, Grapes,
+      Nachos, Sandwichspread, Potatoes] : 0.24875, ? !!python/tuple [Crackers, Grapes, Nachos, Sandwichspread,
+      Spinach] : 0.69625, ? !!python/tuple [Crackers, Grapes, Popcorn, Cheese, Beans] : 0.073125,
+    ? !!python/tuple [Crackers, Grapes, Popcorn, Cheese, Broccoli] : 0.120625, ? !!python/tuple [Crackers, Grapes,
+      Popcorn, Cheese, Leek] : 0.298125, ? !!python/tuple [Crackers, Grapes, Popcorn, Cheese, Potatoes]
+    : 0.17125, ? !!python/tuple [Crackers, Grapes, Popcorn, Cheese, Spinach] : 0.63, ? !!python/tuple [Crackers,
+      Grapes, Popcorn, Jam, Beans] : 0.09625, ? !!python/tuple [Crackers, Grapes, Popcorn, Jam, Broccoli]
+    : 0.1425, ? !!python/tuple [Crackers, Grapes, Popcorn, Jam, Leek] : 0.33625, ? !!python/tuple [Crackers, Grapes,
+      Popcorn, Jam, Potatoes] : 0.203125, ? !!python/tuple [Crackers, Grapes, Popcorn, Jam, Spinach]
+    : 0.661875, ? !!python/tuple [Crackers, Grapes, Popcorn, Peanut butter, Beans] : 0.336875, ? !!python/tuple [
+      Crackers, Grapes, Popcorn, Peanut butter, Broccoli] : 0.394375, ? !!python/tuple [Crackers,
+      Grapes, Popcorn, Peanut butter, Leek] : 0.59625, ? !!python/tuple [Crackers, Grapes, Popcorn,
+      Peanut butter, Potatoes] : 0.459375, ? !!python/tuple [Crackers, Grapes, Popcorn, Peanut butter,
+      Spinach] : 0.86, ? !!python/tuple [Crackers, Grapes, Popcorn, Sandwichspread, Beans] : 0.171875,
+    ? !!python/tuple [Crackers, Grapes, Popcorn, Sandwichspread, Broccoli] : 0.23, ? !!python/tuple [Crackers, Grapes,
+      Popcorn, Sandwichspread, Leek] : 0.42375, ? !!python/tuple [Crackers, Grapes, Popcorn, Sandwichspread,
+      Potatoes] : 0.29875, ? !!python/tuple [Crackers, Grapes, Popcorn, Sandwichspread, Spinach]
+    : 0.738125, ? !!python/tuple [Crackers, Pears, Chocolate bars, Cheese, Beans] : 0.249375, ? !!python/tuple [
+      Crackers, Pears, Chocolate bars, Cheese, Broccoli] : 0.31, ? !!python/tuple [Crackers, Pears,
+      Chocolate bars, Cheese, Leek] : 0.505625, ? !!python/tuple [Crackers, Pears, Chocolate bars,
+      Cheese, Potatoes] : 0.376875, ? !!python/tuple [Crackers, Pears, Chocolate bars, Cheese, Spinach]
+    : 0.800625, ? !!python/tuple [Crackers, Pears, Chocolate bars, Jam, Beans] : 0.28, ? !!python/tuple [Crackers,
+      Pears, Chocolate bars, Jam, Broccoli] : 0.34625, ? !!python/tuple [Crackers, Pears, Chocolate
+        bars, Jam, Leek] : 0.536875, ? !!python/tuple [Crackers, Pears, Chocolate bars, Jam, Potatoes]
+    : 0.405625, ? !!python/tuple [Crackers, Pears, Chocolate bars, Jam, Spinach] : 0.83, ? !!python/tuple [Crackers,
+      Pears, Chocolate bars, Peanut butter, Beans] : 0.5375, ? !!python/tuple [Crackers, Pears, Chocolate
+        bars, Peanut butter, Broccoli] : 0.6075, ? !!python/tuple [Crackers, Pears, Chocolate bars,
+      Peanut butter, Leek] : 0.770625, ? !!python/tuple [Crackers, Pears, Chocolate bars, Peanut
+        butter, Potatoes] : 0.669375, ? !!python/tuple [Crackers, Pears, Chocolate bars, Peanut butter,
+      Spinach] : 0.9425, ? !!python/tuple [Crackers, Pears, Chocolate bars, Sandwichspread, Beans]
+    : 0.3775, ? !!python/tuple [Crackers, Pears, Chocolate bars, Sandwichspread, Broccoli] : 0.43375,
+    ? !!python/tuple [Crackers, Pears, Chocolate bars, Sandwichspread, Leek] : 0.640625, ? !!python/tuple [Crackers,
+      Pears, Chocolate bars, Sandwichspread, Potatoes] : 0.49875, ? !!python/tuple [Crackers, Pears,
+      Chocolate bars, Sandwichspread, Spinach] : 0.88, ? !!python/tuple [Crackers, Pears, Doughnuts,
+      Cheese, Beans] : 0.26125, ? !!python/tuple [Crackers, Pears, Doughnuts, Cheese, Broccoli] : 0.325625,
+    ? !!python/tuple [Crackers, Pears, Doughnuts, Cheese, Leek] : 0.513125, ? !!python/tuple [Crackers, Pears, Doughnuts,
+      Cheese, Potatoes] : 0.386875, ? !!python/tuple [Crackers, Pears, Doughnuts, Cheese, Spinach]
+    : 0.8075, ? !!python/tuple [Crackers, Pears, Doughnuts, Jam, Beans] : 0.294375, ? !!python/tuple [Crackers,
+      Pears, Doughnuts, Jam, Broccoli] : 0.360625, ? !!python/tuple [Crackers, Pears, Doughnuts,
+      Jam, Leek] : 0.555, ? !!python/tuple [Crackers, Pears, Doughnuts, Jam, Potatoes] : 0.420625,
+    ? !!python/tuple [Crackers, Pears, Doughnuts, Jam, Spinach] : 0.835, ? !!python/tuple [Crackers, Pears, Doughnuts,
+      Peanut butter, Beans] : 0.551875, ? !!python/tuple [Crackers, Pears, Doughnuts, Peanut butter,
+      Broccoli] : 0.62, ? !!python/tuple [Crackers, Pears, Doughnuts, Peanut butter, Leek] : 0.784375,
+    ? !!python/tuple [Crackers, Pears, Doughnuts, Peanut butter, Potatoes] : 0.680625, ? !!python/tuple [Crackers,
+      Pears, Doughnuts, Peanut butter, Spinach] : 0.945, ? !!python/tuple [Crackers, Pears, Doughnuts,
+      Sandwichspread, Beans] : 0.3875, ? !!python/tuple [Crackers, Pears, Doughnuts, Sandwichspread,
+      Broccoli] : 0.45, ? !!python/tuple [Crackers, Pears, Doughnuts, Sandwichspread, Leek] : 0.649375,
+    ? !!python/tuple [Crackers, Pears, Doughnuts, Sandwichspread, Potatoes] : 0.51375, ? !!python/tuple [Crackers,
+      Pears, Doughnuts, Sandwichspread, Spinach] : 0.885625, ? !!python/tuple [Crackers, Pears, Nachos,
+      Cheese, Beans] : 0.293125, ? !!python/tuple [Crackers, Pears, Nachos, Cheese, Broccoli] : 0.355,
+    ? !!python/tuple [Crackers, Pears, Nachos, Cheese, Leek] : 0.55, ? !!python/tuple [Crackers, Pears, Nachos,
+      Cheese, Potatoes] : 0.416875, ? !!python/tuple [Crackers, Pears, Nachos, Cheese, Spinach] : 0.835625,
+    ? !!python/tuple [Crackers, Pears, Nachos, Jam, Beans] : 0.3225, ? !!python/tuple [Crackers, Pears, Nachos,
+      Jam, Broccoli] : 0.384375, ? !!python/tuple [Crackers, Pears, Nachos, Jam, Leek] : 0.583125,
+    ? !!python/tuple [Crackers, Pears, Nachos, Jam, Potatoes] : 0.4475, ? !!python/tuple [Crackers, Pears, Nachos,
+      Jam, Spinach] : 0.854375, ? !!python/tuple [Crackers, Pears, Nachos, Peanut butter, Beans]
+    : 0.58375, ? !!python/tuple [Crackers, Pears, Nachos, Peanut butter, Broccoli] : 0.65, ? !!python/tuple [Crackers,
+      Pears, Nachos, Peanut butter, Leek] : 0.808125, ? !!python/tuple [Crackers, Pears, Nachos,
+      Peanut butter, Potatoes] : 0.705, ? !!python/tuple [Crackers, Pears, Nachos, Peanut butter,
+      Spinach] : 0.954375, ? !!python/tuple [Crackers, Pears, Nachos, Sandwichspread, Beans] : 0.4175,
+    ? !!python/tuple [Crackers, Pears, Nachos, Sandwichspread, Broccoli] : 0.4775, ? !!python/tuple [Crackers, Pears,
+      Nachos, Sandwichspread, Leek] : 0.678125, ? !!python/tuple [Crackers, Pears, Nachos, Sandwichspread,
+      Potatoes] : 0.550625, ? !!python/tuple [Crackers, Pears, Nachos, Sandwichspread, Spinach] : 0.89625,
+    ? !!python/tuple [Crackers, Pears, Popcorn, Cheese, Beans] : 0.346875, ? !!python/tuple [Crackers, Pears, Popcorn,
+      Cheese, Broccoli] : 0.40625, ? !!python/tuple [Crackers, Pears, Popcorn, Cheese, Leek] : 0.608125,
+    ? !!python/tuple [Crackers, Pears, Popcorn, Cheese, Potatoes] : 0.465, ? !!python/tuple [Crackers, Pears, Popcorn,
+      Cheese, Spinach] : 0.861875, ? !!python/tuple [Crackers, Pears, Popcorn, Jam, Beans] : 0.378125,
+    ? !!python/tuple [Crackers, Pears, Popcorn, Jam, Broccoli] : 0.434375, ? !!python/tuple [Crackers, Pears, Popcorn,
+      Jam, Leek] : 0.64125, ? !!python/tuple [Crackers, Pears, Popcorn, Jam, Potatoes] : 0.499375,
+    ? !!python/tuple [Crackers, Pears, Popcorn, Jam, Spinach] : 0.880625, ? !!python/tuple [Crackers, Pears, Popcorn,
+      Peanut butter, Beans] : 0.641875, ? !!python/tuple [Crackers, Pears, Popcorn, Peanut butter,
+      Broccoli] : 0.696875, ? !!python/tuple [Crackers, Pears, Popcorn, Peanut butter, Leek] : 0.84625,
+    ? !!python/tuple [Crackers, Pears, Popcorn, Peanut butter, Potatoes] : 0.751875, ? !!python/tuple [Crackers,
+      Pears, Popcorn, Peanut butter, Spinach] : 0.9675, ? !!python/tuple [Crackers, Pears, Popcorn,
+      Sandwichspread, Beans] : 0.465625, ? !!python/tuple [Crackers, Pears, Popcorn, Sandwichspread,
+      Broccoli] : 0.538125, ? !!python/tuple [Crackers, Pears, Popcorn, Sandwichspread, Leek] : 0.72125,
+    ? !!python/tuple [Crackers, Pears, Popcorn, Sandwichspread, Potatoes] : 0.60875, ? !!python/tuple [Crackers,
+      Pears, Popcorn, Sandwichspread, Spinach] : 0.914375, ? !!python/tuple [Croissants, Apples,
+      Chocolate bars, Cheese, Beans] : 0.000625, ? !!python/tuple [Croissants, Apples, Chocolate
+        bars, Cheese, Broccoli] : 0.004375, ? !!python/tuple [Croissants, Apples, Chocolate bars,
+      Cheese, Leek] : 0.081875, ? !!python/tuple [Croissants, Apples, Chocolate bars, Cheese, Potatoes]
+    : 0.01625, ? !!python/tuple [Croissants, Apples, Chocolate bars, Cheese, Spinach] : 0.37875,
+    ? !!python/tuple [Croissants, Apples, Chocolate bars, Jam, Beans] : 0.001875, ? !!python/tuple [Croissants,
+      Apples, Chocolate bars, Jam, Broccoli] : 0.009375, ? !!python/tuple [Croissants, Apples, Chocolate
+        bars, Jam, Leek] : 0.105625, ? !!python/tuple [Croissants, Apples, Chocolate bars, Jam, Potatoes]
+    : 0.0275, ? !!python/tuple [Croissants, Apples, Chocolate bars, Jam, Spinach] : 0.406875, ? !!python/tuple [
+      Croissants, Apples, Chocolate bars, Peanut butter, Beans] : 0.10625, ? !!python/tuple [Croissants,
+      Apples, Chocolate bars, Peanut butter, Broccoli] : 0.153125, ? !!python/tuple [Croissants,
+      Apples, Chocolate bars, Peanut butter, Leek] : 0.3475, ? !!python/tuple [Croissants, Apples,
+      Chocolate bars, Peanut butter, Potatoes] : 0.213125, ? !!python/tuple [Croissants, Apples,
+      Chocolate bars, Peanut butter, Spinach] : 0.67, ? !!python/tuple [Croissants, Apples, Chocolate
+        bars, Sandwichspread, Beans] : 0.016875, ? !!python/tuple [Croissants, Apples, Chocolate
+        bars, Sandwichspread, Broccoli] : 0.045, ? !!python/tuple [Croissants, Apples, Chocolate
+        bars, Sandwichspread, Leek] : 0.181875, ? !!python/tuple [Croissants, Apples, Chocolate bars,
+      Sandwichspread, Potatoes] : 0.0825, ? !!python/tuple [Croissants, Apples, Chocolate bars, Sandwichspread,
+      Spinach] : 0.5, ? !!python/tuple [Croissants, Apples, Doughnuts, Cheese, Beans] : 0.00125,
+    ? !!python/tuple [Croissants, Apples, Doughnuts, Cheese, Broccoli] : 0.00625, ? !!python/tuple [Croissants,
+      Apples, Doughnuts, Cheese, Leek] : 0.09, ? !!python/tuple [Croissants, Apples, Doughnuts, Cheese,
+      Potatoes] : 0.02125, ? !!python/tuple [Croissants, Apples, Doughnuts, Cheese, Spinach] : 0.385,
+    ? !!python/tuple [Croissants, Apples, Doughnuts, Jam, Beans] : 0.003125, ? !!python/tuple [Croissants, Apples,
+      Doughnuts, Jam, Broccoli] : 0.0125, ? !!python/tuple [Croissants, Apples, Doughnuts, Jam, Leek]
+    : 0.113125, ? !!python/tuple [Croissants, Apples, Doughnuts, Jam, Potatoes] : 0.03375, ? !!python/tuple [Croissants,
+      Apples, Doughnuts, Jam, Spinach] : 0.418125, ? !!python/tuple [Croissants, Apples, Doughnuts,
+      Peanut butter, Beans] : 0.11375, ? !!python/tuple [Croissants, Apples, Doughnuts, Peanut butter,
+      Broccoli] : 0.166875, ? !!python/tuple [Croissants, Apples, Doughnuts, Peanut butter, Leek]
+    : 0.355625, ? !!python/tuple [Croissants, Apples, Doughnuts, Peanut butter, Potatoes] : 0.2225,
+    ? !!python/tuple [Croissants, Apples, Doughnuts, Peanut butter, Spinach] : 0.68125, ? !!python/tuple [Croissants,
+      Apples, Doughnuts, Sandwichspread, Beans] : 0.021875, ? !!python/tuple [Croissants, Apples,
+      Doughnuts, Sandwichspread, Broccoli] : 0.04875, ? !!python/tuple [Croissants, Apples, Doughnuts,
+      Sandwichspread, Leek] : 0.19625, ? !!python/tuple [Croissants, Apples, Doughnuts, Sandwichspread,
+      Potatoes] : 0.090625, ? !!python/tuple [Croissants, Apples, Doughnuts, Sandwichspread, Spinach]
+    : 0.514375, ? !!python/tuple [Croissants, Apples, Nachos, Cheese, Beans] : 0.003125, ? !!python/tuple [Croissants,
+      Apples, Nachos, Cheese, Broccoli] : 0.013125, ? !!python/tuple [Croissants, Apples, Nachos,
+      Cheese, Leek] : 0.114375, ? !!python/tuple [Croissants, Apples, Nachos, Cheese, Potatoes] : 0.034375,
+    ? !!python/tuple [Croissants, Apples, Nachos, Cheese, Spinach] : 0.41875, ? !!python/tuple [Croissants, Apples,
+      Nachos, Jam, Beans] : 0.00625, ? !!python/tuple [Croissants, Apples, Nachos, Jam, Broccoli]
+    : 0.0225, ? !!python/tuple [Croissants, Apples, Nachos, Jam, Leek] : 0.136875, ? !!python/tuple [Croissants,
+      Apples, Nachos, Jam, Potatoes] : 0.050625, ? !!python/tuple [Croissants, Apples, Nachos, Jam,
+      Spinach] : 0.450625, ? !!python/tuple [Croissants, Apples, Nachos, Peanut butter, Beans] : 0.1375,
+    ? !!python/tuple [Croissants, Apples, Nachos, Peanut butter, Broccoli] : 0.196875, ? !!python/tuple [Croissants,
+      Apples, Nachos, Peanut butter, Leek] : 0.388125, ? !!python/tuple [Croissants, Apples, Nachos,
+      Peanut butter, Potatoes] : 0.25875, ? !!python/tuple [Croissants, Apples, Nachos, Peanut butter,
+      Spinach] : 0.705625, ? !!python/tuple [Croissants, Apples, Nachos, Sandwichspread, Beans] : 0.035,
+    ? !!python/tuple [Croissants, Apples, Nachos, Sandwichspread, Broccoli] : 0.07, ? !!python/tuple [Croissants,
+      Apples, Nachos, Sandwichspread, Leek] : 0.223125, ? !!python/tuple [Croissants, Apples, Nachos,
+      Sandwichspread, Potatoes] : 0.115, ? !!python/tuple [Croissants, Apples, Nachos, Sandwichspread,
+      Spinach] : 0.5525, ? !!python/tuple [Croissants, Apples, Popcorn, Cheese, Beans] : 0.01, ? !!python/tuple [
+      Croissants, Apples, Popcorn, Cheese, Broccoli] : 0.029375, ? !!python/tuple [Croissants, Apples,
+      Popcorn, Cheese, Leek] : 0.156875, ? !!python/tuple [Croissants, Apples, Popcorn, Cheese, Potatoes]
+    : 0.0625, ? !!python/tuple [Croissants, Apples, Popcorn, Cheese, Spinach] : 0.46625, ? !!python/tuple [Croissants,
+      Apples, Popcorn, Jam, Beans] : 0.0175, ? !!python/tuple [Croissants, Apples, Popcorn, Jam,
+      Broccoli] : 0.045625, ? !!python/tuple [Croissants, Apples, Popcorn, Jam, Leek] : 0.1825, ? !!python/tuple [
+      Croissants, Apples, Popcorn, Jam, Potatoes] : 0.083125, ? !!python/tuple [Croissants, Apples,
+      Popcorn, Jam, Spinach] : 0.500625, ? !!python/tuple [Croissants, Apples, Popcorn, Peanut butter,
+      Beans] : 0.183125, ? !!python/tuple [Croissants, Apples, Popcorn, Peanut butter, Broccoli]
+    : 0.25, ? !!python/tuple [Croissants, Apples, Popcorn, Peanut butter, Leek] : 0.4375, ? !!python/tuple [Croissants,
+      Apples, Popcorn, Peanut butter, Potatoes] : 0.310625, ? !!python/tuple [Croissants, Apples,
+      Popcorn, Peanut butter, Spinach] : 0.7525, ? !!python/tuple [Croissants, Apples, Popcorn, Sandwichspread,
+      Beans] : 0.063125, ? !!python/tuple [Croissants, Apples, Popcorn, Sandwichspread, Broccoli]
+    : 0.106875, ? !!python/tuple [Croissants, Apples, Popcorn, Sandwichspread, Leek] : 0.280625,
+    ? !!python/tuple [Croissants, Apples, Popcorn, Sandwichspread, Potatoes] : 0.1575, ? !!python/tuple [Croissants,
+      Apples, Popcorn, Sandwichspread, Spinach] : 0.609375, ? !!python/tuple [Croissants, Bananas,
+      Chocolate bars, Cheese, Beans] : 0.035, ? !!python/tuple [Croissants, Bananas, Chocolate bars,
+      Cheese, Broccoli] : 0.07, ? !!python/tuple [Croissants, Bananas, Chocolate bars, Cheese, Leek]
+    : 0.226875, ? !!python/tuple [Croissants, Bananas, Chocolate bars, Cheese, Potatoes] : 0.115625,
+    ? !!python/tuple [Croissants, Bananas, Chocolate bars, Cheese, Spinach] : 0.553125, ? !!python/tuple [Croissants,
+      Bananas, Chocolate bars, Jam, Beans] : 0.05125, ? !!python/tuple [Croissants, Bananas, Chocolate
+        bars, Jam, Broccoli] : 0.09125, ? !!python/tuple [Croissants, Bananas, Chocolate bars, Jam,
+      Leek] : 0.261875, ? !!python/tuple [Croissants, Bananas, Chocolate bars, Jam, Potatoes] : 0.138125,
+    ? !!python/tuple [Croissants, Bananas, Chocolate bars, Jam, Spinach] : 0.584375, ? !!python/tuple [Croissants,
+      Bananas, Chocolate bars, Peanut butter, Beans] : 0.2625, ? !!python/tuple [Croissants, Bananas,
+      Chocolate bars, Peanut butter, Broccoli] : 0.32625, ? !!python/tuple [Croissants, Bananas,
+      Chocolate bars, Peanut butter, Leek] : 0.515, ? !!python/tuple [Croissants, Bananas, Chocolate
+        bars, Peanut butter, Potatoes] : 0.38875, ? !!python/tuple [Croissants, Bananas, Chocolate
+        bars, Peanut butter, Spinach] : 0.80875, ? !!python/tuple [Croissants, Bananas, Chocolate
+        bars, Sandwichspread, Beans] : 0.11625, ? !!python/tuple [Croissants, Bananas, Chocolate
+        bars, Sandwichspread, Broccoli] : 0.1675, ? !!python/tuple [Croissants, Bananas, Chocolate
+        bars, Sandwichspread, Leek] : 0.35625, ? !!python/tuple [Croissants, Bananas, Chocolate bars,
+      Sandwichspread, Potatoes] : 0.22375, ? !!python/tuple [Croissants, Bananas, Chocolate bars,
+      Sandwichspread, Spinach] : 0.681875, ? !!python/tuple [Croissants, Bananas, Doughnuts, Cheese,
+      Beans] : 0.039375, ? !!python/tuple [Croissants, Bananas, Doughnuts, Cheese, Broccoli] : 0.076875,
+    ? !!python/tuple [Croissants, Bananas, Doughnuts, Cheese, Leek] : 0.239375, ? !!python/tuple [Croissants, Bananas,
+      Doughnuts, Cheese, Potatoes] : 0.125, ? !!python/tuple [Croissants, Bananas, Doughnuts, Cheese,
+      Spinach] : 0.560625, ? !!python/tuple [Croissants, Bananas, Doughnuts, Jam, Beans] : 0.0575,
+    ? !!python/tuple [Croissants, Bananas, Doughnuts, Jam, Broccoli] : 0.100625, ? !!python/tuple [Croissants, Bananas,
+      Doughnuts, Jam, Leek] : 0.269375, ? !!python/tuple [Croissants, Bananas, Doughnuts, Jam, Potatoes]
+    : 0.146875, ? !!python/tuple [Croissants, Bananas, Doughnuts, Jam, Spinach] : 0.596875, ? !!python/tuple [Croissants,
+      Bananas, Doughnuts, Peanut butter, Beans] : 0.27, ? !!python/tuple [Croissants, Bananas, Doughnuts,
+      Peanut butter, Broccoli] : 0.3375, ? !!python/tuple [Croissants, Bananas, Doughnuts, Peanut
+        butter, Leek] : 0.523125, ? !!python/tuple [Croissants, Bananas, Doughnuts, Peanut butter,
+      Potatoes] : 0.395, ? !!python/tuple [Croissants, Bananas, Doughnuts, Peanut butter, Spinach]
+    : 0.82, ? !!python/tuple [Croissants, Bananas, Doughnuts, Sandwichspread, Beans] : 0.125625,
+    ? !!python/tuple [Croissants, Bananas, Doughnuts, Sandwichspread, Broccoli] : 0.174375, ? !!python/tuple [Croissants,
+      Bananas, Doughnuts, Sandwichspread, Leek] : 0.36875, ? !!python/tuple [Croissants, Bananas,
+      Doughnuts, Sandwichspread, Potatoes] : 0.24, ? !!python/tuple [Croissants, Bananas, Doughnuts,
+      Sandwichspread, Spinach] : 0.691875, ? !!python/tuple [Croissants, Bananas, Nachos, Cheese,
+      Beans] : 0.0575, ? !!python/tuple [Croissants, Bananas, Nachos, Cheese, Broccoli] : 0.100625,
+    ? !!python/tuple [Croissants, Bananas, Nachos, Cheese, Leek] : 0.270625, ? !!python/tuple [Croissants, Bananas,
+      Nachos, Cheese, Potatoes] : 0.15, ? !!python/tuple [Croissants, Bananas, Nachos, Cheese, Spinach]
+    : 0.5975, ? !!python/tuple [Croissants, Bananas, Nachos, Jam, Beans] : 0.076875, ? !!python/tuple [Croissants,
+      Bananas, Nachos, Jam, Broccoli] : 0.125625, ? !!python/tuple [Croissants, Bananas, Nachos,
+      Jam, Leek] : 0.301875, ? !!python/tuple [Croissants, Bananas, Nachos, Jam, Potatoes] : 0.179375,
+    ? !!python/tuple [Croissants, Bananas, Nachos, Jam, Spinach] : 0.631875, ? !!python/tuple [Croissants, Bananas,
+      Nachos, Peanut butter, Beans] : 0.3025, ? !!python/tuple [Croissants, Bananas, Nachos, Peanut
+        butter, Broccoli] : 0.369375, ? !!python/tuple [Croissants, Bananas, Nachos, Peanut butter,
+      Leek] : 0.56375, ? !!python/tuple [Croissants, Bananas, Nachos, Peanut butter, Potatoes] : 0.425,
+    ? !!python/tuple [Croissants, Bananas, Nachos, Peanut butter, Spinach] : 0.840625, ? !!python/tuple [Croissants,
+      Bananas, Nachos, Sandwichspread, Beans] : 0.15, ? !!python/tuple [Croissants, Bananas, Nachos,
+      Sandwichspread, Broccoli] : 0.2075, ? !!python/tuple [Croissants, Bananas, Nachos, Sandwichspread,
+      Leek] : 0.395625, ? !!python/tuple [Croissants, Bananas, Nachos, Sandwichspread, Potatoes]
+    : 0.27125, ? !!python/tuple [Croissants, Bananas, Nachos, Sandwichspread, Spinach] : 0.715, ? !!python/tuple [
+      Croissants, Bananas, Popcorn, Cheese, Beans] : 0.091875, ? !!python/tuple [Croissants, Bananas,
+      Popcorn, Cheese, Broccoli] : 0.13875, ? !!python/tuple [Croissants, Bananas, Popcorn, Cheese,
+      Leek] : 0.326875, ? !!python/tuple [Croissants, Bananas, Popcorn, Cheese, Potatoes] : 0.1975,
+    ? !!python/tuple [Croissants, Bananas, Popcorn, Cheese, Spinach] : 0.650625, ? !!python/tuple [Croissants, Bananas,
+      Popcorn, Jam, Beans] : 0.116875, ? !!python/tuple [Croissants, Bananas, Popcorn, Jam, Broccoli]
+    : 0.168125, ? !!python/tuple [Croissants, Bananas, Popcorn, Jam, Leek] : 0.356875, ? !!python/tuple [Croissants,
+      Bananas, Popcorn, Jam, Potatoes] : 0.224375, ? !!python/tuple [Croissants, Bananas, Popcorn,
+      Jam, Spinach] : 0.6825, ? !!python/tuple [Croissants, Bananas, Popcorn, Peanut butter, Beans]
+    : 0.3575, ? !!python/tuple [Croissants, Bananas, Popcorn, Peanut butter, Broccoli] : 0.419375,
+    ? !!python/tuple [Croissants, Bananas, Popcorn, Peanut butter, Leek] : 0.616875, ? !!python/tuple [Croissants,
+      Bananas, Popcorn, Peanut butter, Potatoes] : 0.478125, ? !!python/tuple [Croissants, Bananas,
+      Popcorn, Peanut butter, Spinach] : 0.866875, ? !!python/tuple [Croissants, Bananas, Popcorn,
+      Sandwichspread, Beans] : 0.198125, ? !!python/tuple [Croissants, Bananas, Popcorn, Sandwichspread,
+      Broccoli] : 0.259375, ? !!python/tuple [Croissants, Bananas, Popcorn, Sandwichspread, Leek]
+    : 0.45125, ? !!python/tuple [Croissants, Bananas, Popcorn, Sandwichspread, Potatoes] : 0.323125,
+    ? !!python/tuple [Croissants, Bananas, Popcorn, Sandwichspread, Spinach] : 0.7625, ? !!python/tuple [Croissants,
+      Cherries, Chocolate bars, Cheese, Beans] : 0.0075, ? !!python/tuple [Croissants, Cherries,
+      Chocolate bars, Cheese, Broccoli] : 0.025, ? !!python/tuple [Croissants, Cherries, Chocolate
+        bars, Cheese, Leek] : 0.1475, ? !!python/tuple [Croissants, Cherries, Chocolate bars, Cheese,
+      Potatoes] : 0.05375, ? !!python/tuple [Croissants, Cherries, Chocolate bars, Cheese, Spinach]
+    : 0.46, ? !!python/tuple [Croissants, Cherries, Chocolate bars, Jam, Beans] : 0.014375, ? !!python/tuple [Croissants,
+      Cherries, Chocolate bars, Jam, Broccoli] : 0.0375, ? !!python/tuple [Croissants, Cherries,
+      Chocolate bars, Jam, Leek] : 0.175, ? !!python/tuple [Croissants, Cherries, Chocolate bars,
+      Jam, Potatoes] : 0.07375, ? !!python/tuple [Croissants, Cherries, Chocolate bars, Jam, Spinach]
+    : 0.489375, ? !!python/tuple [Croissants, Cherries, Chocolate bars, Peanut butter, Beans] : 0.175625,
+    ? !!python/tuple [Croissants, Cherries, Chocolate bars, Peanut butter, Broccoli] : 0.234375,
+    ? !!python/tuple [Croissants, Cherries, Chocolate bars, Peanut butter, Leek] : 0.425625, ? !!python/tuple [
+      Croissants, Cherries, Chocolate bars, Peanut butter, Potatoes] : 0.303125, ? !!python/tuple [
+      Croissants, Cherries, Chocolate bars, Peanut butter, Spinach] : 0.741875, ? !!python/tuple [
+      Croissants, Cherries, Chocolate bars, Sandwichspread, Beans] : 0.054375, ? !!python/tuple [
+      Croissants, Cherries, Chocolate bars, Sandwichspread, Broccoli] : 0.096875,
+    ? !!python/tuple [Croissants, Cherries, Chocolate bars, Sandwichspread, Leek] : 0.265, ? !!python/tuple [Croissants,
+      Cherries, Chocolate bars, Sandwichspread, Potatoes] : 0.143125, ? !!python/tuple [Croissants,
+      Cherries, Chocolate bars, Sandwichspread, Spinach] : 0.598125, ? !!python/tuple [Croissants,
+      Cherries, Doughnuts, Cheese, Beans] : 0.010625, ? !!python/tuple [Croissants, Cherries, Doughnuts,
+      Cheese, Broccoli] : 0.03, ? !!python/tuple [Croissants, Cherries, Doughnuts, Cheese, Leek]
+    : 0.158125, ? !!python/tuple [Croissants, Cherries, Doughnuts, Cheese, Potatoes] : 0.06375, ? !!python/tuple [
+      Croissants, Cherries, Doughnuts, Cheese, Spinach] : 0.466875, ? !!python/tuple [Croissants,
+      Cherries, Doughnuts, Jam, Beans] : 0.018125, ? !!python/tuple [Croissants, Cherries, Doughnuts,
+      Jam, Broccoli] : 0.04625, ? !!python/tuple [Croissants, Cherries, Doughnuts, Jam, Leek] : 0.18375,
+    ? !!python/tuple [Croissants, Cherries, Doughnuts, Jam, Potatoes] : 0.08375, ? !!python/tuple [Croissants, Cherries,
+      Doughnuts, Jam, Spinach] : 0.50125, ? !!python/tuple [Croissants, Cherries, Doughnuts, Peanut
+        butter, Beans] : 0.184375, ? !!python/tuple [Croissants, Cherries, Doughnuts, Peanut butter,
+      Broccoli] : 0.250625, ? !!python/tuple [Croissants, Cherries, Doughnuts, Peanut butter, Leek]
+    : 0.438125, ? !!python/tuple [Croissants, Cherries, Doughnuts, Peanut butter, Potatoes] : 0.31125,
+    ? !!python/tuple [Croissants, Cherries, Doughnuts, Peanut butter, Spinach] : 0.753125, ? !!python/tuple [Croissants,
+      Cherries, Doughnuts, Sandwichspread, Beans] : 0.064375, ? !!python/tuple [Croissants, Cherries,
+      Doughnuts, Sandwichspread, Broccoli] : 0.1075, ? !!python/tuple [Croissants, Cherries, Doughnuts,
+      Sandwichspread, Leek] : 0.28125, ? !!python/tuple [Croissants, Cherries, Doughnuts, Sandwichspread,
+      Potatoes] : 0.15875, ? !!python/tuple [Croissants, Cherries, Doughnuts, Sandwichspread, Spinach]
+    : 0.61, ? !!python/tuple [Croissants, Cherries, Nachos, Cheese, Beans] : 0.019375, ? !!python/tuple [Croissants,
+      Cherries, Nachos, Cheese, Broccoli] : 0.046875, ? !!python/tuple [Croissants, Cherries, Nachos,
+      Cheese, Leek] : 0.185, ? !!python/tuple [Croissants, Cherries, Nachos, Cheese, Potatoes] : 0.085625,
+    ? !!python/tuple [Croissants, Cherries, Nachos, Cheese, Spinach] : 0.50625, ? !!python/tuple [Croissants, Cherries,
+      Nachos, Jam, Beans] : 0.030625, ? !!python/tuple [Croissants, Cherries, Nachos, Jam, Broccoli]
+    : 0.065, ? !!python/tuple [Croissants, Cherries, Nachos, Jam, Leek] : 0.21375, ? !!python/tuple [Croissants,
+      Cherries, Nachos, Jam, Potatoes] : 0.110625, ? !!python/tuple [Croissants, Cherries, Nachos,
+      Jam, Spinach] : 0.53875, ? !!python/tuple [Croissants, Cherries, Nachos, Peanut butter, Beans]
+    : 0.214375, ? !!python/tuple [Croissants, Cherries, Nachos, Peanut butter, Broccoli] : 0.281875,
+    ? !!python/tuple [Croissants, Cherries, Nachos, Peanut butter, Leek] : 0.4675, ? !!python/tuple [Croissants,
+      Cherries, Nachos, Peanut butter, Potatoes] : 0.348125, ? !!python/tuple [Croissants, Cherries,
+      Nachos, Peanut butter, Spinach] : 0.77125, ? !!python/tuple [Croissants, Cherries, Nachos,
+      Sandwichspread, Beans] : 0.08625, ? !!python/tuple [Croissants, Cherries, Nachos, Sandwichspread,
+      Broccoli] : 0.133125, ? !!python/tuple [Croissants, Cherries, Nachos, Sandwichspread, Leek]
+    : 0.32, ? !!python/tuple [Croissants, Cherries, Nachos, Sandwichspread, Potatoes] : 0.185625,
+    ? !!python/tuple [Croissants, Cherries, Nachos, Sandwichspread, Spinach] : 0.6425, ? !!python/tuple [Croissants,
+      Cherries, Popcorn, Cheese, Beans] : 0.038125, ? !!python/tuple [Croissants, Cherries, Popcorn,
+      Cheese, Broccoli] : 0.074375, ? !!python/tuple [Croissants, Cherries, Popcorn, Cheese, Leek]
+    : 0.235, ? !!python/tuple [Croissants, Cherries, Popcorn, Cheese, Potatoes] : 0.12125, ? !!python/tuple [Croissants,
+      Cherries, Popcorn, Cheese, Spinach] : 0.56125, ? !!python/tuple [Croissants, Cherries, Popcorn,
+      Jam, Beans] : 0.055, ? !!python/tuple [Croissants, Cherries, Popcorn, Jam, Broccoli] : 0.0975,
+    ? !!python/tuple [Croissants, Cherries, Popcorn, Jam, Leek] : 0.265625, ? !!python/tuple [Croissants, Cherries,
+      Popcorn, Jam, Potatoes] : 0.14375, ? !!python/tuple [Croissants, Cherries, Popcorn, Jam, Spinach]
+    : 0.59875, ? !!python/tuple [Croissants, Cherries, Popcorn, Peanut butter, Beans] : 0.26625,
+    ? !!python/tuple [Croissants, Cherries, Popcorn, Peanut butter, Broccoli] : 0.338125, ? !!python/tuple [Croissants,
+      Cherries, Popcorn, Peanut butter, Leek] : 0.52375, ? !!python/tuple [Croissants, Cherries,
+      Popcorn, Peanut butter, Potatoes] : 0.39625, ? !!python/tuple [Croissants, Cherries, Popcorn,
+      Peanut butter, Spinach] : 0.81875, ? !!python/tuple [Croissants, Cherries, Popcorn, Sandwichspread,
+      Beans] : 0.121875, ? !!python/tuple [Croissants, Cherries, Popcorn, Sandwichspread, Broccoli]
+    : 0.1725, ? !!python/tuple [Croissants, Cherries, Popcorn, Sandwichspread, Leek] : 0.365, ? !!python/tuple [
+      Croissants, Cherries, Popcorn, Sandwichspread, Potatoes] : 0.230625, ? !!python/tuple [Croissants,
+      Cherries, Popcorn, Sandwichspread, Spinach] : 0.69, ? !!python/tuple [Croissants, Grapes, Chocolate
+        bars, Cheese, Beans] : 0.0075, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Cheese,
+      Broccoli] : 0.025, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Cheese, Leek] : 0.148125,
+    ? !!python/tuple [Croissants, Grapes, Chocolate bars, Cheese, Potatoes] : 0.055625, ? !!python/tuple [Croissants,
+      Grapes, Chocolate bars, Cheese, Spinach] : 0.460625, ? !!python/tuple [Croissants, Grapes,
+      Chocolate bars, Jam, Beans] : 0.014375, ? !!python/tuple [Croissants, Grapes, Chocolate bars,
+      Jam, Broccoli] : 0.03875, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Jam, Leek]
+    : 0.17625, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Jam, Potatoes] : 0.075, ? !!python/tuple [
+      Croissants, Grapes, Chocolate bars, Jam, Spinach] : 0.49, ? !!python/tuple [Croissants, Grapes,
+      Chocolate bars, Peanut butter, Beans] : 0.176875, ? !!python/tuple [Croissants, Grapes, Chocolate
+        bars, Peanut butter, Broccoli] : 0.235625, ? !!python/tuple [Croissants, Grapes, Chocolate
+        bars, Peanut butter, Leek] : 0.42625, ? !!python/tuple [Croissants, Grapes, Chocolate bars,
+      Peanut butter, Potatoes] : 0.30375, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Peanut
+        butter, Spinach] : 0.7425, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Sandwichspread,
+      Beans] : 0.05625, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Sandwichspread, Broccoli]
+    : 0.098125, ? !!python/tuple [Croissants, Grapes, Chocolate bars, Sandwichspread, Leek] : 0.266875,
+    ? !!python/tuple [Croissants, Grapes, Chocolate bars, Sandwichspread, Potatoes] : 0.144375, ? !!python/tuple [
+      Croissants, Grapes, Chocolate bars, Sandwichspread, Spinach] : 0.599375, ? !!python/tuple [
+      Croissants, Grapes, Doughnuts, Cheese, Beans] : 0.010625, ? !!python/tuple [Croissants, Grapes,
+      Doughnuts, Cheese, Broccoli] : 0.03125, ? !!python/tuple [Croissants, Grapes, Doughnuts, Cheese,
+      Leek] : 0.159375, ? !!python/tuple [Croissants, Grapes, Doughnuts, Cheese, Potatoes] : 0.065625,
+    ? !!python/tuple [Croissants, Grapes, Doughnuts, Cheese, Spinach] : 0.468125, ? !!python/tuple [Croissants,
+      Grapes, Doughnuts, Jam, Beans] : 0.01875, ? !!python/tuple [Croissants, Grapes, Doughnuts,
+      Jam, Broccoli] : 0.0475, ? !!python/tuple [Croissants, Grapes, Doughnuts, Jam, Leek] : 0.18625,
+    ? !!python/tuple [Croissants, Grapes, Doughnuts, Jam, Potatoes] : 0.084375, ? !!python/tuple [Croissants, Grapes,
+      Doughnuts, Jam, Spinach] : 0.501875, ? !!python/tuple [Croissants, Grapes, Doughnuts, Peanut
+        butter, Beans] : 0.186875, ? !!python/tuple [Croissants, Grapes, Doughnuts, Peanut butter,
+      Broccoli] : 0.25125, ? !!python/tuple [Croissants, Grapes, Doughnuts, Peanut butter, Leek]
+    : 0.43875, ? !!python/tuple [Croissants, Grapes, Doughnuts, Peanut butter, Potatoes] : 0.311875,
+    ? !!python/tuple [Croissants, Grapes, Doughnuts, Peanut butter, Spinach] : 0.75375, ? !!python/tuple [Croissants,
+      Grapes, Doughnuts, Sandwichspread, Beans] : 0.06625, ? !!python/tuple [Croissants, Grapes,
+      Doughnuts, Sandwichspread, Broccoli] : 0.108125, ? !!python/tuple [Croissants, Grapes, Doughnuts,
+      Sandwichspread, Leek] : 0.2825, ? !!python/tuple [Croissants, Grapes, Doughnuts, Sandwichspread,
+      Potatoes] : 0.16, ? !!python/tuple [Croissants, Grapes, Doughnuts, Sandwichspread, Spinach]
+    : 0.610625, ? !!python/tuple [Croissants, Grapes, Nachos, Cheese, Beans] : 0.019375, ? !!python/tuple [Croissants,
+      Grapes, Nachos, Cheese, Broccoli] : 0.0475, ? !!python/tuple [Croissants, Grapes, Nachos, Cheese,
+      Leek] : 0.1875, ? !!python/tuple [Croissants, Grapes, Nachos, Cheese, Potatoes] : 0.086875,
+    ? !!python/tuple [Croissants, Grapes, Nachos, Cheese, Spinach] : 0.506875, ? !!python/tuple [Croissants, Grapes,
+      Nachos, Jam, Beans] : 0.03125, ? !!python/tuple [Croissants, Grapes, Nachos, Jam, Broccoli]
+    : 0.06625, ? !!python/tuple [Croissants, Grapes, Nachos, Jam, Leek] : 0.215, ? !!python/tuple [Croissants, Grapes,
+      Nachos, Jam, Potatoes] : 0.110625, ? !!python/tuple [Croissants, Grapes, Nachos, Jam, Spinach]
+    : 0.539375, ? !!python/tuple [Croissants, Grapes, Nachos, Peanut butter, Beans] : 0.215625, ? !!python/tuple [
+      Croissants, Grapes, Nachos, Peanut butter, Broccoli] : 0.283125, ? !!python/tuple [Croissants,
+      Grapes, Nachos, Peanut butter, Leek] : 0.46875, ? !!python/tuple [Croissants, Grapes, Nachos,
+      Peanut butter, Potatoes] : 0.34875, ? !!python/tuple [Croissants, Grapes, Nachos, Peanut butter,
+      Spinach] : 0.771875, ? !!python/tuple [Croissants, Grapes, Nachos, Sandwichspread, Beans] : 0.086875,
+    ? !!python/tuple [Croissants, Grapes, Nachos, Sandwichspread, Broccoli] : 0.133125, ? !!python/tuple [Croissants,
+      Grapes, Nachos, Sandwichspread, Leek] : 0.32, ? !!python/tuple [Croissants, Grapes, Nachos,
+      Sandwichspread, Potatoes] : 0.188125, ? !!python/tuple [Croissants, Grapes, Nachos, Sandwichspread,
+      Spinach] : 0.643125, ? !!python/tuple [Croissants, Grapes, Popcorn, Cheese, Beans] : 0.039375,
+    ? !!python/tuple [Croissants, Grapes, Popcorn, Cheese, Broccoli] : 0.075625, ? !!python/tuple [Croissants, Grapes,
+      Popcorn, Cheese, Leek] : 0.23625, ? !!python/tuple [Croissants, Grapes, Popcorn, Cheese, Potatoes]
+    : 0.1225, ? !!python/tuple [Croissants, Grapes, Popcorn, Cheese, Spinach] : 0.561875, ? !!python/tuple [Croissants,
+      Grapes, Popcorn, Jam, Beans] : 0.056875, ? !!python/tuple [Croissants, Grapes, Popcorn, Jam,
+      Broccoli] : 0.09875, ? !!python/tuple [Croissants, Grapes, Popcorn, Jam, Leek] : 0.2675, ? !!python/tuple [
+      Croissants, Grapes, Popcorn, Jam, Potatoes] : 0.145, ? !!python/tuple [Croissants, Grapes,
+      Popcorn, Jam, Spinach] : 0.6, ? !!python/tuple [Croissants, Grapes, Popcorn, Peanut butter,
+      Beans] : 0.268125, ? !!python/tuple [Croissants, Grapes, Popcorn, Peanut butter, Broccoli]
+    : 0.33875, ? !!python/tuple [Croissants, Grapes, Popcorn, Peanut butter, Leek] : 0.524375, ? !!python/tuple [
+      Croissants, Grapes, Popcorn, Peanut butter, Potatoes] : 0.396875, ? !!python/tuple [Croissants,
+      Grapes, Popcorn, Peanut butter, Spinach] : 0.819375, ? !!python/tuple [Croissants, Grapes,
+      Popcorn, Sandwichspread, Beans] : 0.123125, ? !!python/tuple [Croissants, Grapes, Popcorn,
+      Sandwichspread, Broccoli] : 0.173125, ? !!python/tuple [Croissants, Grapes, Popcorn, Sandwichspread,
+      Leek] : 0.365625, ? !!python/tuple [Croissants, Grapes, Popcorn, Sandwichspread, Potatoes]
+    : 0.23125, ? !!python/tuple [Croissants, Grapes, Popcorn, Sandwichspread, Spinach] : 0.690625,
+    ? !!python/tuple [Croissants, Pears, Chocolate bars, Cheese, Beans] : 0.18875, ? !!python/tuple [Croissants,
+      Pears, Chocolate bars, Cheese, Broccoli] : 0.251875, ? !!python/tuple [Croissants, Pears, Chocolate
+        bars, Cheese, Leek] : 0.439375, ? !!python/tuple [Croissants, Pears, Chocolate bars, Cheese,
+      Potatoes] : 0.3125, ? !!python/tuple [Croissants, Pears, Chocolate bars, Cheese, Spinach] : 0.754375,
+    ? !!python/tuple [Croissants, Pears, Chocolate bars, Jam, Beans] : 0.21625, ? !!python/tuple [Croissants, Pears,
+      Chocolate bars, Jam, Broccoli] : 0.28375, ? !!python/tuple [Croissants, Pears, Chocolate bars,
+      Jam, Leek] : 0.469375, ? !!python/tuple [Croissants, Pears, Chocolate bars, Jam, Potatoes]
+    : 0.349375, ? !!python/tuple [Croissants, Pears, Chocolate bars, Jam, Spinach] : 0.7725, ? !!python/tuple [
+      Croissants, Pears, Chocolate bars, Peanut butter, Beans] : 0.47, ? !!python/tuple [Croissants,
+      Pears, Chocolate bars, Peanut butter, Broccoli] : 0.54, ? !!python/tuple [Croissants, Pears,
+      Chocolate bars, Peanut butter, Leek] : 0.721875, ? !!python/tuple [Croissants, Pears, Chocolate
+        bars, Peanut butter, Potatoes] : 0.61125, ? !!python/tuple [Croissants, Pears, Chocolate
+        bars, Peanut butter, Spinach] : 0.915, ? !!python/tuple [Croissants, Pears, Chocolate bars,
+      Sandwichspread, Beans] : 0.313125, ? !!python/tuple [Croissants, Pears, Chocolate bars, Sandwichspread,
+      Broccoli] : 0.379375, ? !!python/tuple [Croissants, Pears, Chocolate bars, Sandwichspread,
+      Leek] : 0.573125, ? !!python/tuple [Croissants, Pears, Chocolate bars, Sandwichspread, Potatoes]
+    : 0.435, ? !!python/tuple [Croissants, Pears, Chocolate bars, Sandwichspread, Spinach] : 0.846875,
+    ? !!python/tuple [Croissants, Pears, Doughnuts, Cheese, Beans] : 0.2, ? !!python/tuple [Croissants, Pears, Doughnuts,
+      Cheese, Broccoli] : 0.263125, ? !!python/tuple [Croissants, Pears, Doughnuts, Cheese, Leek]
+    : 0.451875, ? !!python/tuple [Croissants, Pears, Doughnuts, Cheese, Potatoes] : 0.3275, ? !!python/tuple [Croissants,
+      Pears, Doughnuts, Cheese, Spinach] : 0.763125, ? !!python/tuple [Croissants, Pears, Doughnuts,
+      Jam, Beans] : 0.2275, ? !!python/tuple [Croissants, Pears, Doughnuts, Jam, Broccoli] : 0.295,
+    ? !!python/tuple [Croissants, Pears, Doughnuts, Jam, Leek] : 0.480625, ? !!python/tuple [Croissants, Pears,
+      Doughnuts, Jam, Potatoes] : 0.36125, ? !!python/tuple [Croissants, Pears, Doughnuts, Jam, Spinach]
+    : 0.785, ? !!python/tuple [Croissants, Pears, Doughnuts, Peanut butter, Beans] : 0.48125, ? !!python/tuple [
+      Croissants, Pears, Doughnuts, Peanut butter, Broccoli] : 0.55375, ? !!python/tuple [Croissants,
+      Pears, Doughnuts, Peanut butter, Leek] : 0.73125, ? !!python/tuple [Croissants, Pears, Doughnuts,
+      Peanut butter, Potatoes] : 0.620625, ? !!python/tuple [Croissants, Pears, Doughnuts, Peanut
+        butter, Spinach] : 0.92375, ? !!python/tuple [Croissants, Pears, Doughnuts, Sandwichspread,
+      Beans] : 0.328125, ? !!python/tuple [Croissants, Pears, Doughnuts, Sandwichspread, Broccoli]
+    : 0.389375, ? !!python/tuple [Croissants, Pears, Doughnuts, Sandwichspread, Leek] : 0.585, ? !!python/tuple [
+      Croissants, Pears, Doughnuts, Sandwichspread, Potatoes] : 0.4525, ? !!python/tuple [Croissants,
+      Pears, Doughnuts, Sandwichspread, Spinach] : 0.855, ? !!python/tuple [Croissants, Pears, Nachos,
+      Cheese, Beans] : 0.228125, ? !!python/tuple [Croissants, Pears, Nachos, Cheese, Broccoli] : 0.295625,
+    ? !!python/tuple [Croissants, Pears, Nachos, Cheese, Leek] : 0.481875, ? !!python/tuple [Croissants, Pears,
+      Nachos, Cheese, Potatoes] : 0.361875, ? !!python/tuple [Croissants, Pears, Nachos, Cheese,
+      Spinach] : 0.785625, ? !!python/tuple [Croissants, Pears, Nachos, Jam, Beans] : 0.26375, ? !!python/tuple [
+      Croissants, Pears, Nachos, Jam, Broccoli] : 0.32875, ? !!python/tuple [Croissants, Pears, Nachos,
+      Jam, Leek] : 0.515625, ? !!python/tuple [Croissants, Pears, Nachos, Jam, Potatoes] : 0.39,
+    ? !!python/tuple [Croissants, Pears, Nachos, Jam, Spinach] : 0.809375, ? !!python/tuple [Croissants, Pears,
+      Nachos, Peanut butter, Beans] : 0.51625, ? !!python/tuple [Croissants, Pears, Nachos, Peanut
+        butter, Broccoli] : 0.585625, ? !!python/tuple [Croissants, Pears, Nachos, Peanut butter,
+      Leek] : 0.76375, ? !!python/tuple [Croissants, Pears, Nachos, Peanut butter, Potatoes] : 0.65125,
+    ? !!python/tuple [Croissants, Pears, Nachos, Peanut butter, Spinach] : 0.93375, ? !!python/tuple [Croissants,
+      Pears, Nachos, Sandwichspread, Beans] : 0.3625, ? !!python/tuple [Croissants, Pears, Nachos,
+      Sandwichspread, Broccoli] : 0.42125, ? !!python/tuple [Croissants, Pears, Nachos, Sandwichspread,
+      Leek] : 0.621875, ? !!python/tuple [Croissants, Pears, Nachos, Sandwichspread, Potatoes] : 0.4825,
+    ? !!python/tuple [Croissants, Pears, Nachos, Sandwichspread, Spinach] : 0.871875, ? !!python/tuple [Croissants,
+      Pears, Popcorn, Cheese, Beans] : 0.284375, ? !!python/tuple [Croissants, Pears, Popcorn, Cheese,
+      Broccoli] : 0.35, ? !!python/tuple [Croissants, Pears, Popcorn, Cheese, Leek] : 0.540625, ? !!python/tuple [
+      Croissants, Pears, Popcorn, Cheese, Potatoes] : 0.4075, ? !!python/tuple [Croissants, Pears,
+      Popcorn, Cheese, Spinach] : 0.830625, ? !!python/tuple [Croissants, Pears, Popcorn, Jam, Beans]
+    : 0.31375, ? !!python/tuple [Croissants, Pears, Popcorn, Jam, Broccoli] : 0.38, ? !!python/tuple [Croissants,
+      Pears, Popcorn, Jam, Leek] : 0.57375, ? !!python/tuple [Croissants, Pears, Popcorn, Jam, Potatoes]
+    : 0.435625, ? !!python/tuple [Croissants, Pears, Popcorn, Jam, Spinach] : 0.8475, ? !!python/tuple [Croissants,
+      Pears, Popcorn, Peanut butter, Beans] : 0.574375, ? !!python/tuple [Croissants, Pears, Popcorn,
+      Peanut butter, Broccoli] : 0.64375, ? !!python/tuple [Croissants, Pears, Popcorn, Peanut butter,
+      Leek] : 0.80125, ? !!python/tuple [Croissants, Pears, Popcorn, Peanut butter, Potatoes] : 0.6975,
+    ? !!python/tuple [Croissants, Pears, Popcorn, Peanut butter, Spinach] : 0.95, ? !!python/tuple [Croissants,
+      Pears, Popcorn, Sandwichspread, Beans] : 0.408125, ? !!python/tuple [Croissants, Pears, Popcorn,
+      Sandwichspread, Broccoli] : 0.470625, ? !!python/tuple [Croissants, Pears, Popcorn, Sandwichspread,
+      Leek] : 0.670625, ? !!python/tuple [Croissants, Pears, Popcorn, Sandwichspread, Potatoes] : 0.54125,
+    ? !!python/tuple [Croissants, Pears, Popcorn, Sandwichspread, Spinach] : 0.891875, ? !!python/tuple [Plain bread,
+      Apples, Chocolate bars, Cheese, Beans] : 0.085, ? !!python/tuple [Plain bread, Apples, Chocolate
+        bars, Cheese, Broccoli] : 0.12875, ? !!python/tuple [Plain bread, Apples, Chocolate bars,
+      Cheese, Leek] : 0.314375, ? !!python/tuple [Plain bread, Apples, Chocolate bars, Cheese, Potatoes]
+    : 0.189375, ? !!python/tuple [Plain bread, Apples, Chocolate bars, Cheese, Spinach] : 0.644375,
+    ? !!python/tuple [Plain bread, Apples, Chocolate bars, Jam, Beans] : 0.10875, ? !!python/tuple [Plain bread,
+      Apples, Chocolate bars, Jam, Broccoli] : 0.15375, ? !!python/tuple [Plain bread, Apples, Chocolate
+        bars, Jam, Leek] : 0.350625, ? !!python/tuple [Plain bread, Apples, Chocolate bars, Jam,
+      Potatoes] : 0.216875, ? !!python/tuple [Plain bread, Apples, Chocolate bars, Jam, Spinach]
+    : 0.67125, ? !!python/tuple [Plain bread, Apples, Chocolate bars, Peanut butter, Beans] : 0.35125,
+    ? !!python/tuple [Plain bread, Apples, Chocolate bars, Peanut butter, Broccoli] : 0.40875, ? !!python/tuple [
+      Plain bread, Apples, Chocolate bars, Peanut butter, Leek] : 0.611875, ? !!python/tuple [Plain
+        bread, Apples, Chocolate bars, Peanut butter, Potatoes] : 0.47125, ? !!python/tuple [Plain
+        bread, Apples, Chocolate bars, Peanut butter, Spinach] : 0.8625, ? !!python/tuple [Plain
+        bread, Apples, Chocolate bars, Sandwichspread, Beans] : 0.19, ? !!python/tuple [Plain bread,
+      Apples, Chocolate bars, Sandwichspread, Broccoli] : 0.2525, ? !!python/tuple [Plain bread,
+      Apples, Chocolate bars, Sandwichspread, Leek] : 0.44, ? !!python/tuple [Plain bread, Apples,
+      Chocolate bars, Sandwichspread, Potatoes] : 0.315, ? !!python/tuple [Plain bread, Apples, Chocolate
+        bars, Sandwichspread, Spinach] : 0.755, ? !!python/tuple [Plain bread, Apples, Doughnuts,
+      Cheese, Beans] : 0.091875, ? !!python/tuple [Plain bread, Apples, Doughnuts, Cheese, Broccoli]
+    : 0.139375, ? !!python/tuple [Plain bread, Apples, Doughnuts, Cheese, Leek] : 0.329375, ? !!python/tuple [Plain
+        bread, Apples, Doughnuts, Cheese, Potatoes] : 0.19875, ? !!python/tuple [Plain bread, Apples,
+      Doughnuts, Cheese, Spinach] : 0.651875, ? !!python/tuple [Plain bread, Apples, Doughnuts, Jam,
+      Beans] : 0.1175, ? !!python/tuple [Plain bread, Apples, Doughnuts, Jam, Broccoli] : 0.16875,
+    ? !!python/tuple [Plain bread, Apples, Doughnuts, Jam, Leek] : 0.358125, ? !!python/tuple [Plain bread, Apples,
+      Doughnuts, Jam, Potatoes] : 0.225, ? !!python/tuple [Plain bread, Apples, Doughnuts, Jam, Spinach]
+    : 0.683125, ? !!python/tuple [Plain bread, Apples, Doughnuts, Peanut butter, Beans] : 0.35875,
+    ? !!python/tuple [Plain bread, Apples, Doughnuts, Peanut butter, Broccoli] : 0.42, ? !!python/tuple [Plain bread,
+      Apples, Doughnuts, Peanut butter, Leek] : 0.6175, ? !!python/tuple [Plain bread, Apples, Doughnuts,
+      Peanut butter, Potatoes] : 0.47875, ? !!python/tuple [Plain bread, Apples, Doughnuts, Peanut
+        butter, Spinach] : 0.8675, ? !!python/tuple [Plain bread, Apples, Doughnuts, Sandwichspread,
+      Beans] : 0.199375, ? !!python/tuple [Plain bread, Apples, Doughnuts, Sandwichspread, Broccoli]
+    : 0.26, ? !!python/tuple [Plain bread, Apples, Doughnuts, Sandwichspread, Leek] : 0.453125, ? !!python/tuple [
+      Plain bread, Apples, Doughnuts, Sandwichspread, Potatoes] : 0.32375, ? !!python/tuple [Plain
+        bread, Apples, Doughnuts, Sandwichspread, Spinach] : 0.764375, ? !!python/tuple [Plain bread,
+      Apples, Nachos, Cheese, Beans] : 0.1175, ? !!python/tuple [Plain bread, Apples, Nachos, Cheese,
+      Broccoli] : 0.16875, ? !!python/tuple [Plain bread, Apples, Nachos, Cheese, Leek] : 0.359375,
+    ? !!python/tuple [Plain bread, Apples, Nachos, Cheese, Potatoes] : 0.225625, ? !!python/tuple [Plain bread,
+      Apples, Nachos, Cheese, Spinach] : 0.68375, ? !!python/tuple [Plain bread, Apples, Nachos,
+      Jam, Beans] : 0.139375, ? !!python/tuple [Plain bread, Apples, Nachos, Jam, Broccoli] : 0.2,
+    ? !!python/tuple [Plain bread, Apples, Nachos, Jam, Leek] : 0.390625, ? !!python/tuple [Plain bread, Apples,
+      Nachos, Jam, Potatoes] : 0.260625, ? !!python/tuple [Plain bread, Apples, Nachos, Jam, Spinach]
+    : 0.70625, ? !!python/tuple [Plain bread, Apples, Nachos, Peanut butter, Beans] : 0.39125, ? !!python/tuple [
+      Plain bread, Apples, Nachos, Peanut butter, Broccoli] : 0.45375, ? !!python/tuple [Plain bread,
+      Apples, Nachos, Peanut butter, Leek] : 0.6525, ? !!python/tuple [Plain bread, Apples, Nachos,
+      Peanut butter, Potatoes] : 0.516875, ? !!python/tuple [Plain bread, Apples, Nachos, Peanut
+        butter, Spinach] : 0.885625, ? !!python/tuple [Plain bread, Apples, Nachos, Sandwichspread,
+      Beans] : 0.22625, ? !!python/tuple [Plain bread, Apples, Nachos, Sandwichspread, Broccoli]
+    : 0.29375, ? !!python/tuple [Plain bread, Apples, Nachos, Sandwichspread, Leek] : 0.479375, ? !!python/tuple [
+      Plain bread, Apples, Nachos, Sandwichspread, Potatoes] : 0.36, ? !!python/tuple [Plain bread,
+      Apples, Nachos, Sandwichspread, Spinach] : 0.780625, ? !!python/tuple [Plain bread, Apples,
+      Popcorn, Cheese, Beans] : 0.160625, ? !!python/tuple [Plain bread, Apples, Popcorn, Cheese,
+      Broccoli] : 0.2175, ? !!python/tuple [Plain bread, Apples, Popcorn, Cheese, Leek] : 0.409375,
+    ? !!python/tuple [Plain bread, Apples, Popcorn, Cheese, Potatoes] : 0.285, ? !!python/tuple [Plain bread, Apples,
+      Popcorn, Cheese, Spinach] : 0.72375, ? !!python/tuple [Plain bread, Apples, Popcorn, Jam, Beans]
+    : 0.190625, ? !!python/tuple [Plain bread, Apples, Popcorn, Jam, Broccoli] : 0.253125, ? !!python/tuple [Plain
+        bread, Apples, Popcorn, Jam, Leek] : 0.440625, ? !!python/tuple [Plain bread, Apples, Popcorn,
+      Jam, Potatoes] : 0.315625, ? !!python/tuple [Plain bread, Apples, Popcorn, Jam, Spinach] : 0.755625,
+    ? !!python/tuple [Plain bread, Apples, Popcorn, Peanut butter, Beans] : 0.44125, ? !!python/tuple [Plain bread,
+      Apples, Popcorn, Peanut butter, Broccoli] : 0.5075, ? !!python/tuple [Plain bread, Apples,
+      Popcorn, Peanut butter, Leek] : 0.698125, ? !!python/tuple [Plain bread, Apples, Popcorn, Peanut
+        butter, Potatoes] : 0.575, ? !!python/tuple [Plain bread, Apples, Popcorn, Peanut butter,
+      Spinach] : 0.90375, ? !!python/tuple [Plain bread, Apples, Popcorn, Sandwichspread, Beans]
+    : 0.285625, ? !!python/tuple [Plain bread, Apples, Popcorn, Sandwichspread, Broccoli] : 0.351875,
+    ? !!python/tuple [Plain bread, Apples, Popcorn, Sandwichspread, Leek] : 0.541875, ? !!python/tuple [Plain bread,
+      Apples, Popcorn, Sandwichspread, Potatoes] : 0.41, ? !!python/tuple [Plain bread, Apples, Popcorn,
+      Sandwichspread, Spinach] : 0.83125, ? !!python/tuple [Plain bread, Bananas, Chocolate bars,
+      Cheese, Beans] : 0.228125, ? !!python/tuple [Plain bread, Bananas, Chocolate bars, Cheese,
+      Broccoli] : 0.295625, ? !!python/tuple [Plain bread, Bananas, Chocolate bars, Cheese, Leek]
+    : 0.483125, ? !!python/tuple [Plain bread, Bananas, Chocolate bars, Cheese, Potatoes] : 0.363125,
+    ? !!python/tuple [Plain bread, Bananas, Chocolate bars, Cheese, Spinach] : 0.78625, ? !!python/tuple [Plain
+        bread, Bananas, Chocolate bars, Jam, Beans] : 0.26375, ? !!python/tuple [Plain bread, Bananas,
+      Chocolate bars, Jam, Broccoli] : 0.33, ? !!python/tuple [Plain bread, Bananas, Chocolate bars,
+      Jam, Leek] : 0.5175, ? !!python/tuple [Plain bread, Bananas, Chocolate bars, Jam, Potatoes]
+    : 0.391875, ? !!python/tuple [Plain bread, Bananas, Chocolate bars, Jam, Spinach] : 0.81, ? !!python/tuple [
+      Plain bread, Bananas, Chocolate bars, Peanut butter, Beans] : 0.518125, ? !!python/tuple [
+      Plain bread, Bananas, Chocolate bars, Peanut butter, Broccoli] : 0.58625, ? !!python/tuple [
+      Plain bread, Bananas, Chocolate bars, Peanut butter, Leek] : 0.765, ? !!python/tuple [Plain
+        bread, Bananas, Chocolate bars, Peanut butter, Potatoes] : 0.653125, ? !!python/tuple [Plain
+        bread, Bananas, Chocolate bars, Peanut butter, Spinach] : 0.934375, ? !!python/tuple [Plain
+        bread, Bananas, Chocolate bars, Sandwichspread, Beans] : 0.36375, ? !!python/tuple [Plain
+        bread, Bananas, Chocolate bars, Sandwichspread, Broccoli] : 0.421875, ? !!python/tuple [
+      Plain bread, Bananas, Chocolate bars, Sandwichspread, Leek] : 0.6225, ? !!python/tuple [Plain
+        bread, Bananas, Chocolate bars, Sandwichspread, Potatoes] : 0.48375, ? !!python/tuple [Plain
+        bread, Bananas, Chocolate bars, Sandwichspread, Spinach] : 0.8725, ? !!python/tuple [Plain
+        bread, Bananas, Doughnuts, Cheese, Beans] : 0.240625, ? !!python/tuple [Plain bread, Bananas,
+      Doughnuts, Cheese, Broccoli] : 0.304375, ? !!python/tuple [Plain bread, Bananas, Doughnuts,
+      Cheese, Leek] : 0.49375, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Cheese, Potatoes]
+    : 0.37, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Cheese, Spinach] : 0.79375, ? !!python/tuple [Plain
+        bread, Bananas, Doughnuts, Jam, Beans] : 0.271875, ? !!python/tuple [Plain bread, Bananas,
+      Doughnuts, Jam, Broccoli] : 0.339375, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Jam,
+      Leek] : 0.525, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Jam, Potatoes] : 0.3975,
+    ? !!python/tuple [Plain bread, Bananas, Doughnuts, Jam, Spinach] : 0.820625, ? !!python/tuple [Plain bread,
+      Bananas, Doughnuts, Peanut butter, Beans] : 0.525625, ? !!python/tuple [Plain bread, Bananas,
+      Doughnuts, Peanut butter, Broccoli] : 0.600625, ? !!python/tuple [Plain bread, Bananas, Doughnuts,
+      Peanut butter, Leek] : 0.768125, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Peanut
+        butter, Potatoes] : 0.6625, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Peanut butter,
+      Spinach] : 0.9375, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Sandwichspread, Beans]
+    : 0.370625, ? !!python/tuple [Plain bread, Bananas, Doughnuts, Sandwichspread, Broccoli] : 0.426875,
+    ? !!python/tuple [Plain bread, Bananas, Doughnuts, Sandwichspread, Leek] : 0.6325, ? !!python/tuple [Plain bread,
+      Bananas, Doughnuts, Sandwichspread, Potatoes] : 0.490625, ? !!python/tuple [Plain bread, Bananas,
+      Doughnuts, Sandwichspread, Spinach] : 0.876875, ? !!python/tuple [Plain bread, Bananas, Nachos,
+      Cheese, Beans] : 0.2725, ? !!python/tuple [Plain bread, Bananas, Nachos, Cheese, Broccoli]
+    : 0.34, ? !!python/tuple [Plain bread, Bananas, Nachos, Cheese, Leek] : 0.52625, ? !!python/tuple [Plain bread,
+      Bananas, Nachos, Cheese, Potatoes] : 0.398125, ? !!python/tuple [Plain bread, Bananas, Nachos,
+      Cheese, Spinach] : 0.82125, ? !!python/tuple [Plain bread, Bananas, Nachos, Jam, Beans] : 0.305,
+    ? !!python/tuple [Plain bread, Bananas, Nachos, Jam, Broccoli] : 0.37125, ? !!python/tuple [Plain bread, Bananas,
+      Nachos, Jam, Leek] : 0.564375, ? !!python/tuple [Plain bread, Bananas, Nachos, Jam, Potatoes]
+    : 0.4275, ? !!python/tuple [Plain bread, Bananas, Nachos, Jam, Spinach] : 0.840625, ? !!python/tuple [Plain
+        bread, Bananas, Nachos, Peanut butter, Beans] : 0.564375, ? !!python/tuple [Plain bread,
+      Bananas, Nachos, Peanut butter, Broccoli] : 0.633125, ? !!python/tuple [Plain bread, Bananas,
+      Nachos, Peanut butter, Leek] : 0.794375, ? !!python/tuple [Plain bread, Bananas, Nachos, Peanut
+        butter, Potatoes] : 0.6925, ? !!python/tuple [Plain bread, Bananas, Nachos, Peanut butter,
+      Spinach] : 0.948125, ? !!python/tuple [Plain bread, Bananas, Nachos, Sandwichspread, Beans]
+    : 0.39875, ? !!python/tuple [Plain bread, Bananas, Nachos, Sandwichspread, Broccoli] : 0.460625,
+    ? !!python/tuple [Plain bread, Bananas, Nachos, Sandwichspread, Leek] : 0.663125, ? !!python/tuple [Plain bread,
+      Bananas, Nachos, Sandwichspread, Potatoes] : 0.526875, ? !!python/tuple [Plain bread, Bananas,
+      Nachos, Sandwichspread, Spinach] : 0.88875, ? !!python/tuple [Plain bread, Bananas, Popcorn,
+      Cheese, Beans] : 0.33, ? !!python/tuple [Plain bread, Bananas, Popcorn, Cheese, Broccoli] : 0.391875,
+    ? !!python/tuple [Plain bread, Bananas, Popcorn, Cheese, Leek] : 0.586875, ? !!python/tuple [Plain bread, Bananas,
+      Popcorn, Cheese, Potatoes] : 0.454375, ? !!python/tuple [Plain bread, Bananas, Popcorn, Cheese,
+      Spinach] : 0.855625, ? !!python/tuple [Plain bread, Bananas, Popcorn, Jam, Beans] : 0.36375,
+    ? !!python/tuple [Plain bread, Bananas, Popcorn, Jam, Broccoli] : 0.421875, ? !!python/tuple [Plain bread, Bananas,
+      Popcorn, Jam, Leek] : 0.623125, ? !!python/tuple [Plain bread, Bananas, Popcorn, Jam, Potatoes]
+    : 0.484375, ? !!python/tuple [Plain bread, Bananas, Popcorn, Jam, Spinach] : 0.8725, ? !!python/tuple [Plain
+        bread, Bananas, Popcorn, Peanut butter, Beans] : 0.62375, ? !!python/tuple [Plain bread,
+      Bananas, Popcorn, Peanut butter, Broccoli] : 0.684375, ? !!python/tuple [Plain bread, Bananas,
+      Popcorn, Peanut butter, Leek] : 0.83625, ? !!python/tuple [Plain bread, Bananas, Popcorn, Peanut
+        butter, Potatoes] : 0.731875, ? !!python/tuple [Plain bread, Bananas, Popcorn, Peanut butter,
+      Spinach] : 0.964375, ? !!python/tuple [Plain bread, Bananas, Popcorn, Sandwichspread, Beans]
+    : 0.455, ? !!python/tuple [Plain bread, Bananas, Popcorn, Sandwichspread, Broccoli] : 0.51875,
+    ? !!python/tuple [Plain bread, Bananas, Popcorn, Sandwichspread, Leek] : 0.706875, ? !!python/tuple [Plain bread,
+      Bananas, Popcorn, Sandwichspread, Potatoes] : 0.5875, ? !!python/tuple [Plain bread, Bananas,
+      Popcorn, Sandwichspread, Spinach] : 0.909375, ? !!python/tuple [Plain bread, Cherries, Chocolate
+        bars, Cheese, Beans] : 0.14875, ? !!python/tuple [Plain bread, Cherries, Chocolate bars,
+      Cheese, Broccoli] : 0.205, ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Cheese,
+      Leek] : 0.399375, ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Cheese, Potatoes]
+    : 0.273125, ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Cheese, Spinach] : 0.714375,
+    ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Jam, Beans] : 0.1775, ? !!python/tuple [Plain bread,
+      Cherries, Chocolate bars, Jam, Broccoli] : 0.236875, ? !!python/tuple [Plain bread, Cherries,
+      Chocolate bars, Jam, Leek] : 0.428125, ? !!python/tuple [Plain bread, Cherries, Chocolate bars,
+      Jam, Potatoes] : 0.305625, ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Jam, Spinach]
+    : 0.743125, ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Peanut butter, Beans] : 0.42875,
+    ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Peanut butter, Broccoli] : 0.49125,
+    ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Peanut butter, Leek] : 0.693125, ? !!python/tuple [
+      Plain bread, Cherries, Chocolate bars, Peanut butter, Potatoes] : 0.5625, ? !!python/tuple [
+      Plain bread, Cherries, Chocolate bars, Peanut butter, Spinach] : 0.899375, ? !!python/tuple [
+      Plain bread, Cherries, Chocolate bars, Sandwichspread, Beans] : 0.27375, ? !!python/tuple [
+      Plain bread, Cherries, Chocolate bars, Sandwichspread, Broccoli] : 0.340625,
+    ? !!python/tuple [Plain bread, Cherries, Chocolate bars, Sandwichspread, Leek] : 0.5275, ? !!python/tuple [
+      Plain bread, Cherries, Chocolate bars, Sandwichspread, Potatoes] : 0.4, ? !!python/tuple [
+      Plain bread, Cherries, Chocolate bars, Sandwichspread, Spinach] : 0.821875,
+    ? !!python/tuple [Plain bread, Cherries, Doughnuts, Cheese, Beans] : 0.16125, ? !!python/tuple [Plain bread,
+      Cherries, Doughnuts, Cheese, Broccoli] : 0.218125, ? !!python/tuple [Plain bread, Cherries,
+      Doughnuts, Cheese, Leek] : 0.410625, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Cheese,
+      Potatoes] : 0.28625, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Cheese, Spinach] : 0.724375,
+    ? !!python/tuple [Plain bread, Cherries, Doughnuts, Jam, Beans] : 0.19125, ? !!python/tuple [Plain bread, Cherries,
+      Doughnuts, Jam, Broccoli] : 0.25375, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Jam,
+      Leek] : 0.441875, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Jam, Potatoes] : 0.31625,
+    ? !!python/tuple [Plain bread, Cherries, Doughnuts, Jam, Spinach] : 0.75625, ? !!python/tuple [Plain bread,
+      Cherries, Doughnuts, Peanut butter, Beans] : 0.4425, ? !!python/tuple [Plain bread, Cherries,
+      Doughnuts, Peanut butter, Broccoli] : 0.508125, ? !!python/tuple [Plain bread, Cherries, Doughnuts,
+      Peanut butter, Leek] : 0.69875, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Peanut
+        butter, Potatoes] : 0.575625, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Peanut
+        butter, Spinach] : 0.904375, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Sandwichspread,
+      Beans] : 0.286875, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Sandwichspread, Broccoli]
+    : 0.3525, ? !!python/tuple [Plain bread, Cherries, Doughnuts, Sandwichspread, Leek] : 0.5425,
+    ? !!python/tuple [Plain bread, Cherries, Doughnuts, Sandwichspread, Potatoes] : 0.41125, ? !!python/tuple [
+      Plain bread, Cherries, Doughnuts, Sandwichspread, Spinach] : 0.831875, ? !!python/tuple [Plain
+        bread, Cherries, Nachos, Cheese, Beans] : 0.191875, ? !!python/tuple [Plain bread, Cherries,
+      Nachos, Cheese, Broccoli] : 0.254375, ? !!python/tuple [Plain bread, Cherries, Nachos, Cheese,
+      Leek] : 0.443125, ? !!python/tuple [Plain bread, Cherries, Nachos, Cheese, Potatoes] : 0.316875,
+    ? !!python/tuple [Plain bread, Cherries, Nachos, Cheese, Spinach] : 0.756875, ? !!python/tuple [Plain bread,
+      Cherries, Nachos, Jam, Beans] : 0.21875, ? !!python/tuple [Plain bread, Cherries, Nachos, Jam,
+      Broccoli] : 0.2875, ? !!python/tuple [Plain bread, Cherries, Nachos, Jam, Leek] : 0.471875,
+    ? !!python/tuple [Plain bread, Cherries, Nachos, Jam, Potatoes] : 0.353125, ? !!python/tuple [Plain bread, Cherries,
+      Nachos, Jam, Spinach] : 0.773125, ? !!python/tuple [Plain bread, Cherries, Nachos, Peanut butter,
+      Beans] : 0.4725, ? !!python/tuple [Plain bread, Cherries, Nachos, Peanut butter, Broccoli]
+    : 0.543125, ? !!python/tuple [Plain bread, Cherries, Nachos, Peanut butter, Leek] : 0.7225, ? !!python/tuple [
+      Plain bread, Cherries, Nachos, Peanut butter, Potatoes] : 0.6125, ? !!python/tuple [Plain bread,
+      Cherries, Nachos, Peanut butter, Spinach] : 0.915625, ? !!python/tuple [Plain bread, Cherries,
+      Nachos, Sandwichspread, Beans] : 0.3175, ? !!python/tuple [Plain bread, Cherries, Nachos, Sandwichspread,
+      Broccoli] : 0.380625, ? !!python/tuple [Plain bread, Cherries, Nachos, Sandwichspread, Leek]
+    : 0.57625, ? !!python/tuple [Plain bread, Cherries, Nachos, Sandwichspread, Potatoes] : 0.43625,
+    ? !!python/tuple [Plain bread, Cherries, Nachos, Sandwichspread, Spinach] : 0.848125, ? !!python/tuple [Plain
+        bread, Cherries, Popcorn, Cheese, Beans] : 0.24125, ? !!python/tuple [Plain bread, Cherries,
+      Popcorn, Cheese, Broccoli] : 0.30625, ? !!python/tuple [Plain bread, Cherries, Popcorn, Cheese,
+      Leek] : 0.494375, ? !!python/tuple [Plain bread, Cherries, Popcorn, Cheese, Potatoes] : 0.371875,
+    ? !!python/tuple [Plain bread, Cherries, Popcorn, Cheese, Spinach] : 0.795, ? !!python/tuple [Plain bread, Cherries,
+      Popcorn, Jam, Beans] : 0.274375, ? !!python/tuple [Plain bread, Cherries, Popcorn, Jam, Broccoli]
+    : 0.34125, ? !!python/tuple [Plain bread, Cherries, Popcorn, Jam, Leek] : 0.528125, ? !!python/tuple [Plain
+        bread, Cherries, Popcorn, Jam, Potatoes] : 0.400625, ? !!python/tuple [Plain bread, Cherries,
+      Popcorn, Jam, Spinach] : 0.8225, ? !!python/tuple [Plain bread, Cherries, Popcorn, Peanut butter,
+      Beans] : 0.52875, ? !!python/tuple [Plain bread, Cherries, Popcorn, Peanut butter, Broccoli]
+    : 0.60125, ? !!python/tuple [Plain bread, Cherries, Popcorn, Peanut butter, Leek] : 0.76875,
+    ? !!python/tuple [Plain bread, Cherries, Popcorn, Peanut butter, Potatoes] : 0.66375, ? !!python/tuple [Plain
+        bread, Cherries, Popcorn, Peanut butter, Spinach] : 0.938125, ? !!python/tuple [Plain bread,
+      Cherries, Popcorn, Sandwichspread, Beans] : 0.3725, ? !!python/tuple [Plain bread, Cherries,
+      Popcorn, Sandwichspread, Broccoli] : 0.429375, ? !!python/tuple [Plain bread, Cherries, Popcorn,
+      Sandwichspread, Leek] : 0.63375, ? !!python/tuple [Plain bread, Cherries, Popcorn, Sandwichspread,
+      Potatoes] : 0.491875, ? !!python/tuple [Plain bread, Cherries, Popcorn, Sandwichspread, Spinach]
+    : 0.8775, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Cheese, Beans] : 0.149375, ? !!python/tuple [
+      Plain bread, Grapes, Chocolate bars, Cheese, Broccoli] : 0.205625, ? !!python/tuple [Plain
+        bread, Grapes, Chocolate bars, Cheese, Leek] : 0.40125, ? !!python/tuple [Plain bread, Grapes,
+      Chocolate bars, Cheese, Potatoes] : 0.275, ? !!python/tuple [Plain bread, Grapes, Chocolate
+        bars, Cheese, Spinach] : 0.715, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Jam,
+      Beans] : 0.178125, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Jam, Broccoli] : 0.2375,
+    ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Jam, Leek] : 0.43, ? !!python/tuple [Plain bread, Grapes,
+      Chocolate bars, Jam, Potatoes] : 0.306875, ? !!python/tuple [Plain bread, Grapes, Chocolate
+        bars, Jam, Spinach] : 0.743125, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Peanut
+        butter, Beans] : 0.430625, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Peanut
+        butter, Broccoli] : 0.4925, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Peanut
+        butter, Leek] : 0.693125, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Peanut butter,
+      Potatoes] : 0.563125, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Peanut butter,
+      Spinach] : 0.899375, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Sandwichspread,
+      Beans] : 0.275625, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Sandwichspread, Broccoli]
+    : 0.341875, ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Sandwichspread, Leek] : 0.529375,
+    ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Sandwichspread, Potatoes] : 0.401875,
+    ? !!python/tuple [Plain bread, Grapes, Chocolate bars, Sandwichspread, Spinach] : 0.823125, ? !!python/tuple [
+      Plain bread, Grapes, Doughnuts, Cheese, Beans] : 0.16125, ? !!python/tuple [Plain bread, Grapes,
+      Doughnuts, Cheese, Broccoli] : 0.219375, ? !!python/tuple [Plain bread, Grapes, Doughnuts,
+      Cheese, Leek] : 0.411875, ? !!python/tuple [Plain bread, Grapes, Doughnuts, Cheese, Potatoes]
+    : 0.288125, ? !!python/tuple [Plain bread, Grapes, Doughnuts, Cheese, Spinach] : 0.725, ? !!python/tuple [Plain
+        bread, Grapes, Doughnuts, Jam, Beans] : 0.1925, ? !!python/tuple [Plain bread, Grapes, Doughnuts,
+      Jam, Broccoli] : 0.255, ? !!python/tuple [Plain bread, Grapes, Doughnuts, Jam, Leek] : 0.44375,
+    ? !!python/tuple [Plain bread, Grapes, Doughnuts, Jam, Potatoes] : 0.318125, ? !!python/tuple [Plain bread,
+      Grapes, Doughnuts, Jam, Spinach] : 0.7575, ? !!python/tuple [Plain bread, Grapes, Doughnuts,
+      Peanut butter, Beans] : 0.444375, ? !!python/tuple [Plain bread, Grapes, Doughnuts, Peanut
+        butter, Broccoli] : 0.50875, ? !!python/tuple [Plain bread, Grapes, Doughnuts, Peanut butter,
+      Leek] : 0.699375, ? !!python/tuple [Plain bread, Grapes, Doughnuts, Peanut butter, Potatoes]
+    : 0.576875, ? !!python/tuple [Plain bread, Grapes, Doughnuts, Peanut butter, Spinach] : 0.905,
+    ? !!python/tuple [Plain bread, Grapes, Doughnuts, Sandwichspread, Beans] : 0.28875, ? !!python/tuple [Plain
+        bread, Grapes, Doughnuts, Sandwichspread, Broccoli] : 0.35375, ? !!python/tuple [Plain bread,
+      Grapes, Doughnuts, Sandwichspread, Leek] : 0.54375, ? !!python/tuple [Plain bread, Grapes,
+      Doughnuts, Sandwichspread, Potatoes] : 0.411875, ? !!python/tuple [Plain bread, Grapes, Doughnuts,
+      Sandwichspread, Spinach] : 0.8325, ? !!python/tuple [Plain bread, Grapes, Nachos, Cheese, Beans]
+    : 0.1925, ? !!python/tuple [Plain bread, Grapes, Nachos, Cheese, Broccoli] : 0.255, ? !!python/tuple [Plain
+        bread, Grapes, Nachos, Cheese, Leek] : 0.445, ? !!python/tuple [Plain bread, Grapes, Nachos,
+      Cheese, Potatoes] : 0.31875, ? !!python/tuple [Plain bread, Grapes, Nachos, Cheese, Spinach]
+    : 0.7575, ? !!python/tuple [Plain bread, Grapes, Nachos, Jam, Beans] : 0.219375, ? !!python/tuple [Plain bread,
+      Grapes, Nachos, Jam, Broccoli] : 0.28875, ? !!python/tuple [Plain bread, Grapes, Nachos, Jam,
+      Leek] : 0.473125, ? !!python/tuple [Plain bread, Grapes, Nachos, Jam, Potatoes] : 0.35375,
+    ? !!python/tuple [Plain bread, Grapes, Nachos, Jam, Spinach] : 0.77375, ? !!python/tuple [Plain bread, Grapes,
+      Nachos, Peanut butter, Beans] : 0.47375, ? !!python/tuple [Plain bread, Grapes, Nachos, Peanut
+        butter, Broccoli] : 0.544375, ? !!python/tuple [Plain bread, Grapes, Nachos, Peanut butter,
+      Leek] : 0.723125, ? !!python/tuple [Plain bread, Grapes, Nachos, Peanut butter, Potatoes] : 0.613125,
+    ? !!python/tuple [Plain bread, Grapes, Nachos, Peanut butter, Spinach] : 0.91625, ? !!python/tuple [Plain bread,
+      Grapes, Nachos, Sandwichspread, Beans] : 0.319375, ? !!python/tuple [Plain bread, Grapes, Nachos,
+      Sandwichspread, Broccoli] : 0.38125, ? !!python/tuple [Plain bread, Grapes, Nachos, Sandwichspread,
+      Leek] : 0.5775, ? !!python/tuple [Plain bread, Grapes, Nachos, Sandwichspread, Potatoes] : 0.436875,
+    ? !!python/tuple [Plain bread, Grapes, Nachos, Sandwichspread, Spinach] : 0.84875, ? !!python/tuple [Plain bread,
+      Grapes, Popcorn, Cheese, Beans] : 0.24125, ? !!python/tuple [Plain bread, Grapes, Popcorn,
+      Cheese, Broccoli] : 0.306875, ? !!python/tuple [Plain bread, Grapes, Popcorn, Cheese, Leek]
+    : 0.494375, ? !!python/tuple [Plain bread, Grapes, Popcorn, Cheese, Potatoes] : 0.373125, ? !!python/tuple [
+      Plain bread, Grapes, Popcorn, Cheese, Spinach] : 0.795, ? !!python/tuple [Plain bread, Grapes,
+      Popcorn, Jam, Beans] : 0.275625, ? !!python/tuple [Plain bread, Grapes, Popcorn, Jam, Broccoli]
+    : 0.341875, ? !!python/tuple [Plain bread, Grapes, Popcorn, Jam, Leek] : 0.53, ? !!python/tuple [Plain bread,
+      Grapes, Popcorn, Jam, Potatoes] : 0.401875, ? !!python/tuple [Plain bread, Grapes, Popcorn,
+      Jam, Spinach] : 0.823125, ? !!python/tuple [Plain bread, Grapes, Popcorn, Peanut butter, Beans]
+    : 0.53, ? !!python/tuple [Plain bread, Grapes, Popcorn, Peanut butter, Broccoli] : 0.60125, ? !!python/tuple [
+      Plain bread, Grapes, Popcorn, Peanut butter, Leek] : 0.76875, ? !!python/tuple [Plain bread,
+      Grapes, Popcorn, Peanut butter, Potatoes] : 0.66375, ? !!python/tuple [Plain bread, Grapes,
+      Popcorn, Peanut butter, Spinach] : 0.938125, ? !!python/tuple [Plain bread, Grapes, Popcorn,
+      Sandwichspread, Beans] : 0.373125, ? !!python/tuple [Plain bread, Grapes, Popcorn, Sandwichspread,
+      Broccoli] : 0.43125, ? !!python/tuple [Plain bread, Grapes, Popcorn, Sandwichspread, Leek]
+    : 0.63375, ? !!python/tuple [Plain bread, Grapes, Popcorn, Sandwichspread, Potatoes] : 0.493125,
+    ? !!python/tuple [Plain bread, Grapes, Popcorn, Sandwichspread, Spinach] : 0.8775, ? !!python/tuple [Plain bread,
+      Pears, Chocolate bars, Cheese, Beans] : 0.445, ? !!python/tuple [Plain bread, Pears, Chocolate
+        bars, Cheese, Broccoli] : 0.50875, ? !!python/tuple [Plain bread, Pears, Chocolate bars,
+      Cheese, Leek] : 0.7, ? !!python/tuple [Plain bread, Pears, Chocolate bars, Cheese, Potatoes]
+    : 0.578125, ? !!python/tuple [Plain bread, Pears, Chocolate bars, Cheese, Spinach] : 0.905625,
+    ? !!python/tuple [Plain bread, Pears, Chocolate bars, Jam, Beans] : 0.47375, ? !!python/tuple [Plain bread,
+      Pears, Chocolate bars, Jam, Broccoli] : 0.54625, ? !!python/tuple [Plain bread, Pears, Chocolate
+        bars, Jam, Leek] : 0.72625, ? !!python/tuple [Plain bread, Pears, Chocolate bars, Jam, Potatoes]
+    : 0.615, ? !!python/tuple [Plain bread, Pears, Chocolate bars, Jam, Spinach] : 0.919375, ? !!python/tuple [
+      Plain bread, Pears, Chocolate bars, Peanut butter, Beans] : 0.72625, ? !!python/tuple [Plain
+        bread, Pears, Chocolate bars, Peanut butter, Broccoli] : 0.7775, ? !!python/tuple [Plain
+        bread, Pears, Chocolate bars, Peanut butter, Leek] : 0.891875, ? !!python/tuple [Plain bread,
+      Pears, Chocolate bars, Peanut butter, Potatoes] : 0.8325, ? !!python/tuple [Plain bread, Pears,
+      Chocolate bars, Peanut butter, Spinach] : 0.9775, ? !!python/tuple [Plain bread, Pears, Chocolate
+        bars, Sandwichspread, Beans] : 0.57875, ? !!python/tuple [Plain bread, Pears, Chocolate bars,
+      Sandwichspread, Broccoli] : 0.645, ? !!python/tuple [Plain bread, Pears, Chocolate bars, Sandwichspread,
+      Leek] : 0.801875, ? !!python/tuple [Plain bread, Pears, Chocolate bars, Sandwichspread, Potatoes]
+    : 0.700625, ? !!python/tuple [Plain bread, Pears, Chocolate bars, Sandwichspread, Spinach] : 0.950625,
+    ? !!python/tuple [Plain bread, Pears, Doughnuts, Cheese, Beans] : 0.455, ? !!python/tuple [Plain bread, Pears,
+      Doughnuts, Cheese, Broccoli] : 0.519375, ? !!python/tuple [Plain bread, Pears, Doughnuts, Cheese,
+      Leek] : 0.7075, ? !!python/tuple [Plain bread, Pears, Doughnuts, Cheese, Potatoes] : 0.588125,
+    ? !!python/tuple [Plain bread, Pears, Doughnuts, Cheese, Spinach] : 0.91, ? !!python/tuple [Plain bread, Pears,
+      Doughnuts, Jam, Beans] : 0.485, ? !!python/tuple [Plain bread, Pears, Doughnuts, Jam, Broccoli]
+    : 0.554375, ? !!python/tuple [Plain bread, Pears, Doughnuts, Jam, Leek] : 0.7325, ? !!python/tuple [Plain bread,
+      Pears, Doughnuts, Jam, Potatoes] : 0.62125, ? !!python/tuple [Plain bread, Pears, Doughnuts,
+      Jam, Spinach] : 0.924375, ? !!python/tuple [Plain bread, Pears, Doughnuts, Peanut butter, Beans]
+    : 0.733125, ? !!python/tuple [Plain bread, Pears, Doughnuts, Peanut butter, Broccoli] : 0.78625,
+    ? !!python/tuple [Plain bread, Pears, Doughnuts, Peanut butter, Leek] : 0.89625, ? !!python/tuple [Plain bread,
+      Pears, Doughnuts, Peanut butter, Potatoes] : 0.836875, ? !!python/tuple [Plain bread, Pears,
+      Doughnuts, Peanut butter, Spinach] : 0.97875, ? !!python/tuple [Plain bread, Pears, Doughnuts,
+      Sandwichspread, Beans] : 0.58875, ? !!python/tuple [Plain bread, Pears, Doughnuts, Sandwichspread,
+      Broccoli] : 0.65375, ? !!python/tuple [Plain bread, Pears, Doughnuts, Sandwichspread, Leek]
+    : 0.810625, ? !!python/tuple [Plain bread, Pears, Doughnuts, Sandwichspread, Potatoes] : 0.7075,
+    ? !!python/tuple [Plain bread, Pears, Doughnuts, Sandwichspread, Spinach] : 0.955, ? !!python/tuple [Plain bread,
+      Pears, Nachos, Cheese, Beans] : 0.485, ? !!python/tuple [Plain bread, Pears, Nachos, Cheese,
+      Broccoli] : 0.555, ? !!python/tuple [Plain bread, Pears, Nachos, Cheese, Leek] : 0.73375, ? !!python/tuple [
+      Plain bread, Pears, Nachos, Cheese, Potatoes] : 0.624375, ? !!python/tuple [Plain bread, Pears,
+      Nachos, Cheese, Spinach] : 0.924375, ? !!python/tuple [Plain bread, Pears, Nachos, Jam, Beans]
+    : 0.519375, ? !!python/tuple [Plain bread, Pears, Nachos, Jam, Broccoli] : 0.58875, ? !!python/tuple [Plain
+        bread, Pears, Nachos, Jam, Leek] : 0.765625, ? !!python/tuple [Plain bread, Pears, Nachos,
+      Jam, Potatoes] : 0.65375, ? !!python/tuple [Plain bread, Pears, Nachos, Jam, Spinach] : 0.934375,
+    ? !!python/tuple [Plain bread, Pears, Nachos, Peanut butter, Beans] : 0.765625, ? !!python/tuple [Plain bread,
+      Pears, Nachos, Peanut butter, Broccoli] : 0.81125, ? !!python/tuple [Plain bread, Pears, Nachos,
+      Peanut butter, Leek] : 0.91, ? !!python/tuple [Plain bread, Pears, Nachos, Peanut butter, Potatoes]
+    : 0.85625, ? !!python/tuple [Plain bread, Pears, Nachos, Peanut butter, Spinach] : 0.985, ? !!python/tuple [
+      Plain bread, Pears, Nachos, Sandwichspread, Beans] : 0.624375, ? !!python/tuple [Plain bread,
+      Pears, Nachos, Sandwichspread, Broccoli] : 0.684375, ? !!python/tuple [Plain bread, Pears,
+      Nachos, Sandwichspread, Leek] : 0.836875, ? !!python/tuple [Plain bread, Pears, Nachos, Sandwichspread,
+      Potatoes] : 0.73375, ? !!python/tuple [Plain bread, Pears, Nachos, Sandwichspread, Spinach]
+    : 0.964375, ? !!python/tuple [Plain bread, Pears, Popcorn, Cheese, Beans] : 0.54625, ? !!python/tuple [Plain
+        bread, Pears, Popcorn, Cheese, Broccoli] : 0.615, ? !!python/tuple [Plain bread, Pears, Popcorn,
+      Cheese, Leek] : 0.778125, ? !!python/tuple [Plain bread, Pears, Popcorn, Cheese, Potatoes]
+    : 0.67375, ? !!python/tuple [Plain bread, Pears, Popcorn, Cheese, Spinach] : 0.9425, ? !!python/tuple [Plain
+        bread, Pears, Popcorn, Jam, Beans] : 0.57875, ? !!python/tuple [Plain bread, Pears, Popcorn,
+      Jam, Broccoli] : 0.645, ? !!python/tuple [Plain bread, Pears, Popcorn, Jam, Leek] : 0.8025,
+    ? !!python/tuple [Plain bread, Pears, Popcorn, Jam, Potatoes] : 0.700625, ? !!python/tuple [Plain bread, Pears,
+      Popcorn, Jam, Spinach] : 0.95125, ? !!python/tuple [Plain bread, Pears, Popcorn, Peanut butter,
+      Beans] : 0.8025, ? !!python/tuple [Plain bread, Pears, Popcorn, Peanut butter, Broccoli] : 0.849375,
+    ? !!python/tuple [Plain bread, Pears, Popcorn, Peanut butter, Leek] : 0.929375, ? !!python/tuple [Plain bread,
+      Pears, Popcorn, Peanut butter, Potatoes] : 0.88125, ? !!python/tuple [Plain bread, Pears, Popcorn,
+      Peanut butter, Spinach] : 0.989375, ? !!python/tuple [Plain bread, Pears, Popcorn, Sandwichspread,
+      Beans] : 0.67375, ? !!python/tuple [Plain bread, Pears, Popcorn, Sandwichspread, Broccoli]
+    : 0.725625, ? !!python/tuple [Plain bread, Pears, Popcorn, Sandwichspread, Leek] : 0.865, ? !!python/tuple [
+      Plain bread, Pears, Popcorn, Sandwichspread, Potatoes] : 0.778125, ? !!python/tuple [Plain
+        bread, Pears, Popcorn, Sandwichspread, Spinach] : 0.970625}, name: Grocery_domain_mary,
+  reserved_value: 0.000625, type: MappingUtilityFunction}

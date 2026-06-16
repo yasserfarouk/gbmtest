@@ -1,0 +1,114 @@
+{
+  "size": 2496,
+  "opposition": 0.1418620323529973,
+  "nash": {
+    "bid": {
+      "issueA": "valueH",
+      "issueB": "valueA",
+      "issueC": "valueB",
+      "issueD": "valueB"
+    },
+    "utility": [
+      0.885474891,
+      0.9724549384000001
+    ]
+  },
+  "kalai": {
+    "bid": {
+      "issueA": "valueH",
+      "issueB": "valueA",
+      "issueC": "valueU",
+      "issueD": "valueB"
+    },
+    "utility": [
+      0.9217561289999999,
+      0.8816668564000001
+    ]
+  },
+  "pareto_front": [
+    {
+      "bid": {
+        "issueA": "valueH",
+        "issueB": "valueA",
+        "issueC": "valueB",
+        "issueD": "valueC"
+      },
+      "utility": [
+        0.571511424,
+        1.0
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueH",
+        "issueB": "valueA",
+        "issueC": "valueB",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.885474891,
+        0.9724549384000001
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueH",
+        "issueB": "valueA",
+        "issueC": "valueU",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.9217561289999999,
+        0.8816668564000001
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueA",
+        "issueC": "valueU",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.927102119,
+        0.7358882012
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueH",
+        "issueB": "valueA",
+        "issueC": "valueF",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.956426054,
+        0.7109556976
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueH",
+        "issueB": "valueA",
+        "issueC": "valueV",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.99465401,
+        0.6474480352
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueA",
+        "issueC": "valueV",
+        "issueD": "valueB"
+      },
+      "utility": [
+        1.0,
+        0.50166938
+      ]
+    }
+  ]
+}

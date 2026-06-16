@@ -1,0 +1,4 @@
+{default: null, mapping: {? !!python/tuple [High, High, High] : 1.0, ? !!python/tuple [High, High, Low] : 0.5, ? !!python/tuple [
+      High, Low, High] : 0.75, ? !!python/tuple [High, Low, Low] : 0.25, ? !!python/tuple [Low, High, High] : 0.875,
+    ? !!python/tuple [Low, High, Low] : 0.375, ? !!python/tuple [Low, Low, High] : 0.625, ? !!python/tuple [Low, Low, Low] : 0.125},
+  name: ElectricVehicle_profile1, reserved_value: 0.125, type: MappingUtilityFunction}

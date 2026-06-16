@@ -1,0 +1,3058 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.32834890965732083,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.32834890965732083,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.590031152647975,
+          0.9303135888501743
+        ]
+      ],
+      "opposition": 0.31875325869882154,
+      "pareto_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ],
+        [
+          0.6834890965732087,
+          0.8722415795586527
+        ],
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ],
+        [
+          0.7395638629283489,
+          0.802555168408827
+        ],
+        [
+          0.6261682242990655,
+          0.9012775842044134
+        ],
+        [
+          0.590031152647975,
+          0.9303135888501743
+        ],
+        [
+          0.4579439252336448,
+          0.9361207897793264
+        ],
+        [
+          0.42180685358255443,
+          0.9651567944250872
+        ],
+        [
+          0.4218068535825545,
+          0.9419279907084785
+        ],
+        [
+          0.3644859813084112,
+          0.9709639953542393
+        ],
+        [
+          0.32834890965732083,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -6.938893903907228e-18,
+          1.0
+        ],
+        [
+          1.734723475976807e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.41964659173967933,
+      "max_welfare": 0.7386759571881533,
+      "modified_kalai_dist": 0.7764830908870797,
+      "nash_dist": 0.6203722622433352,
+      "pareto_dist": 0.41964659173967933
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.7032650492790502,
+      "max_welfare_optimality": 0.47265226114831327,
+      "modified_kalai_optimality": 0.4509435409570557,
+      "nash_optimality": 0.5613305665076985,
+      "pareto_optimality": 0.7032650492790502
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.10390625,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -6.938893903907228e-18,
+      1.734723475976807e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          230.0,
+          487.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          539.0,
+          482.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          684.0,
+          442.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          539.0,
+          482.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          539.0,
+          482.0
+        ]
+      ],
+      "opposition": 0.11708850565859684,
+      "pareto_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          684.0,
+          442.0
+        ],
+        [
+          664.0,
+          453.0
+        ],
+        [
+          648.0,
+          466.0
+        ],
+        [
+          623.0,
+          472.0
+        ],
+        [
+          572.0,
+          477.0
+        ],
+        [
+          539.0,
+          482.0
+        ],
+        [
+          400.0,
+          483.0
+        ],
+        [
+          354.0,
+          484.0
+        ],
+        [
+          353.0,
+          485.0
+        ],
+        [
+          274.0,
+          486.0
+        ],
+        [
+          230.0,
+          487.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          737.0
+        ],
+        [
+          0.0,
+          487.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.10390625,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      737.0,
+      487.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 238.04621400152112,
+      "max_welfare": 422.999999999,
+      "modified_kalai_dist": 541.3353858755919,
+      "nash_dist": 541.3353858755919,
+      "pareto_dist": 238.04621400152112
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.7302694210915649,
+      "max_welfare_optimality": 0.3756660745994671,
+      "modified_kalai_optimality": 0.38661193319835174,
+      "nash_optimality": 0.38661193319835174,
+      "pareto_optimality": 0.7302694210915649
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      422.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.000000006938894e-09,
+      0.7386759581881532
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.4579439252336448,
+          0.9361207897793264
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.590031152647975,
+          0.9303135888501743
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6834890965732087,
+          0.8722415795586527
+        ]
+      ],
+      "opposition": 0.31875325869882154,
+      "pareto_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ],
+        [
+          0.6834890965732087,
+          0.8722415795586527
+        ],
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ],
+        [
+          0.7395638629283489,
+          0.802555168408827
+        ],
+        [
+          0.6261682242990655,
+          0.9012775842044134
+        ],
+        [
+          0.590031152647975,
+          0.9303135888501743
+        ],
+        [
+          0.9439252336448598,
+          0.5574912891986061
+        ],
+        [
+          0.9077881619937693,
+          0.586527293844367
+        ],
+        [
+          0.9638629283489095,
+          0.5168408826945412
+        ],
+        [
+          0.8006230529595015,
+          0.6759581881533101
+        ],
+        [
+          0.8504672897196262,
+          0.6155632984901277
+        ],
+        [
+          0.8143302180685357,
+          0.6445993031358885
+        ],
+        [
+          0.4579439252336448,
+          0.9361207897793264
+        ],
+        [
+          0.42180685358255443,
+          0.9651567944250872
+        ],
+        [
+          0.4218068535825545,
+          0.9419279907084785
+        ],
+        [
+          0.3644859813084112,
+          0.9709639953542393
+        ],
+        [
+          0.32834890965732083,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -6.938893903907228e-18,
+          1.0
+        ],
+        [
+          1.734723475976807e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.635197768325267,
+      "max_welfare": 0.49593495834959345,
+      "modified_kalai_dist": 0.8238719148014926,
+      "nash_dist": 0.7802333105646057,
+      "pareto_dist": 0.5987508800384602
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5508473506226421,
+      "max_welfare_optimality": 0.31733099901980855,
+      "modified_kalai_optimality": 0.4174345822147191,
+      "nash_optimality": 0.44829173519213783,
+      "pareto_optimality": 0.5766191924833918
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -6.938893903907228e-18,
+      1.734723475976807e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          274.0,
+          487.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          648.0,
+          467.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          684.0,
+          443.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          539.0,
+          483.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          648.0,
+          467.0
+        ]
+      ],
+      "opposition": 0.11693913512849853,
+      "pareto_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          684.0,
+          443.0
+        ],
+        [
+          664.0,
+          454.0
+        ],
+        [
+          648.0,
+          467.0
+        ],
+        [
+          623.0,
+          473.0
+        ],
+        [
+          697.0,
+          388.0
+        ],
+        [
+          702.0,
+          365.0
+        ],
+        [
+          714.0,
+          342.0
+        ],
+        [
+          572.0,
+          478.0
+        ],
+        [
+          727.0,
+          321.0
+        ],
+        [
+          730.0,
+          296.0
+        ],
+        [
+          539.0,
+          483.0
+        ],
+        [
+          734.0,
+          261.0
+        ],
+        [
+          400.0,
+          484.0
+        ],
+        [
+          353.0,
+          486.0
+        ],
+        [
+          354.0,
+          485.0
+        ],
+        [
+          274.0,
+          487.0
+        ],
+        [
+          230.0,
+          488.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          737.0
+        ],
+        [
+          0.0,
+          488.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      737.0,
+      488.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 364.819133270921,
+      "max_welfare": 245.999999999,
+      "modified_kalai_dist": 588.2924442835179,
+      "nash_dist": 684.0270462498497,
+      "pareto_dist": 333.90118298750906
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.5868813004590263,
+      "max_welfare_optimality": 0.21827861579325647,
+      "modified_kalai_optimality": 0.3338216464877518,
+      "nash_optimality": 0.22541243584464277,
+      "pareto_optimality": 0.621892576592042
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      245.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.000000006938894e-09,
+      0.4959349593495935
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6261682242990655,
+          0.9012775842044134
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6834890965732087,
+          0.8722415795586527
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "opposition": 0.31875325869882154,
+      "pareto_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ],
+        [
+          0.6834890965732087,
+          0.8722415795586527
+        ],
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ],
+        [
+          0.7395638629283489,
+          0.802555168408827
+        ],
+        [
+          0.6261682242990655,
+          0.9012775842044134
+        ],
+        [
+          0.590031152647975,
+          0.9303135888501743
+        ],
+        [
+          0.9439252336448598,
+          0.5574912891986061
+        ],
+        [
+          0.9077881619937693,
+          0.586527293844367
+        ],
+        [
+          1.0,
+          0.4878048780487805
+        ],
+        [
+          0.9638629283489095,
+          0.5168408826945412
+        ],
+        [
+          0.8006230529595015,
+          0.6759581881533101
+        ],
+        [
+          0.8504672897196262,
+          0.6155632984901277
+        ],
+        [
+          0.8143302180685357,
+          0.6445993031358885
+        ],
+        [
+          0.4579439252336448,
+          0.9361207897793264
+        ],
+        [
+          0.42180685358255443,
+          0.9651567944250872
+        ],
+        [
+          0.4218068535825545,
+          0.9419279907084785
+        ],
+        [
+          0.3644859813084112,
+          0.9709639953542393
+        ],
+        [
+          0.32834890965732083,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -6.938893903907228e-18,
+          1.0
+        ],
+        [
+          1.734723475976807e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.900747831829316,
+      "max_welfare": 0.25377467960394884,
+      "modified_kalai_dist": 0.9337270849842342,
+      "nash_dist": 0.9302099776922842,
+      "pareto_dist": 0.8044939679645327
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.3630750999744108,
+      "max_welfare_optimality": 0.16238131885811813,
+      "modified_kalai_optimality": 0.33975524643010035,
+      "nash_optimality": 0.3422422168463988,
+      "pareto_optimality": 0.43113685982860583
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -6.938893903907228e-18,
+      1.734723475976807e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          539.0,
+          483.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          648.0,
+          467.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          684.0,
+          443.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          539.0,
+          483.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          648.0,
+          467.0
+        ]
+      ],
+      "opposition": 0.11693913512849853,
+      "pareto_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          684.0,
+          443.0
+        ],
+        [
+          664.0,
+          454.0
+        ],
+        [
+          648.0,
+          467.0
+        ],
+        [
+          623.0,
+          473.0
+        ],
+        [
+          697.0,
+          388.0
+        ],
+        [
+          702.0,
+          365.0
+        ],
+        [
+          714.0,
+          342.0
+        ],
+        [
+          572.0,
+          478.0
+        ],
+        [
+          727.0,
+          321.0
+        ],
+        [
+          730.0,
+          296.0
+        ],
+        [
+          539.0,
+          483.0
+        ],
+        [
+          734.0,
+          261.0
+        ],
+        [
+          737.0,
+          238.0
+        ],
+        [
+          400.0,
+          484.0
+        ],
+        [
+          353.0,
+          486.0
+        ],
+        [
+          354.0,
+          485.0
+        ],
+        [
+          274.0,
+          487.0
+        ],
+        [
+          230.0,
+          488.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          737.0
+        ],
+        [
+          0.0,
+          488.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      737.0,
+      488.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 680.6856837050974,
+      "max_welfare": 66.999999999,
+      "modified_kalai_dist": 680.6856837050974,
+      "nash_dist": 761.1898580520461,
+      "pareto_dist": 480.1301906779639
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.22919617201222453,
+      "max_welfare_optimality": 0.05944986690239573,
+      "modified_kalai_optimality": 0.22919617201222453,
+      "nash_optimality": 0.1380337937793551,
+      "pareto_optimality": 0.45630384512771305
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      66.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.000000006938894e-09,
+      0.25377468060394887
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "opposition": 0.31875325869882154,
+      "pareto_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ],
+        [
+          0.6834890965732087,
+          0.8722415795586527
+        ],
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ],
+        [
+          0.7395638629283489,
+          0.802555168408827
+        ],
+        [
+          0.6261682242990655,
+          0.9012775842044134
+        ],
+        [
+          0.590031152647975,
+          0.9303135888501743
+        ],
+        [
+          0.9439252336448598,
+          0.5574912891986061
+        ],
+        [
+          0.9077881619937693,
+          0.586527293844367
+        ],
+        [
+          1.0,
+          0.4878048780487805
+        ],
+        [
+          0.9638629283489095,
+          0.5168408826945412
+        ],
+        [
+          0.8006230529595015,
+          0.6759581881533101
+        ],
+        [
+          0.8504672897196262,
+          0.6155632984901277
+        ],
+        [
+          0.8143302180685357,
+          0.6445993031358885
+        ],
+        [
+          0.4579439252336448,
+          0.9361207897793264
+        ],
+        [
+          0.42180685358255443,
+          0.9651567944250872
+        ],
+        [
+          0.4218068535825545,
+          0.9419279907084785
+        ],
+        [
+          0.3644859813084112,
+          0.9709639953542393
+        ],
+        [
+          0.32834890965732083,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -6.938893903907228e-18,
+          1.0
+        ],
+        [
+          1.734723475976807e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0954651248280654,
+      "max_welfare": -2.0000000052041706e-09,
+      "modified_kalai_dist": 1.0954651248280654,
+      "nash_dist": 1.108538437169876,
+      "pareto_dist": 1.0320607366510925
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.22538918168070732,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.22538918168070732,
+      "nash_optimality": 0.2161449538712431,
+      "pareto_optimality": 0.27022285451762895
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -6.938893903907228e-18,
+      1.734723475976807e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          539.0,
+          483.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          648.0,
+          467.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          684.0,
+          443.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          539.0,
+          483.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          684.0,
+          443.0
+        ]
+      ],
+      "opposition": 0.11693913512849853,
+      "pareto_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          684.0,
+          443.0
+        ],
+        [
+          664.0,
+          454.0
+        ],
+        [
+          648.0,
+          467.0
+        ],
+        [
+          623.0,
+          473.0
+        ],
+        [
+          697.0,
+          388.0
+        ],
+        [
+          702.0,
+          365.0
+        ],
+        [
+          714.0,
+          342.0
+        ],
+        [
+          572.0,
+          478.0
+        ],
+        [
+          727.0,
+          321.0
+        ],
+        [
+          730.0,
+          296.0
+        ],
+        [
+          539.0,
+          483.0
+        ],
+        [
+          734.0,
+          261.0
+        ],
+        [
+          737.0,
+          238.0
+        ],
+        [
+          400.0,
+          484.0
+        ],
+        [
+          353.0,
+          486.0
+        ],
+        [
+          354.0,
+          485.0
+        ],
+        [
+          274.0,
+          487.0
+        ],
+        [
+          230.0,
+          488.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          737.0
+        ],
+        [
+          1.0,
+          488.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      737.0,
+      488.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 722.3351022912011,
+      "max_welfare": 1.999999998,
+      "modified_kalai_dist": 722.3351022912011,
+      "nash_dist": 813.5434837808302,
+      "pareto_dist": 538.1542529809013
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.18152083987504897,
+      "max_welfare_optimality": 0.001774622890860722,
+      "modified_kalai_optimality": 0.18152083987504897,
+      "nash_optimality": 0.07817246425105417,
+      "pareto_optimality": 0.3902164804114574
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      0.999999999
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.000000006938894e-09,
+      -9.999999982652766e-10
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ]
+      ],
+      "opposition": 0.31875325869882154,
+      "pareto_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7196261682242991,
+          0.8432055749128919
+        ],
+        [
+          0.6834890965732087,
+          0.8722415795586527
+        ],
+        [
+          0.7757009345794392,
+          0.7735191637630662
+        ],
+        [
+          0.7395638629283489,
+          0.802555168408827
+        ],
+        [
+          0.6261682242990655,
+          0.9012775842044134
+        ],
+        [
+          0.590031152647975,
+          0.9303135888501743
+        ],
+        [
+          0.9439252336448598,
+          0.5574912891986061
+        ],
+        [
+          0.9077881619937693,
+          0.586527293844367
+        ],
+        [
+          1.0,
+          0.4878048780487805
+        ],
+        [
+          0.9638629283489095,
+          0.5168408826945412
+        ],
+        [
+          0.8006230529595015,
+          0.6759581881533101
+        ],
+        [
+          0.8504672897196262,
+          0.6155632984901277
+        ],
+        [
+          0.8143302180685357,
+          0.6445993031358885
+        ],
+        [
+          0.4579439252336448,
+          0.9361207897793264
+        ],
+        [
+          0.42180685358255443,
+          0.9651567944250872
+        ],
+        [
+          0.4218068535825545,
+          0.9419279907084785
+        ],
+        [
+          0.3644859813084112,
+          0.9709639953542393
+        ],
+        [
+          0.32834890965732083,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -6.938893903907228e-18,
+          1.0
+        ],
+        [
+          1.734723475976807e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0402130839142245,
+      "max_welfare": 0.07823330836779663,
+      "modified_kalai_dist": 1.0402130839142245,
+      "nash_dist": 1.0525899434412618,
+      "pareto_dist": 0.9767248882664205
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.2644582744852807,
+      "max_welfare_optimality": 0.050058689114384713,
+      "modified_kalai_optimality": 0.2644582744852807,
+      "nash_optimality": 0.25570651318391935,
+      "pareto_optimality": 0.3093512081531412
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 0.99375,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -6.938893903907228e-18,
+      1.734723475976807e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          539.0,
+          483.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          648.0,
+          467.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          684.0,
+          443.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          539.0,
+          483.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ]
+      ],
+      "nash_utils": [
+        [
+          684.0,
+          443.0
+        ]
+      ],
+      "opposition": 0.11693913512849853,
+      "pareto_outcomes": [
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$50"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "training",
+          "$200"
+        ],
+        [
+          "tennis",
+          "3 hours",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "tennis",
+          "1 hour",
+          "1 km",
+          "training",
+          "$5"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "1 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "moderate",
+          "$200"
+        ],
+        [
+          "swimming",
+          "1 hour",
+          "0 km",
+          "light",
+          "$200"
+        ],
+        [
+          "swimming",
+          "3 hours",
+          "0 km",
+          "light",
+          "$200"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          684.0,
+          443.0
+        ],
+        [
+          664.0,
+          454.0
+        ],
+        [
+          648.0,
+          467.0
+        ],
+        [
+          623.0,
+          473.0
+        ],
+        [
+          697.0,
+          388.0
+        ],
+        [
+          702.0,
+          365.0
+        ],
+        [
+          714.0,
+          342.0
+        ],
+        [
+          572.0,
+          478.0
+        ],
+        [
+          727.0,
+          321.0
+        ],
+        [
+          730.0,
+          296.0
+        ],
+        [
+          539.0,
+          483.0
+        ],
+        [
+          734.0,
+          261.0
+        ],
+        [
+          737.0,
+          238.0
+        ],
+        [
+          400.0,
+          484.0
+        ],
+        [
+          354.0,
+          485.0
+        ],
+        [
+          353.0,
+          486.0
+        ],
+        [
+          274.0,
+          487.0
+        ],
+        [
+          230.0,
+          488.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          737.0
+        ],
+        [
+          0.0,
+          488.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.99375,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      737.0,
+      488.0
+    ],
+    "ordinal_mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 718.0222837767641,
+      "max_welfare": 8.0,
+      "modified_kalai_dist": 718.0222837767641,
+      "nash_dist": 809.0988814724687,
+      "pareto_dist": 534.649417843132
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.18768327050770484,
+      "max_welfare_optimality": 0.00709849157054121,
+      "modified_kalai_optimality": 0.18768327050770484,
+      "nash_optimality": 0.08464601714515885,
+      "pareto_optimality": 0.3951376212965564
+    },
+    "ordinal_reserved_values": [
+      5.0,
+      3.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      0.031775700934579446,
+      0.046457607433217175
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 1280,
+  "n_ufuns": 2,
+  "name": "0001280Fitness",
+  "path": "/Users/yasser/code/projects/gbmtest/scenarios/y2020/0001280Fitness",
+  "year": 2020
+}

@@ -1,0 +1,3226 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.40229885057471265,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.40229885057471265,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ]
+      ],
+      "opposition": 0.3576628627652779,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ],
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ],
+        [
+          0.5862068965517242,
+          0.8588235294117648
+        ],
+        [
+          0.603448275862069,
+          0.8
+        ],
+        [
+          0.40229885057471265,
+          1.0
+        ],
+        [
+          0.6206896551724137,
+          0.7764705882352941
+        ],
+        [
+          0.6264367816091954,
+          0.7705882352941176
+        ],
+        [
+          0.7873563218390804,
+          0.6058823529411764
+        ],
+        [
+          0.41954022988505746,
+          0.9411764705882353
+        ],
+        [
+          0.43678160919540227,
+          0.9176470588235295
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -8.673617379884035e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.5756687754157883,
+      "max_welfare": 0.5882352931176471,
+      "modified_kalai_dist": 0.7594546141618943,
+      "nash_dist": 0.6358759513864513,
+      "pareto_dist": 0.5470742963542813
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5929407051861404,
+      "max_welfare_optimality": 0.3936473456047238,
+      "modified_kalai_optimality": 0.46298449232271155,
+      "nash_optimality": 0.5503678027811929,
+      "pareto_optimality": 0.6131600552350288
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.10149911816578483,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      -8.673617379884035e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6275661375661375,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ]
+      ],
+      "opposition": 0.019178237881818123,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ],
+        [
+          0.9478130511463845,
+          0.9872134038800705
+        ],
+        [
+          0.9442857142857143,
+          0.9885185185185185
+        ],
+        [
+          0.9323456790123457,
+          0.9922398589065256
+        ],
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ],
+        [
+          0.9211640211640212,
+          0.9935802469135803
+        ],
+        [
+          0.995573192239859,
+          0.9154850088183422
+        ],
+        [
+          0.8934038800705467,
+          0.9988536155202822
+        ],
+        [
+          0.6983597883597884,
+          0.9994885361552028
+        ],
+        [
+          0.6593650793650794,
+          0.9997883597883598
+        ],
+        [
+          0.6278306878306879,
+          0.9998765432098765
+        ],
+        [
+          0.6275661375661375,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          3.527336860670194e-05,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      3.527336860670194e-05,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.6354444873237466,
+      "max_welfare": 0.9000617273950616,
+      "modified_kalai_dist": 0.9931728551975192,
+      "nash_dist": 0.9262066513508228,
+      "pareto_dist": 0.6354444873237466
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.5506649692355703,
+      "max_welfare_optimality": 0.45607160041555705,
+      "modified_kalai_optimality": 0.2977083532125926,
+      "nash_optimality": 0.3450614452070818,
+      "pareto_optimality": 0.5506649692355703
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.5882352941176471
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.5882352941176471
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.40229885057471265,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ]
+      ],
+      "opposition": 0.3576628627652779,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ],
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ],
+        [
+          0.5862068965517242,
+          0.8588235294117648
+        ],
+        [
+          0.603448275862069,
+          0.8
+        ],
+        [
+          0.40229885057471265,
+          1.0
+        ],
+        [
+          0.6206896551724137,
+          0.7764705882352941
+        ],
+        [
+          0.6264367816091954,
+          0.7705882352941176
+        ],
+        [
+          0.7873563218390804,
+          0.6058823529411764
+        ],
+        [
+          0.41954022988505746,
+          0.9411764705882353
+        ],
+        [
+          0.43678160919540227,
+          0.9176470588235295
+        ],
+        [
+          0.810344827586207,
+          0.5411764705882354
+        ],
+        [
+          0.8448275862068966,
+          0.4882352941176471
+        ],
+        [
+          0.8965517241379312,
+          0.43529411764705883
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -8.673617379884035e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7687984315279204,
+      "max_welfare": 0.36470588135294113,
+      "modified_kalai_dist": 0.8368810709346619,
+      "nash_dist": 0.7687984315279204,
+      "pareto_dist": 0.7046432570042565
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.45637741570102586,
+      "max_welfare_optimality": 0.24406135402063256,
+      "modified_kalai_optimality": 0.4082357196954405,
+      "nash_optimality": 0.45637741570102586,
+      "pareto_optimality": 0.5017419746549151
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5000881834215167,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      -8.673617379884035e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6275661375661375,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "opposition": 0.019178237881818123,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ],
+        [
+          0.9478130511463845,
+          0.9872134038800705
+        ],
+        [
+          0.9442857142857143,
+          0.9885185185185185
+        ],
+        [
+          0.9323456790123457,
+          0.9922398589065256
+        ],
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ],
+        [
+          0.9211640211640212,
+          0.9935802469135803
+        ],
+        [
+          0.995573192239859,
+          0.9154850088183422
+        ],
+        [
+          0.8934038800705467,
+          0.9988536155202822
+        ],
+        [
+          0.9973897707231041,
+          0.8425925925925926
+        ],
+        [
+          0.9985185185185185,
+          0.756031746031746
+        ],
+        [
+          0.6983597883597884,
+          0.9994885361552028
+        ],
+        [
+          0.6593650793650794,
+          0.9997883597883598
+        ],
+        [
+          0.9996649029982363,
+          0.6582010582010582
+        ],
+        [
+          0.6278306878306879,
+          0.9998765432098765
+        ],
+        [
+          0.6275661375661375,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          3.527336860670194e-05,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      3.527336860670194e-05,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.8023518757060241,
+      "max_welfare": 0.5000617273950617,
+      "modified_kalai_dist": 1.1015657011828812,
+      "nash_dist": 1.1015657011828812,
+      "pareto_dist": 0.8023518757060241
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.43264154155674683,
+      "max_welfare_optimality": 0.2533870126659994,
+      "modified_kalai_optimality": 0.22106168500306478,
+      "nash_optimality": 0.22106168500306478,
+      "pareto_optimality": 0.43264154155674683
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.36470588235294116
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.36470588235294116
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.603448275862069,
+          0.8
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "opposition": 0.3576628627652779,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ],
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ],
+        [
+          0.5862068965517242,
+          0.8588235294117648
+        ],
+        [
+          0.603448275862069,
+          0.8
+        ],
+        [
+          0.40229885057471265,
+          1.0
+        ],
+        [
+          0.6206896551724137,
+          0.7764705882352941
+        ],
+        [
+          0.6264367816091954,
+          0.7705882352941176
+        ],
+        [
+          0.7873563218390804,
+          0.6058823529411764
+        ],
+        [
+          0.41954022988505746,
+          0.9411764705882353
+        ],
+        [
+          0.43678160919540227,
+          0.9176470588235295
+        ],
+        [
+          0.810344827586207,
+          0.5411764705882354
+        ],
+        [
+          0.8448275862068966,
+          0.4882352941176471
+        ],
+        [
+          0.8965517241379312,
+          0.43529411764705883
+        ],
+        [
+          0.9425287356321841,
+          0.2882352941176471
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -8.673617379884035e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.8427161942750805,
+      "max_welfare": 0.2117647048823529,
+      "modified_kalai_dist": 0.9178862977561382,
+      "nash_dist": 0.9178862977561382,
+      "pareto_dist": 0.8300891947246755
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.4041096644123706,
+      "max_welfare_optimality": 0.1417130439894123,
+      "modified_kalai_optimality": 0.3509563744984202,
+      "nash_optimality": 0.3509563744984202,
+      "pareto_optimality": 0.41303830142050146
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9019753086419753,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      -8.673617379884035e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "opposition": 0.019178237881818123,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ],
+        [
+          0.9478130511463845,
+          0.9872134038800705
+        ],
+        [
+          0.9442857142857143,
+          0.9885185185185185
+        ],
+        [
+          0.9323456790123457,
+          0.9922398589065256
+        ],
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ],
+        [
+          0.9211640211640212,
+          0.9935802469135803
+        ],
+        [
+          0.995573192239859,
+          0.9154850088183422
+        ],
+        [
+          0.8934038800705467,
+          0.9988536155202822
+        ],
+        [
+          0.9973897707231041,
+          0.8425925925925926
+        ],
+        [
+          0.9985185185185185,
+          0.756031746031746
+        ],
+        [
+          0.6983597883597884,
+          0.9994885361552028
+        ],
+        [
+          0.6593650793650794,
+          0.9997883597883598
+        ],
+        [
+          0.9996649029982363,
+          0.6582010582010582
+        ],
+        [
+          0.6278306878306879,
+          0.9998765432098765
+        ],
+        [
+          0.6275661375661375,
+          1.0
+        ],
+        [
+          0.99989417989418,
+          0.29619047619047617
+        ]
+      ],
+      "utility_ranges": [
+        [
+          3.527336860670194e-05,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      3.527336860670194e-05,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.2860381154441385,
+      "max_welfare": 0.10006172739506174,
+      "modified_kalai_dist": 1.326838975815782,
+      "nash_dist": 1.326838975815782,
+      "pareto_dist": 1.0189200940983898
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.09061768935779313,
+      "max_welfare_optimality": 0.050702424916441724,
+      "modified_kalai_optimality": 0.061766615477963915,
+      "nash_optimality": 0.061766615477963915,
+      "pareto_optimality": 0.2795019848918182
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.2117647058823529
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.2117647058823529
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "opposition": 0.3576628627652779,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ],
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ],
+        [
+          0.5862068965517242,
+          0.8588235294117648
+        ],
+        [
+          0.603448275862069,
+          0.8
+        ],
+        [
+          0.40229885057471265,
+          1.0
+        ],
+        [
+          0.6206896551724137,
+          0.7764705882352941
+        ],
+        [
+          0.6264367816091954,
+          0.7705882352941176
+        ],
+        [
+          0.7873563218390804,
+          0.6058823529411764
+        ],
+        [
+          0.41954022988505746,
+          0.9411764705882353
+        ],
+        [
+          0.43678160919540227,
+          0.9176470588235295
+        ],
+        [
+          0.810344827586207,
+          0.5411764705882354
+        ],
+        [
+          0.8448275862068966,
+          0.4882352941176471
+        ],
+        [
+          0.8965517241379312,
+          0.43529411764705883
+        ],
+        [
+          0.9425287356321841,
+          0.2882352941176471
+        ],
+        [
+          1.0,
+          0.17058823529411765
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -8.673617379884035e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0566757780989051,
+      "max_welfare": -2.000000000867362e-09,
+      "modified_kalai_dist": 1.0566757780989051,
+      "nash_dist": 1.0566757780989051,
+      "pareto_dist": 0.9744386664213922
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.25281739179069274,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.25281739179069274,
+      "nash_optimality": 0.25281739179069274,
+      "pareto_optimality": 0.3109678111230575
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      -8.673617379884035e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "opposition": 0.019178237881818123,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ],
+        [
+          0.9478130511463845,
+          0.9872134038800705
+        ],
+        [
+          0.9442857142857143,
+          0.9885185185185185
+        ],
+        [
+          0.9323456790123457,
+          0.9922398589065256
+        ],
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ],
+        [
+          0.9211640211640212,
+          0.9935802469135803
+        ],
+        [
+          0.995573192239859,
+          0.9154850088183422
+        ],
+        [
+          0.8934038800705467,
+          0.9988536155202822
+        ],
+        [
+          0.9973897707231041,
+          0.8425925925925926
+        ],
+        [
+          0.9985185185185185,
+          0.756031746031746
+        ],
+        [
+          0.6983597883597884,
+          0.9994885361552028
+        ],
+        [
+          0.6593650793650794,
+          0.9997883597883598
+        ],
+        [
+          0.9996649029982363,
+          0.6582010582010582
+        ],
+        [
+          0.6278306878306879,
+          0.9998765432098765
+        ],
+        [
+          0.6275661375661375,
+          1.0
+        ],
+        [
+          0.99989417989418,
+          0.29619047619047617
+        ],
+        [
+          1.0,
+          0.0464021164021164
+        ]
+      ],
+      "utility_ranges": [
+        [
+          3.527336860670194e-05,
+          1.0
+        ],
+        [
+          1.763668430335097e-05,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      3.527336860670194e-05,
+      1.763668430335097e-05
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3954507119612425,
+      "max_welfare": 5.29080529100529e-05,
+      "modified_kalai_dist": 1.3954507119612425,
+      "nash_dist": 1.3954507119612425,
+      "pareto_dist": 1.0010399475337575
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.01324123406972011,
+      "max_welfare_optimality": 2.6809117231851864e-05,
+      "modified_kalai_optimality": 0.01324123406972011,
+      "nash_optimality": 0.01324123406972011,
+      "pareto_optimality": 0.292139138409958
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      -1.0000000008673618e-09
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1.0000000008673618e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ]
+      ],
+      "opposition": 0.3576628627652779,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7413793103448276,
+          0.7529411764705882
+        ],
+        [
+          0.5574712643678161,
+          0.8941176470588235
+        ],
+        [
+          0.5862068965517242,
+          0.8588235294117648
+        ],
+        [
+          0.603448275862069,
+          0.8
+        ],
+        [
+          0.40229885057471265,
+          1.0
+        ],
+        [
+          0.6206896551724137,
+          0.7764705882352941
+        ],
+        [
+          0.6264367816091954,
+          0.7705882352941176
+        ],
+        [
+          0.7873563218390804,
+          0.6058823529411764
+        ],
+        [
+          0.41954022988505746,
+          0.9411764705882353
+        ],
+        [
+          0.43678160919540227,
+          0.9176470588235295
+        ],
+        [
+          0.810344827586207,
+          0.5411764705882354
+        ],
+        [
+          0.8448275862068966,
+          0.4882352941176471
+        ],
+        [
+          0.8965517241379312,
+          0.43529411764705883
+        ],
+        [
+          0.9425287356321841,
+          0.2882352941176471
+        ],
+        [
+          1.0,
+          0.17058823529411765
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          -8.673617379884035e-19,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1798986004823564,
+      "max_welfare": -0.17430696416497632,
+      "modified_kalai_dist": 1.1798986004823564,
+      "nash_dist": 1.1798986004823564,
+      "pareto_dist": 1.096782632559473
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.1656856984864088,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.1656856984864088,
+      "nash_optimality": 0.1656856984864088,
+      "pareto_optimality": 0.2244575630295632
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      -8.673617379884035e-19
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ]
+      ],
+      "opposition": 0.019178237881818123,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Chocolate",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Melons",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Candy",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Potato Chips",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Chocolate bars",
+          "Jam",
+          "Beans",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Leek",
+          "Energy Drinks",
+          "Steak"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach",
+          "Energy Drinks",
+          "Steak"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9896649029982363,
+          0.9838447971781306
+        ],
+        [
+          0.9478130511463845,
+          0.9872134038800705
+        ],
+        [
+          0.9442857142857143,
+          0.9885185185185185
+        ],
+        [
+          0.9323456790123457,
+          0.9922398589065256
+        ],
+        [
+          0.9210934744268078,
+          0.9975485008818342
+        ],
+        [
+          0.9211640211640212,
+          0.9935802469135803
+        ],
+        [
+          0.995573192239859,
+          0.9154850088183422
+        ],
+        [
+          0.8934038800705467,
+          0.9988536155202822
+        ],
+        [
+          0.9973897707231041,
+          0.8425925925925926
+        ],
+        [
+          0.9985185185185185,
+          0.756031746031746
+        ],
+        [
+          0.6983597883597884,
+          0.9994885361552028
+        ],
+        [
+          0.6593650793650794,
+          0.9997883597883598
+        ],
+        [
+          0.9996649029982363,
+          0.6582010582010582
+        ],
+        [
+          0.6278306878306879,
+          0.9998765432098765
+        ],
+        [
+          0.6275661375661375,
+          1.0
+        ],
+        [
+          0.99989417989418,
+          0.29619047619047617
+        ],
+        [
+          1.0,
+          0.0464021164021164
+        ]
+      ],
+      "utility_ranges": [
+        [
+          3.527336860670194e-05,
+          1.0
+        ],
+        [
+          1.763668430335097e-05,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      3.527336860670194e-05,
+      1.763668430335097e-05
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3954881601651035,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 1.3954881601651035,
+      "nash_dist": 1.3954881601651035,
+      "pareto_dist": 1.0010759993160336
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.013214753490283337,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.013214753490283337,
+      "nash_optimality": 0.013214753490283337,
+      "pareto_optimality": 0.29211364527581607
+    },
+    "ordinal_reserved_values": [
+      -0.09195402298850573,
+      -0.08235294117647059
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.09195402298850573,
+      -0.08235294117647059
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 56700,
+  "n_ufuns": 2,
+  "name": "0056700Wholesaler",
+  "path": "/data/yasser/aaai2023code/scenarios/y2013/0056700Wholesaler",
+  "year": 2013
+}

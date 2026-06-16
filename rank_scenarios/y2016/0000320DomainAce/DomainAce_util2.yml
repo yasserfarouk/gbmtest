@@ -1,0 +1,121 @@
+{default: null, mapping: {? !!python/tuple [a1, b1, c1, d1] : 0.00625, ? !!python/tuple [a1, b1, c1, d2] : 0.15625,
+    ? !!python/tuple [a1, b1, c1, d3] : 0.08125, ? !!python/tuple [a1, b1, c1, d4] : 0.009375, ? !!python/tuple [a1, b1, c2, d1]
+    : 0.63125, ? !!python/tuple [a1, b1, c2, d2] : 0.75, ? !!python/tuple [a1, b1, c2, d3] : 0.696875, ? !!python/tuple [a1, b1,
+      c2, d4] : 0.634375, ? !!python/tuple [a1, b1, c3, d1] : 0.39375, ? !!python/tuple [a1, b1, c3, d2] : 0.48125,
+    ? !!python/tuple [a1, b1, c3, d3] : 0.4375, ? !!python/tuple [a1, b1, c3, d4] : 0.396875, ? !!python/tuple [a1, b1, c4, d1]
+    : 0.0125, ? !!python/tuple [a1, b1, c4, d2] : 0.159375, ? !!python/tuple [a1, b1, c4, d3] : 0.084375, ? !!python/tuple [a1,
+      b1, c4, d4] : 0.015625, ? !!python/tuple [a1, b2, c1, d1] : 0.1, ? !!python/tuple [a1, b2, c1, d2] : 0.2625,
+    ? !!python/tuple [a1, b2, c1, d3] : 0.175, ? !!python/tuple [a1, b2, c1, d4] : 0.103125, ? !!python/tuple [a1, b2, c2, d1]
+    : 0.721875, ? !!python/tuple [a1, b2, c2, d2] : 0.828125, ? !!python/tuple [a1, b2, c2, d3] : 0.778125, ? !!python/tuple [
+      a1, b2, c2, d4] : 0.725, ? !!python/tuple [a1, b2, c3, d1] : 0.453125, ? !!python/tuple [a1, b2, c3, d2] : 0.534375,
+    ? !!python/tuple [a1, b2, c3, d3] : 0.490625, ? !!python/tuple [a1, b2, c3, d4] : 0.45625, ? !!python/tuple [a1, b2, c4, d1]
+    : 0.10625, ? !!python/tuple [a1, b2, c4, d2] : 0.265625, ? !!python/tuple [a1, b2, c4, d3] : 0.178125, ? !!python/tuple [a1,
+      b2, c4, d4] : 0.109375, ? !!python/tuple [a1, b3, c1, d1] : 0.225, ? !!python/tuple [a1, b3, c1, d2] : 0.34375,
+    ? !!python/tuple [a1, b3, c1, d3] : 0.3, ? !!python/tuple [a1, b3, c1, d4] : 0.228125, ? !!python/tuple [a1, b3, c2, d1] : 0.809375,
+    ? !!python/tuple [a1, b3, c2, d2] : 0.875, ? !!python/tuple [a1, b3, c2, d3] : 0.853125, ? !!python/tuple [a1, b3, c2, d4]
+    : 0.8125, ? !!python/tuple [a1, b3, c3, d1] : 0.515625, ? !!python/tuple [a1, b3, c3, d2] : 0.575, ? !!python/tuple [a1, b3,
+      c3, d3] : 0.553125, ? !!python/tuple [a1, b3, c3, d4] : 0.51875, ? !!python/tuple [a1, b3, c4, d1] : 0.23125,
+    ? !!python/tuple [a1, b3, c4, d2] : 0.346875, ? !!python/tuple [a1, b3, c4, d3] : 0.303125, ? !!python/tuple [a1, b3, c4, d4]
+    : 0.234375, ? !!python/tuple [a1, b4, c1, d1] : 0.04375, ? !!python/tuple [a1, b4, c1, d2] : 0.19375, ? !!python/tuple [a1,
+      b4, c1, d3] : 0.1375, ? !!python/tuple [a1, b4, c1, d4] : 0.046875, ? !!python/tuple [a1, b4, c2, d1] : 0.678125,
+    ? !!python/tuple [a1, b4, c2, d2] : 0.7875, ? !!python/tuple [a1, b4, c2, d3] : 0.740625, ? !!python/tuple [a1, b4, c2, d4]
+    : 0.68125, ? !!python/tuple [a1, b4, c3, d1] : 0.41875, ? !!python/tuple [a1, b4, c3, d2] : 0.5, ? !!python/tuple [a1, b4,
+      c3, d3] : 0.471875, ? !!python/tuple [a1, b4, c3, d4] : 0.421875, ? !!python/tuple [a1, b4, c4, d1] : 0.05,
+    ? !!python/tuple [a1, b4, c4, d2] : 0.196875, ? !!python/tuple [a1, b4, c4, d3] : 0.140625, ? !!python/tuple [a1, b4, c4, d4]
+    : 0.053125, ? !!python/tuple [a2, b1, c1, d1] : 0.590625, ? !!python/tuple [a2, b1, c1, d2] : 0.671875, ? !!python/tuple [
+      a2, b1, c1, d3] : 0.625, ? !!python/tuple [a2, b1, c1, d4] : 0.59375, ? !!python/tuple [a2, b1, c2, d1] : 0.95625,
+    ? !!python/tuple [a2, b1, c2, d2] : 0.978125, ? !!python/tuple [a2, b1, c2, d3] : 0.965625, ? !!python/tuple [a2, b1, c2, d4]
+    : 0.95625, ? !!python/tuple [a2, b1, c3, d1] : 0.890625, ? !!python/tuple [a2, b1, c3, d2] : 0.925, ? !!python/tuple [a2, b1,
+      c3, d3] : 0.909375, ? !!python/tuple [a2, b1, c3, d4] : 0.890625, ? !!python/tuple [a2, b1, c4, d1] : 0.596875,
+    ? !!python/tuple [a2, b1, c4, d2] : 0.671875, ? !!python/tuple [a2, b1, c4, d3] : 0.625, ? !!python/tuple [a2, b1, c4, d4]
+    : 0.596875, ? !!python/tuple [a2, b2, c1, d1] : 0.653125, ? !!python/tuple [a2, b2, c1, d2] : 0.771875, ? !!python/tuple [
+      a2, b2, c1, d3] : 0.709375, ? !!python/tuple [a2, b2, c1, d4] : 0.65625, ? !!python/tuple [a2, b2, c2, d1]
+    : 0.971875, ? !!python/tuple [a2, b2, c2, d2] : 0.99375, ? !!python/tuple [a2, b2, c2, d3] : 0.98125, ? !!python/tuple [a2,
+      b2, c2, d4] : 0.971875, ? !!python/tuple [a2, b2, c3, d1] : 0.91875, ? !!python/tuple [a2, b2, c3, d2] : 0.94375,
+    ? !!python/tuple [a2, b2, c3, d3] : 0.93125, ? !!python/tuple [a2, b2, c3, d4] : 0.91875, ? !!python/tuple [a2, b2, c4, d1]
+    : 0.659375, ? !!python/tuple [a2, b2, c4, d2] : 0.771875, ? !!python/tuple [a2, b2, c4, d3] : 0.709375, ? !!python/tuple [
+      a2, b2, c4, d4] : 0.659375, ? !!python/tuple [a2, b3, c1, d1] : 0.759375, ? !!python/tuple [a2, b3, c1, d2]
+    : 0.8375, ? !!python/tuple [a2, b3, c1, d3] : 0.796875, ? !!python/tuple [a2, b3, c1, d4] : 0.7625, ? !!python/tuple [a2, b3,
+      c2, d1] : 0.990625, ? !!python/tuple [a2, b3, c2, d2] : 1.0, ? !!python/tuple [a2, b3, c2, d3] : 0.996875,
+    ? !!python/tuple [a2, b3, c2, d4] : 0.990625, ? !!python/tuple [a2, b3, c3, d1] : 0.940625, ? !!python/tuple [a2, b3, c3, d2]
+    : 0.95, ? !!python/tuple [a2, b3, c3, d3] : 0.946875, ? !!python/tuple [a2, b3, c3, d4] : 0.940625, ? !!python/tuple [a2, b3,
+      c4, d1] : 0.765625, ? !!python/tuple [a2, b3, c4, d2] : 0.8375, ? !!python/tuple [a2, b3, c4, d3] : 0.796875,
+    ? !!python/tuple [a2, b3, c4, d4] : 0.765625, ? !!python/tuple [a2, b4, c1, d1] : 0.6125, ? !!python/tuple [a2, b4, c1, d2]
+    : 0.715625, ? !!python/tuple [a2, b4, c1, d3] : 0.665625, ? !!python/tuple [a2, b4, c1, d4] : 0.615625, ? !!python/tuple [
+      a2, b4, c2, d1] : 0.9625, ? !!python/tuple [a2, b4, c2, d2] : 0.984375, ? !!python/tuple [a2, b4, c2, d3]
+    : 0.975, ? !!python/tuple [a2, b4, c2, d4] : 0.9625, ? !!python/tuple [a2, b4, c3, d1] : 0.90625, ? !!python/tuple [a2, b4,
+      c3, d2] : 0.934375, ? !!python/tuple [a2, b4, c3, d3] : 0.921875, ? !!python/tuple [a2, b4, c3, d4] : 0.90625,
+    ? !!python/tuple [a2, b4, c4, d1] : 0.61875, ? !!python/tuple [a2, b4, c4, d2] : 0.715625, ? !!python/tuple [a2, b4, c4, d3]
+    : 0.665625, ? !!python/tuple [a2, b4, c4, d4] : 0.61875, ? !!python/tuple [a3, b1, c1, d1] : 0.01875, ? !!python/tuple [a3,
+      b1, c1, d2] : 0.1625, ? !!python/tuple [a3, b1, c1, d3] : 0.0875, ? !!python/tuple [a3, b1, c1, d4] : 0.021875,
+    ? !!python/tuple [a3, b1, c2, d1] : 0.6375, ? !!python/tuple [a3, b1, c2, d2] : 0.753125, ? !!python/tuple [a3, b1, c2, d3]
+    : 0.7, ? !!python/tuple [a3, b1, c2, d4] : 0.640625, ? !!python/tuple [a3, b1, c3, d1] : 0.4, ? !!python/tuple [a3, b1, c3,
+      d2] : 0.484375, ? !!python/tuple [a3, b1, c3, d3] : 0.440625, ? !!python/tuple [a3, b1, c3, d4] : 0.403125,
+    ? !!python/tuple [a3, b1, c4, d1] : 0.025, ? !!python/tuple [a3, b1, c4, d2] : 0.165625, ? !!python/tuple [a3, b1, c4, d3]
+    : 0.090625, ? !!python/tuple [a3, b1, c4, d4] : 0.028125, ? !!python/tuple [a3, b2, c1, d1] : 0.1125, ? !!python/tuple [a3,
+      b2, c1, d2] : 0.26875, ? !!python/tuple [a3, b2, c1, d3] : 0.18125, ? !!python/tuple [a3, b2, c1, d4] : 0.115625,
+    ? !!python/tuple [a3, b2, c2, d1] : 0.728125, ? !!python/tuple [a3, b2, c2, d2] : 0.83125, ? !!python/tuple [a3, b2, c2, d3]
+    : 0.78125, ? !!python/tuple [a3, b2, c2, d4] : 0.73125, ? !!python/tuple [a3, b2, c3, d1] : 0.459375, ? !!python/tuple [a3,
+      b2, c3, d2] : 0.5375, ? !!python/tuple [a3, b2, c3, d3] : 0.49375, ? !!python/tuple [a3, b2, c3, d4] : 0.4625,
+    ? !!python/tuple [a3, b2, c4, d1] : 0.11875, ? !!python/tuple [a3, b2, c4, d2] : 0.271875, ? !!python/tuple [a3, b2, c4, d3]
+    : 0.184375, ? !!python/tuple [a3, b2, c4, d4] : 0.121875, ? !!python/tuple [a3, b3, c1, d1] : 0.2375, ? !!python/tuple [a3,
+      b3, c1, d2] : 0.35, ? !!python/tuple [a3, b3, c1, d3] : 0.30625, ? !!python/tuple [a3, b3, c1, d4] : 0.240625,
+    ? !!python/tuple [a3, b3, c2, d1] : 0.815625, ? !!python/tuple [a3, b3, c2, d2] : 0.878125, ? !!python/tuple [a3, b3, c2, d3]
+    : 0.85625, ? !!python/tuple [a3, b3, c2, d4] : 0.81875, ? !!python/tuple [a3, b3, c3, d1] : 0.521875, ? !!python/tuple [a3,
+      b3, c3, d2] : 0.578125, ? !!python/tuple [a3, b3, c3, d3] : 0.55625, ? !!python/tuple [a3, b3, c3, d4] : 0.525,
+    ? !!python/tuple [a3, b3, c4, d1] : 0.24375, ? !!python/tuple [a3, b3, c4, d2] : 0.353125, ? !!python/tuple [a3, b3, c4, d3]
+    : 0.309375, ? !!python/tuple [a3, b3, c4, d4] : 0.246875, ? !!python/tuple [a3, b4, c1, d1] : 0.05625, ? !!python/tuple [a3,
+      b4, c1, d2] : 0.2, ? !!python/tuple [a3, b4, c1, d3] : 0.14375, ? !!python/tuple [a3, b4, c1, d4] : 0.059375,
+    ? !!python/tuple [a3, b4, c2, d1] : 0.684375, ? !!python/tuple [a3, b4, c2, d2] : 0.790625, ? !!python/tuple [a3, b4, c2, d3]
+    : 0.74375, ? !!python/tuple [a3, b4, c2, d4] : 0.6875, ? !!python/tuple [a3, b4, c3, d1] : 0.425, ? !!python/tuple [a3, b4,
+      c3, d2] : 0.503125, ? !!python/tuple [a3, b4, c3, d3] : 0.475, ? !!python/tuple [a3, b4, c3, d4] : 0.428125,
+    ? !!python/tuple [a3, b4, c4, d1] : 0.0625, ? !!python/tuple [a3, b4, c4, d2] : 0.203125, ? !!python/tuple [a3, b4, c4, d3]
+    : 0.146875, ? !!python/tuple [a3, b4, c4, d4] : 0.065625, ? !!python/tuple [a4, b1, c1, d1] : 0.2125, ? !!python/tuple [a4,
+      b1, c1, d2] : 0.3375, ? !!python/tuple [a4, b1, c1, d3] : 0.29375, ? !!python/tuple [a4, b1, c1, d4] : 0.215625,
+    ? !!python/tuple [a4, b1, c2, d1] : 0.803125, ? !!python/tuple [a4, b1, c2, d2] : 0.86875, ? !!python/tuple [a4, b1, c2, d3]
+    : 0.846875, ? !!python/tuple [a4, b1, c2, d4] : 0.803125, ? !!python/tuple [a4, b1, c3, d1] : 0.509375, ? !!python/tuple [
+      a4, b1, c3, d2] : 0.56875, ? !!python/tuple [a4, b1, c3, d3] : 0.546875, ? !!python/tuple [a4, b1, c3, d4]
+    : 0.509375, ? !!python/tuple [a4, b1, c4, d1] : 0.21875, ? !!python/tuple [a4, b1, c4, d2] : 0.3375, ? !!python/tuple [a4,
+      b1, c4, d3] : 0.29375, ? !!python/tuple [a4, b1, c4, d4] : 0.21875, ? !!python/tuple [a4, b2, c1, d1] : 0.31875,
+    ? !!python/tuple [a4, b2, c1, d2] : 0.3875, ? !!python/tuple [a4, b2, c1, d3] : 0.3625, ? !!python/tuple [a4, b2, c1, d4] : 0.321875,
+    ? !!python/tuple [a4, b2, c2, d1] : 0.8625, ? !!python/tuple [a4, b2, c2, d2] : 0.9, ? !!python/tuple [a4, b2, c2, d3] : 0.88125,
+    ? !!python/tuple [a4, b2, c2, d4] : 0.8625, ? !!python/tuple [a4, b2, c3, d1] : 0.5625, ? !!python/tuple [a4, b2, c3, d2] : 0.60625,
+    ? !!python/tuple [a4, b2, c3, d3] : 0.58125, ? !!python/tuple [a4, b2, c3, d4] : 0.5625, ? !!python/tuple [a4, b2, c4, d1]
+    : 0.325, ? !!python/tuple [a4, b2, c4, d2] : 0.3875, ? !!python/tuple [a4, b2, c4, d3] : 0.3625, ? !!python/tuple [a4, b2,
+      c4, d4] : 0.325, ? !!python/tuple [a4, b3, c1, d1] : 0.375, ? !!python/tuple [a4, b3, c1, d2] : 0.446875,
+    ? !!python/tuple [a4, b3, c1, d3] : 0.4125, ? !!python/tuple [a4, b3, c1, d4] : 0.378125, ? !!python/tuple [a4, b3, c2, d1]
+    : 0.896875, ? !!python/tuple [a4, b3, c2, d2] : 0.928125, ? !!python/tuple [a4, b3, c2, d3] : 0.9125, ? !!python/tuple [a4,
+      b3, c2, d4] : 0.896875, ? !!python/tuple [a4, b3, c3, d1] : 0.603125, ? !!python/tuple [a4, b3, c3, d2] : 0.703125,
+    ? !!python/tuple [a4, b3, c3, d3] : 0.646875, ? !!python/tuple [a4, b3, c3, d4] : 0.603125, ? !!python/tuple [a4, b3, c4, d1]
+    : 0.38125, ? !!python/tuple [a4, b3, c4, d2] : 0.446875, ? !!python/tuple [a4, b3, c4, d3] : 0.4125, ? !!python/tuple [a4,
+      b3, c4, d4] : 0.38125, ? !!python/tuple [a4, b4, c1, d1] : 0.28125, ? !!python/tuple [a4, b4, c1, d2] : 0.36875,
+    ? !!python/tuple [a4, b4, c1, d3] : 0.33125, ? !!python/tuple [a4, b4, c1, d4] : 0.284375, ? !!python/tuple [a4, b4, c2, d1]
+    : 0.84375, ? !!python/tuple [a4, b4, c2, d2] : 0.884375, ? !!python/tuple [a4, b4, c2, d3] : 0.865625, ? !!python/tuple [a4,
+      b4, c2, d4] : 0.84375, ? !!python/tuple [a4, b4, c3, d1] : 0.54375, ? !!python/tuple [a4, b4, c3, d2] : 0.584375,
+    ? !!python/tuple [a4, b4, c3, d3] : 0.565625, ? !!python/tuple [a4, b4, c3, d4] : 0.54375, ? !!python/tuple [a4, b4, c4, d1]
+    : 0.2875, ? !!python/tuple [a4, b4, c4, d2] : 0.36875, ? !!python/tuple [a4, b4, c4, d3] : 0.33125, ? !!python/tuple [a4, b4,
+      c4, d4] : 0.2875, ? !!python/tuple [a5, b1, c1, d1] : 0.03125, ? !!python/tuple [a5, b1, c1, d2] : 0.16875,
+    ? !!python/tuple [a5, b1, c1, d3] : 0.09375, ? !!python/tuple [a5, b1, c1, d4] : 0.034375, ? !!python/tuple [a5, b1, c2, d1]
+    : 0.64375, ? !!python/tuple [a5, b1, c2, d2] : 0.753125, ? !!python/tuple [a5, b1, c2, d3] : 0.7, ? !!python/tuple [a5, b1,
+      c2, d4] : 0.64375, ? !!python/tuple [a5, b1, c3, d1] : 0.40625, ? !!python/tuple [a5, b1, c3, d2] : 0.484375,
+    ? !!python/tuple [a5, b1, c3, d3] : 0.440625, ? !!python/tuple [a5, b1, c3, d4] : 0.40625, ? !!python/tuple [a5, b1, c4, d1]
+    : 0.0375, ? !!python/tuple [a5, b1, c4, d2] : 0.16875, ? !!python/tuple [a5, b1, c4, d3] : 0.09375, ? !!python/tuple [a5, b1,
+      c4, d4] : 0.0375, ? !!python/tuple [a5, b2, c1, d1] : 0.125, ? !!python/tuple [a5, b2, c1, d2] : 0.275, ? !!python/tuple [
+      a5, b2, c1, d3] : 0.1875, ? !!python/tuple [a5, b2, c1, d4] : 0.128125, ? !!python/tuple [a5, b2, c2, d1]
+    : 0.734375, ? !!python/tuple [a5, b2, c2, d2] : 0.83125, ? !!python/tuple [a5, b2, c2, d3] : 0.78125, ? !!python/tuple [a5,
+      b2, c2, d4] : 0.734375, ? !!python/tuple [a5, b2, c3, d1] : 0.465625, ? !!python/tuple [a5, b2, c3, d2] : 0.5375,
+    ? !!python/tuple [a5, b2, c3, d3] : 0.49375, ? !!python/tuple [a5, b2, c3, d4] : 0.465625, ? !!python/tuple [a5, b2, c4, d1]
+    : 0.13125, ? !!python/tuple [a5, b2, c4, d2] : 0.275, ? !!python/tuple [a5, b2, c4, d3] : 0.1875, ? !!python/tuple [a5, b2,
+      c4, d4] : 0.13125, ? !!python/tuple [a5, b3, c1, d1] : 0.25, ? !!python/tuple [a5, b3, c1, d2] : 0.35625,
+    ? !!python/tuple [a5, b3, c1, d3] : 0.3125, ? !!python/tuple [a5, b3, c1, d4] : 0.253125, ? !!python/tuple [a5, b3, c2, d1]
+    : 0.821875, ? !!python/tuple [a5, b3, c2, d2] : 0.878125, ? !!python/tuple [a5, b3, c2, d3] : 0.85625, ? !!python/tuple [a5,
+      b3, c2, d4] : 0.821875, ? !!python/tuple [a5, b3, c3, d1] : 0.528125, ? !!python/tuple [a5, b3, c3, d2] : 0.578125,
+    ? !!python/tuple [a5, b3, c3, d3] : 0.55625, ? !!python/tuple [a5, b3, c3, d4] : 0.528125, ? !!python/tuple [a5, b3, c4, d1]
+    : 0.25625, ? !!python/tuple [a5, b3, c4, d2] : 0.35625, ? !!python/tuple [a5, b3, c4, d3] : 0.3125, ? !!python/tuple [a5, b3,
+      c4, d4] : 0.25625, ? !!python/tuple [a5, b4, c1, d1] : 0.06875, ? !!python/tuple [a5, b4, c1, d2] : 0.20625,
+    ? !!python/tuple [a5, b4, c1, d3] : 0.15, ? !!python/tuple [a5, b4, c1, d4] : 0.071875, ? !!python/tuple [a5, b4, c2, d1] : 0.690625,
+    ? !!python/tuple [a5, b4, c2, d2] : 0.790625, ? !!python/tuple [a5, b4, c2, d3] : 0.74375, ? !!python/tuple [a5, b4, c2, d4]
+    : 0.690625, ? !!python/tuple [a5, b4, c3, d1] : 0.43125, ? !!python/tuple [a5, b4, c3, d2] : 0.503125, ? !!python/tuple [a5,
+      b4, c3, d3] : 0.475, ? !!python/tuple [a5, b4, c3, d4] : 0.43125, ? !!python/tuple [a5, b4, c4, d1] : 0.075,
+    ? !!python/tuple [a5, b4, c4, d2] : 0.20625, ? !!python/tuple [a5, b4, c4, d3] : 0.15, ? !!python/tuple [a5, b4, c4, d4] : 0.075},
+  name: DomainAce_util2, reserved_value: 0.003125, type: MappingUtilityFunction}

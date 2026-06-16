@@ -1,0 +1,2409 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.17721518987341772,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.17721518987341772,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ]
+      ],
+      "opposition": 0.36140194653871777,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ],
+        [
+          0.5949367088607596,
+          0.870748299319728
+        ],
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ],
+        [
+          0.25316455696202533,
+          0.9727891156462586
+        ],
+        [
+          0.17721518987341772,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.3877787807814457e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.2503766871740722,
+      "max_welfare": 0.8231292507006803,
+      "modified_kalai_dist": 0.6455696212531646,
+      "nash_dist": 0.5302780191509943,
+      "pareto_dist": 0.2503766871740722
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.8229569466481907,
+      "max_welfare_optimality": 0.5604479355292565,
+      "modified_kalai_optimality": 0.5435133430838561,
+      "nash_optimality": 0.625036816744162,
+      "pareto_optimality": 0.8229569466481907
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.10416666666666667,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.3877787807814457e-17,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.1015625,
+          0.9947916666666666
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7630208333333334,
+          0.9036458333333334
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7630208333333334,
+          0.9036458333333334
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ]
+      ],
+      "opposition": 0.21439742148700808,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7630208333333334,
+          0.9036458333333334
+        ],
+        [
+          0.6848958333333334,
+          0.9479166666666666
+        ],
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ],
+        [
+          0.1015625,
+          0.9947916666666666
+        ],
+        [
+          0.10677083333333333,
+          0.9869791666666666
+        ],
+        [
+          0.046875,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0026041666666666665,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1015625,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0026041666666666665,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.135422927268741,
+      "max_welfare": 0.9049479156666667,
+      "modified_kalai_dist": 0.7604177824632226,
+      "nash_dist": 0.5474590764869567,
+      "pareto_dist": 0.1072224320589304
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.9041167632227521,
+      "max_welfare_optimality": 0.5429687494,
+      "modified_kalai_optimality": 0.4616028485275502,
+      "nash_optimality": 0.6123835947477057,
+      "pareto_optimality": 0.9240835060333844
+    },
+    "ordinal_reserved_values": [
+      -1.0000000138777879e-09,
+      0.8231292517006803
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000138777879e-09,
+      0.8231292517006803
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5949367088607596,
+          0.870748299319728
+        ]
+      ],
+      "opposition": 0.36140194653871777,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ],
+        [
+          0.7974683544303798,
+          0.7006802721088435
+        ],
+        [
+          0.8481012658227849,
+          0.6394557823129251
+        ],
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ],
+        [
+          0.6708860759493671,
+          0.8095238095238096
+        ],
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ],
+        [
+          0.5949367088607596,
+          0.870748299319728
+        ],
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ],
+        [
+          0.25316455696202533,
+          0.9727891156462586
+        ],
+        [
+          0.17721518987341772,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.3877787807814457e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7349642973307402,
+      "max_welfare": 0.4115646248503401,
+      "modified_kalai_dist": 0.8020772166495974,
+      "nash_dist": 0.7515313265066114,
+      "pareto_dist": 0.6145416287176583
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.48030176142742764,
+      "max_welfare_optimality": 0.2739596462448126,
+      "modified_kalai_optimality": 0.43284576107183814,
+      "nash_optimality": 0.4685871027530538,
+      "pareto_optimality": 0.5654534470123183
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.3877787807814457e-17,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8046875,
+          0.890625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8046875,
+          0.890625
+        ]
+      ],
+      "opposition": 0.2124112610875553,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ],
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ],
+        [
+          0.8046875,
+          0.890625
+        ],
+        [
+          0.9635416666666666,
+          0.7161458333333334
+        ],
+        [
+          0.9921875,
+          0.6796875
+        ],
+        [
+          0.7630208333333334,
+          0.9036458333333334
+        ],
+        [
+          0.6848958333333334,
+          0.9479166666666666
+        ],
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ],
+        [
+          0.1015625,
+          0.9947916666666666
+        ],
+        [
+          0.10677083333333333,
+          0.9869791666666666
+        ],
+        [
+          0.046875,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0026041666666666665,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0026041666666666665,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.7240531738675507,
+      "max_welfare": 0.503906249,
+      "modified_kalai_dist": 0.9231770842642218,
+      "nash_dist": 0.8915772589389649,
+      "pareto_dist": 0.4967221798228375
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.48735001295984326,
+      "max_welfare_optimality": 0.29496951160975604,
+      "modified_kalai_optimality": 0.3463646906540644,
+      "nash_optimality": 0.3687382546796639,
+      "pareto_optimality": 0.6483067428756033
+    },
+    "ordinal_reserved_values": [
+      -1.0000000138777879e-09,
+      0.41156462585034015
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000138777879e-09,
+      0.41156462585034015
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6708860759493671,
+          0.8095238095238096
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6708860759493671,
+          0.8095238095238096
+        ]
+      ],
+      "opposition": 0.36140194653871777,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Both",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ],
+        [
+          0.7974683544303798,
+          0.7006802721088435
+        ],
+        [
+          0.8481012658227849,
+          0.6394557823129251
+        ],
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ],
+        [
+          0.6708860759493671,
+          0.8095238095238096
+        ],
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ],
+        [
+          0.5949367088607596,
+          0.870748299319728
+        ],
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ],
+        [
+          0.25316455696202533,
+          0.9727891156462586
+        ],
+        [
+          0.981012658227848,
+          0.19727891156462585
+        ],
+        [
+          0.17721518987341772,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.3877787807814457e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.9038860723352653,
+      "max_welfare": 0.19047618947619047,
+      "modified_kalai_dist": 0.9203913639222352,
+      "nash_dist": 0.912857098834773,
+      "pareto_dist": 0.8222565331429459
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.3608560288316597,
+      "max_welfare_optimality": 0.12679124087968585,
+      "modified_kalai_optimality": 0.349185025225052,
+      "nash_optimality": 0.35451255515965363,
+      "pareto_optimality": 0.4185768295396819
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9036458333333334,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.3877787807814457e-17,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8046875,
+          0.890625
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8046875,
+          0.890625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "opposition": 0.2124112610875553,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Both",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ],
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ],
+        [
+          0.8046875,
+          0.890625
+        ],
+        [
+          0.9635416666666666,
+          0.7161458333333334
+        ],
+        [
+          0.9921875,
+          0.6796875
+        ],
+        [
+          0.7630208333333334,
+          0.9036458333333334
+        ],
+        [
+          0.6848958333333334,
+          0.9479166666666666
+        ],
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ],
+        [
+          0.9973958333333334,
+          0.109375
+        ],
+        [
+          0.1015625,
+          0.9947916666666666
+        ],
+        [
+          0.10677083333333333,
+          0.9869791666666666
+        ],
+        [
+          0.046875,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0026041666666666665,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9010416666666666,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0026041666666666665,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.1242349173024817,
+      "max_welfare": 0.10546874900000001,
+      "modified_kalai_dist": 1.131258663297475,
+      "nash_dist": 1.131258663297475,
+      "pareto_dist": 0.8902299091332818
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.2040100967907128,
+      "max_welfare_optimality": 0.06173780429268283,
+      "modified_kalai_optimality": 0.19903708731673542,
+      "nash_optimality": 0.19903708731673542,
+      "pareto_optimality": 0.3696922161915409
+    },
+    "ordinal_reserved_values": [
+      -1.0000000138777879e-09,
+      0.1904761904761905
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000138777879e-09,
+      0.1904761904761905
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7974683544303798,
+          0.7006802721088435
+        ]
+      ],
+      "opposition": 0.36140194653871777,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Both",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Wife",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ],
+        [
+          0.7974683544303798,
+          0.7006802721088435
+        ],
+        [
+          0.8481012658227849,
+          0.6394557823129251
+        ],
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ],
+        [
+          0.6708860759493671,
+          0.8095238095238096
+        ],
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ],
+        [
+          0.5949367088607596,
+          0.870748299319728
+        ],
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ],
+        [
+          0.25316455696202533,
+          0.9727891156462586
+        ],
+        [
+          0.981012658227848,
+          0.19727891156462585
+        ],
+        [
+          0.17721518987341772,
+          1.0
+        ],
+        [
+          1.0,
+          0.08843537414965986
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.3877787807814457e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0493276505814073,
+      "max_welfare": -2.000000006938894e-09,
+      "modified_kalai_dist": 1.0493276505814073,
+      "nash_dist": 1.0615595240195992,
+      "pareto_dist": 1.0006521907775823
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.2580133025873389,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.2580133025873389,
+      "nash_optimality": 0.24936406193257776,
+      "pareto_optimality": 0.2924320502919968
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.3877787807814457e-17,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "opposition": 0.2124112610875553,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Both",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Wife",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ],
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ],
+        [
+          0.8046875,
+          0.890625
+        ],
+        [
+          0.9635416666666666,
+          0.7161458333333334
+        ],
+        [
+          0.9921875,
+          0.6796875
+        ],
+        [
+          0.7630208333333334,
+          0.9036458333333334
+        ],
+        [
+          0.6848958333333334,
+          0.9479166666666666
+        ],
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ],
+        [
+          0.9973958333333334,
+          0.109375
+        ],
+        [
+          0.1015625,
+          0.9947916666666666
+        ],
+        [
+          0.10677083333333333,
+          0.9869791666666666
+        ],
+        [
+          0.046875,
+          1.0
+        ],
+        [
+          1.0,
+          0.020833333333333332
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0026041666666666665,
+          1.0
+        ],
+        [
+          0.0026041666666666665,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0026041666666666665,
+      0.0026041666666666665
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.1988815195514004,
+      "max_welfare": 0.005208331333333333,
+      "modified_kalai_dist": 1.1988815195514004,
+      "nash_dist": 1.1988815195514004,
+      "pareto_dist": 0.9898711215337721
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.15004933449455193,
+      "max_welfare_optimality": 0.003048779317073147,
+      "modified_kalai_optimality": 0.15004933449455193,
+      "nash_optimality": 0.15004933449455193,
+      "pareto_optimality": 0.298227885915642
+    },
+    "ordinal_reserved_values": [
+      -1.0000000138777879e-09,
+      -9.999999930611062e-10
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000138777879e-09,
+      -9.999999930611062e-10
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7974683544303798,
+          0.7006802721088435
+        ]
+      ],
+      "opposition": 0.36140194653871777,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Both",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Wife",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9240506329113924,
+          0.5782312925170068
+        ],
+        [
+          0.7974683544303798,
+          0.7006802721088435
+        ],
+        [
+          0.8481012658227849,
+          0.6394557823129251
+        ],
+        [
+          0.7215189873417722,
+          0.7619047619047619
+        ],
+        [
+          0.6708860759493671,
+          0.8095238095238096
+        ],
+        [
+          0.6455696202531647,
+          0.8231292517006803
+        ],
+        [
+          0.5949367088607596,
+          0.870748299319728
+        ],
+        [
+          0.518987341772152,
+          0.9319727891156464
+        ],
+        [
+          0.25316455696202533,
+          0.9727891156462586
+        ],
+        [
+          0.981012658227848,
+          0.19727891156462585
+        ],
+        [
+          0.17721518987341772,
+          1.0
+        ],
+        [
+          1.0,
+          0.08843537414965986
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.3877787807814457e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.4856151620510296,
+      "max_welfare": -0.6132351674847154,
+      "modified_kalai_dist": 1.4856151620510296,
+      "nash_dist": 1.4929748789866764,
+      "pareto_dist": 1.3348575549573976
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0,
+      "nash_optimality": 0,
+      "pareto_optimality": 0.05611317097152968
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.3877787807814457e-17,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ]
+      ],
+      "opposition": 0.2124112610875553,
+      "pareto_outcomes": [
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Take-away food",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Wife",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Wife",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Both",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ],
+        [
+          "Both",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Wife",
+          "Husbend"
+        ],
+        [
+          "Husbend",
+          "Husbend",
+          "Husbend",
+          "Both",
+          "Husbend"
+        ],
+        [
+          "Wife",
+          "Wife",
+          "Wife",
+          "Take-away food",
+          "Both"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9375,
+          0.7708333333333334
+        ],
+        [
+          0.8619791666666666,
+          0.8385416666666666
+        ],
+        [
+          0.8046875,
+          0.890625
+        ],
+        [
+          0.9635416666666666,
+          0.7161458333333334
+        ],
+        [
+          0.9921875,
+          0.6796875
+        ],
+        [
+          0.7630208333333334,
+          0.9036458333333334
+        ],
+        [
+          0.6848958333333334,
+          0.9479166666666666
+        ],
+        [
+          0.5442708333333334,
+          0.9817708333333334
+        ],
+        [
+          0.9973958333333334,
+          0.109375
+        ],
+        [
+          0.1015625,
+          0.9947916666666666
+        ],
+        [
+          0.10677083333333333,
+          0.9869791666666666
+        ],
+        [
+          0.046875,
+          1.0
+        ],
+        [
+          1.0,
+          0.020833333333333332
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0026041666666666665,
+          1.0
+        ],
+        [
+          0.0026041666666666665,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.0026041666666666665,
+      0.0026041666666666665
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.2025640151374364,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 1.2025640151374364,
+      "nash_dist": 1.2025640151374364,
+      "pareto_dist": 0.9927375717100275
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.1474386181535049,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.1474386181535049,
+      "nash_optimality": 0.1474386181535049,
+      "pareto_optimality": 0.2961957074265965
+    },
+    "ordinal_reserved_values": [
+      -0.259493670886076,
+      -0.35374149659863946
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.259493670886076,
+      -0.35374149659863946
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 384,
+  "n_ufuns": 2,
+  "name": "0000384HouseKeeping",
+  "path": "/data/yasser/aaai2023code/scenarios/y2012/0000384HouseKeeping",
+  "year": 2012
+}

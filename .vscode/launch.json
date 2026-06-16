@@ -1,0 +1,26 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Experiment Reserved",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "args": ["--ao=MiCRONegotiator", "--reserved=0.1", "--reserved=0.9", "--file-name=e3.csv", "--small"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Eval",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "args": ["--files=e1-daiba17.csv"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+{default: null, mapping: {? !!python/tuple [A, X] : 1.0, ? !!python/tuple [A, Y] : 0.6666666666666666, ? !!python/tuple [A, Z]
+    : 0.5555555555555556, ? !!python/tuple [B, X] : 0.8888888888888888, ? !!python/tuple [B, Y] : 0.4444444444444444,
+    ? !!python/tuple [B, Z] : 0.2222222222222222, ? !!python/tuple [C, X] : 0.7777777777777778, ? !!python/tuple [C, Y] : 0.3333333333333333,
+    ? !!python/tuple [C, Z] : 0.1111111111111111}, name: Ultimatum_util1, reserved_value: 0.1111111111111111,
+  type: MappingUtilityFunction}

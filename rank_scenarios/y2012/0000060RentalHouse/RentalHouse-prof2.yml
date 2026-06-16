@@ -1,0 +1,52 @@
+{default: null, mapping: {? !!python/tuple [40000yen, Japanese, NearToFukiageStation, Electric] : 0.9333333333333333,
+    ? !!python/tuple [40000yen, Japanese, NearToFukiageStation, Gas] : 0.9666666666666667, ? !!python/tuple [40000yen,
+      Japanese, NearToGokisoStation, Electric] : 0.7, ? !!python/tuple [40000yen, Japanese, NearToGokisoStation,
+      Gas] : 0.75, ? !!python/tuple [40000yen, Japanese, NearToTsrumaiStation, Electric] : 0.8333333333333334,
+    ? !!python/tuple [40000yen, Japanese, NearToTsrumaiStation, Gas] : 0.8666666666666667, ? !!python/tuple [40000yen,
+      Western, NearToFukiageStation, Electric] : 0.9833333333333333, ? !!python/tuple [40000yen,
+      Western, NearToFukiageStation, Gas] : 1.0, ? !!python/tuple [40000yen, Western, NearToGokisoStation,
+      Electric] : 0.8333333333333334, ? !!python/tuple [40000yen, Western, NearToGokisoStation, Gas]
+    : 0.8833333333333333, ? !!python/tuple [40000yen, Western, NearToTsrumaiStation, Electric] : 0.9333333333333333,
+    ? !!python/tuple [40000yen, Western, NearToTsrumaiStation, Gas] : 0.9666666666666667, ? !!python/tuple [45000yen,
+      Japanese, NearToFukiageStation, Electric] : 0.7666666666666667, ? !!python/tuple [45000yen,
+      Japanese, NearToFukiageStation, Gas] : 0.8, ? !!python/tuple [45000yen, Japanese, NearToGokisoStation,
+      Electric] : 0.5, ? !!python/tuple [45000yen, Japanese, NearToGokisoStation, Gas] : 0.55, ? !!python/tuple [
+      45000yen, Japanese, NearToTsrumaiStation, Electric] : 0.6333333333333333, ? !!python/tuple [
+      45000yen, Japanese, NearToTsrumaiStation, Gas] : 0.6833333333333333, ? !!python/tuple [45000yen,
+      Western, NearToFukiageStation, Electric] : 0.8833333333333333, ? !!python/tuple [45000yen,
+      Western, NearToFukiageStation, Gas] : 0.9, ? !!python/tuple [45000yen, Western, NearToGokisoStation,
+      Electric] : 0.6333333333333333, ? !!python/tuple [45000yen, Western, NearToGokisoStation, Gas]
+    : 0.6833333333333333, ? !!python/tuple [45000yen, Western, NearToTsrumaiStation, Electric] : 0.7666666666666667,
+    ? !!python/tuple [45000yen, Western, NearToTsrumaiStation, Gas] : 0.8, ? !!python/tuple [50000yen, Japanese,
+      NearToFukiageStation, Electric] : 0.5666666666666667, ? !!python/tuple [50000yen, Japanese,
+      NearToFukiageStation, Gas] : 0.6, ? !!python/tuple [50000yen, Japanese, NearToGokisoStation,
+      Electric] : 0.3, ? !!python/tuple [50000yen, Japanese, NearToGokisoStation, Gas] : 0.35, ? !!python/tuple [
+      50000yen, Japanese, NearToTsrumaiStation, Electric] : 0.43333333333333335, ? !!python/tuple [
+      50000yen, Japanese, NearToTsrumaiStation, Gas] : 0.4666666666666667, ? !!python/tuple [50000yen,
+      Western, NearToFukiageStation, Electric] : 0.6666666666666666, ? !!python/tuple [50000yen,
+      Western, NearToFukiageStation, Gas] : 0.7166666666666667, ? !!python/tuple [50000yen, Western,
+      NearToGokisoStation, Electric] : 0.43333333333333335, ? !!python/tuple [50000yen, Western,
+      NearToGokisoStation, Gas] : 0.48333333333333334, ? !!python/tuple [50000yen, Western, NearToTsrumaiStation,
+      Electric] : 0.5666666666666667, ? !!python/tuple [50000yen, Western, NearToTsrumaiStation,
+      Gas] : 0.6, ? !!python/tuple [55000yen, Japanese, NearToFukiageStation, Electric] : 0.36666666666666664,
+    ? !!python/tuple [55000yen, Japanese, NearToFukiageStation, Gas] : 0.4, ? !!python/tuple [55000yen, Japanese,
+      NearToGokisoStation, Electric] : 0.11666666666666667, ? !!python/tuple [55000yen, Japanese,
+      NearToGokisoStation, Gas] : 0.16666666666666666, ? !!python/tuple [55000yen, Japanese, NearToTsrumaiStation,
+      Electric] : 0.23333333333333334, ? !!python/tuple [55000yen, Japanese, NearToTsrumaiStation,
+      Gas] : 0.2833333333333333, ? !!python/tuple [55000yen, Western, NearToFukiageStation, Electric]
+    : 0.48333333333333334, ? !!python/tuple [55000yen, Western, NearToFukiageStation, Gas] : 0.5166666666666667,
+    ? !!python/tuple [55000yen, Western, NearToGokisoStation, Electric] : 0.23333333333333334, ? !!python/tuple [
+      55000yen, Western, NearToGokisoStation, Gas] : 0.2833333333333333, ? !!python/tuple [55000yen,
+      Western, NearToTsrumaiStation, Electric] : 0.36666666666666664, ? !!python/tuple [55000yen,
+      Western, NearToTsrumaiStation, Gas] : 0.4, ? !!python/tuple [60000yen, Japanese, NearToFukiageStation,
+      Electric] : 0.15, ? !!python/tuple [60000yen, Japanese, NearToFukiageStation, Gas] : 0.2, ? !!python/tuple [
+      60000yen, Japanese, NearToGokisoStation, Electric] : 0.016666666666666666, ? !!python/tuple [
+      60000yen, Japanese, NearToGokisoStation, Gas] : 0.03333333333333333, ? !!python/tuple [60000yen,
+      Japanese, NearToTsrumaiStation, Electric] : 0.06666666666666667, ? !!python/tuple [60000yen,
+      Japanese, NearToTsrumaiStation, Gas] : 0.1, ? !!python/tuple [60000yen, Western, NearToFukiageStation,
+      Electric] : 0.26666666666666666, ? !!python/tuple [60000yen, Western, NearToFukiageStation,
+      Gas] : 0.31666666666666665, ? !!python/tuple [60000yen, Western, NearToGokisoStation, Electric]
+    : 0.06666666666666667, ? !!python/tuple [60000yen, Western, NearToGokisoStation, Gas] : 0.1,
+    ? !!python/tuple [60000yen, Western, NearToTsrumaiStation, Electric] : 0.16666666666666666, ? !!python/tuple [
+      60000yen, Western, NearToTsrumaiStation, Gas] : 0.2}, name: RentalHouse-prof2,
+  reserved_value: 0.016666666666666666, type: MappingUtilityFunction}

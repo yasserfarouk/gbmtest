@@ -1,0 +1,2564 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6528982510000001,
+          0.9262813102
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6528982510000001,
+          0.9262813102
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6528982510000001,
+          0.9262813102
+        ]
+      ],
+      "opposition": 0.22035225220203156,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ],
+        [
+          0.8554897415000001,
+          0.8336512692
+        ],
+        [
+          0.7771860841000001,
+          0.8628416472
+        ],
+        [
+          0.6528982510000001,
+          0.9262813102
+        ],
+        [
+          0.9670338304000001,
+          0.6049033519
+        ],
+        [
+          0.9545755079000002,
+          0.6150032564
+        ],
+        [
+          0.8695467136000001,
+          0.6814574495
+        ],
+        [
+          0.8762718505000002,
+          0.6441936344
+        ],
+        [
+          0.29498659060000004,
+          0.936560337
+        ],
+        [
+          0.17069875750000002,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.734116318214713,
+      "max_welfare": 0.5906466250500001,
+      "modified_kalai_dist": 0.8893334335979814,
+      "nash_dist": 0.734116318214713,
+      "pareto_dist": 0.4435180389991931
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.48090137321067505,
+      "max_welfare_optimality": 0.3491852347262929,
+      "modified_kalai_optimality": 0.37114629836695123,
+      "nash_optimality": 0.48090137321067505,
+      "pareto_optimality": 0.6863853870451109
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.10014005602240897,
+    "is_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.2823879551820728,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ]
+      ],
+      "opposition": 0.0158474642613912,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ],
+        [
+          0.9844187675070029,
+          0.9908963585434174
+        ],
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ],
+        [
+          0.9894957983193278,
+          0.9593837535014006
+        ],
+        [
+          0.991421568627451,
+          0.9410014005602241
+        ],
+        [
+          0.9966736694677871,
+          0.9247198879551821
+        ],
+        [
+          0.9984243697478992,
+          0.9159663865546218
+        ],
+        [
+          0.8660714285714286,
+          0.9992997198879552
+        ],
+        [
+          0.44012605042016806,
+          0.9996498599439776
+        ],
+        [
+          0.2823879551820728,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00017507002801120448,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.10014005602240897,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00017507002801120448,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.29945307467377347,
+      "max_welfare": 0.9000350130056023,
+      "modified_kalai_dist": 0.9927713764560987,
+      "nash_dist": 0.9656704060828339,
+      "pareto_dist": 0.29945307467377347
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.7882361643120688,
+      "max_welfare_optimality": 0.4551168550184136,
+      "modified_kalai_optimality": 0.29794317567598805,
+      "nash_optimality": 0.3171081331350478,
+      "pareto_optimality": 0.7882361643120688
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.5906466260500001
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.5906466260500001
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6528982510000001,
+          0.9262813102
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "opposition": 0.22035225220203156,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ],
+        [
+          0.8554897415000001,
+          0.8336512692
+        ],
+        [
+          0.7771860841000001,
+          0.8628416472
+        ],
+        [
+          0.6528982510000001,
+          0.9262813102
+        ],
+        [
+          0.9670338304000001,
+          0.6049033519
+        ],
+        [
+          0.9545755079000002,
+          0.6150032564
+        ],
+        [
+          0.8695467136000001,
+          0.6814574495
+        ],
+        [
+          0.8762718505000002,
+          0.6441936344
+        ],
+        [
+          0.9686324800000001,
+          0.46280943669999997
+        ],
+        [
+          0.9867053952000002,
+          0.3211571135
+        ],
+        [
+          0.9742470727000001,
+          0.33125701799999996
+        ],
+        [
+          0.29498659060000004,
+          0.936560337
+        ],
+        [
+          0.17069875750000002,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.9158394554686664,
+      "max_welfare": 0.28403075004999995,
+      "modified_kalai_dist": 1.0168310643829637,
+      "nash_dist": 1.0168310643829637,
+      "pareto_dist": 0.7161088951855462
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.35240371055991093,
+      "max_welfare_optimality": 0.1679165509788504,
+      "modified_kalai_optimality": 0.2809918590536715,
+      "nash_optimality": 0.2809918590536715,
+      "pareto_optimality": 0.4936345441462937
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "is_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8660714285714286,
+          0.9992997198879552
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9844187675070029,
+          0.9908963585434174
+        ]
+      ],
+      "opposition": 0.0158474642613912,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ],
+        [
+          0.9844187675070029,
+          0.9908963585434174
+        ],
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ],
+        [
+          0.9894957983193278,
+          0.9593837535014006
+        ],
+        [
+          0.991421568627451,
+          0.9410014005602241
+        ],
+        [
+          0.9966736694677871,
+          0.9247198879551821
+        ],
+        [
+          0.9984243697478992,
+          0.9159663865546218
+        ],
+        [
+          0.8660714285714286,
+          0.9992997198879552
+        ],
+        [
+          0.9987745098039216,
+          0.7365196078431373
+        ],
+        [
+          0.9994747899159664,
+          0.5917366946778712
+        ],
+        [
+          0.9996498599439776,
+          0.5754551820728291
+        ],
+        [
+          0.44012605042016806,
+          0.9996498599439776
+        ],
+        [
+          0.2823879551820728,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00017507002801120448,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00017507002801120448,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.9995382512694218,
+      "max_welfare": 0.5001750690280112,
+      "modified_kalai_dist": 1.102935411156661,
+      "nash_dist": 1.0998703981955291,
+      "pareto_dist": 0.5741464213172501
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.2931578537431595,
+      "max_welfare_optimality": 0.2529213875963173,
+      "modified_kalai_optimality": 0.22003862061852553,
+      "nash_optimality": 0.22220610178995637,
+      "pareto_optimality": 0.5939816328247961
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.28403075105
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.28403075105
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7771860841000001,
+          0.8628416472
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "opposition": 0.22035225220203156,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ],
+        [
+          0.8554897415000001,
+          0.8336512692
+        ],
+        [
+          0.7771860841000001,
+          0.8628416472
+        ],
+        [
+          0.6528982510000001,
+          0.9262813102
+        ],
+        [
+          0.9670338304000001,
+          0.6049033519
+        ],
+        [
+          0.9545755079000002,
+          0.6150032564
+        ],
+        [
+          0.8695467136000001,
+          0.6814574495
+        ],
+        [
+          0.8762718505000002,
+          0.6441936344
+        ],
+        [
+          0.9686324800000001,
+          0.46280943669999997
+        ],
+        [
+          0.9867053952000002,
+          0.3211571135
+        ],
+        [
+          0.9742470727000001,
+          0.33125701799999996
+        ],
+        [
+          0.29498659060000004,
+          0.936560337
+        ],
+        [
+          1.0000000000000002,
+          0.22604339189999997
+        ],
+        [
+          0.9875416775000001,
+          0.23614329639999998
+        ],
+        [
+          0.17069875750000002,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0865703427877726,
+      "max_welfare": 0.10348869865,
+      "modified_kalai_dist": 1.1247222223707394,
+      "nash_dist": 1.1277517834772655,
+      "pareto_dist": 0.8837564382683699
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.23167874237857455,
+      "max_welfare_optimality": 0.06118163381795305,
+      "modified_kalai_optimality": 0.2047012896104462,
+      "nash_optimality": 0.20255906640800259,
+      "pareto_optimality": 0.37508982958316517
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9000350140056023,
+    "is_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "opposition": 0.0158474642613912,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ],
+        [
+          0.9844187675070029,
+          0.9908963585434174
+        ],
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ],
+        [
+          0.9894957983193278,
+          0.9593837535014006
+        ],
+        [
+          0.991421568627451,
+          0.9410014005602241
+        ],
+        [
+          0.9966736694677871,
+          0.9247198879551821
+        ],
+        [
+          0.9984243697478992,
+          0.9159663865546218
+        ],
+        [
+          0.8660714285714286,
+          0.9992997198879552
+        ],
+        [
+          0.9987745098039216,
+          0.7365196078431373
+        ],
+        [
+          0.9994747899159664,
+          0.5917366946778712
+        ],
+        [
+          0.9996498599439776,
+          0.5754551820728291
+        ],
+        [
+          0.44012605042016806,
+          0.9996498599439776
+        ],
+        [
+          0.9998249299719888,
+          0.38340336134453784
+        ],
+        [
+          1.0,
+          0.3602941176470588
+        ],
+        [
+          0.2823879551820728,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00017507002801120448,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9000350140056023,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00017507002801120448,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3122162431226296,
+      "max_welfare": 0.10014005502240897,
+      "modified_kalai_dist": 1.329445414176683,
+      "nash_dist": 1.329445414176683,
+      "pareto_dist": 0.9432428847054559
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.07204177082376073,
+      "max_welfare_optimality": 0.05063739326203964,
+      "modified_kalai_optimality": 0.059857840663402384,
+      "nash_optimality": 0.059857840663402384,
+      "pareto_optimality": 0.33296817383431465
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.10348869965
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.10348869965
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "opposition": 0.22035225220203156,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ],
+        [
+          0.8554897415000001,
+          0.8336512692
+        ],
+        [
+          0.7771860841000001,
+          0.8628416472
+        ],
+        [
+          0.6528982510000001,
+          0.9262813102
+        ],
+        [
+          0.9670338304000001,
+          0.6049033519
+        ],
+        [
+          0.9545755079000002,
+          0.6150032564
+        ],
+        [
+          0.8695467136000001,
+          0.6814574495
+        ],
+        [
+          0.8762718505000002,
+          0.6441936344
+        ],
+        [
+          0.9686324800000001,
+          0.46280943669999997
+        ],
+        [
+          0.9867053952000002,
+          0.3211571135
+        ],
+        [
+          0.9742470727000001,
+          0.33125701799999996
+        ],
+        [
+          0.29498659060000004,
+          0.936560337
+        ],
+        [
+          1.0000000000000002,
+          0.22604339189999997
+        ],
+        [
+          0.9875416775000001,
+          0.23614329639999998
+        ],
+        [
+          0.17069875750000002,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.194502883976757,
+      "max_welfare": -2e-09,
+      "modified_kalai_dist": 1.194502883976757,
+      "nash_dist": 1.1964826348441415,
+      "pareto_dist": 0.9819176930570399
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.15535891059314733,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.15535891059314733,
+      "nash_optimality": 0.15395901532975986,
+      "pareto_optimality": 0.30567934067231617
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "opposition": 0.0158474642613912,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ],
+        [
+          0.9844187675070029,
+          0.9908963585434174
+        ],
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ],
+        [
+          0.9894957983193278,
+          0.9593837535014006
+        ],
+        [
+          0.991421568627451,
+          0.9410014005602241
+        ],
+        [
+          0.9966736694677871,
+          0.9247198879551821
+        ],
+        [
+          0.9984243697478992,
+          0.9159663865546218
+        ],
+        [
+          0.8660714285714286,
+          0.9992997198879552
+        ],
+        [
+          0.9987745098039216,
+          0.7365196078431373
+        ],
+        [
+          0.9994747899159664,
+          0.5917366946778712
+        ],
+        [
+          0.9996498599439776,
+          0.5754551820728291
+        ],
+        [
+          0.44012605042016806,
+          0.9996498599439776
+        ],
+        [
+          0.9998249299719888,
+          0.38340336134453784
+        ],
+        [
+          1.0,
+          0.3602941176470588
+        ],
+        [
+          0.2823879551820728,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00017507002801120448,
+          1.0
+        ],
+        [
+          0.00017507002801120448,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00017507002801120448,
+      0.00017507002801120448
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3981204691906486,
+      "max_welfare": 0.000350138056022409,
+      "modified_kalai_dist": 1.3981204691906486,
+      "nash_dist": 1.3981204691906486,
+      "pareto_dist": 1.038890757348696
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.011206427201087776,
+      "max_welfare_optimality": 0.00017705281303115328,
+      "modified_kalai_optimality": 0.011206427201087776,
+      "nash_optimality": 0.011206427201087776,
+      "pareto_optimality": 0.26526467043198065
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      -1e-09
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8554897415000001,
+          0.8336512692
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ]
+      ],
+      "opposition": 0.22035225220203156,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.8679480640000001,
+          0.8235513646999999
+        ],
+        [
+          0.8554897415000001,
+          0.8336512692
+        ],
+        [
+          0.7771860841000001,
+          0.8628416472
+        ],
+        [
+          0.6528982510000001,
+          0.9262813102
+        ],
+        [
+          0.9670338304000001,
+          0.6049033519
+        ],
+        [
+          0.9545755079000002,
+          0.6150032564
+        ],
+        [
+          0.8695467136000001,
+          0.6814574495
+        ],
+        [
+          0.8762718505000002,
+          0.6441936344
+        ],
+        [
+          0.9686324800000001,
+          0.46280943669999997
+        ],
+        [
+          0.9867053952000002,
+          0.3211571135
+        ],
+        [
+          0.9742470727000001,
+          0.33125701799999996
+        ],
+        [
+          0.29498659060000004,
+          0.936560337
+        ],
+        [
+          1.0000000000000002,
+          0.22604339189999997
+        ],
+        [
+          0.9875416775000001,
+          0.23614329639999998
+        ],
+        [
+          0.17069875750000002,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1945028825626616,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 1.1945028825626616,
+      "nash_dist": 1.1964826334304148,
+      "pareto_dist": 0.9819176918028137
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.1553589115930638,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.1553589115930638,
+      "nash_optimality": 0.15395901632941555,
+      "pareto_optimality": 0.30567934155918797
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ]
+      ],
+      "opposition": 0.0158474642613912,
+      "pareto_outcomes": [
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueB",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueD",
+          "valueF"
+        ],
+        [
+          "valueL",
+          "valueE",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueO",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueJ",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueP",
+          "valueB",
+          "valueB",
+          "valueF"
+        ],
+        [
+          "valueO",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueL",
+          "valueL",
+          "valueD",
+          "valueE"
+        ],
+        [
+          "valueM",
+          "valueB",
+          "valueB",
+          "valueF"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9889705882352942,
+          0.9886204481792717
+        ],
+        [
+          0.9844187675070029,
+          0.9908963585434174
+        ],
+        [
+          0.9613095238095238,
+          0.9933473389355743
+        ],
+        [
+          0.9894957983193278,
+          0.9593837535014006
+        ],
+        [
+          0.991421568627451,
+          0.9410014005602241
+        ],
+        [
+          0.9966736694677871,
+          0.9247198879551821
+        ],
+        [
+          0.9984243697478992,
+          0.9159663865546218
+        ],
+        [
+          0.8660714285714286,
+          0.9992997198879552
+        ],
+        [
+          0.9987745098039216,
+          0.7365196078431373
+        ],
+        [
+          0.9994747899159664,
+          0.5917366946778712
+        ],
+        [
+          0.9996498599439776,
+          0.5754551820728291
+        ],
+        [
+          0.44012605042016806,
+          0.9996498599439776
+        ],
+        [
+          0.9998249299719888,
+          0.38340336134453784
+        ],
+        [
+          1.0,
+          0.3602941176470588
+        ],
+        [
+          0.2823879551820728,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00017507002801120448,
+          1.0
+        ],
+        [
+          0.00017507002801120448,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00017507002801120448,
+      0.00017507002801120448
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.398120467776435,
+      "max_welfare": 0.00035014005602240897,
+      "modified_kalai_dist": 1.398120467776435,
+      "nash_dist": 1.398120467776435,
+      "pareto_dist": 1.0388907561146512
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.011206428201262941,
+      "max_welfare_optimality": 0.0001770538243626163,
+      "modified_kalai_optimality": 0.011206428201262941,
+      "nash_optimality": 0.011206428201262941,
+      "pareto_optimality": 0.26526467130473497
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      0.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      0.0,
+      0.0
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 5712,
+  "n_ufuns": 2,
+  "name": "0005712domain07",
+  "path": "/data/yasser/aaai2023code/scenarios/y2022/0005712domain07",
+  "year": 2022
+}

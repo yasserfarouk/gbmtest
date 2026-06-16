@@ -1,0 +1,32 @@
+{reserved_value: 0.0, name: LunchTime_util3, mapping: {? !!python/tuple [shshi, $7, ~200m] : 9.0,
+    ? !!python/tuple [shshi, $7, ~400m] : 8.0, ? !!python/tuple [shshi, $7, ~1km] : 8.0, ? !!python/tuple [shshi, $7, 1km~] : 3.0,
+    ? !!python/tuple [shshi, $12, ~200m] : 7.0, ? !!python/tuple [shshi, $12, ~400m] : 6.0, ? !!python/tuple [shshi, $12, ~1km]
+    : 6.0, ? !!python/tuple [shshi, $12, 1km~] : 2.0, ? !!python/tuple [shshi, $15, ~200m] : 7.0, ? !!python/tuple [shshi, $15,
+      ~400m] : 6.0, ? !!python/tuple [shshi, $15, ~1km] : 6.0, ? !!python/tuple [shshi, $15, 1km~] : 2.0, ? !!python/tuple [shshi,
+      $20, ~200m] : 5.0, ? !!python/tuple [shshi, $20, ~400m] : 4.0, ? !!python/tuple [shshi, $20, ~1km] : 4.0,
+    ? !!python/tuple [shshi, $20, 1km~] : 1.0, ? !!python/tuple [pizza, $7, ~200m] : 18.0, ? !!python/tuple [pizza, $7, ~400m]
+    : 17.0, ? !!python/tuple [pizza, $7, ~1km] : 17.0, ? !!python/tuple [pizza, $7, 1km~] : 12.0, ? !!python/tuple [pizza, $12,
+      ~200m] : 16.0, ? !!python/tuple [pizza, $12, ~400m] : 15.0, ? !!python/tuple [pizza, $12, ~1km] : 15.0, ? !!python/tuple [
+      pizza, $12, 1km~] : 11.0, ? !!python/tuple [pizza, $15, ~200m] : 16.0, ? !!python/tuple [pizza, $15, ~400m]
+    : 15.0, ? !!python/tuple [pizza, $15, ~1km] : 15.0, ? !!python/tuple [pizza, $15, 1km~] : 11.0, ? !!python/tuple [pizza, $20,
+      ~200m] : 14.0, ? !!python/tuple [pizza, $20, ~400m] : 13.0, ? !!python/tuple [pizza, $20, ~1km] : 13.0, ? !!python/tuple [
+      pizza, $20, 1km~] : 10.0, ? !!python/tuple [noodles, $7, ~200m] : 36.0, ? !!python/tuple [noodles, $7, ~400m]
+    : 35.0, ? !!python/tuple [noodles, $7, ~1km] : 35.0, ? !!python/tuple [noodles, $7, 1km~] : 30.0, ? !!python/tuple [noodles,
+      $12, ~200m] : 34.0, ? !!python/tuple [noodles, $12, ~400m] : 33.0, ? !!python/tuple [noodles, $12, ~1km] : 33.0,
+    ? !!python/tuple [noodles, $12, 1km~] : 29.0, ? !!python/tuple [noodles, $15, ~200m] : 34.0, ? !!python/tuple [noodles, $15,
+      ~400m] : 33.0, ? !!python/tuple [noodles, $15, ~1km] : 33.0, ? !!python/tuple [noodles, $15, 1km~] : 29.0,
+    ? !!python/tuple [noodles, $20, ~200m] : 32.0, ? !!python/tuple [noodles, $20, ~400m] : 31.0, ? !!python/tuple [noodles, $20,
+      ~1km] : 31.0, ? !!python/tuple [noodles, $20, 1km~] : 28.0, ? !!python/tuple [Katsudon, $7, ~200m] : 18.0,
+    ? !!python/tuple [Katsudon, $7, ~400m] : 17.0, ? !!python/tuple [Katsudon, $7, ~1km] : 17.0, ? !!python/tuple [Katsudon, $7,
+      1km~] : 12.0, ? !!python/tuple [Katsudon, $12, ~200m] : 16.0, ? !!python/tuple [Katsudon, $12, ~400m] : 15.0,
+    ? !!python/tuple [Katsudon, $12, ~1km] : 15.0, ? !!python/tuple [Katsudon, $12, 1km~] : 11.0, ? !!python/tuple [Katsudon, $15,
+      ~200m] : 16.0, ? !!python/tuple [Katsudon, $15, ~400m] : 15.0, ? !!python/tuple [Katsudon, $15, ~1km] : 15.0,
+    ? !!python/tuple [Katsudon, $15, 1km~] : 11.0, ? !!python/tuple [Katsudon, $20, ~200m] : 14.0, ? !!python/tuple [Katsudon,
+      $20, ~400m] : 13.0, ? !!python/tuple [Katsudon, $20, ~1km] : 13.0, ? !!python/tuple [Katsudon, $20, 1km~]
+    : 10.0, ? !!python/tuple [curry, $7, ~200m] : 27.0, ? !!python/tuple [curry, $7, ~400m] : 26.0, ? !!python/tuple [curry, $7,
+      ~1km] : 26.0, ? !!python/tuple [curry, $7, 1km~] : 21.0, ? !!python/tuple [curry, $12, ~200m] : 25.0, ? !!python/tuple [
+      curry, $12, ~400m] : 24.0, ? !!python/tuple [curry, $12, ~1km] : 24.0, ? !!python/tuple [curry, $12, 1km~]
+    : 20.0, ? !!python/tuple [curry, $15, ~200m] : 25.0, ? !!python/tuple [curry, $15, ~400m] : 24.0, ? !!python/tuple [curry,
+      $15, ~1km] : 24.0, ? !!python/tuple [curry, $15, 1km~] : 20.0, ? !!python/tuple [curry, $20, ~200m] : 23.0,
+    ? !!python/tuple [curry, $20, ~400m] : 22.0, ? !!python/tuple [curry, $20, ~1km] : 22.0, ? !!python/tuple [curry, $20, 1km~]
+    : 19.0}, default: null, type: MappingUtilityFunction}

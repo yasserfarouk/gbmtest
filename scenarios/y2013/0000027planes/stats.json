@@ -1,0 +1,1496 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.825,
+          0.825
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "opposition": 0.24622144504490273,
+      "pareto_outcomes": [
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ],
+        [
+          0.825,
+          0.825
+        ],
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.6286145489884879,
+      "max_welfare": 0.812499999,
+      "modified_kalai_dist": 0.8250946925353476,
+      "nash_dist": 0.6286145489884879,
+      "pareto_dist": 0.6286145489884879
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.555502389657717,
+      "max_welfare_optimality": 0.4850746262686568,
+      "modified_kalai_optimality": 0.41656994778722634,
+      "nash_optimality": 0.555502389657717,
+      "pareto_optimality": 0.555502389657717
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1111111111111111,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "opposition": 0.10475656017578482,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ],
+        [
+          0.8518518518518519,
+          0.9629629629629629
+        ],
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.037037037037037035,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1111111111111111,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.037037037037037035,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.6393583899341194,
+      "max_welfare": 0.9259259249259258,
+      "modified_kalai_dist": 0.8896601602187119,
+      "nash_dist": 0.6393583899341194,
+      "pareto_dist": 0.6393583899341194
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.5394572280650856,
+      "max_welfare_optimality": 0.49999999945999996,
+      "modified_kalai_optimality": 0.3591598034563922,
+      "nash_optimality": 0.5394572280650856,
+      "pareto_optimality": 0.5394572280650856
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.8125
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.8125
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.825,
+          0.825
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ]
+      ],
+      "opposition": 0.24622144504490273,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ],
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ],
+        [
+          0.825,
+          0.825
+        ],
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7972609367076755,
+      "max_welfare": 0.47499999899999995,
+      "modified_kalai_dist": 0.8961724173673277,
+      "nash_dist": 0.8838834773599967,
+      "pareto_dist": 0.7972609367076755
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.43625138527886387,
+      "max_welfare_optimality": 0.27536231826086954,
+      "modified_kalai_optimality": 0.3663104065672217,
+      "nash_optimality": 0.37499999938000006,
+      "pareto_optimality": 0.43625138527886387
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5185185185185185,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "opposition": 0.10475656017578482,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ],
+        [
+          1.0,
+          0.8148148148148148
+        ],
+        [
+          0.8518518518518519,
+          0.9629629629629629
+        ],
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.037037037037037035,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5185185185185185,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.037037037037037035,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.8156561320884206,
+      "max_welfare": 0.5185185175185185,
+      "modified_kalai_dist": 0.9938079908943338,
+      "nash_dist": 0.9938079908943338,
+      "pareto_dist": 0.8156561320884206
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.4124664007984332,
+      "max_welfare_optimality": 0.27999999946,
+      "modified_kalai_optimality": 0.2841400158294536,
+      "nash_optimality": 0.2841400158294536,
+      "pareto_optimality": 0.4124664007984332
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.475
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.475
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.825,
+          0.825
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ]
+      ],
+      "opposition": 0.24622144504490273,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ],
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ],
+        [
+          0.825,
+          0.825
+        ],
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0872126064160588,
+      "max_welfare": 0.137499999,
+      "modified_kalai_dist": 1.0739093312053862,
+      "nash_dist": 1.0872126064160588,
+      "pareto_dist": 1.050669430030207
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.23122459341170398,
+      "max_welfare_optimality": 0.07971014434782608,
+      "modified_kalai_optimality": 0.24063142952516137,
+      "nash_optimality": 0.23122459341170398,
+      "pareto_optimality": 0.2570645212402358
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9259259259259259,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "opposition": 0.10475656017578482,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ],
+        [
+          1.0,
+          0.8148148148148148
+        ],
+        [
+          0.8518518518518519,
+          0.9629629629629629
+        ],
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.037037037037037035,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9259259259259259,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.037037037037037035,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.2311681591364076,
+      "max_welfare": 0.1111111101111111,
+      "modified_kalai_dist": 1.2311681591364076,
+      "nash_dist": 1.2311681591364076,
+      "pareto_dist": 1.1197197381794193
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.11316468876694907,
+      "max_welfare_optimality": 0.05999999946000001,
+      "modified_kalai_optimality": 0.11316468876694907,
+      "nash_optimality": 0.11316468876694907,
+      "pareto_optimality": 0.19344323914397543
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.1375
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.1375
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.825,
+          0.825
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.825,
+          0.825
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "opposition": 0.24622144504490273,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ],
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ],
+        [
+          0.825,
+          0.825
+        ],
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1667261903720167,
+      "max_welfare": -2e-09,
+      "modified_kalai_dist": 1.1667261903720167,
+      "nash_dist": 1.2351619341001407,
+      "pareto_dist": 1.166190380341049
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.17499999900000018,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.17499999900000018,
+      "nash_optimality": 0.126608620534299,
+      "pareto_optimality": 0.17537887390632534
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "opposition": 0.10475656017578482,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ],
+        [
+          1.0,
+          0.8148148148148148
+        ],
+        [
+          0.8518518518518519,
+          0.9629629629629629
+        ],
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.037037037037037035,
+          1.0
+        ],
+        [
+          0.037037037037037035,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.037037037037037035,
+      0.037037037037037035
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.2570787235236314,
+      "max_welfare": 0.07407407207407407,
+      "modified_kalai_dist": 1.2570787235236314,
+      "nash_dist": 1.2570787235236314,
+      "pareto_dist": 1.1505351544960016
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.07692307588461544,
+      "max_welfare_optimality": 0.039999998919999946,
+      "modified_kalai_optimality": 0.07692307588461544,
+      "nash_optimality": 0.07692307588461544,
+      "pareto_optimality": 0.15515835911860998
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      -1e-09
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.825,
+          0.825
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.825,
+          0.825
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ]
+      ],
+      "opposition": 0.24622144504490273,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          1.0,
+          0.7250000000000001
+        ],
+        [
+          0.7749999999999999,
+          0.8999999999999999
+        ],
+        [
+          0.825,
+          0.825
+        ],
+        [
+          0.6000000000000001,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.873832970144351,
+      "max_welfare": -1.0,
+      "modified_kalai_dist": 1.873832970144351,
+      "nash_dist": 1.9366530406864313,
+      "pareto_dist": 1.8601075237738274
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0,
+      "nash_optimality": 0,
+      "pareto_optimality": 0
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ]
+      ],
+      "opposition": 0.10475656017578482,
+      "pareto_outcomes": [
+        [
+          "Boing747",
+          "Jet",
+          "Old radio"
+        ],
+        [
+          "Boing747",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Rocket",
+          "Old radio"
+        ],
+        [
+          "Aircraft4",
+          "Jet",
+          "Old radio"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9259259259259259,
+          0.9259259259259259
+        ],
+        [
+          1.0,
+          0.8148148148148148
+        ],
+        [
+          0.8518518518518519,
+          0.9629629629629629
+        ],
+        [
+          0.6666666666666666,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.037037037037037035,
+          1.0
+        ],
+        [
+          0.037037037037037035,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.037037037037037035,
+      0.037037037037037035
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3094570021973102,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 1.3094570021973102,
+      "nash_dist": 1.3094570021973102,
+      "pareto_dist": 1.2018504251546631
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.03846153846153855,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.03846153846153855,
+      "nash_optimality": 0.03846153846153855,
+      "pareto_optimality": 0.11747739187817186
+    },
+    "ordinal_reserved_values": [
+      -0.5,
+      -0.5
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.5,
+      -0.5
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 27,
+  "n_ufuns": 2,
+  "name": "0000027planes",
+  "path": "/data/yasser/aaai2023code/scenarios/y2013/0000027planes",
+  "year": 2013
+}

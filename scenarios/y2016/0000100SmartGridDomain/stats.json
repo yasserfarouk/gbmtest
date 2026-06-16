@@ -1,0 +1,2339 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.8118669472553188,
+          0.8512840827431982,
+          0.5871186453384781
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6227794766774415,
+          0.9256420413715991,
+          0.6784562560423882
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ]
+      ],
+      "opposition": 0.44065025734952573,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.8118669472553188,
+          0.8512840827431982,
+          0.5871186453384781
+        ],
+        [
+          0.3751198798677561,
+          0.8994509299260769,
+          0.9622181499307725
+        ],
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ],
+        [
+          0.5011781935863411,
+          0.8250929712976761,
+          0.901326409461499
+        ],
+        [
+          0.6227794766774415,
+          0.9256420413715991,
+          0.6784562560423882
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.9187860855505507,
+      "max_welfare": 0.77461034455496,
+      "modified_kalai_dist": 0.9332565254636537,
+      "nash_dist": 0.9187860855505507,
+      "pareto_dist": 0.9187860855505507
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.469538606179707,
+      "max_welfare_optimality": 0.34423000631644574,
+      "modified_kalai_optimality": 0.46118409380058467,
+      "nash_optimality": 0.469538606179707,
+      "pareto_optimality": 0.469538606179707
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.55,
+          1.0,
+          0.86
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.55,
+          1.0,
+          0.86
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.92,
+          0.97,
+          0.64
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.71,
+          0.99,
+          0.79
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.71,
+          0.99,
+          0.79
+        ]
+      ],
+      "opposition": 0.22494443758403987,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.92,
+          0.97,
+          0.64
+        ],
+        [
+          0.71,
+          0.99,
+          0.79
+        ],
+        [
+          0.58,
+          0.94,
+          0.95
+        ],
+        [
+          0.55,
+          1.0,
+          0.86
+        ],
+        [
+          0.39,
+          0.98,
+          0.98
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.01,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.01,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.0203920820351362,
+      "max_welfare": 0.9099999990000001,
+      "modified_kalai_dist": 1.0593394174673196,
+      "nash_dist": 1.0593394174673196,
+      "pareto_dist": 1.0203920820351362
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.4069291851903679,
+      "max_welfare_optimality": 0.35968379407114626,
+      "modified_kalai_optimality": 0.38429227104128916,
+      "nash_optimality": 0.38429227104128916,
+      "pareto_optimality": 0.4069291851903679
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.77461034555496,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.77461034555496,
+      0.0
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ]
+      ],
+      "opposition": 0.44065025734952573,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ],
+        [
+          0.8118669472553188,
+          0.8512840827431982,
+          0.5871186453384781
+        ],
+        [
+          0.3751198798677561,
+          0.8994509299260769,
+          0.9622181499307725
+        ],
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ],
+        [
+          0.5011781935863411,
+          0.8250929712976761,
+          0.901326409461499
+        ],
+        [
+          0.6227794766774415,
+          0.9256420413715991,
+          0.6784562560423882
+        ],
+        [
+          0.8783987169088996,
+          0.5238753328856847,
+          0.6588613984806785
+        ],
+        [
+          1.0,
+          0.6244244029596077,
+          0.4359912450615677
+        ],
+        [
+          0.5632529326124373,
+          0.6725912501424864,
+          0.811090749653862
+        ],
+        [
+          0.6848542157035377,
+          0.7731403202164094,
+          0.5882205962347513
+        ],
+        [
+          0.5021326114195372,
+          0.5994952261468814,
+          0.8477706488268165
+        ],
+        [
+          0.18698682712307504,
+          0.7482111434036832,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0101806452811997,
+      "max_welfare": 0.5234524552750414,
+      "modified_kalai_dist": 1.0882122509227972,
+      "nash_dist": 1.0101806452811997,
+      "pareto_dist": 0.9366818015585578
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.4167719325167495,
+      "max_welfare_optimality": 0.23254327083763426,
+      "modified_kalai_optimality": 0.37172036399427444,
+      "nash_optimality": 0.4167719325167495,
+      "pareto_optimality": 0.459206509725143
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.55,
+          1.0,
+          0.86
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "opposition": 0.2193171219946131,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ],
+        [
+          0.92,
+          0.97,
+          0.64
+        ],
+        [
+          0.71,
+          0.99,
+          0.79
+        ],
+        [
+          0.58,
+          0.94,
+          0.95
+        ],
+        [
+          0.55,
+          1.0,
+          0.86
+        ],
+        [
+          0.39,
+          0.98,
+          0.98
+        ],
+        [
+          0.8,
+          0.89,
+          0.65
+        ],
+        [
+          0.66,
+          0.76,
+          0.92
+        ],
+        [
+          0.97,
+          0.51,
+          0.77
+        ],
+        [
+          0.59,
+          0.66,
+          0.94
+        ],
+        [
+          1.0,
+          0.71,
+          0.37
+        ],
+        [
+          0.15,
+          0.86,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.01,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.01,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.1319010562235552,
+      "max_welfare": 0.509999999,
+      "modified_kalai_dist": 1.2889530641803835,
+      "nash_dist": 1.2889530641803835,
+      "pareto_dist": 1.0720074627911877
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.3421180999763269,
+      "max_welfare_optimality": 0.19391634942965785,
+      "modified_kalai_optimality": 0.25083655833531904,
+      "nash_optimality": 0.25083655833531904,
+      "pareto_optimality": 0.3769293680018151
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.5234524562750413,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.5234524562750413,
+      0.0
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6227794766774415,
+          0.9256420413715991,
+          0.6784562560423882
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8118669472553188,
+          0.8512840827431982,
+          0.5871186453384781
+        ]
+      ],
+      "opposition": 0.44065025734952573,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ],
+        [
+          0.8118669472553188,
+          0.8512840827431982,
+          0.5871186453384781
+        ],
+        [
+          0.3751198798677561,
+          0.8994509299260769,
+          0.9622181499307725
+        ],
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ],
+        [
+          0.5011781935863411,
+          0.8250929712976761,
+          0.901326409461499
+        ],
+        [
+          0.6227794766774415,
+          0.9256420413715991,
+          0.6784562560423882
+        ],
+        [
+          0.8783987169088996,
+          0.5238753328856847,
+          0.6588613984806785
+        ],
+        [
+          1.0,
+          0.6244244029596077,
+          0.4359912450615677
+        ],
+        [
+          0.5632529326124373,
+          0.6725912501424864,
+          0.811090749653862
+        ],
+        [
+          0.6848542157035377,
+          0.7731403202164094,
+          0.5882205962347513
+        ],
+        [
+          0.5021326114195372,
+          0.5994952261468814,
+          0.8477706488268165
+        ],
+        [
+          0.18698682712307504,
+          0.7482111434036832,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1573221873938562,
+      "max_welfare": 0.2247586861286419,
+      "modified_kalai_dist": 1.1870971475185124,
+      "nash_dist": 1.1816811400388307,
+      "pareto_dist": 1.054172522475747
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.33181972356903056,
+      "max_welfare_optimality": 0.09984883917310317,
+      "modified_kalai_optimality": 0.31462914232594996,
+      "nash_optimality": 0.31775607570227715,
+      "pareto_optimality": 0.39137321037632067
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "opposition": 0.2193171219946131,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ],
+        [
+          0.92,
+          0.97,
+          0.64
+        ],
+        [
+          0.71,
+          0.99,
+          0.79
+        ],
+        [
+          0.58,
+          0.94,
+          0.95
+        ],
+        [
+          0.55,
+          1.0,
+          0.86
+        ],
+        [
+          0.39,
+          0.98,
+          0.98
+        ],
+        [
+          0.8,
+          0.89,
+          0.65
+        ],
+        [
+          0.66,
+          0.76,
+          0.92
+        ],
+        [
+          0.97,
+          0.51,
+          0.77
+        ],
+        [
+          0.59,
+          0.66,
+          0.94
+        ],
+        [
+          1.0,
+          0.71,
+          0.37
+        ],
+        [
+          0.15,
+          0.86,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.01,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.01,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.4578751666929513,
+      "max_welfare": 0.109999999,
+      "modified_kalai_dist": 1.4578751666929513,
+      "nash_dist": 1.4578751666929513,
+      "pareto_dist": 1.2202868523343189
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.15265589744987418,
+      "max_welfare_optimality": 0.04182509467680595,
+      "modified_kalai_optimality": 0.15265589744987418,
+      "nash_optimality": 0.15265589744987418,
+      "pareto_optimality": 0.29074663498763287
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.2247586871286419,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.2247586871286419,
+      0.0
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "opposition": 0.44065025734952573,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ],
+        [
+          0.8118669472553188,
+          0.8512840827431982,
+          0.5871186453384781
+        ],
+        [
+          0.3751198798677561,
+          0.8994509299260769,
+          0.9622181499307725
+        ],
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ],
+        [
+          0.5011781935863411,
+          0.8250929712976761,
+          0.901326409461499
+        ],
+        [
+          0.6227794766774415,
+          0.9256420413715991,
+          0.6784562560423882
+        ],
+        [
+          0.8783987169088996,
+          0.5238753328856847,
+          0.6588613984806785
+        ],
+        [
+          1.0,
+          0.6244244029596077,
+          0.4359912450615677
+        ],
+        [
+          0.5632529326124373,
+          0.6725912501424864,
+          0.811090749653862
+        ],
+        [
+          0.6848542157035377,
+          0.7731403202164094,
+          0.5882205962347513
+        ],
+        [
+          0.5021326114195372,
+          0.5994952261468814,
+          0.8477706488268165
+        ],
+        [
+          0.18698682712307504,
+          0.7482111434036832,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.3023638521420844,
+      "max_welfare": -2e-09,
+      "modified_kalai_dist": 1.3023638521420844,
+      "nash_dist": 1.3023638521420844,
+      "pareto_dist": 1.1533632388971835
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.24807987938292952,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.24807987938292952,
+      "nash_optimality": 0.24807987938292952,
+      "pareto_optimality": 0.3341054235492924
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "opposition": 0.2193171219946131,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ],
+        [
+          0.92,
+          0.97,
+          0.64
+        ],
+        [
+          0.71,
+          0.99,
+          0.79
+        ],
+        [
+          0.58,
+          0.94,
+          0.95
+        ],
+        [
+          0.55,
+          1.0,
+          0.86
+        ],
+        [
+          0.39,
+          0.98,
+          0.98
+        ],
+        [
+          0.8,
+          0.89,
+          0.65
+        ],
+        [
+          0.66,
+          0.76,
+          0.92
+        ],
+        [
+          0.97,
+          0.51,
+          0.77
+        ],
+        [
+          0.59,
+          0.66,
+          0.94
+        ],
+        [
+          1.0,
+          0.71,
+          0.37
+        ],
+        [
+          0.15,
+          0.86,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.01,
+          1.0
+        ],
+        [
+          0.01,
+          1.0
+        ],
+        [
+          0.01,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.5079456234891229,
+      "max_welfare": 0.019999998,
+      "modified_kalai_dist": 1.5079456234891229,
+      "nash_dist": 1.5079456234891229,
+      "pareto_dist": 1.267675038556806
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.12059311955074425,
+      "max_welfare_optimality": 0.007604561977186286,
+      "modified_kalai_optimality": 0.12059311955074425,
+      "nash_optimality": 0.12059311955074425,
+      "pareto_optimality": 0.26071462145884716
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      -1e-09,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1e-09,
+      0.0
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ]
+      ],
+      "opposition": 0.44065025734952573,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6902656641642184,
+          0.7507350126692751,
+          0.8099887987575889
+        ],
+        [
+          0.8118669472553188,
+          0.8512840827431982,
+          0.5871186453384781
+        ],
+        [
+          0.3751198798677561,
+          0.8994509299260769,
+          0.9622181499307725
+        ],
+        [
+          0.4967211629588566,
+          1.0,
+          0.7393479965116616
+        ],
+        [
+          0.5011781935863411,
+          0.8250929712976761,
+          0.901326409461499
+        ],
+        [
+          0.6227794766774415,
+          0.9256420413715991,
+          0.6784562560423882
+        ],
+        [
+          0.8783987169088996,
+          0.5238753328856847,
+          0.6588613984806785
+        ],
+        [
+          1.0,
+          0.6244244029596077,
+          0.4359912450615677
+        ],
+        [
+          0.5632529326124373,
+          0.6725912501424864,
+          0.811090749653862
+        ],
+        [
+          0.6848542157035377,
+          0.7731403202164094,
+          0.5882205962347513
+        ],
+        [
+          0.5021326114195372,
+          0.5994952261468814,
+          0.8477706488268165
+        ],
+        [
+          0.18698682712307504,
+          0.7482111434036832,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.3023638510356343,
+      "max_welfare": -3.469446951953614e-18,
+      "modified_kalai_dist": 1.3023638510356343,
+      "nash_dist": 1.3023638510356343,
+      "pareto_dist": 1.1533632379420398
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.24807988002173875,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.24807988002173875,
+      "nash_optimality": 0.24807988002173875,
+      "pareto_optimality": 0.33410542410074495
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 0.99,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ]
+      ],
+      "opposition": 0.2193171219946131,
+      "pareto_outcomes": [
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 2"
+        ],
+        [
+          "Price 2",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 2",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 1"
+        ],
+        [
+          "Price 1",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 1",
+          "1 Year",
+          "Energy Amount 3"
+        ],
+        [
+          "Price 3",
+          "2 Years",
+          "Energy Amount 1"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.84,
+          0.88,
+          0.91
+        ],
+        [
+          0.92,
+          0.97,
+          0.64
+        ],
+        [
+          0.71,
+          0.99,
+          0.79
+        ],
+        [
+          0.58,
+          0.94,
+          0.95
+        ],
+        [
+          0.55,
+          1.0,
+          0.86
+        ],
+        [
+          0.39,
+          0.98,
+          0.98
+        ],
+        [
+          0.8,
+          0.89,
+          0.65
+        ],
+        [
+          0.66,
+          0.76,
+          0.92
+        ],
+        [
+          0.97,
+          0.51,
+          0.77
+        ],
+        [
+          0.59,
+          0.66,
+          0.94
+        ],
+        [
+          1.0,
+          0.71,
+          0.37
+        ],
+        [
+          0.15,
+          0.86,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.01,
+          1.0
+        ],
+        [
+          0.01,
+          1.0
+        ],
+        [
+          0.01,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.5019320890106849,
+      "max_welfare": 0.03,
+      "modified_kalai_dist": 1.5019320890106849,
+      "nash_dist": 1.5019320890106849,
+      "pareto_dist": 1.264792473095883
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.1241001051567111,
+      "max_welfare_optimality": 0.011406844106463754,
+      "modified_kalai_optimality": 0.1241001051567111,
+      "nash_optimality": 0.1241001051567111,
+      "pareto_optimality": 0.26239568200917107
+    },
+    "ordinal_reserved_values": [
+      3.469446951953614e-18,
+      0.0,
+      -6.938893903907228e-18
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      3.469446951953614e-18,
+      0.0,
+      -6.938893903907228e-18
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 100,
+  "n_ufuns": 3,
+  "name": "0000100ClockWork",
+  "path": "/data/yasser/aaai2023code/scenarios/y2016/0000100ClockWork",
+  "year": 2016
+}

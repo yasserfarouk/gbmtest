@@ -1,0 +1,100 @@
+{reserved_value: 1.0, name: japantrip2, mapping: {? !!python/tuple [Tokyo, '900', '3', Sightseeing]
+    : 26.0, ? !!python/tuple [Tokyo, '900', '3', Activity] : 57.0, ? !!python/tuple [Tokyo, '900', '3', Shopping]
+    : 40.0, ? !!python/tuple [Tokyo, '900', '4', Sightseeing] : 42.0, ? !!python/tuple [Tokyo, '900', '4', Activity]
+    : 72.0, ? !!python/tuple [Tokyo, '900', '4', Shopping] : 54.0, ? !!python/tuple [Tokyo, '900', '5', Sightseeing]
+    : 48.0, ? !!python/tuple [Tokyo, '900', '5', Activity] : 75.0, ? !!python/tuple [Tokyo, '900', '5', Shopping]
+    : 57.0, ? !!python/tuple [Tokyo, '900', '6', Sightseeing] : 48.0, ? !!python/tuple [Tokyo, '900', '6', Activity]
+    : 75.0, ? !!python/tuple [Tokyo, '900', '6', Shopping] : 57.0, ? !!python/tuple [Tokyo, '1800', '3', Sightseeing]
+    : 25.0, ? !!python/tuple [Tokyo, '1800', '3', Activity] : 56.0, ? !!python/tuple [Tokyo, '1800', '3', Shopping]
+    : 39.0, ? !!python/tuple [Tokyo, '1800', '4', Sightseeing] : 41.0, ? !!python/tuple [Tokyo, '1800', '4', Activity]
+    : 71.0, ? !!python/tuple [Tokyo, '1800', '4', Shopping] : 53.0, ? !!python/tuple [Tokyo, '1800', '5', Sightseeing]
+    : 47.0, ? !!python/tuple [Tokyo, '1800', '5', Activity] : 74.0, ? !!python/tuple [Tokyo, '1800', '5', Shopping]
+    : 56.0, ? !!python/tuple [Tokyo, '1800', '6', Sightseeing] : 47.0, ? !!python/tuple [Tokyo, '1800', '6', Activity]
+    : 74.0, ? !!python/tuple [Tokyo, '1800', '6', Shopping] : 56.0, ? !!python/tuple [Tokyo, '300', '3', Sightseeing]
+    : 37.0, ? !!python/tuple [Tokyo, '300', '3', Activity] : 67.0, ? !!python/tuple [Tokyo, '300', '3', Shopping]
+    : 50.0, ? !!python/tuple [Tokyo, '300', '4', Sightseeing] : 52.0, ? !!python/tuple [Tokyo, '300', '4', Activity]
+    : 77.0, ? !!python/tuple [Tokyo, '300', '4', Shopping] : 63.0, ? !!python/tuple [Tokyo, '300', '5', Sightseeing]
+    : 55.0, ? !!python/tuple [Tokyo, '300', '5', Activity] : 79.0, ? !!python/tuple [Tokyo, '300', '5', Shopping]
+    : 68.0, ? !!python/tuple [Tokyo, '300', '6', Sightseeing] : 55.0, ? !!python/tuple [Tokyo, '300', '6', Activity]
+    : 79.0, ? !!python/tuple [Tokyo, '300', '6', Shopping] : 68.0, ? !!python/tuple [Tokyo, '100', '3', Sightseeing]
+    : 38.0, ? !!python/tuple [Tokyo, '100', '3', Activity] : 69.0, ? !!python/tuple [Tokyo, '100', '3', Shopping]
+    : 51.0, ? !!python/tuple [Tokyo, '100', '4', Sightseeing] : 53.0, ? !!python/tuple [Tokyo, '100', '4', Activity]
+    : 78.0, ? !!python/tuple [Tokyo, '100', '4', Shopping] : 64.0, ? !!python/tuple [Tokyo, '100', '5', Sightseeing]
+    : 56.0, ? !!python/tuple [Tokyo, '100', '5', Activity] : 80.0, ? !!python/tuple [Tokyo, '100', '5', Shopping]
+    : 70.0, ? !!python/tuple [Tokyo, '100', '6', Sightseeing] : 56.0, ? !!python/tuple [Tokyo, '100', '6', Activity]
+    : 80.0, ? !!python/tuple [Tokyo, '100', '6', Shopping] : 70.0, ? !!python/tuple [Osaka, '900', '3', Sightseeing]
+    : 38.0, ? !!python/tuple [Osaka, '900', '3', Activity] : 69.0, ? !!python/tuple [Osaka, '900', '3', Shopping]
+    : 51.0, ? !!python/tuple [Osaka, '900', '4', Sightseeing] : 53.0, ? !!python/tuple [Osaka, '900', '4', Activity]
+    : 78.0, ? !!python/tuple [Osaka, '900', '4', Shopping] : 64.0, ? !!python/tuple [Osaka, '900', '5', Sightseeing]
+    : 56.0, ? !!python/tuple [Osaka, '900', '5', Activity] : 80.0, ? !!python/tuple [Osaka, '900', '5', Shopping]
+    : 70.0, ? !!python/tuple [Osaka, '900', '6', Sightseeing] : 56.0, ? !!python/tuple [Osaka, '900', '6', Activity]
+    : 80.0, ? !!python/tuple [Osaka, '900', '6', Shopping] : 70.0, ? !!python/tuple [Osaka, '1800', '3', Sightseeing]
+    : 37.0, ? !!python/tuple [Osaka, '1800', '3', Activity] : 67.0, ? !!python/tuple [Osaka, '1800', '3', Shopping]
+    : 50.0, ? !!python/tuple [Osaka, '1800', '4', Sightseeing] : 52.0, ? !!python/tuple [Osaka, '1800', '4', Activity]
+    : 77.0, ? !!python/tuple [Osaka, '1800', '4', Shopping] : 63.0, ? !!python/tuple [Osaka, '1800', '5', Sightseeing]
+    : 55.0, ? !!python/tuple [Osaka, '1800', '5', Activity] : 79.0, ? !!python/tuple [Osaka, '1800', '5', Shopping]
+    : 68.0, ? !!python/tuple [Osaka, '1800', '6', Sightseeing] : 55.0, ? !!python/tuple [Osaka, '1800', '6', Activity]
+    : 79.0, ? !!python/tuple [Osaka, '1800', '6', Shopping] : 68.0, ? !!python/tuple [Osaka, '300', '3', Sightseeing]
+    : 49.0, ? !!python/tuple [Osaka, '300', '3', Activity] : 75.0, ? !!python/tuple [Osaka, '300', '3', Shopping]
+    : 58.0, ? !!python/tuple [Osaka, '300', '4', Sightseeing] : 59.0, ? !!python/tuple [Osaka, '300', '4', Activity]
+    : 81.0, ? !!python/tuple [Osaka, '300', '4', Shopping] : 72.0, ? !!python/tuple [Osaka, '300', '5', Sightseeing]
+    : 65.0, ? !!python/tuple [Osaka, '300', '5', Activity] : 83.0, ? !!python/tuple [Osaka, '300', '5', Shopping]
+    : 75.0, ? !!python/tuple [Osaka, '300', '6', Sightseeing] : 65.0, ? !!python/tuple [Osaka, '300', '6', Activity]
+    : 83.0, ? !!python/tuple [Osaka, '300', '6', Shopping] : 75.0, ? !!python/tuple [Osaka, '100', '3', Sightseeing]
+    : 50.0, ? !!python/tuple [Osaka, '100', '3', Activity] : 76.0, ? !!python/tuple [Osaka, '100', '3', Shopping]
+    : 60.0, ? !!python/tuple [Osaka, '100', '4', Sightseeing] : 61.0, ? !!python/tuple [Osaka, '100', '4', Activity]
+    : 82.0, ? !!python/tuple [Osaka, '100', '4', Shopping] : 73.0, ? !!python/tuple [Osaka, '100', '5', Sightseeing]
+    : 66.0, ? !!python/tuple [Osaka, '100', '5', Activity] : 84.0, ? !!python/tuple [Osaka, '100', '5', Shopping]
+    : 76.0, ? !!python/tuple [Osaka, '100', '6', Sightseeing] : 66.0, ? !!python/tuple [Osaka, '100', '6', Activity]
+    : 84.0, ? !!python/tuple [Osaka, '100', '6', Shopping] : 76.0, ? !!python/tuple [Negoya, '900', '3', Sightseeing]
+    : 9.0, ? !!python/tuple [Negoya, '900', '3', Activity] : 38.0, ? !!python/tuple [Negoya, '900', '3', Shopping]
+    : 19.0, ? !!python/tuple [Negoya, '900', '4', Sightseeing] : 20.0, ? !!python/tuple [Negoya, '900', '4', Activity]
+    : 53.0, ? !!python/tuple [Negoya, '900', '4', Shopping] : 31.0, ? !!python/tuple [Negoya, '900', '5', Sightseeing]
+    : 25.0, ? !!python/tuple [Negoya, '900', '5', Activity] : 56.0, ? !!python/tuple [Negoya, '900', '5', Shopping]
+    : 39.0, ? !!python/tuple [Negoya, '900', '6', Sightseeing] : 25.0, ? !!python/tuple [Negoya, '900', '6', Activity]
+    : 56.0, ? !!python/tuple [Negoya, '900', '6', Shopping] : 39.0, ? !!python/tuple [Negoya, '1800', '3', Sightseeing]
+    : 8.0, ? !!python/tuple [Negoya, '1800', '3', Activity] : 37.0, ? !!python/tuple [Negoya, '1800', '3', Shopping]
+    : 18.0, ? !!python/tuple [Negoya, '1800', '4', Sightseeing] : 19.0, ? !!python/tuple [Negoya, '1800', '4', Activity]
+    : 52.0, ? !!python/tuple [Negoya, '1800', '4', Shopping] : 29.0, ? !!python/tuple [Negoya, '1800', '5', Sightseeing]
+    : 24.0, ? !!python/tuple [Negoya, '1800', '5', Activity] : 55.0, ? !!python/tuple [Negoya, '1800', '5', Shopping]
+    : 37.0, ? !!python/tuple [Negoya, '1800', '6', Sightseeing] : 24.0, ? !!python/tuple [Negoya, '1800', '6', Activity]
+    : 55.0, ? !!python/tuple [Negoya, '1800', '6', Shopping] : 37.0, ? !!python/tuple [Negoya, '300', '3', Sightseeing]
+    : 17.0, ? !!python/tuple [Negoya, '300', '3', Activity] : 49.0, ? !!python/tuple [Negoya, '300', '3', Shopping]
+    : 27.0, ? !!python/tuple [Negoya, '300', '4', Sightseeing] : 28.0, ? !!python/tuple [Negoya, '300', '4', Activity]
+    : 59.0, ? !!python/tuple [Negoya, '300', '4', Shopping] : 42.0, ? !!python/tuple [Negoya, '300', '5', Sightseeing]
+    : 36.0, ? !!python/tuple [Negoya, '300', '5', Activity] : 65.0, ? !!python/tuple [Negoya, '300', '5', Shopping]
+    : 49.0, ? !!python/tuple [Negoya, '300', '6', Sightseeing] : 36.0, ? !!python/tuple [Negoya, '300', '6', Activity]
+    : 65.0, ? !!python/tuple [Negoya, '300', '6', Shopping] : 49.0, ? !!python/tuple [Negoya, '100', '3', Sightseeing]
+    : 18.0, ? !!python/tuple [Negoya, '100', '3', Activity] : 50.0, ? !!python/tuple [Negoya, '100', '3', Shopping]
+    : 28.0, ? !!python/tuple [Negoya, '100', '4', Sightseeing] : 29.0, ? !!python/tuple [Negoya, '100', '4', Activity]
+    : 62.0, ? !!python/tuple [Negoya, '100', '4', Shopping] : 44.0, ? !!python/tuple [Negoya, '100', '5', Sightseeing]
+    : 37.0, ? !!python/tuple [Negoya, '100', '5', Activity] : 67.0, ? !!python/tuple [Negoya, '100', '5', Shopping]
+    : 50.0, ? !!python/tuple [Negoya, '100', '6', Sightseeing] : 37.0, ? !!python/tuple [Negoya, '100', '6', Activity]
+    : 67.0, ? !!python/tuple [Negoya, '100', '6', Shopping] : 50.0, ? !!python/tuple [Hokkaido, '900', '3', Sightseeing]
+    : 2.0, ? !!python/tuple [Hokkaido, '900', '3', Activity] : 23.0, ? !!python/tuple [Hokkaido, '900', '3', Shopping]
+    : 5.0, ? !!python/tuple [Hokkaido, '900', '4', Sightseeing] : 7.0, ? !!python/tuple [Hokkaido, '900', '4', Activity]
+    : 35.0, ? !!python/tuple [Hokkaido, '900', '4', Shopping] : 16.0, ? !!python/tuple [Hokkaido, '900', '5', Sightseeing]
+    : 11.0, ? !!python/tuple [Hokkaido, '900', '5', Activity] : 43.0, ? !!python/tuple [Hokkaido, '900', '5', Shopping]
+    : 23.0, ? !!python/tuple [Hokkaido, '900', '6', Sightseeing] : 11.0, ? !!python/tuple [Hokkaido, '900', '6',
+      Activity] : 43.0, ? !!python/tuple [Hokkaido, '900', '6', Shopping] : 23.0, ? !!python/tuple [Hokkaido, '1800',
+      '3', Sightseeing] : 0.0, ? !!python/tuple [Hokkaido, '1800', '3', Activity] : 21.0, ? !!python/tuple [Hokkaido,
+      '1800', '3', Shopping] : 4.0, ? !!python/tuple [Hokkaido, '1800', '4', Sightseeing] : 6.0,
+    ? !!python/tuple [Hokkaido, '1800', '4', Activity] : 34.0, ? !!python/tuple [Hokkaido, '1800', '4', Shopping]
+    : 14.0, ? !!python/tuple [Hokkaido, '1800', '5', Sightseeing] : 10.0, ? !!python/tuple [Hokkaido, '1800', '5',
+      Activity] : 42.0, ? !!python/tuple [Hokkaido, '1800', '5', Shopping] : 22.0, ? !!python/tuple [Hokkaido, '1800',
+      '6', Sightseeing] : 10.0, ? !!python/tuple [Hokkaido, '1800', '6', Activity] : 42.0, ? !!python/tuple [Hokkaido,
+      '1800', '6', Shopping] : 22.0, ? !!python/tuple [Hokkaido, '300', '3', Sightseeing] : 3.0,
+    ? !!python/tuple [Hokkaido, '300', '3', Activity] : 30.0, ? !!python/tuple [Hokkaido, '300', '3', Shopping]
+    : 12.0, ? !!python/tuple [Hokkaido, '300', '4', Sightseeing] : 13.0, ? !!python/tuple [Hokkaido, '300', '4',
+      Activity] : 45.0, ? !!python/tuple [Hokkaido, '300', '4', Shopping] : 24.0, ? !!python/tuple [Hokkaido, '300',
+      '5', Sightseeing] : 20.0, ? !!python/tuple [Hokkaido, '300', '5', Activity] : 53.0, ? !!python/tuple [Hokkaido,
+      '300', '5', Shopping] : 31.0, ? !!python/tuple [Hokkaido, '300', '6', Sightseeing] : 20.0,
+    ? !!python/tuple [Hokkaido, '300', '6', Activity] : 53.0, ? !!python/tuple [Hokkaido, '300', '6', Shopping]
+    : 31.0, ? !!python/tuple [Hokkaido, '100', '3', Sightseeing] : 4.0, ? !!python/tuple [Hokkaido, '100', '3',
+      Activity] : 32.0, ? !!python/tuple [Hokkaido, '100', '3', Shopping] : 13.0, ? !!python/tuple [Hokkaido, '100',
+      '4', Sightseeing] : 15.0, ? !!python/tuple [Hokkaido, '100', '4', Activity] : 46.0, ? !!python/tuple [Hokkaido,
+      '100', '4', Shopping] : 25.0, ? !!python/tuple [Hokkaido, '100', '5', Sightseeing] : 22.0,
+    ? !!python/tuple [Hokkaido, '100', '5', Activity] : 54.0, ? !!python/tuple [Hokkaido, '100', '5', Shopping]
+    : 33.0, ? !!python/tuple [Hokkaido, '100', '6', Sightseeing] : 22.0, ? !!python/tuple [Hokkaido, '100', '6',
+      Activity] : 54.0, ? !!python/tuple [Hokkaido, '100', '6', Shopping] : 33.0}, default: null,
+  type: MappingUtilityFunction}

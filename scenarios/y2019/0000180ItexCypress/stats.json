@@ -1,0 +1,2624 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.2701570476764516,
+          0.8885428237529663
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.119653370268992,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.2701570476764516,
+          0.8885428237529663
+        ]
+      ],
+      "opposition": 0.39564346130969597,
+      "pareto_outcomes": [
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ],
+        [
+          0.5209965100222176,
+          0.7770856475059327
+        ],
+        [
+          0.2701570476764516,
+          0.8885428237529663
+        ],
+        [
+          0.3092341837296166,
+          0.8146269518923343
+        ],
+        [
+          0.119653370268992,
+          1.0
+        ],
+        [
+          0.3352856077650599,
+          0.7776690159620183
+        ],
+        [
+          0.158730506322157,
+          0.926084128139368
+        ],
+        [
+          0.1847819303576003,
+          0.889126192209052
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.3281253372743845,
+      "max_welfare": 0.7023133782178502,
+      "modified_kalai_dist": 0.6550544341499481,
+      "nash_dist": 0.3281253372743845,
+      "pareto_dist": 0.26276108778495083
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.7679803489341597,
+      "max_welfare_optimality": 0.5103522359352108,
+      "modified_kalai_optimality": 0.536806567566255,
+      "nash_optimality": 0.7679803489341597,
+      "pareto_optimality": 0.8141998529953076
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1,
+    "has_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          20.0,
+          179.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          44.0,
+          177.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          115.0,
+          165.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          115.0,
+          165.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          84.0,
+          171.0
+        ]
+      ],
+      "opposition": 0.21264065787782935,
+      "pareto_outcomes": [
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          115.0,
+          165.0
+        ],
+        [
+          84.0,
+          171.0
+        ],
+        [
+          57.0,
+          172.0
+        ],
+        [
+          53.0,
+          174.0
+        ],
+        [
+          44.0,
+          177.0
+        ],
+        [
+          24.0,
+          178.0
+        ],
+        [
+          20.0,
+          179.0
+        ],
+        [
+          12.0,
+          180.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          180.0
+        ],
+        [
+          0.0,
+          180.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      180.0,
+      180.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 25.495097568709166,
+      "max_welfare": 162.999999999,
+      "modified_kalai_dist": 114.03946685348893,
+      "nash_dist": 83.48652585996139,
+      "pareto_dist": 21.095023110250438
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.8995672064695748,
+      "max_welfare_optimality": 0.5821428571392857,
+      "modified_kalai_optimality": 0.5507645264761343,
+      "nash_optimality": 0.6711216738171311,
+      "pareto_optimality": 0.9169004121344653
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      162.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.7023133792178502
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5209965100222176,
+          0.7770856475059327
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "opposition": 0.39564346130969597,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ],
+        [
+          0.8109131084211485,
+          0.6028583170229703
+        ],
+        [
+          0.8369645324565917,
+          0.5659003810926544
+        ],
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ],
+        [
+          0.8675953044127582,
+          0.46246635117986523
+        ],
+        [
+          0.8936467284482015,
+          0.42550841524954924
+        ],
+        [
+          0.5209965100222176,
+          0.7770856475059327
+        ],
+        [
+          0.2701570476764516,
+          0.8885428237529663
+        ],
+        [
+          0.3092341837296166,
+          0.8146269518923343
+        ],
+        [
+          0.119653370268992,
+          1.0
+        ],
+        [
+          0.3352856077650599,
+          0.7776690159620183
+        ],
+        [
+          0.158730506322157,
+          0.926084128139368
+        ],
+        [
+          0.1847819303576003,
+          0.889126192209052
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.6422569551074002,
+      "max_welfare": 0.40151057826190567,
+      "modified_kalai_dist": 0.8194515388763806,
+      "nash_dist": 0.8194515388763806,
+      "pareto_dist": 0.5038964268037922
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5458557517793333,
+      "max_welfare_optimality": 0.27716951668694934,
+      "modified_kalai_optimality": 0.4205602600067596,
+      "nash_optimality": 0.4205602600067596,
+      "pareto_optimality": 0.6436914195913678
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "has_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          84.0,
+          171.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "opposition": 0.2096440251568135,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          148.0,
+          160.0
+        ],
+        [
+          159.0,
+          144.0
+        ],
+        [
+          164.0,
+          136.0
+        ],
+        [
+          115.0,
+          165.0
+        ],
+        [
+          169.0,
+          108.0
+        ],
+        [
+          173.0,
+          97.0
+        ],
+        [
+          84.0,
+          171.0
+        ],
+        [
+          57.0,
+          172.0
+        ],
+        [
+          53.0,
+          174.0
+        ],
+        [
+          44.0,
+          177.0
+        ],
+        [
+          24.0,
+          178.0
+        ],
+        [
+          20.0,
+          179.0
+        ],
+        [
+          12.0,
+          180.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          180.0
+        ],
+        [
+          0.0,
+          180.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      180.0,
+      180.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 115.9741350481477,
+      "max_welfare": 90.999999999,
+      "modified_kalai_dist": 162.81584689548495,
+      "nash_dist": 162.81584689548495,
+      "pareto_dist": 90.66973034051662
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.5431432914202419,
+      "max_welfare_optimality": 0.2954545454512988,
+      "modified_kalai_optimality": 0.35861981737207094,
+      "nash_optimality": 0.35861981737207094,
+      "pareto_optimality": 0.6428248888945325
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      90.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.4015105792619057
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "opposition": 0.39564346130969597,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ],
+        [
+          0.8109131084211485,
+          0.6028583170229703
+        ],
+        [
+          0.8369645324565917,
+          0.5659003810926544
+        ],
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ],
+        [
+          0.8675953044127582,
+          0.46246635117986523
+        ],
+        [
+          0.8936467284482015,
+          0.42550841524954924
+        ],
+        [
+          0.5209965100222176,
+          0.7770856475059327
+        ],
+        [
+          0.9172663799729472,
+          0.29115143002353694
+        ],
+        [
+          0.9433178040083905,
+          0.25419349409322095
+        ],
+        [
+          0.2701570476764516,
+          0.8885428237529663
+        ],
+        [
+          0.973948575964557,
+          0.15075946418043185
+        ],
+        [
+          0.3092341837296166,
+          0.8146269518923343
+        ],
+        [
+          0.119653370268992,
+          1.0
+        ],
+        [
+          0.3352856077650599,
+          0.7776690159620183
+        ],
+        [
+          0.158730506322157,
+          0.926084128139368
+        ],
+        [
+          0.1847819303576003,
+          0.889126192209052
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.8743772738934328,
+      "max_welfare": 0.14187283326838163,
+      "modified_kalai_dist": 0.9390688094884744,
+      "nash_dist": 0.9390688094884744,
+      "pareto_dist": 0.7187859376067153
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.38172190031454656,
+      "max_welfare_optimality": 0.09793720703008513,
+      "modified_kalai_optimality": 0.33597807680992176,
+      "nash_optimality": 0.33597807680992176,
+      "pareto_optimality": 0.49174158929676104
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9,
+    "has_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "opposition": 0.2096440251568135,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          148.0,
+          160.0
+        ],
+        [
+          159.0,
+          144.0
+        ],
+        [
+          164.0,
+          136.0
+        ],
+        [
+          115.0,
+          165.0
+        ],
+        [
+          169.0,
+          108.0
+        ],
+        [
+          173.0,
+          97.0
+        ],
+        [
+          84.0,
+          171.0
+        ],
+        [
+          176.0,
+          54.0
+        ],
+        [
+          57.0,
+          172.0
+        ],
+        [
+          53.0,
+          174.0
+        ],
+        [
+          178.0,
+          44.0
+        ],
+        [
+          44.0,
+          177.0
+        ],
+        [
+          24.0,
+          178.0
+        ],
+        [
+          20.0,
+          179.0
+        ],
+        [
+          179.0,
+          20.0
+        ],
+        [
+          12.0,
+          180.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          180.0
+        ],
+        [
+          0.0,
+          180.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      180.0,
+      180.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 204.38444167865126,
+      "max_welfare": 18.999999999,
+      "modified_kalai_dist": 204.38444167865126,
+      "nash_dist": 204.38444167865126,
+      "pareto_dist": 161.64467204348554
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.19486872420773027,
+      "max_welfare_optimality": 0.061688311685064945,
+      "modified_kalai_optimality": 0.19486872420773027,
+      "nash_optimality": 0.19486872420773027,
+      "pareto_optimality": 0.36323342443052153
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      18.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.14187283426838163
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "opposition": 0.39564346130969597,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ],
+        [
+          0.8109131084211485,
+          0.6028583170229703
+        ],
+        [
+          0.8369645324565917,
+          0.5659003810926544
+        ],
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ],
+        [
+          0.8675953044127582,
+          0.46246635117986523
+        ],
+        [
+          0.8936467284482015,
+          0.42550841524954924
+        ],
+        [
+          0.5209965100222176,
+          0.7770856475059327
+        ],
+        [
+          0.9172663799729472,
+          0.29115143002353694
+        ],
+        [
+          0.9433178040083905,
+          0.25419349409322095
+        ],
+        [
+          0.2701570476764516,
+          0.8885428237529663
+        ],
+        [
+          0.973948575964557,
+          0.15075946418043185
+        ],
+        [
+          0.3092341837296166,
+          0.8146269518923343
+        ],
+        [
+          0.119653370268992,
+          1.0
+        ],
+        [
+          1.0000000000000002,
+          0.11380152825011584
+        ],
+        [
+          0.3352856077650599,
+          0.7776690159620183
+        ],
+        [
+          0.158730506322157,
+          0.926084128139368
+        ],
+        [
+          0.1847819303576003,
+          0.889126192209052
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0265252426889018,
+      "max_welfare": -2e-09,
+      "modified_kalai_dist": 1.0265252426889018,
+      "nash_dist": 1.0265252426889018,
+      "pareto_dist": 0.8468680767319244
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.2741370398355112,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.2741370398355112,
+      "nash_optimality": 0.2741370398355112,
+      "pareto_optimality": 0.40117384017244684
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "opposition": 0.2096440251568135,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          148.0,
+          160.0
+        ],
+        [
+          159.0,
+          144.0
+        ],
+        [
+          164.0,
+          136.0
+        ],
+        [
+          115.0,
+          165.0
+        ],
+        [
+          169.0,
+          108.0
+        ],
+        [
+          173.0,
+          97.0
+        ],
+        [
+          84.0,
+          171.0
+        ],
+        [
+          176.0,
+          54.0
+        ],
+        [
+          57.0,
+          172.0
+        ],
+        [
+          53.0,
+          174.0
+        ],
+        [
+          178.0,
+          44.0
+        ],
+        [
+          44.0,
+          177.0
+        ],
+        [
+          24.0,
+          178.0
+        ],
+        [
+          179.0,
+          20.0
+        ],
+        [
+          20.0,
+          179.0
+        ],
+        [
+          180.0,
+          13.0
+        ],
+        [
+          12.0,
+          180.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          180.0
+        ],
+        [
+          1.0,
+          180.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      180.0,
+      180.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 216.54098919283618,
+      "max_welfare": 1.999999998,
+      "modified_kalai_dist": 216.54098919283618,
+      "nash_dist": 216.54098919283618,
+      "pareto_dist": 178.48809484220507
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.14459440299945603,
+      "max_welfare_optimality": 0.006493506487013079,
+      "modified_kalai_optimality": 0.14459440299945603,
+      "nash_optimality": 0.14459440299945603,
+      "pareto_optimality": 0.2949154065698836
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      0.999999999
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ]
+      ],
+      "opposition": 0.39564346130969597,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7718359723679835,
+          0.6767741888836023
+        ],
+        [
+          0.8109131084211485,
+          0.6028583170229703
+        ],
+        [
+          0.8369645324565917,
+          0.5659003810926544
+        ],
+        [
+          0.6547775566066261,
+          0.7213570593824158
+        ],
+        [
+          0.8675953044127582,
+          0.46246635117986523
+        ],
+        [
+          0.8936467284482015,
+          0.42550841524954924
+        ],
+        [
+          0.5209965100222176,
+          0.7770856475059327
+        ],
+        [
+          0.9172663799729472,
+          0.29115143002353694
+        ],
+        [
+          0.9433178040083905,
+          0.25419349409322095
+        ],
+        [
+          0.2701570476764516,
+          0.8885428237529663
+        ],
+        [
+          0.973948575964557,
+          0.15075946418043185
+        ],
+        [
+          0.3092341837296166,
+          0.8146269518923343
+        ],
+        [
+          0.119653370268992,
+          1.0
+        ],
+        [
+          1.0000000000000002,
+          0.11380152825011584
+        ],
+        [
+          0.3352856077650599,
+          0.7776690159620183
+        ],
+        [
+          0.158730506322157,
+          0.926084128139368
+        ],
+        [
+          0.1847819303576003,
+          0.889126192209052
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0656373057835113,
+      "max_welfare": -0.05579673028217455,
+      "modified_kalai_dist": 1.0656373057835113,
+      "nash_dist": 1.0656373057835113,
+      "pareto_dist": 0.8851721424775891
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.24648063479511662,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.24648063479511662,
+      "nash_optimality": 0.24648063479511662,
+      "pareto_optimality": 0.37408877553667197
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0000000000000002,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "nash_utils": [
+        [
+          148.0,
+          160.0
+        ]
+      ],
+      "opposition": 0.2096440251568135,
+      "pareto_outcomes": [
+        [
+          "$3.47",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.71",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.98",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.12",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "30 days after delivery",
+          "Full price"
+        ],
+        [
+          "$4.12",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$4.37",
+          "20 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "30 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.37",
+          "30 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ],
+        [
+          "$3.47",
+          "20 days",
+          "Upon delivery",
+          "Full price"
+        ],
+        [
+          "$4.37",
+          "45 days",
+          "30 days after delivery",
+          "5% spoilage allowed"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          148.0,
+          160.0
+        ],
+        [
+          159.0,
+          144.0
+        ],
+        [
+          164.0,
+          136.0
+        ],
+        [
+          115.0,
+          165.0
+        ],
+        [
+          169.0,
+          108.0
+        ],
+        [
+          173.0,
+          97.0
+        ],
+        [
+          84.0,
+          171.0
+        ],
+        [
+          176.0,
+          54.0
+        ],
+        [
+          57.0,
+          172.0
+        ],
+        [
+          53.0,
+          174.0
+        ],
+        [
+          178.0,
+          44.0
+        ],
+        [
+          44.0,
+          177.0
+        ],
+        [
+          24.0,
+          178.0
+        ],
+        [
+          179.0,
+          20.0
+        ],
+        [
+          20.0,
+          179.0
+        ],
+        [
+          180.0,
+          13.0
+        ],
+        [
+          12.0,
+          180.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          180.0
+        ],
+        [
+          1.0,
+          180.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      180.0,
+      180.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 217.95412361320444,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 217.95412361320444,
+      "nash_dist": 217.95412361320444,
+      "pareto_dist": 179.61069010501575
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.13901207377392244,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.13901207377392244,
+      "nash_optimality": 0.13901207377392244,
+      "pareto_optimality": 0.2904807991795968
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      0.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.024880504246082593,
+      -0.03091622603609196
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 180,
+  "n_ufuns": 2,
+  "name": "0000180ItexCypress",
+  "path": "/Users/yasser/code/projects/gbmtest/scenarios/y2019/0000180ItexCypress",
+  "year": 2019
+}

@@ -1,0 +1,162 @@
+{
+  "size": 5586,
+  "opposition": 0.3026918790074741,
+  "nash": {
+    "bid": {
+      "issueA": "valueC",
+      "issueB": "valueB",
+      "issueC": "valueC",
+      "issueD": "valueG"
+    },
+    "utility": [
+      0.7234761554,
+      0.8768864874
+    ]
+  },
+  "kalai": {
+    "bid": {
+      "issueA": "valueC",
+      "issueB": "valueB",
+      "issueC": "valueC",
+      "issueD": "valueG"
+    },
+    "utility": [
+      0.7234761554,
+      0.8768864874
+    ]
+  },
+  "pareto_front": [
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueF",
+        "issueC": "valueC",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.19596998850000003,
+        1.0
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueD",
+        "issueC": "valueC",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.2127695416,
+        0.9562889040000001
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueB",
+        "issueC": "valueC",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.2541893514,
+        0.9435844115
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueF",
+        "issueC": "valueC",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.6652567925,
+        0.9333020759
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueD",
+        "issueC": "valueC",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.6820563456,
+        0.8895909799
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueB",
+        "issueC": "valueC",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.7234761554,
+        0.8768864874
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueF",
+        "issueC": "valueB",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.9064899517,
+        0.6958920759
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueD",
+        "issueC": "valueB",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.9232895047999999,
+        0.6521809799
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueB",
+        "issueC": "valueB",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.9647093146,
+        0.6394764874
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueO",
+        "issueB": "valueB",
+        "issueC": "valueB",
+        "issueD": "valueG"
+      },
+      "utility": [
+        0.9677378417,
+        0.4123689025000001
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueS",
+        "issueB": "valueB",
+        "issueC": "valueB",
+        "issueD": "valueG"
+      },
+      "utility": [
+        1.0,
+        0.13721095649999998
+      ]
+    }
+  ]
+}

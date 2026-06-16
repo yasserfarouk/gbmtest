@@ -1,0 +1,803 @@
+{reserved_value: 3.0, name: fitness2, mapping: {? !!python/tuple [swimming, 30 min, 0 km, light,
+      $5] : 342.0, ? !!python/tuple [swimming, 30 min, 0 km, light, $15] : 380.0, ? !!python/tuple [swimming, 30
+        min, 0 km, light, $50] : 455.0, ? !!python/tuple [swimming, 30 min, 0 km, light, $200] : 478.0,
+    ? !!python/tuple [swimming, 30 min, 0 km, moderate, $5] : 315.0, ? !!python/tuple [swimming, 30 min, 0 km, moderate,
+      $15] : 354.0, ? !!python/tuple [swimming, 30 min, 0 km, moderate, $50] : 441.0, ? !!python/tuple [swimming,
+      30 min, 0 km, moderate, $200] : 471.0, ? !!python/tuple [swimming, 30 min, 0 km, training,
+      $5] : 286.0, ? !!python/tuple [swimming, 30 min, 0 km, training, $15] : 329.0, ? !!python/tuple [swimming,
+      30 min, 0 km, training, $50] : 421.0, ? !!python/tuple [swimming, 30 min, 0 km, training, $200]
+    : 462.0, ? !!python/tuple [swimming, 30 min, 0 km, bootcamp, $5] : 265.0, ? !!python/tuple [swimming, 30 min,
+      0 km, bootcamp, $15] : 310.0, ? !!python/tuple [swimming, 30 min, 0 km, bootcamp, $50] : 411.0,
+    ? !!python/tuple [swimming, 30 min, 0 km, bootcamp, $200] : 456.0, ? !!python/tuple [swimming, 30 min, 1 km,
+      light, $5] : 297.0, ? !!python/tuple [swimming, 30 min, 1 km, light, $15] : 339.0, ? !!python/tuple [swimming,
+      30 min, 1 km, light, $50] : 431.0, ? !!python/tuple [swimming, 30 min, 1 km, light, $200] : 467.0,
+    ? !!python/tuple [swimming, 30 min, 1 km, moderate, $5] : 265.0, ? !!python/tuple [swimming, 30 min, 1 km, moderate,
+      $15] : 310.0, ? !!python/tuple [swimming, 30 min, 1 km, moderate, $50] : 411.0, ? !!python/tuple [swimming,
+      30 min, 1 km, moderate, $200] : 456.0, ? !!python/tuple [swimming, 30 min, 1 km, training,
+      $5] : 238.0, ? !!python/tuple [swimming, 30 min, 1 km, training, $15] : 283.0, ? !!python/tuple [swimming,
+      30 min, 1 km, training, $50] : 388.0, ? !!python/tuple [swimming, 30 min, 1 km, training, $200]
+    : 443.0, ? !!python/tuple [swimming, 30 min, 1 km, bootcamp, $5] : 216.0, ? !!python/tuple [swimming, 30 min,
+      1 km, bootcamp, $15] : 261.0, ? !!python/tuple [swimming, 30 min, 1 km, bootcamp, $50] : 371.0,
+    ? !!python/tuple [swimming, 30 min, 1 km, bootcamp, $200] : 432.0, ? !!python/tuple [swimming, 30 min, 5 km,
+      light, $5] : 206.0, ? !!python/tuple [swimming, 30 min, 5 km, light, $15] : 252.0, ? !!python/tuple [swimming,
+      30 min, 5 km, light, $50] : 362.0, ? !!python/tuple [swimming, 30 min, 5 km, light, $200] : 423.0,
+    ? !!python/tuple [swimming, 30 min, 5 km, moderate, $5] : 176.0, ? !!python/tuple [swimming, 30 min, 5 km, moderate,
+      $15] : 222.0, ? !!python/tuple [swimming, 30 min, 5 km, moderate, $50] : 337.0, ? !!python/tuple [swimming,
+      30 min, 5 km, moderate, $200] : 406.0, ? !!python/tuple [swimming, 30 min, 5 km, training,
+      $5] : 148.0, ? !!python/tuple [swimming, 30 min, 5 km, training, $15] : 192.0, ? !!python/tuple [swimming,
+      30 min, 5 km, training, $50] : 309.0, ? !!python/tuple [swimming, 30 min, 5 km, training, $200]
+    : 382.0, ? !!python/tuple [swimming, 30 min, 5 km, bootcamp, $5] : 133.0, ? !!python/tuple [swimming, 30 min,
+      5 km, bootcamp, $15] : 172.0, ? !!python/tuple [swimming, 30 min, 5 km, bootcamp, $50] : 289.0,
+    ? !!python/tuple [swimming, 30 min, 5 km, bootcamp, $200] : 366.0, ? !!python/tuple [swimming, 30 min, 40 km,
+      light, $5] : 168.0, ? !!python/tuple [swimming, 30 min, 40 km, light, $15] : 213.0, ? !!python/tuple [swimming,
+      30 min, 40 km, light, $50] : 328.0, ? !!python/tuple [swimming, 30 min, 40 km, light, $200]
+    : 398.0, ? !!python/tuple [swimming, 30 min, 40 km, moderate, $5] : 140.0, ? !!python/tuple [swimming, 30 min,
+      40 km, moderate, $15] : 181.0, ? !!python/tuple [swimming, 30 min, 40 km, moderate, $50] : 300.0,
+    ? !!python/tuple [swimming, 30 min, 40 km, moderate, $200] : 373.0, ? !!python/tuple [swimming, 30 min, 40 km,
+      training, $5] : 115.0, ? !!python/tuple [swimming, 30 min, 40 km, training, $15] : 154.0, ? !!python/tuple [
+      swimming, 30 min, 40 km, training, $50] : 270.0, ? !!python/tuple [swimming, 30 min, 40 km,
+      training, $200] : 347.0, ? !!python/tuple [swimming, 30 min, 40 km, bootcamp, $5] : 100.0,
+    ? !!python/tuple [swimming, 30 min, 40 km, bootcamp, $15] : 138.0, ? !!python/tuple [swimming, 30 min, 40 km,
+      bootcamp, $50] : 251.0, ? !!python/tuple [swimming, 30 min, 40 km, bootcamp, $200] : 330.0,
+    ? !!python/tuple [swimming, 1 hour, 0 km, light, $5] : 394.0, ? !!python/tuple [swimming, 1 hour, 0 km, light,
+      $15] : 422.0, ? !!python/tuple [swimming, 1 hour, 0 km, light, $50] : 474.0, ? !!python/tuple [swimming, 1
+        hour, 0 km, light, $200] : 487.0, ? !!python/tuple [swimming, 1 hour, 0 km, moderate, $5]
+    : 369.0, ? !!python/tuple [swimming, 1 hour, 0 km, moderate, $15] : 405.0, ? !!python/tuple [swimming, 1 hour,
+      0 km, moderate, $50] : 466.0, ? !!python/tuple [swimming, 1 hour, 0 km, moderate, $200] : 484.0,
+    ? !!python/tuple [swimming, 1 hour, 0 km, training, $5] : 342.0, ? !!python/tuple [swimming, 1 hour, 0 km, training,
+      $15] : 380.0, ? !!python/tuple [swimming, 1 hour, 0 km, training, $50] : 455.0, ? !!python/tuple [swimming,
+      1 hour, 0 km, training, $200] : 478.0, ? !!python/tuple [swimming, 1 hour, 0 km, bootcamp,
+      $5] : 326.0, ? !!python/tuple [swimming, 1 hour, 0 km, bootcamp, $15] : 364.0, ? !!python/tuple [swimming,
+      1 hour, 0 km, bootcamp, $50] : 447.0, ? !!python/tuple [swimming, 1 hour, 0 km, bootcamp, $200]
+    : 475.0, ? !!python/tuple [swimming, 1 hour, 1 km, light, $5] : 349.0, ? !!python/tuple [swimming, 1 hour, 1
+        km, light, $15] : 389.0, ? !!python/tuple [swimming, 1 hour, 1 km, light, $50] : 459.0, ? !!python/tuple [
+      swimming, 1 hour, 1 km, light, $200] : 481.0, ? !!python/tuple [swimming, 1 hour, 1 km, moderate,
+      $5] : 326.0, ? !!python/tuple [swimming, 1 hour, 1 km, moderate, $15] : 364.0, ? !!python/tuple [swimming,
+      1 hour, 1 km, moderate, $50] : 447.0, ? !!python/tuple [swimming, 1 hour, 1 km, moderate, $200]
+    : 475.0, ? !!python/tuple [swimming, 1 hour, 1 km, training, $5] : 296.0, ? !!python/tuple [swimming, 1 hour,
+      1 km, training, $15] : 338.0, ? !!python/tuple [swimming, 1 hour, 1 km, training, $50] : 430.0,
+    ? !!python/tuple [swimming, 1 hour, 1 km, training, $200] : 467.0, ? !!python/tuple [swimming, 1 hour, 1 km,
+      bootcamp, $5] : 275.0, ? !!python/tuple [swimming, 1 hour, 1 km, bootcamp, $15] : 320.0, ? !!python/tuple [
+      swimming, 1 hour, 1 km, bootcamp, $50] : 416.0, ? !!python/tuple [swimming, 1 hour, 1 km, bootcamp,
+      $200] : 460.0, ? !!python/tuple [swimming, 1 hour, 5 km, light, $5] : 265.0, ? !!python/tuple [swimming, 1
+        hour, 5 km, light, $15] : 310.0, ? !!python/tuple [swimming, 1 hour, 5 km, light, $50] : 411.0,
+    ? !!python/tuple [swimming, 1 hour, 5 km, light, $200] : 456.0, ? !!python/tuple [swimming, 1 hour, 5 km, moderate,
+      $5] : 238.0, ? !!python/tuple [swimming, 1 hour, 5 km, moderate, $15] : 283.0, ? !!python/tuple [swimming,
+      1 hour, 5 km, moderate, $50] : 388.0, ? !!python/tuple [swimming, 1 hour, 5 km, moderate, $200]
+    : 443.0, ? !!python/tuple [swimming, 1 hour, 5 km, training, $5] : 206.0, ? !!python/tuple [swimming, 1 hour,
+      5 km, training, $15] : 252.0, ? !!python/tuple [swimming, 1 hour, 5 km, training, $50] : 362.0,
+    ? !!python/tuple [swimming, 1 hour, 5 km, training, $200] : 423.0, ? !!python/tuple [swimming, 1 hour, 5 km,
+      bootcamp, $5] : 186.0, ? !!python/tuple [swimming, 1 hour, 5 km, bootcamp, $15] : 231.0, ? !!python/tuple [
+      swimming, 1 hour, 5 km, bootcamp, $50] : 345.0, ? !!python/tuple [swimming, 1 hour, 5 km, bootcamp,
+      $200] : 413.0, ? !!python/tuple [swimming, 1 hour, 40 km, light, $5] : 225.0, ? !!python/tuple [swimming,
+      1 hour, 40 km, light, $15] : 271.0, ? !!python/tuple [swimming, 1 hour, 40 km, light, $50]
+    : 379.0, ? !!python/tuple [swimming, 1 hour, 40 km, light, $200] : 435.0, ? !!python/tuple [swimming, 1 hour,
+      40 km, moderate, $5] : 195.0, ? !!python/tuple [swimming, 1 hour, 40 km, moderate, $15] : 242.0,
+    ? !!python/tuple [swimming, 1 hour, 40 km, moderate, $50] : 353.0, ? !!python/tuple [swimming, 1 hour, 40 km,
+      moderate, $200] : 417.0, ? !!python/tuple [swimming, 1 hour, 40 km, training, $5] : 167.0,
+    ? !!python/tuple [swimming, 1 hour, 40 km, training, $15] : 212.0, ? !!python/tuple [swimming, 1 hour, 40 km,
+      training, $50] : 328.0, ? !!python/tuple [swimming, 1 hour, 40 km, training, $200] : 397.0,
+    ? !!python/tuple [swimming, 1 hour, 40 km, bootcamp, $5] : 148.0, ? !!python/tuple [swimming, 1 hour, 40 km,
+      bootcamp, $15] : 192.0, ? !!python/tuple [swimming, 1 hour, 40 km, bootcamp, $50] : 309.0,
+    ? !!python/tuple [swimming, 1 hour, 40 km, bootcamp, $200] : 382.0, ? !!python/tuple [swimming, 3 hours, 0 km,
+      light, $5] : 412.0, ? !!python/tuple [swimming, 3 hours, 0 km, light, $15] : 437.0, ? !!python/tuple [swimming,
+      3 hours, 0 km, light, $50] : 479.0, ? !!python/tuple [swimming, 3 hours, 0 km, light, $200]
+    : 488.0, ? !!python/tuple [swimming, 3 hours, 0 km, moderate, $5] : 390.0, ? !!python/tuple [swimming, 3 hours,
+      0 km, moderate, $15] : 419.0, ? !!python/tuple [swimming, 3 hours, 0 km, moderate, $50] : 472.0,
+    ? !!python/tuple [swimming, 3 hours, 0 km, moderate, $200] : 486.0, ? !!python/tuple [swimming, 3 hours, 0 km,
+      training, $5] : 365.0, ? !!python/tuple [swimming, 3 hours, 0 km, training, $15] : 401.0, ? !!python/tuple [
+      swimming, 3 hours, 0 km, training, $50] : 464.0, ? !!python/tuple [swimming, 3 hours, 0 km,
+      training, $200] : 483.0, ? !!python/tuple [swimming, 3 hours, 0 km, bootcamp, $5] : 346.0,
+    ? !!python/tuple [swimming, 3 hours, 0 km, bootcamp, $15] : 385.0, ? !!python/tuple [swimming, 3 hours, 0 km,
+      bootcamp, $50] : 457.0, ? !!python/tuple [swimming, 3 hours, 0 km, bootcamp, $200] : 480.0,
+    ? !!python/tuple [swimming, 3 hours, 1 km, light, $5] : 372.0, ? !!python/tuple [swimming, 3 hours, 1 km, light,
+      $15] : 409.0, ? !!python/tuple [swimming, 3 hours, 1 km, light, $50] : 468.0, ? !!python/tuple [swimming,
+      3 hours, 1 km, light, $200] : 485.0, ? !!python/tuple [swimming, 3 hours, 1 km, moderate, $5]
+    : 346.0, ? !!python/tuple [swimming, 3 hours, 1 km, moderate, $15] : 385.0, ? !!python/tuple [swimming, 3 hours,
+      1 km, moderate, $50] : 457.0, ? !!python/tuple [swimming, 3 hours, 1 km, moderate, $200] : 480.0,
+    ? !!python/tuple [swimming, 3 hours, 1 km, training, $5] : 321.0, ? !!python/tuple [swimming, 3 hours, 1 km,
+      training, $15] : 359.0, ? !!python/tuple [swimming, 3 hours, 1 km, training, $50] : 445.0,
+    ? !!python/tuple [swimming, 3 hours, 1 km, training, $200] : 473.0, ? !!python/tuple [swimming, 3 hours, 1 km,
+      bootcamp, $5] : 301.0, ? !!python/tuple [swimming, 3 hours, 1 km, bootcamp, $15] : 342.0, ? !!python/tuple [
+      swimming, 3 hours, 1 km, bootcamp, $50] : 433.0, ? !!python/tuple [swimming, 3 hours, 1 km,
+      bootcamp, $200] : 469.0, ? !!python/tuple [swimming, 3 hours, 5 km, light, $5] : 291.0, ? !!python/tuple [
+      swimming, 3 hours, 5 km, light, $15] : 334.0, ? !!python/tuple [swimming, 3 hours, 5 km, light,
+      $50] : 426.0, ? !!python/tuple [swimming, 3 hours, 5 km, light, $200] : 465.0, ? !!python/tuple [swimming,
+      3 hours, 5 km, moderate, $5] : 261.0, ? !!python/tuple [swimming, 3 hours, 5 km, moderate,
+      $15] : 307.0, ? !!python/tuple [swimming, 3 hours, 5 km, moderate, $50] : 408.0, ? !!python/tuple [swimming,
+      3 hours, 5 km, moderate, $200] : 454.0, ? !!python/tuple [swimming, 3 hours, 5 km, training,
+      $5] : 231.0, ? !!python/tuple [swimming, 3 hours, 5 km, training, $15] : 277.0, ? !!python/tuple [swimming,
+      3 hours, 5 km, training, $50] : 384.0, ? !!python/tuple [swimming, 3 hours, 5 km, training,
+      $200] : 439.0, ? !!python/tuple [swimming, 3 hours, 5 km, bootcamp, $5] : 213.0, ? !!python/tuple [swimming,
+      3 hours, 5 km, bootcamp, $15] : 257.0, ? !!python/tuple [swimming, 3 hours, 5 km, bootcamp,
+      $50] : 368.0, ? !!python/tuple [swimming, 3 hours, 5 km, bootcamp, $200] : 429.0, ? !!python/tuple [swimming,
+      3 hours, 40 km, light, $5] : 252.0, ? !!python/tuple [swimming, 3 hours, 40 km, light, $15]
+    : 297.0, ? !!python/tuple [swimming, 3 hours, 40 km, light, $50] : 399.0, ? !!python/tuple [swimming, 3 hours,
+      40 km, light, $200] : 449.0, ? !!python/tuple [swimming, 3 hours, 40 km, moderate, $5] : 222.0,
+    ? !!python/tuple [swimming, 3 hours, 40 km, moderate, $15] : 266.0, ? !!python/tuple [swimming, 3 hours, 40
+        km, moderate, $50] : 374.0, ? !!python/tuple [swimming, 3 hours, 40 km, moderate, $200] : 434.0,
+    ? !!python/tuple [swimming, 3 hours, 40 km, training, $5] : 192.0, ? !!python/tuple [swimming, 3 hours, 40 km,
+      training, $15] : 239.0, ? !!python/tuple [swimming, 3 hours, 40 km, training, $50] : 348.0,
+    ? !!python/tuple [swimming, 3 hours, 40 km, training, $200] : 415.0, ? !!python/tuple [swimming, 3 hours, 40
+        km, bootcamp, $5] : 172.0, ? !!python/tuple [swimming, 3 hours, 40 km, bootcamp, $15] : 217.0,
+    ? !!python/tuple [swimming, 3 hours, 40 km, bootcamp, $50] : 332.0, ? !!python/tuple [swimming, 3 hours, 40
+        km, bootcamp, $200] : 402.0, ? !!python/tuple [swimming, 5 hours, 0 km, light, $5] : 372.0,
+    ? !!python/tuple [swimming, 5 hours, 0 km, light, $15] : 409.0, ? !!python/tuple [swimming, 5 hours, 0 km, light,
+      $50] : 468.0, ? !!python/tuple [swimming, 5 hours, 0 km, light, $200] : 485.0, ? !!python/tuple [swimming,
+      5 hours, 0 km, moderate, $5] : 346.0, ? !!python/tuple [swimming, 5 hours, 0 km, moderate,
+      $15] : 385.0, ? !!python/tuple [swimming, 5 hours, 0 km, moderate, $50] : 457.0, ? !!python/tuple [swimming,
+      5 hours, 0 km, moderate, $200] : 480.0, ? !!python/tuple [swimming, 5 hours, 0 km, training,
+      $5] : 321.0, ? !!python/tuple [swimming, 5 hours, 0 km, training, $15] : 359.0, ? !!python/tuple [swimming,
+      5 hours, 0 km, training, $50] : 445.0, ? !!python/tuple [swimming, 5 hours, 0 km, training,
+      $200] : 473.0, ? !!python/tuple [swimming, 5 hours, 0 km, bootcamp, $5] : 301.0, ? !!python/tuple [swimming,
+      5 hours, 0 km, bootcamp, $15] : 342.0, ? !!python/tuple [swimming, 5 hours, 0 km, bootcamp,
+      $50] : 433.0, ? !!python/tuple [swimming, 5 hours, 0 km, bootcamp, $200] : 469.0, ? !!python/tuple [swimming,
+      5 hours, 1 km, light, $5] : 329.0, ? !!python/tuple [swimming, 5 hours, 1 km, light, $15] : 369.0,
+    ? !!python/tuple [swimming, 5 hours, 1 km, light, $50] : 448.0, ? !!python/tuple [swimming, 5 hours, 1 km, light,
+      $200] : 476.0, ? !!python/tuple [swimming, 5 hours, 1 km, moderate, $5] : 301.0, ? !!python/tuple [swimming,
+      5 hours, 1 km, moderate, $15] : 342.0, ? !!python/tuple [swimming, 5 hours, 1 km, moderate,
+      $50] : 433.0, ? !!python/tuple [swimming, 5 hours, 1 km, moderate, $200] : 469.0, ? !!python/tuple [swimming,
+      5 hours, 1 km, training, $5] : 271.0, ? !!python/tuple [swimming, 5 hours, 1 km, training,
+      $15] : 315.0, ? !!python/tuple [swimming, 5 hours, 1 km, training, $50] : 414.0, ? !!python/tuple [swimming,
+      5 hours, 1 km, training, $200] : 458.0, ? !!python/tuple [swimming, 5 hours, 1 km, bootcamp,
+      $5] : 252.0, ? !!python/tuple [swimming, 5 hours, 1 km, bootcamp, $15] : 297.0, ? !!python/tuple [swimming,
+      5 hours, 1 km, bootcamp, $50] : 399.0, ? !!python/tuple [swimming, 5 hours, 1 km, bootcamp,
+      $200] : 449.0, ? !!python/tuple [swimming, 5 hours, 5 km, light, $5] : 242.0, ? !!python/tuple [swimming,
+      5 hours, 5 km, light, $15] : 286.0, ? !!python/tuple [swimming, 5 hours, 5 km, light, $50]
+    : 392.0, ? !!python/tuple [swimming, 5 hours, 5 km, light, $200] : 446.0, ? !!python/tuple [swimming, 5 hours,
+      5 km, moderate, $5] : 212.0, ? !!python/tuple [swimming, 5 hours, 5 km, moderate, $15] : 257.0,
+    ? !!python/tuple [swimming, 5 hours, 5 km, moderate, $50] : 368.0, ? !!python/tuple [swimming, 5 hours, 5 km,
+      moderate, $200] : 428.0, ? !!python/tuple [swimming, 5 hours, 5 km, training, $5] : 181.0,
+    ? !!python/tuple [swimming, 5 hours, 5 km, training, $15] : 225.0, ? !!python/tuple [swimming, 5 hours, 5 km,
+      training, $50] : 341.0, ? !!python/tuple [swimming, 5 hours, 5 km, training, $200] : 410.0,
+    ? !!python/tuple [swimming, 5 hours, 5 km, bootcamp, $5] : 164.0, ? !!python/tuple [swimming, 5 hours, 5 km,
+      bootcamp, $15] : 207.0, ? !!python/tuple [swimming, 5 hours, 5 km, bootcamp, $50] : 325.0,
+    ? !!python/tuple [swimming, 5 hours, 5 km, bootcamp, $200] : 396.0, ? !!python/tuple [swimming, 5 hours, 40
+        km, light, $5] : 202.0, ? !!python/tuple [swimming, 5 hours, 40 km, light, $15] : 249.0,
+    ? !!python/tuple [swimming, 5 hours, 40 km, light, $50] : 358.0, ? !!python/tuple [swimming, 5 hours, 40 km,
+      light, $200] : 420.0, ? !!python/tuple [swimming, 5 hours, 40 km, moderate, $5] : 171.0, ? !!python/tuple [
+      swimming, 5 hours, 40 km, moderate, $15] : 216.0, ? !!python/tuple [swimming, 5 hours, 40 km,
+      moderate, $50] : 331.0, ? !!python/tuple [swimming, 5 hours, 40 km, moderate, $200] : 402.0,
+    ? !!python/tuple [swimming, 5 hours, 40 km, training, $5] : 143.0, ? !!python/tuple [swimming, 5 hours, 40 km,
+      training, $15] : 186.0, ? !!python/tuple [swimming, 5 hours, 40 km, training, $50] : 305.0,
+    ? !!python/tuple [swimming, 5 hours, 40 km, training, $200] : 377.0, ? !!python/tuple [swimming, 5 hours, 40
+        km, bootcamp, $5] : 129.0, ? !!python/tuple [swimming, 5 hours, 40 km, bootcamp, $15] : 168.0,
+    ? !!python/tuple [swimming, 5 hours, 40 km, bootcamp, $50] : 285.0, ? !!python/tuple [swimming, 5 hours, 40
+        km, bootcamp, $200] : 361.0, ? !!python/tuple [yoga, 30 min, 0 km, light, $5] : 225.0, ? !!python/tuple [
+      yoga, 30 min, 0 km, light, $15] : 271.0, ? !!python/tuple [yoga, 30 min, 0 km, light, $50]
+    : 379.0, ? !!python/tuple [yoga, 30 min, 0 km, light, $200] : 435.0, ? !!python/tuple [yoga, 30 min, 0 km, moderate,
+      $5] : 195.0, ? !!python/tuple [yoga, 30 min, 0 km, moderate, $15] : 242.0, ? !!python/tuple [yoga, 30 min,
+      0 km, moderate, $50] : 353.0, ? !!python/tuple [yoga, 30 min, 0 km, moderate, $200] : 417.0,
+    ? !!python/tuple [yoga, 30 min, 0 km, training, $5] : 167.0, ? !!python/tuple [yoga, 30 min, 0 km, training,
+      $15] : 212.0, ? !!python/tuple [yoga, 30 min, 0 km, training, $50] : 328.0, ? !!python/tuple [yoga, 30 min,
+      0 km, training, $200] : 397.0, ? !!python/tuple [yoga, 30 min, 0 km, bootcamp, $5] : 148.0,
+    ? !!python/tuple [yoga, 30 min, 0 km, bootcamp, $15] : 192.0, ? !!python/tuple [yoga, 30 min, 0 km, bootcamp,
+      $50] : 309.0, ? !!python/tuple [yoga, 30 min, 0 km, bootcamp, $200] : 382.0, ? !!python/tuple [yoga, 30 min,
+      1 km, light, $5] : 175.0, ? !!python/tuple [yoga, 30 min, 1 km, light, $15] : 221.0, ? !!python/tuple [yoga,
+      30 min, 1 km, light, $50] : 336.0, ? !!python/tuple [yoga, 30 min, 1 km, light, $200] : 406.0,
+    ? !!python/tuple [yoga, 30 min, 1 km, moderate, $5] : 147.0, ? !!python/tuple [yoga, 30 min, 1 km, moderate,
+      $15] : 191.0, ? !!python/tuple [yoga, 30 min, 1 km, moderate, $50] : 309.0, ? !!python/tuple [yoga, 30 min,
+      1 km, moderate, $200] : 381.0, ? !!python/tuple [yoga, 30 min, 1 km, training, $5] : 123.0,
+    ? !!python/tuple [yoga, 30 min, 1 km, training, $15] : 163.0, ? !!python/tuple [yoga, 30 min, 1 km, training,
+      $50] : 280.0, ? !!python/tuple [yoga, 30 min, 1 km, training, $200] : 355.0, ? !!python/tuple [yoga, 30 min,
+      1 km, bootcamp, $5] : 105.0, ? !!python/tuple [yoga, 30 min, 1 km, bootcamp, $15] : 143.0,
+    ? !!python/tuple [yoga, 30 min, 1 km, bootcamp, $50] : 259.0, ? !!python/tuple [yoga, 30 min, 1 km, bootcamp,
+      $200] : 340.0, ? !!python/tuple [yoga, 30 min, 5 km, light, $5] : 99.0, ? !!python/tuple [yoga, 30 min, 5
+        km, light, $15] : 137.0, ? !!python/tuple [yoga, 30 min, 5 km, light, $50] : 251.0, ? !!python/tuple [yoga,
+      30 min, 5 km, light, $200] : 330.0, ? !!python/tuple [yoga, 30 min, 5 km, moderate, $5] : 77.0,
+    ? !!python/tuple [yoga, 30 min, 5 km, moderate, $15] : 110.0, ? !!python/tuple [yoga, 30 min, 5 km, moderate,
+      $50] : 219.0, ? !!python/tuple [yoga, 30 min, 5 km, moderate, $200] : 303.0, ? !!python/tuple [yoga, 30 min,
+      5 km, training, $5] : 60.0, ? !!python/tuple [yoga, 30 min, 5 km, training, $15] : 88.0, ? !!python/tuple [
+      yoga, 30 min, 5 km, training, $50] : 189.0, ? !!python/tuple [yoga, 30 min, 5 km, training,
+      $200] : 272.0, ? !!python/tuple [yoga, 30 min, 5 km, bootcamp, $5] : 48.0, ? !!python/tuple [yoga, 30 min,
+      5 km, bootcamp, $15] : 74.0, ? !!python/tuple [yoga, 30 min, 5 km, bootcamp, $50] : 170.0,
+    ? !!python/tuple [yoga, 30 min, 5 km, bootcamp, $200] : 254.0, ? !!python/tuple [yoga, 30 min, 40 km, light,
+      $5] : 72.0, ? !!python/tuple [yoga, 30 min, 40 km, light, $15] : 102.0, ? !!python/tuple [yoga, 30 min, 40
+        km, light, $50] : 209.0, ? !!python/tuple [yoga, 30 min, 40 km, light, $200] : 292.0, ? !!python/tuple [
+      yoga, 30 min, 40 km, moderate, $5] : 54.0, ? !!python/tuple [yoga, 30 min, 40 km, moderate,
+      $15] : 81.0, ? !!python/tuple [yoga, 30 min, 40 km, moderate, $50] : 179.0, ? !!python/tuple [yoga, 30 min,
+      40 km, moderate, $200] : 262.0, ? !!python/tuple [yoga, 30 min, 40 km, training, $5] : 40.0,
+    ? !!python/tuple [yoga, 30 min, 40 km, training, $15] : 65.0, ? !!python/tuple [yoga, 30 min, 40 km, training,
+      $50] : 151.0, ? !!python/tuple [yoga, 30 min, 40 km, training, $200] : 233.0, ? !!python/tuple [yoga, 30 min,
+      40 km, bootcamp, $5] : 33.0, ? !!python/tuple [yoga, 30 min, 40 km, bootcamp, $15] : 51.0,
+    ? !!python/tuple [yoga, 30 min, 40 km, bootcamp, $50] : 134.0, ? !!python/tuple [yoga, 30 min, 40 km, bootcamp,
+      $200] : 214.0, ? !!python/tuple [yoga, 1 hour, 0 km, light, $5] : 286.0, ? !!python/tuple [yoga, 1 hour, 0
+        km, light, $15] : 329.0, ? !!python/tuple [yoga, 1 hour, 0 km, light, $50] : 421.0, ? !!python/tuple [yoga,
+      1 hour, 0 km, light, $200] : 462.0, ? !!python/tuple [yoga, 1 hour, 0 km, moderate, $5] : 256.0,
+    ? !!python/tuple [yoga, 1 hour, 0 km, moderate, $15] : 301.0, ? !!python/tuple [yoga, 1 hour, 0 km, moderate,
+      $50] : 403.0, ? !!python/tuple [yoga, 1 hour, 0 km, moderate, $200] : 450.0, ? !!python/tuple [yoga, 1 hour,
+      0 km, training, $5] : 224.0, ? !!python/tuple [yoga, 1 hour, 0 km, training, $15] : 271.0,
+    ? !!python/tuple [yoga, 1 hour, 0 km, training, $50] : 379.0, ? !!python/tuple [yoga, 1 hour, 0 km, training,
+      $200] : 435.0, ? !!python/tuple [yoga, 1 hour, 0 km, bootcamp, $5] : 206.0, ? !!python/tuple [yoga, 1 hour,
+      0 km, bootcamp, $15] : 252.0, ? !!python/tuple [yoga, 1 hour, 0 km, bootcamp, $50] : 362.0,
+    ? !!python/tuple [yoga, 1 hour, 0 km, bootcamp, $200] : 423.0, ? !!python/tuple [yoga, 1 hour, 1 km, light,
+      $5] : 237.0, ? !!python/tuple [yoga, 1 hour, 1 km, light, $15] : 282.0, ? !!python/tuple [yoga, 1 hour, 1
+        km, light, $50] : 387.0, ? !!python/tuple [yoga, 1 hour, 1 km, light, $200] : 442.0, ? !!python/tuple [
+      yoga, 1 hour, 1 km, moderate, $5] : 205.0, ? !!python/tuple [yoga, 1 hour, 1 km, moderate,
+      $15] : 252.0, ? !!python/tuple [yoga, 1 hour, 1 km, moderate, $50] : 362.0, ? !!python/tuple [yoga, 1 hour,
+      1 km, moderate, $200] : 423.0, ? !!python/tuple [yoga, 1 hour, 1 km, training, $5] : 175.0,
+    ? !!python/tuple [yoga, 1 hour, 1 km, training, $15] : 221.0, ? !!python/tuple [yoga, 1 hour, 1 km, training,
+      $50] : 336.0, ? !!python/tuple [yoga, 1 hour, 1 km, training, $200] : 406.0, ? !!python/tuple [yoga, 1 hour,
+      1 km, bootcamp, $5] : 158.0, ? !!python/tuple [yoga, 1 hour, 1 km, bootcamp, $15] : 201.0,
+    ? !!python/tuple [yoga, 1 hour, 1 km, bootcamp, $50] : 319.0, ? !!python/tuple [yoga, 1 hour, 1 km, bootcamp,
+      $200] : 391.0, ? !!python/tuple [yoga, 1 hour, 5 km, light, $5] : 148.0, ? !!python/tuple [yoga, 1 hour, 5
+        km, light, $15] : 192.0, ? !!python/tuple [yoga, 1 hour, 5 km, light, $50] : 309.0, ? !!python/tuple [yoga,
+      1 hour, 5 km, light, $200] : 382.0, ? !!python/tuple [yoga, 1 hour, 5 km, moderate, $5] : 123.0,
+    ? !!python/tuple [yoga, 1 hour, 5 km, moderate, $15] : 163.0, ? !!python/tuple [yoga, 1 hour, 5 km, moderate,
+      $50] : 280.0, ? !!python/tuple [yoga, 1 hour, 5 km, moderate, $200] : 355.0, ? !!python/tuple [yoga, 1 hour,
+      5 km, training, $5] : 99.0, ? !!python/tuple [yoga, 1 hour, 5 km, training, $15] : 137.0, ? !!python/tuple [
+      yoga, 1 hour, 5 km, training, $50] : 251.0, ? !!python/tuple [yoga, 1 hour, 5 km, training,
+      $200] : 330.0, ? !!python/tuple [yoga, 1 hour, 5 km, bootcamp, $5] : 85.0, ? !!python/tuple [yoga, 1 hour,
+      5 km, bootcamp, $15] : 119.0, ? !!python/tuple [yoga, 1 hour, 5 km, bootcamp, $50] : 227.0,
+    ? !!python/tuple [yoga, 1 hour, 5 km, bootcamp, $200] : 311.0, ? !!python/tuple [yoga, 1 hour, 40 km, light,
+      $5] : 114.0, ? !!python/tuple [yoga, 1 hour, 40 km, light, $15] : 153.0, ? !!python/tuple [yoga, 1 hour, 40
+        km, light, $50] : 269.0, ? !!python/tuple [yoga, 1 hour, 40 km, light, $200] : 347.0, ? !!python/tuple [
+      yoga, 1 hour, 40 km, moderate, $5] : 92.0, ? !!python/tuple [yoga, 1 hour, 40 km, moderate,
+      $15] : 128.0, ? !!python/tuple [yoga, 1 hour, 40 km, moderate, $50] : 241.0, ? !!python/tuple [yoga, 1 hour,
+      40 km, moderate, $200] : 322.0, ? !!python/tuple [yoga, 1 hour, 40 km, training, $5] : 72.0,
+    ? !!python/tuple [yoga, 1 hour, 40 km, training, $15] : 102.0, ? !!python/tuple [yoga, 1 hour, 40 km, training,
+      $50] : 209.0, ? !!python/tuple [yoga, 1 hour, 40 km, training, $200] : 292.0, ? !!python/tuple [yoga, 1 hour,
+      40 km, bootcamp, $5] : 60.0, ? !!python/tuple [yoga, 1 hour, 40 km, bootcamp, $15] : 88.0,
+    ? !!python/tuple [yoga, 1 hour, 40 km, bootcamp, $50] : 189.0, ? !!python/tuple [yoga, 1 hour, 40 km, bootcamp,
+      $200] : 272.0, ? !!python/tuple [yoga, 3 hours, 0 km, light, $5] : 310.0, ? !!python/tuple [yoga, 3 hours,
+      0 km, light, $15] : 350.0, ? !!python/tuple [yoga, 3 hours, 0 km, light, $50] : 436.0, ? !!python/tuple [
+      yoga, 3 hours, 0 km, light, $200] : 470.0, ? !!python/tuple [yoga, 3 hours, 0 km, moderate,
+      $5] : 282.0, ? !!python/tuple [yoga, 3 hours, 0 km, moderate, $15] : 326.0, ? !!python/tuple [yoga, 3 hours,
+      0 km, moderate, $50] : 418.0, ? !!python/tuple [yoga, 3 hours, 0 km, moderate, $200] : 461.0,
+    ? !!python/tuple [yoga, 3 hours, 0 km, training, $5] : 252.0, ? !!python/tuple [yoga, 3 hours, 0 km, training,
+      $15] : 297.0, ? !!python/tuple [yoga, 3 hours, 0 km, training, $50] : 399.0, ? !!python/tuple [yoga, 3 hours,
+      0 km, training, $200] : 449.0, ? !!python/tuple [yoga, 3 hours, 0 km, bootcamp, $5] : 230.0,
+    ? !!python/tuple [yoga, 3 hours, 0 km, bootcamp, $15] : 276.0, ? !!python/tuple [yoga, 3 hours, 0 km, bootcamp,
+      $50] : 383.0, ? !!python/tuple [yoga, 3 hours, 0 km, bootcamp, $200] : 438.0, ? !!python/tuple [yoga, 3 hours,
+      1 km, light, $5] : 260.0, ? !!python/tuple [yoga, 3 hours, 1 km, light, $15] : 306.0, ? !!python/tuple [yoga,
+      3 hours, 1 km, light, $50] : 407.0, ? !!python/tuple [yoga, 3 hours, 1 km, light, $200] : 453.0,
+    ? !!python/tuple [yoga, 3 hours, 1 km, moderate, $5] : 229.0, ? !!python/tuple [yoga, 3 hours, 1 km, moderate,
+      $15] : 276.0, ? !!python/tuple [yoga, 3 hours, 1 km, moderate, $50] : 383.0, ? !!python/tuple [yoga, 3 hours,
+      1 km, moderate, $200] : 438.0, ? !!python/tuple [yoga, 3 hours, 1 km, training, $5] : 200.0,
+    ? !!python/tuple [yoga, 3 hours, 1 km, training, $15] : 247.0, ? !!python/tuple [yoga, 3 hours, 1 km, training,
+      $50] : 357.0, ? !!python/tuple [yoga, 3 hours, 1 km, training, $200] : 420.0, ? !!python/tuple [yoga, 3 hours,
+      1 km, bootcamp, $5] : 180.0, ? !!python/tuple [yoga, 3 hours, 1 km, bootcamp, $15] : 224.0,
+    ? !!python/tuple [yoga, 3 hours, 1 km, bootcamp, $50] : 341.0, ? !!python/tuple [yoga, 3 hours, 1 km, bootcamp,
+      $200] : 410.0, ? !!python/tuple [yoga, 3 hours, 5 km, light, $5] : 171.0, ? !!python/tuple [yoga, 3 hours,
+      5 km, light, $15] : 216.0, ? !!python/tuple [yoga, 3 hours, 5 km, light, $50] : 331.0, ? !!python/tuple [
+      yoga, 3 hours, 5 km, light, $200] : 402.0, ? !!python/tuple [yoga, 3 hours, 5 km, moderate,
+      $5] : 142.0, ? !!python/tuple [yoga, 3 hours, 5 km, moderate, $15] : 185.0, ? !!python/tuple [yoga, 3 hours,
+      5 km, moderate, $50] : 304.0, ? !!python/tuple [yoga, 3 hours, 5 km, moderate, $200] : 376.0,
+    ? !!python/tuple [yoga, 3 hours, 5 km, training, $5] : 118.0, ? !!python/tuple [yoga, 3 hours, 5 km, training,
+      $15] : 158.0, ? !!python/tuple [yoga, 3 hours, 5 km, training, $50] : 273.0, ? !!python/tuple [yoga, 3 hours,
+      5 km, training, $200] : 351.0, ? !!python/tuple [yoga, 3 hours, 5 km, bootcamp, $5] : 102.0,
+    ? !!python/tuple [yoga, 3 hours, 5 km, bootcamp, $15] : 140.0, ? !!python/tuple [yoga, 3 hours, 5 km, bootcamp,
+      $50] : 255.0, ? !!python/tuple [yoga, 3 hours, 5 km, bootcamp, $200] : 335.0, ? !!python/tuple [yoga, 3 hours,
+      40 km, light, $5] : 136.0, ? !!python/tuple [yoga, 3 hours, 40 km, light, $15] : 175.0, ? !!python/tuple [
+      yoga, 3 hours, 40 km, light, $50] : 294.0, ? !!python/tuple [yoga, 3 hours, 40 km, light, $200]
+    : 370.0, ? !!python/tuple [yoga, 3 hours, 40 km, moderate, $5] : 109.0, ? !!python/tuple [yoga, 3 hours, 40
+        km, moderate, $15] : 147.0, ? !!python/tuple [yoga, 3 hours, 40 km, moderate, $50] : 263.0,
+    ? !!python/tuple [yoga, 3 hours, 40 km, moderate, $200] : 343.0, ? !!python/tuple [yoga, 3 hours, 40 km, training,
+      $5] : 88.0, ? !!python/tuple [yoga, 3 hours, 40 km, training, $15] : 123.0, ? !!python/tuple [yoga, 3 hours,
+      40 km, training, $50] : 235.0, ? !!python/tuple [yoga, 3 hours, 40 km, training, $200] : 316.0,
+    ? !!python/tuple [yoga, 3 hours, 40 km, bootcamp, $5] : 74.0, ? !!python/tuple [yoga, 3 hours, 40 km, bootcamp,
+      $15] : 105.0, ? !!python/tuple [yoga, 3 hours, 40 km, bootcamp, $50] : 215.0, ? !!python/tuple [yoga, 3 hours,
+      40 km, bootcamp, $200] : 298.0, ? !!python/tuple [yoga, 5 hours, 0 km, light, $5] : 261.0,
+    ? !!python/tuple [yoga, 5 hours, 0 km, light, $15] : 307.0, ? !!python/tuple [yoga, 5 hours, 0 km, light, $50]
+    : 408.0, ? !!python/tuple [yoga, 5 hours, 0 km, light, $200] : 454.0, ? !!python/tuple [yoga, 5 hours, 0 km,
+      moderate, $5] : 230.0, ? !!python/tuple [yoga, 5 hours, 0 km, moderate, $15] : 276.0, ? !!python/tuple [yoga,
+      5 hours, 0 km, moderate, $50] : 383.0, ? !!python/tuple [yoga, 5 hours, 0 km, moderate, $200]
+    : 438.0, ? !!python/tuple [yoga, 5 hours, 0 km, training, $5] : 201.0, ? !!python/tuple [yoga, 5 hours, 0 km,
+      training, $15] : 248.0, ? !!python/tuple [yoga, 5 hours, 0 km, training, $50] : 358.0, ? !!python/tuple [
+      yoga, 5 hours, 0 km, training, $200] : 420.0, ? !!python/tuple [yoga, 5 hours, 0 km, bootcamp,
+      $5] : 181.0, ? !!python/tuple [yoga, 5 hours, 0 km, bootcamp, $15] : 225.0, ? !!python/tuple [yoga, 5 hours,
+      0 km, bootcamp, $50] : 341.0, ? !!python/tuple [yoga, 5 hours, 0 km, bootcamp, $200] : 410.0,
+    ? !!python/tuple [yoga, 5 hours, 1 km, light, $5] : 211.0, ? !!python/tuple [yoga, 5 hours, 1 km, light, $15]
+    : 256.0, ? !!python/tuple [yoga, 5 hours, 1 km, light, $50] : 367.0, ? !!python/tuple [yoga, 5 hours, 1 km,
+      light, $200] : 427.0, ? !!python/tuple [yoga, 5 hours, 1 km, moderate, $5] : 180.0, ? !!python/tuple [yoga,
+      5 hours, 1 km, moderate, $15] : 224.0, ? !!python/tuple [yoga, 5 hours, 1 km, moderate, $50]
+    : 341.0, ? !!python/tuple [yoga, 5 hours, 1 km, moderate, $200] : 410.0, ? !!python/tuple [yoga, 5 hours, 1
+        km, training, $5] : 153.0, ? !!python/tuple [yoga, 5 hours, 1 km, training, $15] : 195.0,
+    ? !!python/tuple [yoga, 5 hours, 1 km, training, $50] : 313.0, ? !!python/tuple [yoga, 5 hours, 1 km, training,
+      $200] : 386.0, ? !!python/tuple [yoga, 5 hours, 1 km, bootcamp, $5] : 137.0, ? !!python/tuple [yoga, 5 hours,
+      1 km, bootcamp, $15] : 176.0, ? !!python/tuple [yoga, 5 hours, 1 km, bootcamp, $50] : 295.0,
+    ? !!python/tuple [yoga, 5 hours, 1 km, bootcamp, $200] : 370.0, ? !!python/tuple [yoga, 5 hours, 5 km, light,
+      $5] : 128.0, ? !!python/tuple [yoga, 5 hours, 5 km, light, $15] : 167.0, ? !!python/tuple [yoga, 5 hours,
+      5 km, light, $50] : 285.0, ? !!python/tuple [yoga, 5 hours, 5 km, light, $200] : 360.0, ? !!python/tuple [
+      yoga, 5 hours, 5 km, moderate, $5] : 102.0, ? !!python/tuple [yoga, 5 hours, 5 km, moderate,
+      $15] : 140.0, ? !!python/tuple [yoga, 5 hours, 5 km, moderate, $50] : 255.0, ? !!python/tuple [yoga, 5 hours,
+      5 km, moderate, $200] : 335.0, ? !!python/tuple [yoga, 5 hours, 5 km, training, $5] : 81.0,
+    ? !!python/tuple [yoga, 5 hours, 5 km, training, $15] : 115.0, ? !!python/tuple [yoga, 5 hours, 5 km, training,
+      $50] : 223.0, ? !!python/tuple [yoga, 5 hours, 5 km, training, $200] : 308.0, ? !!python/tuple [yoga, 5 hours,
+      5 km, bootcamp, $5] : 70.0, ? !!python/tuple [yoga, 5 hours, 5 km, bootcamp, $15] : 99.0, ? !!python/tuple [
+      yoga, 5 hours, 5 km, bootcamp, $50] : 204.0, ? !!python/tuple [yoga, 5 hours, 5 km, bootcamp,
+      $200] : 288.0, ? !!python/tuple [yoga, 5 hours, 40 km, light, $5] : 95.0, ? !!python/tuple [yoga, 5 hours,
+      40 km, light, $15] : 132.0, ? !!python/tuple [yoga, 5 hours, 40 km, light, $50] : 245.0, ? !!python/tuple [
+      yoga, 5 hours, 40 km, light, $200] : 327.0, ? !!python/tuple [yoga, 5 hours, 40 km, moderate,
+      $5] : 74.0, ? !!python/tuple [yoga, 5 hours, 40 km, moderate, $15] : 105.0, ? !!python/tuple [yoga, 5 hours,
+      40 km, moderate, $50] : 215.0, ? !!python/tuple [yoga, 5 hours, 40 km, moderate, $200] : 298.0,
+    ? !!python/tuple [yoga, 5 hours, 40 km, training, $5] : 58.0, ? !!python/tuple [yoga, 5 hours, 40 km, training,
+      $15] : 85.0, ? !!python/tuple [yoga, 5 hours, 40 km, training, $50] : 183.0, ? !!python/tuple [yoga, 5 hours,
+      40 km, training, $200] : 267.0, ? !!python/tuple [yoga, 5 hours, 40 km, bootcamp, $5] : 46.0,
+    ? !!python/tuple [yoga, 5 hours, 40 km, bootcamp, $15] : 72.0, ? !!python/tuple [yoga, 5 hours, 40 km, bootcamp,
+      $50] : 166.0, ? !!python/tuple [yoga, 5 hours, 40 km, bootcamp, $200] : 250.0, ? !!python/tuple [aerobics,
+      30 min, 0 km, light, $5] : 168.0, ? !!python/tuple [aerobics, 30 min, 0 km, light, $15] : 213.0,
+    ? !!python/tuple [aerobics, 30 min, 0 km, light, $50] : 328.0, ? !!python/tuple [aerobics, 30 min, 0 km, light,
+      $200] : 398.0, ? !!python/tuple [aerobics, 30 min, 0 km, moderate, $5] : 140.0, ? !!python/tuple [aerobics,
+      30 min, 0 km, moderate, $15] : 181.0, ? !!python/tuple [aerobics, 30 min, 0 km, moderate, $50]
+    : 300.0, ? !!python/tuple [aerobics, 30 min, 0 km, moderate, $200] : 373.0, ? !!python/tuple [aerobics, 30 min,
+      0 km, training, $5] : 115.0, ? !!python/tuple [aerobics, 30 min, 0 km, training, $15] : 154.0,
+    ? !!python/tuple [aerobics, 30 min, 0 km, training, $50] : 270.0, ? !!python/tuple [aerobics, 30 min, 0 km,
+      training, $200] : 347.0, ? !!python/tuple [aerobics, 30 min, 0 km, bootcamp, $5] : 100.0, ? !!python/tuple [
+      aerobics, 30 min, 0 km, bootcamp, $15] : 138.0, ? !!python/tuple [aerobics, 30 min, 0 km, bootcamp,
+      $50] : 251.0, ? !!python/tuple [aerobics, 30 min, 0 km, bootcamp, $200] : 330.0, ? !!python/tuple [aerobics,
+      30 min, 1 km, light, $5] : 123.0, ? !!python/tuple [aerobics, 30 min, 1 km, light, $15] : 163.0,
+    ? !!python/tuple [aerobics, 30 min, 1 km, light, $50] : 280.0, ? !!python/tuple [aerobics, 30 min, 1 km, light,
+      $200] : 355.0, ? !!python/tuple [aerobics, 30 min, 1 km, moderate, $5] : 99.0, ? !!python/tuple [aerobics,
+      30 min, 1 km, moderate, $15] : 137.0, ? !!python/tuple [aerobics, 30 min, 1 km, moderate, $50]
+    : 251.0, ? !!python/tuple [aerobics, 30 min, 1 km, moderate, $200] : 330.0, ? !!python/tuple [aerobics, 30 min,
+      1 km, training, $5] : 77.0, ? !!python/tuple [aerobics, 30 min, 1 km, training, $15] : 110.0,
+    ? !!python/tuple [aerobics, 30 min, 1 km, training, $50] : 219.0, ? !!python/tuple [aerobics, 30 min, 1 km,
+      training, $200] : 303.0, ? !!python/tuple [aerobics, 30 min, 1 km, bootcamp, $5] : 67.0, ? !!python/tuple [
+      aerobics, 30 min, 1 km, bootcamp, $15] : 95.0, ? !!python/tuple [aerobics, 30 min, 1 km, bootcamp,
+      $50] : 199.0, ? !!python/tuple [aerobics, 30 min, 1 km, bootcamp, $200] : 284.0, ? !!python/tuple [aerobics,
+      30 min, 5 km, light, $5] : 61.0, ? !!python/tuple [aerobics, 30 min, 5 km, light, $15] : 89.0,
+    ? !!python/tuple [aerobics, 30 min, 5 km, light, $50] : 190.0, ? !!python/tuple [aerobics, 30 min, 5 km, light,
+      $200] : 272.0, ? !!python/tuple [aerobics, 30 min, 5 km, moderate, $5] : 44.0, ? !!python/tuple [aerobics,
+      30 min, 5 km, moderate, $15] : 71.0, ? !!python/tuple [aerobics, 30 min, 5 km, moderate, $50]
+    : 162.0, ? !!python/tuple [aerobics, 30 min, 5 km, moderate, $200] : 244.0, ? !!python/tuple [aerobics, 30 min,
+      5 km, training, $5] : 33.0, ? !!python/tuple [aerobics, 30 min, 5 km, training, $15] : 51.0,
+    ? !!python/tuple [aerobics, 30 min, 5 km, training, $50] : 134.0, ? !!python/tuple [aerobics, 30 min, 5 km,
+      training, $200] : 214.0, ? !!python/tuple [aerobics, 30 min, 5 km, bootcamp, $5] : 27.0, ? !!python/tuple [
+      aerobics, 30 min, 5 km, bootcamp, $15] : 42.0, ? !!python/tuple [aerobics, 30 min, 5 km, bootcamp,
+      $50] : 117.0, ? !!python/tuple [aerobics, 30 min, 5 km, bootcamp, $200] : 193.0, ? !!python/tuple [aerobics,
+      30 min, 40 km, light, $5] : 41.0, ? !!python/tuple [aerobics, 30 min, 40 km, light, $15] : 65.0,
+    ? !!python/tuple [aerobics, 30 min, 40 km, light, $50] : 152.0, ? !!python/tuple [aerobics, 30 min, 40 km, light,
+      $200] : 234.0, ? !!python/tuple [aerobics, 30 min, 40 km, moderate, $5] : 31.0, ? !!python/tuple [aerobics,
+      30 min, 40 km, moderate, $15] : 47.0, ? !!python/tuple [aerobics, 30 min, 40 km, moderate,
+      $50] : 127.0, ? !!python/tuple [aerobics, 30 min, 40 km, moderate, $200] : 203.0, ? !!python/tuple [aerobics,
+      30 min, 40 km, training, $5] : 21.0, ? !!python/tuple [aerobics, 30 min, 40 km, training, $15]
+    : 35.0, ? !!python/tuple [aerobics, 30 min, 40 km, training, $50] : 101.0, ? !!python/tuple [aerobics, 30 min,
+      40 km, training, $200] : 173.0, ? !!python/tuple [aerobics, 30 min, 40 km, bootcamp, $5] : 16.0,
+    ? !!python/tuple [aerobics, 30 min, 40 km, bootcamp, $15] : 30.0, ? !!python/tuple [aerobics, 30 min, 40 km,
+      bootcamp, $50] : 87.0, ? !!python/tuple [aerobics, 30 min, 40 km, bootcamp, $200] : 156.0,
+    ? !!python/tuple [aerobics, 1 hour, 0 km, light, $5] : 225.0, ? !!python/tuple [aerobics, 1 hour, 0 km, light,
+      $15] : 271.0, ? !!python/tuple [aerobics, 1 hour, 0 km, light, $50] : 379.0, ? !!python/tuple [aerobics, 1
+        hour, 0 km, light, $200] : 435.0, ? !!python/tuple [aerobics, 1 hour, 0 km, moderate, $5]
+    : 195.0, ? !!python/tuple [aerobics, 1 hour, 0 km, moderate, $15] : 242.0, ? !!python/tuple [aerobics, 1 hour,
+      0 km, moderate, $50] : 353.0, ? !!python/tuple [aerobics, 1 hour, 0 km, moderate, $200] : 417.0,
+    ? !!python/tuple [aerobics, 1 hour, 0 km, training, $5] : 167.0, ? !!python/tuple [aerobics, 1 hour, 0 km, training,
+      $15] : 212.0, ? !!python/tuple [aerobics, 1 hour, 0 km, training, $50] : 328.0, ? !!python/tuple [aerobics,
+      1 hour, 0 km, training, $200] : 397.0, ? !!python/tuple [aerobics, 1 hour, 0 km, bootcamp,
+      $5] : 148.0, ? !!python/tuple [aerobics, 1 hour, 0 km, bootcamp, $15] : 192.0, ? !!python/tuple [aerobics,
+      1 hour, 0 km, bootcamp, $50] : 309.0, ? !!python/tuple [aerobics, 1 hour, 0 km, bootcamp, $200]
+    : 382.0, ? !!python/tuple [aerobics, 1 hour, 1 km, light, $5] : 175.0, ? !!python/tuple [aerobics, 1 hour, 1
+        km, light, $15] : 221.0, ? !!python/tuple [aerobics, 1 hour, 1 km, light, $50] : 336.0, ? !!python/tuple [
+      aerobics, 1 hour, 1 km, light, $200] : 406.0, ? !!python/tuple [aerobics, 1 hour, 1 km, moderate,
+      $5] : 147.0, ? !!python/tuple [aerobics, 1 hour, 1 km, moderate, $15] : 191.0, ? !!python/tuple [aerobics,
+      1 hour, 1 km, moderate, $50] : 309.0, ? !!python/tuple [aerobics, 1 hour, 1 km, moderate, $200]
+    : 381.0, ? !!python/tuple [aerobics, 1 hour, 1 km, training, $5] : 123.0, ? !!python/tuple [aerobics, 1 hour,
+      1 km, training, $15] : 163.0, ? !!python/tuple [aerobics, 1 hour, 1 km, training, $50] : 280.0,
+    ? !!python/tuple [aerobics, 1 hour, 1 km, training, $200] : 355.0, ? !!python/tuple [aerobics, 1 hour, 1 km,
+      bootcamp, $5] : 105.0, ? !!python/tuple [aerobics, 1 hour, 1 km, bootcamp, $15] : 143.0, ? !!python/tuple [
+      aerobics, 1 hour, 1 km, bootcamp, $50] : 259.0, ? !!python/tuple [aerobics, 1 hour, 1 km, bootcamp,
+      $200] : 340.0, ? !!python/tuple [aerobics, 1 hour, 5 km, light, $5] : 99.0, ? !!python/tuple [aerobics, 1
+        hour, 5 km, light, $15] : 137.0, ? !!python/tuple [aerobics, 1 hour, 5 km, light, $50] : 251.0,
+    ? !!python/tuple [aerobics, 1 hour, 5 km, light, $200] : 330.0, ? !!python/tuple [aerobics, 1 hour, 5 km, moderate,
+      $5] : 77.0, ? !!python/tuple [aerobics, 1 hour, 5 km, moderate, $15] : 110.0, ? !!python/tuple [aerobics,
+      1 hour, 5 km, moderate, $50] : 219.0, ? !!python/tuple [aerobics, 1 hour, 5 km, moderate, $200]
+    : 303.0, ? !!python/tuple [aerobics, 1 hour, 5 km, training, $5] : 60.0, ? !!python/tuple [aerobics, 1 hour,
+      5 km, training, $15] : 88.0, ? !!python/tuple [aerobics, 1 hour, 5 km, training, $50] : 189.0,
+    ? !!python/tuple [aerobics, 1 hour, 5 km, training, $200] : 272.0, ? !!python/tuple [aerobics, 1 hour, 5 km,
+      bootcamp, $5] : 48.0, ? !!python/tuple [aerobics, 1 hour, 5 km, bootcamp, $15] : 74.0, ? !!python/tuple [
+      aerobics, 1 hour, 5 km, bootcamp, $50] : 170.0, ? !!python/tuple [aerobics, 1 hour, 5 km, bootcamp,
+      $200] : 254.0, ? !!python/tuple [aerobics, 1 hour, 40 km, light, $5] : 72.0, ? !!python/tuple [aerobics, 1
+        hour, 40 km, light, $15] : 102.0, ? !!python/tuple [aerobics, 1 hour, 40 km, light, $50]
+    : 209.0, ? !!python/tuple [aerobics, 1 hour, 40 km, light, $200] : 292.0, ? !!python/tuple [aerobics, 1 hour,
+      40 km, moderate, $5] : 54.0, ? !!python/tuple [aerobics, 1 hour, 40 km, moderate, $15] : 81.0,
+    ? !!python/tuple [aerobics, 1 hour, 40 km, moderate, $50] : 179.0, ? !!python/tuple [aerobics, 1 hour, 40 km,
+      moderate, $200] : 262.0, ? !!python/tuple [aerobics, 1 hour, 40 km, training, $5] : 40.0, ? !!python/tuple [
+      aerobics, 1 hour, 40 km, training, $15] : 65.0, ? !!python/tuple [aerobics, 1 hour, 40 km,
+      training, $50] : 151.0, ? !!python/tuple [aerobics, 1 hour, 40 km, training, $200] : 233.0,
+    ? !!python/tuple [aerobics, 1 hour, 40 km, bootcamp, $5] : 33.0, ? !!python/tuple [aerobics, 1 hour, 40 km,
+      bootcamp, $15] : 51.0, ? !!python/tuple [aerobics, 1 hour, 40 km, bootcamp, $50] : 134.0, ? !!python/tuple [
+      aerobics, 1 hour, 40 km, bootcamp, $200] : 214.0, ? !!python/tuple [aerobics, 3 hours, 0 km,
+      light, $5] : 252.0, ? !!python/tuple [aerobics, 3 hours, 0 km, light, $15] : 297.0, ? !!python/tuple [aerobics,
+      3 hours, 0 km, light, $50] : 399.0, ? !!python/tuple [aerobics, 3 hours, 0 km, light, $200]
+    : 449.0, ? !!python/tuple [aerobics, 3 hours, 0 km, moderate, $5] : 222.0, ? !!python/tuple [aerobics, 3 hours,
+      0 km, moderate, $15] : 266.0, ? !!python/tuple [aerobics, 3 hours, 0 km, moderate, $50] : 374.0,
+    ? !!python/tuple [aerobics, 3 hours, 0 km, moderate, $200] : 434.0, ? !!python/tuple [aerobics, 3 hours, 0 km,
+      training, $5] : 192.0, ? !!python/tuple [aerobics, 3 hours, 0 km, training, $15] : 239.0, ? !!python/tuple [
+      aerobics, 3 hours, 0 km, training, $50] : 348.0, ? !!python/tuple [aerobics, 3 hours, 0 km,
+      training, $200] : 415.0, ? !!python/tuple [aerobics, 3 hours, 0 km, bootcamp, $5] : 172.0,
+    ? !!python/tuple [aerobics, 3 hours, 0 km, bootcamp, $15] : 217.0, ? !!python/tuple [aerobics, 3 hours, 0 km,
+      bootcamp, $50] : 332.0, ? !!python/tuple [aerobics, 3 hours, 0 km, bootcamp, $200] : 402.0,
+    ? !!python/tuple [aerobics, 3 hours, 1 km, light, $5] : 202.0, ? !!python/tuple [aerobics, 3 hours, 1 km, light,
+      $15] : 249.0, ? !!python/tuple [aerobics, 3 hours, 1 km, light, $50] : 358.0, ? !!python/tuple [aerobics,
+      3 hours, 1 km, light, $200] : 420.0, ? !!python/tuple [aerobics, 3 hours, 1 km, moderate, $5]
+    : 171.0, ? !!python/tuple [aerobics, 3 hours, 1 km, moderate, $15] : 216.0, ? !!python/tuple [aerobics, 3 hours,
+      1 km, moderate, $50] : 331.0, ? !!python/tuple [aerobics, 3 hours, 1 km, moderate, $200] : 402.0,
+    ? !!python/tuple [aerobics, 3 hours, 1 km, training, $5] : 143.0, ? !!python/tuple [aerobics, 3 hours, 1 km,
+      training, $15] : 186.0, ? !!python/tuple [aerobics, 3 hours, 1 km, training, $50] : 305.0,
+    ? !!python/tuple [aerobics, 3 hours, 1 km, training, $200] : 377.0, ? !!python/tuple [aerobics, 3 hours, 1 km,
+      bootcamp, $5] : 129.0, ? !!python/tuple [aerobics, 3 hours, 1 km, bootcamp, $15] : 168.0, ? !!python/tuple [
+      aerobics, 3 hours, 1 km, bootcamp, $50] : 285.0, ? !!python/tuple [aerobics, 3 hours, 1 km,
+      bootcamp, $200] : 361.0, ? !!python/tuple [aerobics, 3 hours, 5 km, light, $5] : 119.0, ? !!python/tuple [
+      aerobics, 3 hours, 5 km, light, $15] : 159.0, ? !!python/tuple [aerobics, 3 hours, 5 km, light,
+      $50] : 273.0, ? !!python/tuple [aerobics, 3 hours, 5 km, light, $200] : 351.0, ? !!python/tuple [aerobics,
+      3 hours, 5 km, moderate, $5] : 96.0, ? !!python/tuple [aerobics, 3 hours, 5 km, moderate, $15]
+    : 133.0, ? !!python/tuple [aerobics, 3 hours, 5 km, moderate, $50] : 246.0, ? !!python/tuple [aerobics, 3 hours,
+      5 km, moderate, $200] : 327.0, ? !!python/tuple [aerobics, 3 hours, 5 km, training, $5] : 75.0,
+    ? !!python/tuple [aerobics, 3 hours, 5 km, training, $15] : 106.0, ? !!python/tuple [aerobics, 3 hours, 5 km,
+      training, $50] : 215.0, ? !!python/tuple [aerobics, 3 hours, 5 km, training, $200] : 299.0,
+    ? !!python/tuple [aerobics, 3 hours, 5 km, bootcamp, $5] : 65.0, ? !!python/tuple [aerobics, 3 hours, 5 km,
+      bootcamp, $15] : 93.0, ? !!python/tuple [aerobics, 3 hours, 5 km, bootcamp, $50] : 194.0, ? !!python/tuple [
+      aerobics, 3 hours, 5 km, bootcamp, $200] : 279.0, ? !!python/tuple [aerobics, 3 hours, 40 km,
+      light, $5] : 90.0, ? !!python/tuple [aerobics, 3 hours, 40 km, light, $15] : 125.0, ? !!python/tuple [aerobics,
+      3 hours, 40 km, light, $50] : 236.0, ? !!python/tuple [aerobics, 3 hours, 40 km, light, $200]
+    : 318.0, ? !!python/tuple [aerobics, 3 hours, 40 km, moderate, $5] : 71.0, ? !!python/tuple [aerobics, 3 hours,
+      40 km, moderate, $15] : 100.0, ? !!python/tuple [aerobics, 3 hours, 40 km, moderate, $50] : 204.0,
+    ? !!python/tuple [aerobics, 3 hours, 40 km, moderate, $200] : 288.0, ? !!python/tuple [aerobics, 3 hours, 40
+        km, training, $5] : 52.0, ? !!python/tuple [aerobics, 3 hours, 40 km, training, $15] : 78.0,
+    ? !!python/tuple [aerobics, 3 hours, 40 km, training, $50] : 174.0, ? !!python/tuple [aerobics, 3 hours, 40
+        km, training, $200] : 258.0, ? !!python/tuple [aerobics, 3 hours, 40 km, bootcamp, $5] : 43.0,
+    ? !!python/tuple [aerobics, 3 hours, 40 km, bootcamp, $15] : 68.0, ? !!python/tuple [aerobics, 3 hours, 40 km,
+      bootcamp, $50] : 157.0, ? !!python/tuple [aerobics, 3 hours, 40 km, bootcamp, $200] : 240.0,
+    ? !!python/tuple [aerobics, 5 hours, 0 km, light, $5] : 202.0, ? !!python/tuple [aerobics, 5 hours, 0 km, light,
+      $15] : 249.0, ? !!python/tuple [aerobics, 5 hours, 0 km, light, $50] : 358.0, ? !!python/tuple [aerobics,
+      5 hours, 0 km, light, $200] : 420.0, ? !!python/tuple [aerobics, 5 hours, 0 km, moderate, $5]
+    : 171.0, ? !!python/tuple [aerobics, 5 hours, 0 km, moderate, $15] : 216.0, ? !!python/tuple [aerobics, 5 hours,
+      0 km, moderate, $50] : 331.0, ? !!python/tuple [aerobics, 5 hours, 0 km, moderate, $200] : 402.0,
+    ? !!python/tuple [aerobics, 5 hours, 0 km, training, $5] : 143.0, ? !!python/tuple [aerobics, 5 hours, 0 km,
+      training, $15] : 186.0, ? !!python/tuple [aerobics, 5 hours, 0 km, training, $50] : 305.0,
+    ? !!python/tuple [aerobics, 5 hours, 0 km, training, $200] : 377.0, ? !!python/tuple [aerobics, 5 hours, 0 km,
+      bootcamp, $5] : 129.0, ? !!python/tuple [aerobics, 5 hours, 0 km, bootcamp, $15] : 168.0, ? !!python/tuple [
+      aerobics, 5 hours, 0 km, bootcamp, $50] : 285.0, ? !!python/tuple [aerobics, 5 hours, 0 km,
+      bootcamp, $200] : 361.0, ? !!python/tuple [aerobics, 5 hours, 1 km, light, $5] : 153.0, ? !!python/tuple [
+      aerobics, 5 hours, 1 km, light, $15] : 195.0, ? !!python/tuple [aerobics, 5 hours, 1 km, light,
+      $50] : 313.0, ? !!python/tuple [aerobics, 5 hours, 1 km, light, $200] : 386.0, ? !!python/tuple [aerobics,
+      5 hours, 1 km, moderate, $5] : 128.0, ? !!python/tuple [aerobics, 5 hours, 1 km, moderate,
+      $15] : 167.0, ? !!python/tuple [aerobics, 5 hours, 1 km, moderate, $50] : 285.0, ? !!python/tuple [aerobics,
+      5 hours, 1 km, moderate, $200] : 360.0, ? !!python/tuple [aerobics, 5 hours, 1 km, training,
+      $5] : 102.0, ? !!python/tuple [aerobics, 5 hours, 1 km, training, $15] : 140.0, ? !!python/tuple [aerobics,
+      5 hours, 1 km, training, $50] : 255.0, ? !!python/tuple [aerobics, 5 hours, 1 km, training,
+      $200] : 335.0, ? !!python/tuple [aerobics, 5 hours, 1 km, bootcamp, $5] : 89.0, ? !!python/tuple [aerobics,
+      5 hours, 1 km, bootcamp, $15] : 124.0, ? !!python/tuple [aerobics, 5 hours, 1 km, bootcamp,
+      $50] : 236.0, ? !!python/tuple [aerobics, 5 hours, 1 km, bootcamp, $200] : 317.0, ? !!python/tuple [aerobics,
+      5 hours, 5 km, light, $5] : 81.0, ? !!python/tuple [aerobics, 5 hours, 5 km, light, $15] : 115.0,
+    ? !!python/tuple [aerobics, 5 hours, 5 km, light, $50] : 223.0, ? !!python/tuple [aerobics, 5 hours, 5 km, light,
+      $200] : 308.0, ? !!python/tuple [aerobics, 5 hours, 5 km, moderate, $5] : 65.0, ? !!python/tuple [aerobics,
+      5 hours, 5 km, moderate, $15] : 93.0, ? !!python/tuple [aerobics, 5 hours, 5 km, moderate,
+      $50] : 194.0, ? !!python/tuple [aerobics, 5 hours, 5 km, moderate, $200] : 279.0, ? !!python/tuple [aerobics,
+      5 hours, 5 km, training, $5] : 46.0, ? !!python/tuple [aerobics, 5 hours, 5 km, training, $15]
+    : 72.0, ? !!python/tuple [aerobics, 5 hours, 5 km, training, $50] : 166.0, ? !!python/tuple [aerobics, 5 hours,
+      5 km, training, $200] : 250.0, ? !!python/tuple [aerobics, 5 hours, 5 km, bootcamp, $5] : 38.0,
+    ? !!python/tuple [aerobics, 5 hours, 5 km, bootcamp, $15] : 61.0, ? !!python/tuple [aerobics, 5 hours, 5 km,
+      bootcamp, $50] : 146.0, ? !!python/tuple [aerobics, 5 hours, 5 km, bootcamp, $200] : 226.0,
+    ? !!python/tuple [aerobics, 5 hours, 40 km, light, $5] : 59.0, ? !!python/tuple [aerobics, 5 hours, 40 km, light,
+      $15] : 85.0, ? !!python/tuple [aerobics, 5 hours, 40 km, light, $50] : 184.0, ? !!python/tuple [aerobics,
+      5 hours, 40 km, light, $200] : 268.0, ? !!python/tuple [aerobics, 5 hours, 40 km, moderate,
+      $5] : 42.0, ? !!python/tuple [aerobics, 5 hours, 40 km, moderate, $15] : 68.0, ? !!python/tuple [aerobics,
+      5 hours, 40 km, moderate, $50] : 157.0, ? !!python/tuple [aerobics, 5 hours, 40 km, moderate,
+      $200] : 240.0, ? !!python/tuple [aerobics, 5 hours, 40 km, training, $5] : 32.0, ? !!python/tuple [aerobics,
+      5 hours, 40 km, training, $15] : 50.0, ? !!python/tuple [aerobics, 5 hours, 40 km, training,
+      $50] : 131.0, ? !!python/tuple [aerobics, 5 hours, 40 km, training, $200] : 208.0, ? !!python/tuple [aerobics,
+      5 hours, 40 km, bootcamp, $5] : 25.0, ? !!python/tuple [aerobics, 5 hours, 40 km, bootcamp,
+      $15] : 40.0, ? !!python/tuple [aerobics, 5 hours, 40 km, bootcamp, $50] : 113.0, ? !!python/tuple [aerobics,
+      5 hours, 40 km, bootcamp, $200] : 188.0, ? !!python/tuple [running, 30 min, 0 km, light, $5]
+    : 93.0, ? !!python/tuple [running, 30 min, 0 km, light, $15] : 129.0, ? !!python/tuple [running, 30 min, 0 km,
+      light, $50] : 241.0, ? !!python/tuple [running, 30 min, 0 km, light, $200] : 323.0, ? !!python/tuple [running,
+      30 min, 0 km, moderate, $5] : 73.0, ? !!python/tuple [running, 30 min, 0 km, moderate, $15]
+    : 103.0, ? !!python/tuple [running, 30 min, 0 km, moderate, $50] : 210.0, ? !!python/tuple [running, 30 min,
+      0 km, moderate, $200] : 293.0, ? !!python/tuple [running, 30 min, 0 km, training, $5] : 55.0,
+    ? !!python/tuple [running, 30 min, 0 km, training, $15] : 81.0, ? !!python/tuple [running, 30 min, 0 km, training,
+      $50] : 179.0, ? !!python/tuple [running, 30 min, 0 km, training, $200] : 262.0, ? !!python/tuple [running,
+      30 min, 0 km, bootcamp, $5] : 44.0, ? !!python/tuple [running, 30 min, 0 km, bootcamp, $15]
+    : 71.0, ? !!python/tuple [running, 30 min, 0 km, bootcamp, $50] : 162.0, ? !!python/tuple [running, 30 min,
+      0 km, bootcamp, $200] : 244.0, ? !!python/tuple [running, 30 min, 1 km, light, $5] : 61.0,
+    ? !!python/tuple [running, 30 min, 1 km, light, $15] : 89.0, ? !!python/tuple [running, 30 min, 1 km, light,
+      $50] : 190.0, ? !!python/tuple [running, 30 min, 1 km, light, $200] : 272.0, ? !!python/tuple [running, 30
+        min, 1 km, moderate, $5] : 44.0, ? !!python/tuple [running, 30 min, 1 km, moderate, $15]
+    : 71.0, ? !!python/tuple [running, 30 min, 1 km, moderate, $50] : 162.0, ? !!python/tuple [running, 30 min,
+      1 km, moderate, $200] : 244.0, ? !!python/tuple [running, 30 min, 1 km, training, $5] : 33.0,
+    ? !!python/tuple [running, 30 min, 1 km, training, $15] : 51.0, ? !!python/tuple [running, 30 min, 1 km, training,
+      $50] : 134.0, ? !!python/tuple [running, 30 min, 1 km, training, $200] : 214.0, ? !!python/tuple [running,
+      30 min, 1 km, bootcamp, $5] : 27.0, ? !!python/tuple [running, 30 min, 1 km, bootcamp, $15]
+    : 42.0, ? !!python/tuple [running, 30 min, 1 km, bootcamp, $50] : 117.0, ? !!python/tuple [running, 30 min,
+      1 km, bootcamp, $200] : 193.0, ? !!python/tuple [running, 30 min, 5 km, light, $5] : 23.0,
+    ? !!python/tuple [running, 30 min, 5 km, light, $15] : 38.0, ? !!python/tuple [running, 30 min, 5 km, light,
+      $50] : 108.0, ? !!python/tuple [running, 30 min, 5 km, light, $200] : 182.0, ? !!python/tuple [running, 30
+        min, 5 km, moderate, $5] : 15.0, ? !!python/tuple [running, 30 min, 5 km, moderate, $15]
+    : 29.0, ? !!python/tuple [running, 30 min, 5 km, moderate, $50] : 87.0, ? !!python/tuple [running, 30 min, 5
+        km, moderate, $200] : 156.0, ? !!python/tuple [running, 30 min, 5 km, training, $5] : 8.0,
+    ? !!python/tuple [running, 30 min, 5 km, training, $15] : 20.0, ? !!python/tuple [running, 30 min, 5 km, training,
+      $50] : 69.0, ? !!python/tuple [running, 30 min, 5 km, training, $200] : 130.0, ? !!python/tuple [running,
+      30 min, 5 km, bootcamp, $5] : 4.0, ? !!python/tuple [running, 30 min, 5 km, bootcamp, $15]
+    : 13.0, ? !!python/tuple [running, 30 min, 5 km, bootcamp, $50] : 57.0, ? !!python/tuple [running, 30 min, 5
+        km, bootcamp, $200] : 112.0, ? !!python/tuple [running, 30 min, 40 km, light, $5] : 12.0,
+    ? !!python/tuple [running, 30 min, 40 km, light, $15] : 26.0, ? !!python/tuple [running, 30 min, 40 km, light,
+      $50] : 80.0, ? !!python/tuple [running, 30 min, 40 km, light, $200] : 145.0, ? !!python/tuple [running, 30
+        min, 40 km, moderate, $5] : 6.0, ? !!python/tuple [running, 30 min, 40 km, moderate, $15]
+    : 17.0, ? !!python/tuple [running, 30 min, 40 km, moderate, $50] : 63.0, ? !!python/tuple [running, 30 min,
+      40 km, moderate, $200] : 121.0, ? !!python/tuple [running, 30 min, 40 km, training, $5] : 1.0,
+    ? !!python/tuple [running, 30 min, 40 km, training, $15] : 9.0, ? !!python/tuple [running, 30 min, 40 km, training,
+      $50] : 45.0, ? !!python/tuple [running, 30 min, 40 km, training, $200] : 97.0, ? !!python/tuple [running,
+      30 min, 40 km, bootcamp, $5] : 0.0, ? !!python/tuple [running, 30 min, 40 km, bootcamp, $15]
+    : 5.0, ? !!python/tuple [running, 30 min, 40 km, bootcamp, $50] : 37.0, ? !!python/tuple [running, 30 min, 40
+        km, bootcamp, $200] : 83.0, ? !!python/tuple [running, 1 hour, 0 km, light, $5] : 140.0,
+    ? !!python/tuple [running, 1 hour, 0 km, light, $15] : 181.0, ? !!python/tuple [running, 1 hour, 0 km, light,
+      $50] : 300.0, ? !!python/tuple [running, 1 hour, 0 km, light, $200] : 373.0, ? !!python/tuple [running, 1
+        hour, 0 km, moderate, $5] : 115.0, ? !!python/tuple [running, 1 hour, 0 km, moderate, $15]
+    : 154.0, ? !!python/tuple [running, 1 hour, 0 km, moderate, $50] : 270.0, ? !!python/tuple [running, 1 hour,
+      0 km, moderate, $200] : 347.0, ? !!python/tuple [running, 1 hour, 0 km, training, $5] : 93.0,
+    ? !!python/tuple [running, 1 hour, 0 km, training, $15] : 129.0, ? !!python/tuple [running, 1 hour, 0 km, training,
+      $50] : 241.0, ? !!python/tuple [running, 1 hour, 0 km, training, $200] : 323.0, ? !!python/tuple [running,
+      1 hour, 0 km, bootcamp, $5] : 78.0, ? !!python/tuple [running, 1 hour, 0 km, bootcamp, $15]
+    : 111.0, ? !!python/tuple [running, 1 hour, 0 km, bootcamp, $50] : 220.0, ? !!python/tuple [running, 1 hour,
+      0 km, bootcamp, $200] : 303.0, ? !!python/tuple [running, 1 hour, 1 km, light, $5] : 100.0,
+    ? !!python/tuple [running, 1 hour, 1 km, light, $15] : 138.0, ? !!python/tuple [running, 1 hour, 1 km, light,
+      $50] : 251.0, ? !!python/tuple [running, 1 hour, 1 km, light, $200] : 330.0, ? !!python/tuple [running, 1
+        hour, 1 km, moderate, $5] : 77.0, ? !!python/tuple [running, 1 hour, 1 km, moderate, $15]
+    : 110.0, ? !!python/tuple [running, 1 hour, 1 km, moderate, $50] : 219.0, ? !!python/tuple [running, 1 hour,
+      1 km, moderate, $200] : 303.0, ? !!python/tuple [running, 1 hour, 1 km, training, $5] : 61.0,
+    ? !!python/tuple [running, 1 hour, 1 km, training, $15] : 89.0, ? !!python/tuple [running, 1 hour, 1 km, training,
+      $50] : 190.0, ? !!python/tuple [running, 1 hour, 1 km, training, $200] : 272.0, ? !!python/tuple [running,
+      1 hour, 1 km, bootcamp, $5] : 49.0, ? !!python/tuple [running, 1 hour, 1 km, bootcamp, $15]
+    : 74.0, ? !!python/tuple [running, 1 hour, 1 km, bootcamp, $50] : 170.0, ? !!python/tuple [running, 1 hour,
+      1 km, bootcamp, $200] : 254.0, ? !!python/tuple [running, 1 hour, 5 km, light, $5] : 44.0,
+    ? !!python/tuple [running, 1 hour, 5 km, light, $15] : 71.0, ? !!python/tuple [running, 1 hour, 5 km, light,
+      $50] : 162.0, ? !!python/tuple [running, 1 hour, 5 km, light, $200] : 244.0, ? !!python/tuple [running, 1
+        hour, 5 km, moderate, $5] : 34.0, ? !!python/tuple [running, 1 hour, 5 km, moderate, $15]
+    : 52.0, ? !!python/tuple [running, 1 hour, 5 km, moderate, $50] : 135.0, ? !!python/tuple [running, 1 hour,
+      5 km, moderate, $200] : 214.0, ? !!python/tuple [running, 1 hour, 5 km, training, $5] : 23.0,
+    ? !!python/tuple [running, 1 hour, 5 km, training, $15] : 38.0, ? !!python/tuple [running, 1 hour, 5 km, training,
+      $50] : 108.0, ? !!python/tuple [running, 1 hour, 5 km, training, $200] : 182.0, ? !!python/tuple [running,
+      1 hour, 5 km, bootcamp, $5] : 18.0, ? !!python/tuple [running, 1 hour, 5 km, bootcamp, $15]
+    : 32.0, ? !!python/tuple [running, 1 hour, 5 km, bootcamp, $50] : 94.0, ? !!python/tuple [running, 1 hour, 5
+        km, bootcamp, $200] : 165.0, ? !!python/tuple [running, 1 hour, 40 km, light, $5] : 31.0,
+    ? !!python/tuple [running, 1 hour, 40 km, light, $15] : 47.0, ? !!python/tuple [running, 1 hour, 40 km, light,
+      $50] : 127.0, ? !!python/tuple [running, 1 hour, 40 km, light, $200] : 203.0, ? !!python/tuple [running, 1
+        hour, 40 km, moderate, $5] : 21.0, ? !!python/tuple [running, 1 hour, 40 km, moderate, $15]
+    : 35.0, ? !!python/tuple [running, 1 hour, 40 km, moderate, $50] : 101.0, ? !!python/tuple [running, 1 hour,
+      40 km, moderate, $200] : 173.0, ? !!python/tuple [running, 1 hour, 40 km, training, $5] : 11.0,
+    ? !!python/tuple [running, 1 hour, 40 km, training, $15] : 25.0, ? !!python/tuple [running, 1 hour, 40 km, training,
+      $50] : 79.0, ? !!python/tuple [running, 1 hour, 40 km, training, $200] : 145.0, ? !!python/tuple [running,
+      1 hour, 40 km, bootcamp, $5] : 8.0, ? !!python/tuple [running, 1 hour, 40 km, bootcamp, $15]
+    : 20.0, ? !!python/tuple [running, 1 hour, 40 km, bootcamp, $50] : 69.0, ? !!python/tuple [running, 1 hour,
+      40 km, bootcamp, $200] : 130.0, ? !!python/tuple [running, 3 hours, 0 km, light, $5] : 163.0,
+    ? !!python/tuple [running, 3 hours, 0 km, light, $15] : 206.0, ? !!python/tuple [running, 3 hours, 0 km, light,
+      $50] : 324.0, ? !!python/tuple [running, 3 hours, 0 km, light, $200] : 395.0, ? !!python/tuple [running, 3
+        hours, 0 km, moderate, $5] : 137.0, ? !!python/tuple [running, 3 hours, 0 km, moderate, $15]
+    : 176.0, ? !!python/tuple [running, 3 hours, 0 km, moderate, $50] : 295.0, ? !!python/tuple [running, 3 hours,
+      0 km, moderate, $200] : 370.0, ? !!python/tuple [running, 3 hours, 0 km, training, $5] : 110.0,
+    ? !!python/tuple [running, 3 hours, 0 km, training, $15] : 148.0, ? !!python/tuple [running, 3 hours, 0 km,
+      training, $50] : 263.0, ? !!python/tuple [running, 3 hours, 0 km, training, $200] : 344.0,
+    ? !!python/tuple [running, 3 hours, 0 km, bootcamp, $5] : 96.0, ? !!python/tuple [running, 3 hours, 0 km, bootcamp,
+      $15] : 133.0, ? !!python/tuple [running, 3 hours, 0 km, bootcamp, $50] : 246.0, ? !!python/tuple [running,
+      3 hours, 0 km, bootcamp, $200] : 327.0, ? !!python/tuple [running, 3 hours, 1 km, light, $5]
+    : 119.0, ? !!python/tuple [running, 3 hours, 1 km, light, $15] : 159.0, ? !!python/tuple [running, 3 hours,
+      1 km, light, $50] : 273.0, ? !!python/tuple [running, 3 hours, 1 km, light, $200] : 351.0,
+    ? !!python/tuple [running, 3 hours, 1 km, moderate, $5] : 95.0, ? !!python/tuple [running, 3 hours, 1 km, moderate,
+      $15] : 132.0, ? !!python/tuple [running, 3 hours, 1 km, moderate, $50] : 245.0, ? !!python/tuple [running,
+      3 hours, 1 km, moderate, $200] : 327.0, ? !!python/tuple [running, 3 hours, 1 km, training,
+      $5] : 74.0, ? !!python/tuple [running, 3 hours, 1 km, training, $15] : 105.0, ? !!python/tuple [running, 3
+        hours, 1 km, training, $50] : 215.0, ? !!python/tuple [running, 3 hours, 1 km, training,
+      $200] : 298.0, ? !!python/tuple [running, 3 hours, 1 km, bootcamp, $5] : 64.0, ? !!python/tuple [running,
+      3 hours, 1 km, bootcamp, $15] : 92.0, ? !!python/tuple [running, 3 hours, 1 km, bootcamp, $50]
+    : 194.0, ? !!python/tuple [running, 3 hours, 1 km, bootcamp, $200] : 278.0, ? !!python/tuple [running, 3 hours,
+      5 km, light, $5] : 59.0, ? !!python/tuple [running, 3 hours, 5 km, light, $15] : 85.0, ? !!python/tuple [
+      running, 3 hours, 5 km, light, $50] : 184.0, ? !!python/tuple [running, 3 hours, 5 km, light,
+      $200] : 268.0, ? !!python/tuple [running, 3 hours, 5 km, moderate, $5] : 42.0, ? !!python/tuple [running,
+      3 hours, 5 km, moderate, $15] : 68.0, ? !!python/tuple [running, 3 hours, 5 km, moderate, $50]
+    : 157.0, ? !!python/tuple [running, 3 hours, 5 km, moderate, $200] : 240.0, ? !!python/tuple [running, 3 hours,
+      5 km, training, $5] : 32.0, ? !!python/tuple [running, 3 hours, 5 km, training, $15] : 50.0,
+    ? !!python/tuple [running, 3 hours, 5 km, training, $50] : 131.0, ? !!python/tuple [running, 3 hours, 5 km,
+      training, $200] : 208.0, ? !!python/tuple [running, 3 hours, 5 km, bootcamp, $5] : 25.0, ? !!python/tuple [
+      running, 3 hours, 5 km, bootcamp, $15] : 40.0, ? !!python/tuple [running, 3 hours, 5 km, bootcamp,
+      $50] : 113.0, ? !!python/tuple [running, 3 hours, 5 km, bootcamp, $200] : 188.0, ? !!python/tuple [running,
+      3 hours, 40 km, light, $5] : 39.0, ? !!python/tuple [running, 3 hours, 40 km, light, $15] : 61.0,
+    ? !!python/tuple [running, 3 hours, 40 km, light, $50] : 146.0, ? !!python/tuple [running, 3 hours, 40 km, light,
+      $200] : 226.0, ? !!python/tuple [running, 3 hours, 40 km, moderate, $5] : 29.0, ? !!python/tuple [running,
+      3 hours, 40 km, moderate, $15] : 44.0, ? !!python/tuple [running, 3 hours, 40 km, moderate,
+      $50] : 122.0, ? !!python/tuple [running, 3 hours, 40 km, moderate, $200] : 198.0, ? !!python/tuple [running,
+      3 hours, 40 km, training, $5] : 20.0, ? !!python/tuple [running, 3 hours, 40 km, training,
+      $15] : 34.0, ? !!python/tuple [running, 3 hours, 40 km, training, $50] : 98.0, ? !!python/tuple [running,
+      3 hours, 40 km, training, $200] : 169.0, ? !!python/tuple [running, 3 hours, 40 km, bootcamp,
+      $5] : 14.0, ? !!python/tuple [running, 3 hours, 40 km, bootcamp, $15] : 28.0, ? !!python/tuple [running, 3
+        hours, 40 km, bootcamp, $50] : 84.0, ? !!python/tuple [running, 3 hours, 40 km, bootcamp,
+      $200] : 150.0, ? !!python/tuple [running, 5 hours, 0 km, light, $5] : 119.0, ? !!python/tuple [running, 5
+        hours, 0 km, light, $15] : 159.0, ? !!python/tuple [running, 5 hours, 0 km, light, $50] : 273.0,
+    ? !!python/tuple [running, 5 hours, 0 km, light, $200] : 351.0, ? !!python/tuple [running, 5 hours, 0 km, moderate,
+      $5] : 96.0, ? !!python/tuple [running, 5 hours, 0 km, moderate, $15] : 133.0, ? !!python/tuple [running, 5
+        hours, 0 km, moderate, $50] : 246.0, ? !!python/tuple [running, 5 hours, 0 km, moderate,
+      $200] : 327.0, ? !!python/tuple [running, 5 hours, 0 km, training, $5] : 75.0, ? !!python/tuple [running,
+      5 hours, 0 km, training, $15] : 106.0, ? !!python/tuple [running, 5 hours, 0 km, training,
+      $50] : 215.0, ? !!python/tuple [running, 5 hours, 0 km, training, $200] : 299.0, ? !!python/tuple [running,
+      5 hours, 0 km, bootcamp, $5] : 65.0, ? !!python/tuple [running, 5 hours, 0 km, bootcamp, $15]
+    : 93.0, ? !!python/tuple [running, 5 hours, 0 km, bootcamp, $50] : 194.0, ? !!python/tuple [running, 5 hours,
+      0 km, bootcamp, $200] : 279.0, ? !!python/tuple [running, 5 hours, 1 km, light, $5] : 81.0,
+    ? !!python/tuple [running, 5 hours, 1 km, light, $15] : 115.0, ? !!python/tuple [running, 5 hours, 1 km, light,
+      $50] : 223.0, ? !!python/tuple [running, 5 hours, 1 km, light, $200] : 308.0, ? !!python/tuple [running, 5
+        hours, 1 km, moderate, $5] : 65.0, ? !!python/tuple [running, 5 hours, 1 km, moderate, $15]
+    : 93.0, ? !!python/tuple [running, 5 hours, 1 km, moderate, $50] : 194.0, ? !!python/tuple [running, 5 hours,
+      1 km, moderate, $200] : 279.0, ? !!python/tuple [running, 5 hours, 1 km, training, $5] : 46.0,
+    ? !!python/tuple [running, 5 hours, 1 km, training, $15] : 72.0, ? !!python/tuple [running, 5 hours, 1 km, training,
+      $50] : 166.0, ? !!python/tuple [running, 5 hours, 1 km, training, $200] : 250.0, ? !!python/tuple [running,
+      5 hours, 1 km, bootcamp, $5] : 38.0, ? !!python/tuple [running, 5 hours, 1 km, bootcamp, $15]
+    : 61.0, ? !!python/tuple [running, 5 hours, 1 km, bootcamp, $50] : 146.0, ? !!python/tuple [running, 5 hours,
+      1 km, bootcamp, $200] : 226.0, ? !!python/tuple [running, 5 hours, 5 km, light, $5] : 35.0,
+    ? !!python/tuple [running, 5 hours, 5 km, light, $15] : 56.0, ? !!python/tuple [running, 5 hours, 5 km, light,
+      $50] : 139.0, ? !!python/tuple [running, 5 hours, 5 km, light, $200] : 218.0, ? !!python/tuple [running, 5
+        hours, 5 km, moderate, $5] : 25.0, ? !!python/tuple [running, 5 hours, 5 km, moderate, $15]
+    : 40.0, ? !!python/tuple [running, 5 hours, 5 km, moderate, $50] : 113.0, ? !!python/tuple [running, 5 hours,
+      5 km, moderate, $200] : 188.0, ? !!python/tuple [running, 5 hours, 5 km, training, $5] : 17.0,
+    ? !!python/tuple [running, 5 hours, 5 km, training, $15] : 31.0, ? !!python/tuple [running, 5 hours, 5 km, training,
+      $50] : 91.0, ? !!python/tuple [running, 5 hours, 5 km, training, $200] : 161.0, ? !!python/tuple [running,
+      5 hours, 5 km, bootcamp, $5] : 10.0, ? !!python/tuple [running, 5 hours, 5 km, bootcamp, $15]
+    : 24.0, ? !!python/tuple [running, 5 hours, 5 km, bootcamp, $50] : 76.0, ? !!python/tuple [running, 5 hours,
+      5 km, bootcamp, $200] : 141.0, ? !!python/tuple [running, 5 hours, 40 km, light, $5] : 22.0,
+    ? !!python/tuple [running, 5 hours, 40 km, light, $15] : 36.0, ? !!python/tuple [running, 5 hours, 40 km, light,
+      $50] : 104.0, ? !!python/tuple [running, 5 hours, 40 km, light, $200] : 178.0, ? !!python/tuple [running,
+      5 hours, 40 km, moderate, $5] : 14.0, ? !!python/tuple [running, 5 hours, 40 km, moderate,
+      $15] : 28.0, ? !!python/tuple [running, 5 hours, 40 km, moderate, $50] : 84.0, ? !!python/tuple [running,
+      5 hours, 40 km, moderate, $200] : 150.0, ? !!python/tuple [running, 5 hours, 40 km, training,
+      $5] : 7.0, ? !!python/tuple [running, 5 hours, 40 km, training, $15] : 19.0, ? !!python/tuple [running, 5
+        hours, 40 km, training, $50] : 66.0, ? !!python/tuple [running, 5 hours, 40 km, training,
+      $200] : 126.0, ? !!python/tuple [running, 5 hours, 40 km, bootcamp, $5] : 2.0, ? !!python/tuple [running,
+      5 hours, 40 km, bootcamp, $15] : 12.0, ? !!python/tuple [running, 5 hours, 40 km, bootcamp,
+      $50] : 53.0, ? !!python/tuple [running, 5 hours, 40 km, bootcamp, $200] : 107.0, ? !!python/tuple [tennis,
+      30 min, 0 km, light, $5] : 286.0, ? !!python/tuple [tennis, 30 min, 0 km, light, $15] : 329.0,
+    ? !!python/tuple [tennis, 30 min, 0 km, light, $50] : 421.0, ? !!python/tuple [tennis, 30 min, 0 km, light,
+      $200] : 462.0, ? !!python/tuple [tennis, 30 min, 0 km, moderate, $5] : 257.0, ? !!python/tuple [tennis, 30
+        min, 0 km, moderate, $15] : 302.0, ? !!python/tuple [tennis, 30 min, 0 km, moderate, $50]
+    : 404.0, ? !!python/tuple [tennis, 30 min, 0 km, moderate, $200] : 451.0, ? !!python/tuple [tennis, 30 min,
+      0 km, training, $5] : 225.0, ? !!python/tuple [tennis, 30 min, 0 km, training, $15] : 271.0,
+    ? !!python/tuple [tennis, 30 min, 0 km, training, $50] : 379.0, ? !!python/tuple [tennis, 30 min, 0 km, training,
+      $200] : 435.0, ? !!python/tuple [tennis, 30 min, 0 km, bootcamp, $5] : 207.0, ? !!python/tuple [tennis, 30
+        min, 0 km, bootcamp, $15] : 253.0, ? !!python/tuple [tennis, 30 min, 0 km, bootcamp, $50]
+    : 363.0, ? !!python/tuple [tennis, 30 min, 0 km, bootcamp, $200] : 424.0, ? !!python/tuple [tennis, 30 min,
+      1 km, light, $5] : 239.0, ? !!python/tuple [tennis, 30 min, 1 km, light, $15] : 283.0, ? !!python/tuple [
+      tennis, 30 min, 1 km, light, $50] : 388.0, ? !!python/tuple [tennis, 30 min, 1 km, light, $200]
+    : 444.0, ? !!python/tuple [tennis, 30 min, 1 km, moderate, $5] : 206.0, ? !!python/tuple [tennis, 30 min, 1
+        km, moderate, $15] : 252.0, ? !!python/tuple [tennis, 30 min, 1 km, moderate, $50] : 362.0,
+    ? !!python/tuple [tennis, 30 min, 1 km, moderate, $200] : 423.0, ? !!python/tuple [tennis, 30 min, 1 km, training,
+      $5] : 176.0, ? !!python/tuple [tennis, 30 min, 1 km, training, $15] : 222.0, ? !!python/tuple [tennis, 30
+        min, 1 km, training, $50] : 337.0, ? !!python/tuple [tennis, 30 min, 1 km, training, $200]
+    : 406.0, ? !!python/tuple [tennis, 30 min, 1 km, bootcamp, $5] : 159.0, ? !!python/tuple [tennis, 30 min, 1
+        km, bootcamp, $15] : 202.0, ? !!python/tuple [tennis, 30 min, 1 km, bootcamp, $50] : 319.0,
+    ? !!python/tuple [tennis, 30 min, 1 km, bootcamp, $200] : 391.0, ? !!python/tuple [tennis, 30 min, 5 km, light,
+      $5] : 148.0, ? !!python/tuple [tennis, 30 min, 5 km, light, $15] : 192.0, ? !!python/tuple [tennis, 30 min,
+      5 km, light, $50] : 309.0, ? !!python/tuple [tennis, 30 min, 5 km, light, $200] : 382.0, ? !!python/tuple [
+      tennis, 30 min, 5 km, moderate, $5] : 124.0, ? !!python/tuple [tennis, 30 min, 5 km, moderate,
+      $15] : 164.0, ? !!python/tuple [tennis, 30 min, 5 km, moderate, $50] : 281.0, ? !!python/tuple [tennis, 30
+        min, 5 km, moderate, $200] : 356.0, ? !!python/tuple [tennis, 30 min, 5 km, training, $5]
+    : 100.0, ? !!python/tuple [tennis, 30 min, 5 km, training, $15] : 138.0, ? !!python/tuple [tennis, 30 min, 5
+        km, training, $50] : 251.0, ? !!python/tuple [tennis, 30 min, 5 km, training, $200] : 330.0,
+    ? !!python/tuple [tennis, 30 min, 5 km, bootcamp, $5] : 86.0, ? !!python/tuple [tennis, 30 min, 5 km, bootcamp,
+      $15] : 120.0, ? !!python/tuple [tennis, 30 min, 5 km, bootcamp, $50] : 228.0, ? !!python/tuple [tennis, 30
+        min, 5 km, bootcamp, $200] : 312.0, ? !!python/tuple [tennis, 30 min, 40 km, light, $5] : 116.0,
+    ? !!python/tuple [tennis, 30 min, 40 km, light, $15] : 155.0, ? !!python/tuple [tennis, 30 min, 40 km, light,
+      $50] : 270.0, ? !!python/tuple [tennis, 30 min, 40 km, light, $200] : 347.0, ? !!python/tuple [tennis, 30
+        min, 40 km, moderate, $5] : 93.0, ? !!python/tuple [tennis, 30 min, 40 km, moderate, $15]
+    : 129.0, ? !!python/tuple [tennis, 30 min, 40 km, moderate, $50] : 241.0, ? !!python/tuple [tennis, 30 min,
+      40 km, moderate, $200] : 323.0, ? !!python/tuple [tennis, 30 min, 40 km, training, $5] : 73.0,
+    ? !!python/tuple [tennis, 30 min, 40 km, training, $15] : 103.0, ? !!python/tuple [tennis, 30 min, 40 km, training,
+      $50] : 210.0, ? !!python/tuple [tennis, 30 min, 40 km, training, $200] : 293.0, ? !!python/tuple [tennis,
+      30 min, 40 km, bootcamp, $5] : 62.0, ? !!python/tuple [tennis, 30 min, 40 km, bootcamp, $15]
+    : 89.0, ? !!python/tuple [tennis, 30 min, 40 km, bootcamp, $50] : 190.0, ? !!python/tuple [tennis, 30 min, 40
+        km, bootcamp, $200] : 272.0, ? !!python/tuple [tennis, 1 hour, 0 km, light, $5] : 342.0,
+    ? !!python/tuple [tennis, 1 hour, 0 km, light, $15] : 380.0, ? !!python/tuple [tennis, 1 hour, 0 km, light,
+      $50] : 455.0, ? !!python/tuple [tennis, 1 hour, 0 km, light, $200] : 478.0, ? !!python/tuple [tennis, 1 hour,
+      0 km, moderate, $5] : 315.0, ? !!python/tuple [tennis, 1 hour, 0 km, moderate, $15] : 354.0,
+    ? !!python/tuple [tennis, 1 hour, 0 km, moderate, $50] : 441.0, ? !!python/tuple [tennis, 1 hour, 0 km, moderate,
+      $200] : 471.0, ? !!python/tuple [tennis, 1 hour, 0 km, training, $5] : 286.0, ? !!python/tuple [tennis, 1
+        hour, 0 km, training, $15] : 329.0, ? !!python/tuple [tennis, 1 hour, 0 km, training, $50]
+    : 421.0, ? !!python/tuple [tennis, 1 hour, 0 km, training, $200] : 462.0, ? !!python/tuple [tennis, 1 hour,
+      0 km, bootcamp, $5] : 265.0, ? !!python/tuple [tennis, 1 hour, 0 km, bootcamp, $15] : 310.0,
+    ? !!python/tuple [tennis, 1 hour, 0 km, bootcamp, $50] : 411.0, ? !!python/tuple [tennis, 1 hour, 0 km, bootcamp,
+      $200] : 456.0, ? !!python/tuple [tennis, 1 hour, 1 km, light, $5] : 297.0, ? !!python/tuple [tennis, 1 hour,
+      1 km, light, $15] : 339.0, ? !!python/tuple [tennis, 1 hour, 1 km, light, $50] : 431.0, ? !!python/tuple [
+      tennis, 1 hour, 1 km, light, $200] : 467.0, ? !!python/tuple [tennis, 1 hour, 1 km, moderate,
+      $5] : 265.0, ? !!python/tuple [tennis, 1 hour, 1 km, moderate, $15] : 310.0, ? !!python/tuple [tennis, 1 hour,
+      1 km, moderate, $50] : 411.0, ? !!python/tuple [tennis, 1 hour, 1 km, moderate, $200] : 456.0,
+    ? !!python/tuple [tennis, 1 hour, 1 km, training, $5] : 238.0, ? !!python/tuple [tennis, 1 hour, 1 km, training,
+      $15] : 283.0, ? !!python/tuple [tennis, 1 hour, 1 km, training, $50] : 388.0, ? !!python/tuple [tennis, 1
+        hour, 1 km, training, $200] : 443.0, ? !!python/tuple [tennis, 1 hour, 1 km, bootcamp, $5]
+    : 216.0, ? !!python/tuple [tennis, 1 hour, 1 km, bootcamp, $15] : 261.0, ? !!python/tuple [tennis, 1 hour, 1
+        km, bootcamp, $50] : 371.0, ? !!python/tuple [tennis, 1 hour, 1 km, bootcamp, $200] : 432.0,
+    ? !!python/tuple [tennis, 1 hour, 5 km, light, $5] : 206.0, ? !!python/tuple [tennis, 1 hour, 5 km, light, $15]
+    : 252.0, ? !!python/tuple [tennis, 1 hour, 5 km, light, $50] : 362.0, ? !!python/tuple [tennis, 1 hour, 5 km,
+      light, $200] : 423.0, ? !!python/tuple [tennis, 1 hour, 5 km, moderate, $5] : 176.0, ? !!python/tuple [tennis,
+      1 hour, 5 km, moderate, $15] : 222.0, ? !!python/tuple [tennis, 1 hour, 5 km, moderate, $50]
+    : 337.0, ? !!python/tuple [tennis, 1 hour, 5 km, moderate, $200] : 406.0, ? !!python/tuple [tennis, 1 hour,
+      5 km, training, $5] : 148.0, ? !!python/tuple [tennis, 1 hour, 5 km, training, $15] : 192.0,
+    ? !!python/tuple [tennis, 1 hour, 5 km, training, $50] : 309.0, ? !!python/tuple [tennis, 1 hour, 5 km, training,
+      $200] : 382.0, ? !!python/tuple [tennis, 1 hour, 5 km, bootcamp, $5] : 133.0, ? !!python/tuple [tennis, 1
+        hour, 5 km, bootcamp, $15] : 172.0, ? !!python/tuple [tennis, 1 hour, 5 km, bootcamp, $50]
+    : 289.0, ? !!python/tuple [tennis, 1 hour, 5 km, bootcamp, $200] : 366.0, ? !!python/tuple [tennis, 1 hour,
+      40 km, light, $5] : 168.0, ? !!python/tuple [tennis, 1 hour, 40 km, light, $15] : 213.0, ? !!python/tuple [
+      tennis, 1 hour, 40 km, light, $50] : 328.0, ? !!python/tuple [tennis, 1 hour, 40 km, light,
+      $200] : 398.0, ? !!python/tuple [tennis, 1 hour, 40 km, moderate, $5] : 140.0, ? !!python/tuple [tennis, 1
+        hour, 40 km, moderate, $15] : 181.0, ? !!python/tuple [tennis, 1 hour, 40 km, moderate, $50]
+    : 300.0, ? !!python/tuple [tennis, 1 hour, 40 km, moderate, $200] : 373.0, ? !!python/tuple [tennis, 1 hour,
+      40 km, training, $5] : 115.0, ? !!python/tuple [tennis, 1 hour, 40 km, training, $15] : 154.0,
+    ? !!python/tuple [tennis, 1 hour, 40 km, training, $50] : 270.0, ? !!python/tuple [tennis, 1 hour, 40 km, training,
+      $200] : 347.0, ? !!python/tuple [tennis, 1 hour, 40 km, bootcamp, $5] : 100.0, ? !!python/tuple [tennis, 1
+        hour, 40 km, bootcamp, $15] : 138.0, ? !!python/tuple [tennis, 1 hour, 40 km, bootcamp, $50]
+    : 251.0, ? !!python/tuple [tennis, 1 hour, 40 km, bootcamp, $200] : 330.0, ? !!python/tuple [tennis, 3 hours,
+      0 km, light, $5] : 364.0, ? !!python/tuple [tennis, 3 hours, 0 km, light, $15] : 400.0, ? !!python/tuple [
+      tennis, 3 hours, 0 km, light, $50] : 463.0, ? !!python/tuple [tennis, 3 hours, 0 km, light,
+      $200] : 482.0, ? !!python/tuple [tennis, 3 hours, 0 km, moderate, $5] : 339.0, ? !!python/tuple [tennis, 3
+        hours, 0 km, moderate, $15] : 375.0, ? !!python/tuple [tennis, 3 hours, 0 km, moderate, $50]
+    : 452.0, ? !!python/tuple [tennis, 3 hours, 0 km, moderate, $200] : 477.0, ? !!python/tuple [tennis, 3 hours,
+      0 km, training, $5] : 310.0, ? !!python/tuple [tennis, 3 hours, 0 km, training, $15] : 350.0,
+    ? !!python/tuple [tennis, 3 hours, 0 km, training, $50] : 436.0, ? !!python/tuple [tennis, 3 hours, 0 km, training,
+      $200] : 470.0, ? !!python/tuple [tennis, 3 hours, 0 km, bootcamp, $5] : 290.0, ? !!python/tuple [tennis, 3
+        hours, 0 km, bootcamp, $15] : 333.0, ? !!python/tuple [tennis, 3 hours, 0 km, bootcamp, $50]
+    : 425.0, ? !!python/tuple [tennis, 3 hours, 0 km, bootcamp, $200] : 465.0, ? !!python/tuple [tennis, 3 hours,
+      1 km, light, $5] : 321.0, ? !!python/tuple [tennis, 3 hours, 1 km, light, $15] : 359.0, ? !!python/tuple [
+      tennis, 3 hours, 1 km, light, $50] : 445.0, ? !!python/tuple [tennis, 3 hours, 1 km, light,
+      $200] : 473.0, ? !!python/tuple [tennis, 3 hours, 1 km, moderate, $5] : 291.0, ? !!python/tuple [tennis, 3
+        hours, 1 km, moderate, $15] : 334.0, ? !!python/tuple [tennis, 3 hours, 1 km, moderate, $50]
+    : 426.0, ? !!python/tuple [tennis, 3 hours, 1 km, moderate, $200] : 465.0, ? !!python/tuple [tennis, 3 hours,
+      1 km, training, $5] : 261.0, ? !!python/tuple [tennis, 3 hours, 1 km, training, $15] : 307.0,
+    ? !!python/tuple [tennis, 3 hours, 1 km, training, $50] : 408.0, ? !!python/tuple [tennis, 3 hours, 1 km, training,
+      $200] : 454.0, ? !!python/tuple [tennis, 3 hours, 1 km, bootcamp, $5] : 243.0, ? !!python/tuple [tennis, 3
+        hours, 1 km, bootcamp, $15] : 287.0, ? !!python/tuple [tennis, 3 hours, 1 km, bootcamp, $50]
+    : 393.0, ? !!python/tuple [tennis, 3 hours, 1 km, bootcamp, $200] : 446.0, ? !!python/tuple [tennis, 3 hours,
+      5 km, light, $5] : 232.0, ? !!python/tuple [tennis, 3 hours, 5 km, light, $15] : 277.0, ? !!python/tuple [
+      tennis, 3 hours, 5 km, light, $50] : 384.0, ? !!python/tuple [tennis, 3 hours, 5 km, light,
+      $200] : 440.0, ? !!python/tuple [tennis, 3 hours, 5 km, moderate, $5] : 202.0, ? !!python/tuple [tennis, 3
+        hours, 5 km, moderate, $15] : 249.0, ? !!python/tuple [tennis, 3 hours, 5 km, moderate, $50]
+    : 358.0, ? !!python/tuple [tennis, 3 hours, 5 km, moderate, $200] : 420.0, ? !!python/tuple [tennis, 3 hours,
+      5 km, training, $5] : 172.0, ? !!python/tuple [tennis, 3 hours, 5 km, training, $15] : 217.0,
+    ? !!python/tuple [tennis, 3 hours, 5 km, training, $50] : 332.0, ? !!python/tuple [tennis, 3 hours, 5 km, training,
+      $200] : 402.0, ? !!python/tuple [tennis, 3 hours, 5 km, bootcamp, $5] : 155.0, ? !!python/tuple [tennis, 3
+        hours, 5 km, bootcamp, $15] : 197.0, ? !!python/tuple [tennis, 3 hours, 5 km, bootcamp, $50]
+    : 314.0, ? !!python/tuple [tennis, 3 hours, 5 km, bootcamp, $200] : 386.0, ? !!python/tuple [tennis, 3 hours,
+      40 km, light, $5] : 192.0, ? !!python/tuple [tennis, 3 hours, 40 km, light, $15] : 239.0, ? !!python/tuple [
+      tennis, 3 hours, 40 km, light, $50] : 348.0, ? !!python/tuple [tennis, 3 hours, 40 km, light,
+      $200] : 415.0, ? !!python/tuple [tennis, 3 hours, 40 km, moderate, $5] : 164.0, ? !!python/tuple [tennis,
+      3 hours, 40 km, moderate, $15] : 207.0, ? !!python/tuple [tennis, 3 hours, 40 km, moderate,
+      $50] : 325.0, ? !!python/tuple [tennis, 3 hours, 40 km, moderate, $200] : 396.0, ? !!python/tuple [tennis,
+      3 hours, 40 km, training, $5] : 138.0, ? !!python/tuple [tennis, 3 hours, 40 km, training,
+      $15] : 177.0, ? !!python/tuple [tennis, 3 hours, 40 km, training, $50] : 295.0, ? !!python/tuple [tennis,
+      3 hours, 40 km, training, $200] : 370.0, ? !!python/tuple [tennis, 3 hours, 40 km, bootcamp,
+      $5] : 120.0, ? !!python/tuple [tennis, 3 hours, 40 km, bootcamp, $15] : 160.0, ? !!python/tuple [tennis, 3
+        hours, 40 km, bootcamp, $50] : 274.0, ? !!python/tuple [tennis, 3 hours, 40 km, bootcamp,
+      $200] : 352.0, ? !!python/tuple [tennis, 5 hours, 0 km, light, $5] : 321.0, ? !!python/tuple [tennis, 5 hours,
+      0 km, light, $15] : 359.0, ? !!python/tuple [tennis, 5 hours, 0 km, light, $50] : 445.0, ? !!python/tuple [
+      tennis, 5 hours, 0 km, light, $200] : 473.0, ? !!python/tuple [tennis, 5 hours, 0 km, moderate,
+      $5] : 291.0, ? !!python/tuple [tennis, 5 hours, 0 km, moderate, $15] : 334.0, ? !!python/tuple [tennis, 5
+        hours, 0 km, moderate, $50] : 426.0, ? !!python/tuple [tennis, 5 hours, 0 km, moderate, $200]
+    : 465.0, ? !!python/tuple [tennis, 5 hours, 0 km, training, $5] : 261.0, ? !!python/tuple [tennis, 5 hours,
+      0 km, training, $15] : 307.0, ? !!python/tuple [tennis, 5 hours, 0 km, training, $50] : 408.0,
+    ? !!python/tuple [tennis, 5 hours, 0 km, training, $200] : 454.0, ? !!python/tuple [tennis, 5 hours, 0 km, bootcamp,
+      $5] : 243.0, ? !!python/tuple [tennis, 5 hours, 0 km, bootcamp, $15] : 287.0, ? !!python/tuple [tennis, 5
+        hours, 0 km, bootcamp, $50] : 393.0, ? !!python/tuple [tennis, 5 hours, 0 km, bootcamp, $200]
+    : 446.0, ? !!python/tuple [tennis, 5 hours, 1 km, light, $5] : 271.0, ? !!python/tuple [tennis, 5 hours, 1 km,
+      light, $15] : 315.0, ? !!python/tuple [tennis, 5 hours, 1 km, light, $50] : 414.0, ? !!python/tuple [tennis,
+      5 hours, 1 km, light, $200] : 458.0, ? !!python/tuple [tennis, 5 hours, 1 km, moderate, $5]
+    : 242.0, ? !!python/tuple [tennis, 5 hours, 1 km, moderate, $15] : 286.0, ? !!python/tuple [tennis, 5 hours,
+      1 km, moderate, $50] : 392.0, ? !!python/tuple [tennis, 5 hours, 1 km, moderate, $200] : 446.0,
+    ? !!python/tuple [tennis, 5 hours, 1 km, training, $5] : 212.0, ? !!python/tuple [tennis, 5 hours, 1 km, training,
+      $15] : 257.0, ? !!python/tuple [tennis, 5 hours, 1 km, training, $50] : 368.0, ? !!python/tuple [tennis, 5
+        hours, 1 km, training, $200] : 428.0, ? !!python/tuple [tennis, 5 hours, 1 km, bootcamp,
+      $5] : 192.0, ? !!python/tuple [tennis, 5 hours, 1 km, bootcamp, $15] : 239.0, ? !!python/tuple [tennis, 5
+        hours, 1 km, bootcamp, $50] : 348.0, ? !!python/tuple [tennis, 5 hours, 1 km, bootcamp, $200]
+    : 415.0, ? !!python/tuple [tennis, 5 hours, 5 km, light, $5] : 181.0, ? !!python/tuple [tennis, 5 hours, 5 km,
+      light, $15] : 225.0, ? !!python/tuple [tennis, 5 hours, 5 km, light, $50] : 341.0, ? !!python/tuple [tennis,
+      5 hours, 5 km, light, $200] : 410.0, ? !!python/tuple [tennis, 5 hours, 5 km, moderate, $5]
+    : 154.0, ? !!python/tuple [tennis, 5 hours, 5 km, moderate, $15] : 196.0, ? !!python/tuple [tennis, 5 hours,
+      5 km, moderate, $50] : 314.0, ? !!python/tuple [tennis, 5 hours, 5 km, moderate, $200] : 386.0,
+    ? !!python/tuple [tennis, 5 hours, 5 km, training, $5] : 129.0, ? !!python/tuple [tennis, 5 hours, 5 km, training,
+      $15] : 168.0, ? !!python/tuple [tennis, 5 hours, 5 km, training, $50] : 285.0, ? !!python/tuple [tennis, 5
+        hours, 5 km, training, $200] : 361.0, ? !!python/tuple [tennis, 5 hours, 5 km, bootcamp,
+      $5] : 111.0, ? !!python/tuple [tennis, 5 hours, 5 km, bootcamp, $15] : 149.0, ? !!python/tuple [tennis, 5
+        hours, 5 km, bootcamp, $50] : 264.0, ? !!python/tuple [tennis, 5 hours, 5 km, bootcamp, $200]
+    : 344.0, ? !!python/tuple [tennis, 5 hours, 40 km, light, $5] : 144.0, ? !!python/tuple [tennis, 5 hours, 40
+        km, light, $15] : 187.0, ? !!python/tuple [tennis, 5 hours, 40 km, light, $50] : 305.0, ? !!python/tuple [
+      tennis, 5 hours, 40 km, light, $200] : 378.0, ? !!python/tuple [tennis, 5 hours, 40 km, moderate,
+      $5] : 119.0, ? !!python/tuple [tennis, 5 hours, 40 km, moderate, $15] : 159.0, ? !!python/tuple [tennis, 5
+        hours, 40 km, moderate, $50] : 273.0, ? !!python/tuple [tennis, 5 hours, 40 km, moderate,
+      $200] : 351.0, ? !!python/tuple [tennis, 5 hours, 40 km, training, $5] : 96.0, ? !!python/tuple [tennis, 5
+        hours, 40 km, training, $15] : 133.0, ? !!python/tuple [tennis, 5 hours, 40 km, training,
+      $50] : 246.0, ? !!python/tuple [tennis, 5 hours, 40 km, training, $200] : 327.0, ? !!python/tuple [tennis,
+      5 hours, 40 km, bootcamp, $5] : 82.0, ? !!python/tuple [tennis, 5 hours, 40 km, bootcamp, $15]
+    : 116.0, ? !!python/tuple [tennis, 5 hours, 40 km, bootcamp, $50] : 223.0, ? !!python/tuple [tennis, 5 hours,
+      40 km, bootcamp, $200] : 308.0}, default: null, type: MappingUtilityFunction}

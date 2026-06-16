@@ -1,0 +1,1057 @@
+{default: null, mapping: {? !!python/tuple [Apple, Black, Android, 1G, 1280*1280] : 0.858125, ? !!python/tuple [
+      Apple, Black, Android, 1G, 240*400] : 0.84875, ? !!python/tuple [Apple, Black, Android, 1G,
+      480*800] : 0.8675, ? !!python/tuple [Apple, Black, Android, 1G, 600*1024] : 0.886875, ? !!python/tuple [Apple,
+      Black, Android, 1G, 800*1280] : 0.93125, ? !!python/tuple [Apple, Black, Android, 2G, 1280*1280]
+    : 0.7225, ? !!python/tuple [Apple, Black, Android, 2G, 240*400] : 0.71, ? !!python/tuple [Apple, Black, Android,
+      2G, 480*800] : 0.734375, ? !!python/tuple [Apple, Black, Android, 2G, 600*1024] : 0.756875,
+    ? !!python/tuple [Apple, Black, Android, 2G, 800*1280] : 0.815, ? !!python/tuple [Apple, Black, Android, 4G,
+      1280*1280] : 0.77125, ? !!python/tuple [Apple, Black, Android, 4G, 240*400] : 0.761875, ? !!python/tuple [
+      Apple, Black, Android, 4G, 480*800] : 0.784375, ? !!python/tuple [Apple, Black, Android, 4G,
+      600*1024] : 0.810625, ? !!python/tuple [Apple, Black, Android, 4G, 800*1280] : 0.860625, ? !!python/tuple [
+      Apple, Black, Android, 510M, 1280*1280] : 0.70625, ? !!python/tuple [Apple, Black, Android,
+      510M, 240*400] : 0.69625, ? !!python/tuple [Apple, Black, Android, 510M, 480*800] : 0.71875,
+    ? !!python/tuple [Apple, Black, Android, 510M, 600*1024] : 0.741875, ? !!python/tuple [Apple, Black, Android,
+      510M, 800*1280] : 0.795625, ? !!python/tuple [Apple, Black, Apple, 1G, 1280*1280] : 0.175625,
+    ? !!python/tuple [Apple, Black, Apple, 1G, 240*400] : 0.1575, ? !!python/tuple [Apple, Black, Apple, 1G, 480*800]
+    : 0.195, ? !!python/tuple [Apple, Black, Apple, 1G, 600*1024] : 0.2325, ? !!python/tuple [Apple, Black, Apple,
+      1G, 800*1280] : 0.328125, ? !!python/tuple [Apple, Black, Apple, 2G, 1280*1280] : 0.009375,
+    ? !!python/tuple [Apple, Black, Apple, 2G, 240*400] : 0.00375, ? !!python/tuple [Apple, Black, Apple, 2G, 480*800]
+    : 0.015625, ? !!python/tuple [Apple, Black, Apple, 2G, 600*1024] : 0.031875, ? !!python/tuple [Apple, Black,
+      Apple, 2G, 800*1280] : 0.104375, ? !!python/tuple [Apple, Black, Apple, 4G, 1280*1280] : 0.04875,
+    ? !!python/tuple [Apple, Black, Apple, 4G, 240*400] : 0.0375, ? !!python/tuple [Apple, Black, Apple, 4G, 480*800]
+    : 0.063125, ? !!python/tuple [Apple, Black, Apple, 4G, 600*1024] : 0.096875, ? !!python/tuple [Apple, Black,
+      Apple, 4G, 800*1280] : 0.18375, ? !!python/tuple [Apple, Black, Apple, 510M, 1280*1280] : 0.0025,
+    ? !!python/tuple [Apple, Black, Apple, 510M, 240*400] : 0.000625, ? !!python/tuple [Apple, Black, Apple, 510M,
+      480*800] : 0.006875, ? !!python/tuple [Apple, Black, Apple, 510M, 600*1024] : 0.02, ? !!python/tuple [Apple,
+      Black, Apple, 510M, 800*1280] : 0.078125, ? !!python/tuple [Apple, Black, BlackBerry, 1G, 1280*1280]
+    : 0.575, ? !!python/tuple [Apple, Black, BlackBerry, 1G, 240*400] : 0.559375, ? !!python/tuple [Apple, Black,
+      BlackBerry, 1G, 480*800] : 0.588125, ? !!python/tuple [Apple, Black, BlackBerry, 1G, 600*1024]
+    : 0.61625, ? !!python/tuple [Apple, Black, BlackBerry, 1G, 800*1280] : 0.67625, ? !!python/tuple [Apple, Black,
+      BlackBerry, 2G, 1280*1280] : 0.32125, ? !!python/tuple [Apple, Black, BlackBerry, 2G, 240*400]
+    : 0.299375, ? !!python/tuple [Apple, Black, BlackBerry, 2G, 480*800] : 0.345, ? !!python/tuple [Apple, Black,
+      BlackBerry, 2G, 600*1024] : 0.396875, ? !!python/tuple [Apple, Black, BlackBerry, 2G, 800*1280]
+    : 0.501875, ? !!python/tuple [Apple, Black, BlackBerry, 4G, 1280*1280] : 0.430625, ? !!python/tuple [Apple,
+      Black, BlackBerry, 4G, 240*400] : 0.41, ? !!python/tuple [Apple, Black, BlackBerry, 4G, 480*800]
+    : 0.45125, ? !!python/tuple [Apple, Black, BlackBerry, 4G, 600*1024] : 0.495, ? !!python/tuple [Apple, Black,
+      BlackBerry, 4G, 800*1280] : 0.579375, ? !!python/tuple [Apple, Black, BlackBerry, 510M, 1280*1280]
+    : 0.290625, ? !!python/tuple [Apple, Black, BlackBerry, 510M, 240*400] : 0.273125, ? !!python/tuple [Apple,
+      Black, BlackBerry, 510M, 480*800] : 0.31125, ? !!python/tuple [Apple, Black, BlackBerry, 510M,
+      600*1024] : 0.36125, ? !!python/tuple [Apple, Black, BlackBerry, 510M, 800*1280] : 0.471875,
+    ? !!python/tuple [Apple, Black, Windows Mobile, 1G, 1280*1280] : 0.268125, ? !!python/tuple [Apple, Black, Windows
+        Mobile, 1G, 240*400] : 0.249375, ? !!python/tuple [Apple, Black, Windows Mobile, 1G, 480*800]
+    : 0.286875, ? !!python/tuple [Apple, Black, Windows Mobile, 1G, 600*1024] : 0.3275, ? !!python/tuple [Apple,
+      Black, Windows Mobile, 1G, 800*1280] : 0.443125, ? !!python/tuple [Apple, Black, Windows Mobile,
+      2G, 1280*1280] : 0.053125, ? !!python/tuple [Apple, Black, Windows Mobile, 2G, 240*400] : 0.0425,
+    ? !!python/tuple [Apple, Black, Windows Mobile, 2G, 480*800] : 0.06875, ? !!python/tuple [Apple, Black, Windows
+        Mobile, 2G, 600*1024] : 0.10375, ? !!python/tuple [Apple, Black, Windows Mobile, 2G, 800*1280]
+    : 0.19, ? !!python/tuple [Apple, Black, Windows Mobile, 4G, 1280*1280] : 0.130625, ? !!python/tuple [Apple,
+      Black, Windows Mobile, 4G, 240*400] : 0.115625, ? !!python/tuple [Apple, Black, Windows Mobile,
+      4G, 480*800] : 0.148125, ? !!python/tuple [Apple, Black, Windows Mobile, 4G, 600*1024] : 0.183125,
+    ? !!python/tuple [Apple, Black, Windows Mobile, 4G, 800*1280] : 0.275, ? !!python/tuple [Apple, Black, Windows
+        Mobile, 510M, 1280*1280] : 0.035625, ? !!python/tuple [Apple, Black, Windows Mobile, 510M,
+      240*400] : 0.0275, ? !!python/tuple [Apple, Black, Windows Mobile, 510M, 480*800] : 0.0475,
+    ? !!python/tuple [Apple, Black, Windows Mobile, 510M, 600*1024] : 0.076875, ? !!python/tuple [Apple, Black,
+      Windows Mobile, 510M, 800*1280] : 0.1625, ? !!python/tuple [Apple, Grey, Android, 1G, 1280*1280]
+    : 0.865625, ? !!python/tuple [Apple, Grey, Android, 1G, 240*400] : 0.856875, ? !!python/tuple [Apple, Grey,
+      Android, 1G, 480*800] : 0.87625, ? !!python/tuple [Apple, Grey, Android, 1G, 600*1024] : 0.89625,
+    ? !!python/tuple [Apple, Grey, Android, 1G, 800*1280] : 0.93875, ? !!python/tuple [Apple, Grey, Android, 2G,
+      1280*1280] : 0.7325, ? !!python/tuple [Apple, Grey, Android, 2G, 240*400] : 0.72125, ? !!python/tuple [Apple,
+      Grey, Android, 2G, 480*800] : 0.74625, ? !!python/tuple [Apple, Grey, Android, 2G, 600*1024]
+    : 0.766875, ? !!python/tuple [Apple, Grey, Android, 2G, 800*1280] : 0.826875, ? !!python/tuple [Apple, Grey,
+      Android, 4G, 1280*1280] : 0.7825, ? !!python/tuple [Apple, Grey, Android, 4G, 240*400] : 0.770625,
+    ? !!python/tuple [Apple, Grey, Android, 4G, 480*800] : 0.79625, ? !!python/tuple [Apple, Grey, Android, 4G,
+      600*1024] : 0.823125, ? !!python/tuple [Apple, Grey, Android, 4G, 800*1280] : 0.869375, ? !!python/tuple [
+      Apple, Grey, Android, 510M, 1280*1280] : 0.715, ? !!python/tuple [Apple, Grey, Android, 510M,
+      240*400] : 0.705, ? !!python/tuple [Apple, Grey, Android, 510M, 480*800] : 0.728125, ? !!python/tuple [Apple,
+      Grey, Android, 510M, 600*1024] : 0.75125, ? !!python/tuple [Apple, Grey, Android, 510M, 800*1280]
+    : 0.8075, ? !!python/tuple [Apple, Grey, Apple, 1G, 1280*1280] : 0.19375, ? !!python/tuple [Apple, Grey, Apple,
+      1G, 240*400] : 0.17375, ? !!python/tuple [Apple, Grey, Apple, 1G, 480*800] : 0.2125, ? !!python/tuple [Apple,
+      Grey, Apple, 1G, 600*1024] : 0.24875, ? !!python/tuple [Apple, Grey, Apple, 1G, 800*1280] : 0.35125,
+    ? !!python/tuple [Apple, Grey, Apple, 2G, 1280*1280] : 0.014375, ? !!python/tuple [Apple, Grey, Apple, 2G, 240*400]
+    : 0.008125, ? !!python/tuple [Apple, Grey, Apple, 2G, 480*800] : 0.023125, ? !!python/tuple [Apple, Grey, Apple,
+      2G, 600*1024] : 0.041875, ? !!python/tuple [Apple, Grey, Apple, 2G, 800*1280] : 0.1225, ? !!python/tuple [
+      Apple, Grey, Apple, 4G, 1280*1280] : 0.061875, ? !!python/tuple [Apple, Grey, Apple, 4G, 240*400]
+    : 0.048125, ? !!python/tuple [Apple, Grey, Apple, 4G, 480*800] : 0.07875, ? !!python/tuple [Apple, Grey, Apple,
+      4G, 600*1024] : 0.115, ? !!python/tuple [Apple, Grey, Apple, 4G, 800*1280] : 0.2025, ? !!python/tuple [Apple,
+      Grey, Apple, 510M, 1280*1280] : 0.005, ? !!python/tuple [Apple, Grey, Apple, 510M, 240*400]
+    : 0.001875, ? !!python/tuple [Apple, Grey, Apple, 510M, 480*800] : 0.01125, ? !!python/tuple [Apple, Grey, Apple,
+      510M, 600*1024] : 0.02625, ? !!python/tuple [Apple, Grey, Apple, 510M, 800*1280] : 0.093125,
+    ? !!python/tuple [Apple, Grey, BlackBerry, 1G, 1280*1280] : 0.58625, ? !!python/tuple [Apple, Grey, BlackBerry,
+      1G, 240*400] : 0.57375, ? !!python/tuple [Apple, Grey, BlackBerry, 1G, 480*800] : 0.6, ? !!python/tuple [
+      Apple, Grey, BlackBerry, 1G, 600*1024] : 0.63, ? !!python/tuple [Apple, Grey, BlackBerry, 1G,
+      800*1280] : 0.684375, ? !!python/tuple [Apple, Grey, BlackBerry, 2G, 1280*1280] : 0.343125,
+    ? !!python/tuple [Apple, Grey, BlackBerry, 2G, 240*400] : 0.319375, ? !!python/tuple [Apple, Grey, BlackBerry,
+      2G, 480*800] : 0.37125, ? !!python/tuple [Apple, Grey, BlackBerry, 2G, 600*1024] : 0.4175,
+    ? !!python/tuple [Apple, Grey, BlackBerry, 2G, 800*1280] : 0.52, ? !!python/tuple [Apple, Grey, BlackBerry,
+      4G, 1280*1280] : 0.44875, ? !!python/tuple [Apple, Grey, BlackBerry, 4G, 240*400] : 0.429375,
+    ? !!python/tuple [Apple, Grey, BlackBerry, 4G, 480*800] : 0.473125, ? !!python/tuple [Apple, Grey, BlackBerry,
+      4G, 600*1024] : 0.514375, ? !!python/tuple [Apple, Grey, BlackBerry, 4G, 800*1280] : 0.59125,
+    ? !!python/tuple [Apple, Grey, BlackBerry, 510M, 1280*1280] : 0.30625, ? !!python/tuple [Apple, Grey, BlackBerry,
+      510M, 240*400] : 0.288125, ? !!python/tuple [Apple, Grey, BlackBerry, 510M, 480*800] : 0.33125,
+    ? !!python/tuple [Apple, Grey, BlackBerry, 510M, 600*1024] : 0.38375, ? !!python/tuple [Apple, Grey, BlackBerry,
+      510M, 800*1280] : 0.49, ? !!python/tuple [Apple, Grey, Windows Mobile, 1G, 1280*1280] : 0.284375,
+    ? !!python/tuple [Apple, Grey, Windows Mobile, 1G, 240*400] : 0.26625, ? !!python/tuple [Apple, Grey, Windows
+        Mobile, 1G, 480*800] : 0.3025, ? !!python/tuple [Apple, Grey, Windows Mobile, 1G, 600*1024]
+    : 0.350625, ? !!python/tuple [Apple, Grey, Windows Mobile, 1G, 800*1280] : 0.46375, ? !!python/tuple [Apple,
+      Grey, Windows Mobile, 2G, 1280*1280] : 0.066875, ? !!python/tuple [Apple, Grey, Windows Mobile,
+      2G, 240*400] : 0.051875, ? !!python/tuple [Apple, Grey, Windows Mobile, 2G, 480*800] : 0.08375,
+    ? !!python/tuple [Apple, Grey, Windows Mobile, 2G, 600*1024] : 0.12125, ? !!python/tuple [Apple, Grey, Windows
+        Mobile, 2G, 800*1280] : 0.20875, ? !!python/tuple [Apple, Grey, Windows Mobile, 4G, 1280*1280]
+    : 0.14625, ? !!python/tuple [Apple, Grey, Windows Mobile, 4G, 240*400] : 0.13, ? !!python/tuple [Apple, Grey,
+      Windows Mobile, 4G, 480*800] : 0.163125, ? !!python/tuple [Apple, Grey, Windows Mobile, 4G,
+      600*1024] : 0.201875, ? !!python/tuple [Apple, Grey, Windows Mobile, 4G, 800*1280] : 0.291875,
+    ? !!python/tuple [Apple, Grey, Windows Mobile, 510M, 1280*1280] : 0.045, ? !!python/tuple [Apple, Grey, Windows
+        Mobile, 510M, 240*400] : 0.034375, ? !!python/tuple [Apple, Grey, Windows Mobile, 510M, 480*800]
+    : 0.058125, ? !!python/tuple [Apple, Grey, Windows Mobile, 510M, 600*1024] : 0.09125, ? !!python/tuple [Apple,
+      Grey, Windows Mobile, 510M, 800*1280] : 0.17875, ? !!python/tuple [Apple, Red, Android, 1G,
+      1280*1280] : 0.874375, ? !!python/tuple [Apple, Red, Android, 1G, 240*400] : 0.86375, ? !!python/tuple [Apple,
+      Red, Android, 1G, 480*800] : 0.884375, ? !!python/tuple [Apple, Red, Android, 1G, 600*1024]
+    : 0.905, ? !!python/tuple [Apple, Red, Android, 1G, 800*1280] : 0.946875, ? !!python/tuple [Apple, Red, Android,
+      2G, 1280*1280] : 0.74375, ? !!python/tuple [Apple, Red, Android, 2G, 240*400] : 0.73125, ? !!python/tuple [
+      Apple, Red, Android, 2G, 480*800] : 0.755, ? !!python/tuple [Apple, Red, Android, 2G, 600*1024]
+    : 0.774375, ? !!python/tuple [Apple, Red, Android, 2G, 800*1280] : 0.8375, ? !!python/tuple [Apple, Red, Android,
+      4G, 1280*1280] : 0.79375, ? !!python/tuple [Apple, Red, Android, 4G, 240*400] : 0.78125, ? !!python/tuple [
+      Apple, Red, Android, 4G, 480*800] : 0.80875, ? !!python/tuple [Apple, Red, Android, 4G, 600*1024]
+    : 0.833125, ? !!python/tuple [Apple, Red, Android, 4G, 800*1280] : 0.879375, ? !!python/tuple [Apple, Red, Android,
+      510M, 1280*1280] : 0.725, ? !!python/tuple [Apple, Red, Android, 510M, 240*400] : 0.713125,
+    ? !!python/tuple [Apple, Red, Android, 510M, 480*800] : 0.736875, ? !!python/tuple [Apple, Red, Android, 510M,
+      600*1024] : 0.759375, ? !!python/tuple [Apple, Red, Android, 510M, 800*1280] : 0.81875, ? !!python/tuple [
+      Apple, Red, Apple, 1G, 1280*1280] : 0.210625, ? !!python/tuple [Apple, Red, Apple, 1G, 240*400]
+    : 0.191875, ? !!python/tuple [Apple, Red, Apple, 1G, 480*800] : 0.23, ? !!python/tuple [Apple, Red, Apple, 1G,
+      600*1024] : 0.265, ? !!python/tuple [Apple, Red, Apple, 1G, 800*1280] : 0.376875, ? !!python/tuple [Apple,
+      Red, Apple, 2G, 1280*1280] : 0.02125, ? !!python/tuple [Apple, Red, Apple, 2G, 240*400] : 0.013125,
+    ? !!python/tuple [Apple, Red, Apple, 2G, 480*800] : 0.029375, ? !!python/tuple [Apple, Red, Apple, 2G, 600*1024]
+    : 0.050625, ? !!python/tuple [Apple, Red, Apple, 2G, 800*1280] : 0.13625, ? !!python/tuple [Apple, Red, Apple,
+      4G, 1280*1280] : 0.074375, ? !!python/tuple [Apple, Red, Apple, 4G, 240*400] : 0.059375, ? !!python/tuple [
+      Apple, Red, Apple, 4G, 480*800] : 0.094375, ? !!python/tuple [Apple, Red, Apple, 4G, 600*1024]
+    : 0.129375, ? !!python/tuple [Apple, Red, Apple, 4G, 800*1280] : 0.219375, ? !!python/tuple [Apple, Red, Apple,
+      510M, 1280*1280] : 0.01, ? !!python/tuple [Apple, Red, Apple, 510M, 240*400] : 0.004375, ? !!python/tuple [
+      Apple, Red, Apple, 510M, 480*800] : 0.016875, ? !!python/tuple [Apple, Red, Apple, 510M, 600*1024]
+    : 0.03375, ? !!python/tuple [Apple, Red, Apple, 510M, 800*1280] : 0.10875, ? !!python/tuple [Apple, Red, BlackBerry,
+      1G, 1280*1280] : 0.5975, ? !!python/tuple [Apple, Red, BlackBerry, 1G, 240*400] : 0.584375,
+    ? !!python/tuple [Apple, Red, BlackBerry, 1G, 480*800] : 0.611875, ? !!python/tuple [Apple, Red, BlackBerry,
+      1G, 600*1024] : 0.64125, ? !!python/tuple [Apple, Red, BlackBerry, 1G, 800*1280] : 0.6925,
+    ? !!python/tuple [Apple, Red, BlackBerry, 2G, 1280*1280] : 0.3675, ? !!python/tuple [Apple, Red, BlackBerry,
+      2G, 240*400] : 0.34125, ? !!python/tuple [Apple, Red, BlackBerry, 2G, 480*800] : 0.3925, ? !!python/tuple [
+      Apple, Red, BlackBerry, 2G, 600*1024] : 0.435625, ? !!python/tuple [Apple, Red, BlackBerry,
+      2G, 800*1280] : 0.536875, ? !!python/tuple [Apple, Red, BlackBerry, 4G, 1280*1280] : 0.469375,
+    ? !!python/tuple [Apple, Red, BlackBerry, 4G, 240*400] : 0.4475, ? !!python/tuple [Apple, Red, BlackBerry, 4G,
+      480*800] : 0.491875, ? !!python/tuple [Apple, Red, BlackBerry, 4G, 600*1024] : 0.530625, ? !!python/tuple [
+      Apple, Red, BlackBerry, 4G, 800*1280] : 0.604375, ? !!python/tuple [Apple, Red, BlackBerry,
+      510M, 1280*1280] : 0.32875, ? !!python/tuple [Apple, Red, BlackBerry, 510M, 240*400] : 0.305625,
+    ? !!python/tuple [Apple, Red, BlackBerry, 510M, 480*800] : 0.354375, ? !!python/tuple [Apple, Red, BlackBerry,
+      510M, 600*1024] : 0.403125, ? !!python/tuple [Apple, Red, BlackBerry, 510M, 800*1280] : 0.5075,
+    ? !!python/tuple [Apple, Red, Windows Mobile, 1G, 1280*1280] : 0.300625, ? !!python/tuple [Apple, Red, Windows
+        Mobile, 1G, 240*400] : 0.2825, ? !!python/tuple [Apple, Red, Windows Mobile, 1G, 480*800]
+    : 0.323125, ? !!python/tuple [Apple, Red, Windows Mobile, 1G, 600*1024] : 0.37625, ? !!python/tuple [Apple,
+      Red, Windows Mobile, 1G, 800*1280] : 0.483125, ? !!python/tuple [Apple, Red, Windows Mobile,
+      2G, 1280*1280] : 0.080625, ? !!python/tuple [Apple, Red, Windows Mobile, 2G, 240*400] : 0.065,
+    ? !!python/tuple [Apple, Red, Windows Mobile, 2G, 480*800] : 0.1, ? !!python/tuple [Apple, Red, Windows Mobile,
+      2G, 600*1024] : 0.135625, ? !!python/tuple [Apple, Red, Windows Mobile, 2G, 800*1280] : 0.225,
+    ? !!python/tuple [Apple, Red, Windows Mobile, 4G, 1280*1280] : 0.16, ? !!python/tuple [Apple, Red, Windows Mobile,
+      4G, 240*400] : 0.144375, ? !!python/tuple [Apple, Red, Windows Mobile, 4G, 480*800] : 0.18,
+    ? !!python/tuple [Apple, Red, Windows Mobile, 4G, 600*1024] : 0.218125, ? !!python/tuple [Apple, Red, Windows
+        Mobile, 4G, 800*1280] : 0.3125, ? !!python/tuple [Apple, Red, Windows Mobile, 510M, 1280*1280]
+    : 0.05625, ? !!python/tuple [Apple, Red, Windows Mobile, 510M, 240*400] : 0.044375, ? !!python/tuple [Apple,
+      Red, Windows Mobile, 510M, 480*800] : 0.071875, ? !!python/tuple [Apple, Red, Windows Mobile,
+      510M, 600*1024] : 0.108125, ? !!python/tuple [Apple, Red, Windows Mobile, 510M, 800*1280] : 0.19625,
+    ? !!python/tuple [Apple, Silver, Android, 1G, 1280*1280] : 0.861875, ? !!python/tuple [Apple, Silver, Android,
+      1G, 240*400] : 0.8525, ? !!python/tuple [Apple, Silver, Android, 1G, 480*800] : 0.8725, ? !!python/tuple [
+      Apple, Silver, Android, 1G, 600*1024] : 0.8925, ? !!python/tuple [Apple, Silver, Android, 1G,
+      800*1280] : 0.934375, ? !!python/tuple [Apple, Silver, Android, 2G, 1280*1280] : 0.729375,
+    ? !!python/tuple [Apple, Silver, Android, 2G, 240*400] : 0.716875, ? !!python/tuple [Apple, Silver, Android,
+      2G, 480*800] : 0.740625, ? !!python/tuple [Apple, Silver, Android, 2G, 600*1024] : 0.76125,
+    ? !!python/tuple [Apple, Silver, Android, 2G, 800*1280] : 0.821875, ? !!python/tuple [Apple, Silver, Android,
+      4G, 1280*1280] : 0.775625, ? !!python/tuple [Apple, Silver, Android, 4G, 240*400] : 0.7675,
+    ? !!python/tuple [Apple, Silver, Android, 4G, 480*800] : 0.79, ? !!python/tuple [Apple, Silver, Android, 4G,
+      600*1024] : 0.81625, ? !!python/tuple [Apple, Silver, Android, 4G, 800*1280] : 0.864375, ? !!python/tuple [
+      Apple, Silver, Android, 510M, 1280*1280] : 0.709375, ? !!python/tuple [Apple, Silver, Android,
+      510M, 240*400] : 0.699375, ? !!python/tuple [Apple, Silver, Android, 510M, 480*800] : 0.721875,
+    ? !!python/tuple [Apple, Silver, Android, 510M, 600*1024] : 0.746875, ? !!python/tuple [Apple, Silver, Android,
+      510M, 800*1280] : 0.8, ? !!python/tuple [Apple, Silver, Apple, 1G, 1280*1280] : 0.185625, ? !!python/tuple [
+      Apple, Silver, Apple, 1G, 240*400] : 0.165625, ? !!python/tuple [Apple, Silver, Apple, 1G,
+      480*800] : 0.205, ? !!python/tuple [Apple, Silver, Apple, 1G, 600*1024] : 0.241875, ? !!python/tuple [Apple,
+      Silver, Apple, 1G, 800*1280] : 0.34, ? !!python/tuple [Apple, Silver, Apple, 2G, 1280*1280]
+    : 0.0125, ? !!python/tuple [Apple, Silver, Apple, 2G, 240*400] : 0.00625, ? !!python/tuple [Apple, Silver, Apple,
+      2G, 480*800] : 0.019375, ? !!python/tuple [Apple, Silver, Apple, 2G, 600*1024] : 0.036875,
+    ? !!python/tuple [Apple, Silver, Apple, 2G, 800*1280] : 0.11375, ? !!python/tuple [Apple, Silver, Apple, 4G,
+      1280*1280] : 0.054375, ? !!python/tuple [Apple, Silver, Apple, 4G, 240*400] : 0.043125, ? !!python/tuple [
+      Apple, Silver, Apple, 4G, 480*800] : 0.07, ? !!python/tuple [Apple, Silver, Apple, 4G, 600*1024]
+    : 0.105625, ? !!python/tuple [Apple, Silver, Apple, 4G, 800*1280] : 0.1925, ? !!python/tuple [Apple, Silver,
+      Apple, 510M, 1280*1280] : 0.003125, ? !!python/tuple [Apple, Silver, Apple, 510M, 240*400]
+    : 0.00125, ? !!python/tuple [Apple, Silver, Apple, 510M, 480*800] : 0.00875, ? !!python/tuple [Apple, Silver,
+      Apple, 510M, 600*1024] : 0.02375, ? !!python/tuple [Apple, Silver, Apple, 510M, 800*1280] : 0.085625,
+    ? !!python/tuple [Apple, Silver, BlackBerry, 1G, 1280*1280] : 0.58125, ? !!python/tuple [Apple, Silver, BlackBerry,
+      1G, 240*400] : 0.5675, ? !!python/tuple [Apple, Silver, BlackBerry, 1G, 480*800] : 0.595, ? !!python/tuple [
+      Apple, Silver, BlackBerry, 1G, 600*1024] : 0.62375, ? !!python/tuple [Apple, Silver, BlackBerry,
+      1G, 800*1280] : 0.68, ? !!python/tuple [Apple, Silver, BlackBerry, 2G, 1280*1280] : 0.334375,
+    ? !!python/tuple [Apple, Silver, BlackBerry, 2G, 240*400] : 0.310625, ? !!python/tuple [Apple, Silver, BlackBerry,
+      2G, 480*800] : 0.36, ? !!python/tuple [Apple, Silver, BlackBerry, 2G, 600*1024] : 0.408125,
+    ? !!python/tuple [Apple, Silver, BlackBerry, 2G, 800*1280] : 0.5125, ? !!python/tuple [Apple, Silver, BlackBerry,
+      4G, 1280*1280] : 0.438125, ? !!python/tuple [Apple, Silver, BlackBerry, 4G, 240*400] : 0.41875,
+    ? !!python/tuple [Apple, Silver, BlackBerry, 4G, 480*800] : 0.46, ? !!python/tuple [Apple, Silver, BlackBerry,
+      4G, 600*1024] : 0.503125, ? !!python/tuple [Apple, Silver, BlackBerry, 4G, 800*1280] : 0.585,
+    ? !!python/tuple [Apple, Silver, BlackBerry, 510M, 1280*1280] : 0.298125, ? !!python/tuple [Apple, Silver, BlackBerry,
+      510M, 240*400] : 0.280625, ? !!python/tuple [Apple, Silver, BlackBerry, 510M, 480*800] : 0.32,
+    ? !!python/tuple [Apple, Silver, BlackBerry, 510M, 600*1024] : 0.3725, ? !!python/tuple [Apple, Silver, BlackBerry,
+      510M, 800*1280] : 0.48, ? !!python/tuple [Apple, Silver, Windows Mobile, 1G, 1280*1280] : 0.27625,
+    ? !!python/tuple [Apple, Silver, Windows Mobile, 1G, 240*400] : 0.2575, ? !!python/tuple [Apple, Silver, Windows
+        Mobile, 1G, 480*800] : 0.295, ? !!python/tuple [Apple, Silver, Windows Mobile, 1G, 600*1024]
+    : 0.339375, ? !!python/tuple [Apple, Silver, Windows Mobile, 1G, 800*1280] : 0.455, ? !!python/tuple [Apple,
+      Silver, Windows Mobile, 2G, 1280*1280] : 0.060625, ? !!python/tuple [Apple, Silver, Windows
+        Mobile, 2G, 240*400] : 0.046875, ? !!python/tuple [Apple, Silver, Windows Mobile, 2G, 480*800]
+    : 0.07625, ? !!python/tuple [Apple, Silver, Windows Mobile, 2G, 600*1024] : 0.1125, ? !!python/tuple [Apple,
+      Silver, Windows Mobile, 2G, 800*1280] : 0.200625, ? !!python/tuple [Apple, Silver, Windows
+        Mobile, 4G, 1280*1280] : 0.139375, ? !!python/tuple [Apple, Silver, Windows Mobile, 4G, 240*400]
+    : 0.12375, ? !!python/tuple [Apple, Silver, Windows Mobile, 4G, 480*800] : 0.155625, ? !!python/tuple [Apple,
+      Silver, Windows Mobile, 4G, 600*1024] : 0.19125, ? !!python/tuple [Apple, Silver, Windows Mobile,
+      4G, 800*1280] : 0.283125, ? !!python/tuple [Apple, Silver, Windows Mobile, 510M, 1280*1280]
+    : 0.040625, ? !!python/tuple [Apple, Silver, Windows Mobile, 510M, 240*400] : 0.030625, ? !!python/tuple [Apple,
+      Silver, Windows Mobile, 510M, 480*800] : 0.0525, ? !!python/tuple [Apple, Silver, Windows Mobile,
+      510M, 600*1024] : 0.084375, ? !!python/tuple [Apple, Silver, Windows Mobile, 510M, 800*1280]
+    : 0.170625, ? !!python/tuple [Apple, White, Android, 1G, 1280*1280] : 0.89875, ? !!python/tuple [Apple, White,
+      Android, 1G, 240*400] : 0.88875, ? !!python/tuple [Apple, White, Android, 1G, 480*800] : 0.91,
+    ? !!python/tuple [Apple, White, Android, 1G, 600*1024] : 0.925, ? !!python/tuple [Apple, White, Android, 1G,
+      800*1280] : 0.963125, ? !!python/tuple [Apple, White, Android, 2G, 1280*1280] : 0.768125, ? !!python/tuple [
+      Apple, White, Android, 2G, 240*400] : 0.7575, ? !!python/tuple [Apple, White, Android, 2G,
+      480*800] : 0.77875, ? !!python/tuple [Apple, White, Android, 2G, 600*1024] : 0.803125, ? !!python/tuple [
+      Apple, White, Android, 2G, 800*1280] : 0.8575, ? !!python/tuple [Apple, White, Android, 4G,
+      1280*1280] : 0.824375, ? !!python/tuple [Apple, White, Android, 4G, 240*400] : 0.811875, ? !!python/tuple [
+      Apple, White, Android, 4G, 480*800] : 0.83625, ? !!python/tuple [Apple, White, Android, 4G,
+      600*1024] : 0.85375, ? !!python/tuple [Apple, White, Android, 4G, 800*1280] : 0.901875, ? !!python/tuple [
+      Apple, White, Android, 510M, 1280*1280] : 0.7525, ? !!python/tuple [Apple, White, Android,
+      510M, 240*400] : 0.7425, ? !!python/tuple [Apple, White, Android, 510M, 480*800] : 0.76375,
+    ? !!python/tuple [Apple, White, Android, 510M, 600*1024] : 0.78625, ? !!python/tuple [Apple, White, Android,
+      510M, 800*1280] : 0.845, ? !!python/tuple [Apple, White, Apple, 1G, 1280*1280] : 0.2525, ? !!python/tuple [
+      Apple, White, Apple, 1G, 240*400] : 0.235625, ? !!python/tuple [Apple, White, Apple, 1G, 480*800]
+    : 0.271875, ? !!python/tuple [Apple, White, Apple, 1G, 600*1024] : 0.309375, ? !!python/tuple [Apple, White,
+      Apple, 1G, 800*1280] : 0.42875, ? !!python/tuple [Apple, White, Apple, 2G, 1280*1280] : 0.04375,
+    ? !!python/tuple [Apple, White, Apple, 2G, 240*400] : 0.0325, ? !!python/tuple [Apple, White, Apple, 2G, 480*800]
+    : 0.055625, ? !!python/tuple [Apple, White, Apple, 2G, 600*1024] : 0.088125, ? !!python/tuple [Apple, White,
+      Apple, 2G, 800*1280] : 0.175, ? !!python/tuple [Apple, White, Apple, 4G, 1280*1280] : 0.1175,
+    ? !!python/tuple [Apple, White, Apple, 4G, 240*400] : 0.09875, ? !!python/tuple [Apple, White, Apple, 4G, 480*800]
+    : 0.13375, ? !!python/tuple [Apple, White, Apple, 4G, 600*1024] : 0.166875, ? !!python/tuple [Apple, White,
+      Apple, 4G, 800*1280] : 0.26, ? !!python/tuple [Apple, White, Apple, 510M, 1280*1280] : 0.028125,
+    ? !!python/tuple [Apple, White, Apple, 510M, 240*400] : 0.020625, ? !!python/tuple [Apple, White, Apple, 510M,
+      480*800] : 0.03875, ? !!python/tuple [Apple, White, Apple, 510M, 600*1024] : 0.064375, ? !!python/tuple [
+      Apple, White, Apple, 510M, 800*1280] : 0.150625, ? !!python/tuple [Apple, White, BlackBerry,
+      1G, 1280*1280] : 0.6325, ? !!python/tuple [Apple, White, BlackBerry, 1G, 240*400] : 0.61875,
+    ? !!python/tuple [Apple, White, BlackBerry, 1G, 480*800] : 0.646875, ? !!python/tuple [Apple, White, BlackBerry,
+      1G, 600*1024] : 0.668125, ? !!python/tuple [Apple, White, BlackBerry, 1G, 800*1280] : 0.718125,
+    ? !!python/tuple [Apple, White, BlackBerry, 2G, 1280*1280] : 0.420625, ? !!python/tuple [Apple, White, BlackBerry,
+      2G, 240*400] : 0.39875, ? !!python/tuple [Apple, White, BlackBerry, 2G, 480*800] : 0.44125,
+    ? !!python/tuple [Apple, White, BlackBerry, 2G, 600*1024] : 0.485, ? !!python/tuple [Apple, White, BlackBerry,
+      2G, 800*1280] : 0.574375, ? !!python/tuple [Apple, White, BlackBerry, 4G, 1280*1280] : 0.5175,
+    ? !!python/tuple [Apple, White, BlackBerry, 4G, 240*400] : 0.496875, ? !!python/tuple [Apple, White, BlackBerry,
+      4G, 480*800] : 0.535, ? !!python/tuple [Apple, White, BlackBerry, 4G, 600*1024] : 0.56875,
+    ? !!python/tuple [Apple, White, BlackBerry, 4G, 800*1280] : 0.636875, ? !!python/tuple [Apple, White, BlackBerry,
+      510M, 1280*1280] : 0.388125, ? !!python/tuple [Apple, White, BlackBerry, 510M, 240*400] : 0.365,
+    ? !!python/tuple [Apple, White, BlackBerry, 510M, 480*800] : 0.41125, ? !!python/tuple [Apple, White, BlackBerry,
+      510M, 600*1024] : 0.453125, ? !!python/tuple [Apple, White, BlackBerry, 510M, 800*1280] : 0.55125,
+    ? !!python/tuple [Apple, White, Windows Mobile, 1G, 1280*1280] : 0.3575, ? !!python/tuple [Apple, White, Windows
+        Mobile, 1G, 240*400] : 0.3325, ? !!python/tuple [Apple, White, Windows Mobile, 1G, 480*800]
+    : 0.384375, ? !!python/tuple [Apple, White, Windows Mobile, 1G, 600*1024] : 0.426875, ? !!python/tuple [Apple,
+      White, Windows Mobile, 1G, 800*1280] : 0.53125, ? !!python/tuple [Apple, White, Windows Mobile,
+      2G, 1280*1280] : 0.124375, ? !!python/tuple [Apple, White, Windows Mobile, 2G, 240*400] : 0.10625,
+    ? !!python/tuple [Apple, White, Windows Mobile, 2G, 480*800] : 0.14125, ? !!python/tuple [Apple, White, Windows
+        Mobile, 2G, 600*1024] : 0.174375, ? !!python/tuple [Apple, White, Windows Mobile, 2G, 800*1280]
+    : 0.266875, ? !!python/tuple [Apple, White, Windows Mobile, 4G, 1280*1280] : 0.205625, ? !!python/tuple [Apple,
+      White, Windows Mobile, 4G, 240*400] : 0.18625, ? !!python/tuple [Apple, White, Windows Mobile,
+      4G, 480*800] : 0.22375, ? !!python/tuple [Apple, White, Windows Mobile, 4G, 600*1024] : 0.259375,
+    ? !!python/tuple [Apple, White, Windows Mobile, 4G, 800*1280] : 0.366875, ? !!python/tuple [Apple, White, Windows
+        Mobile, 510M, 1280*1280] : 0.0975, ? !!python/tuple [Apple, White, Windows Mobile, 510M,
+      240*400] : 0.08, ? !!python/tuple [Apple, White, Windows Mobile, 510M, 480*800] : 0.116875,
+    ? !!python/tuple [Apple, White, Windows Mobile, 510M, 600*1024] : 0.15, ? !!python/tuple [Apple, White, Windows
+        Mobile, 510M, 800*1280] : 0.24, ? !!python/tuple [HP, Black, Android, 1G, 1280*1280] : 0.983125,
+    ? !!python/tuple [HP, Black, Android, 1G, 240*400] : 0.97875, ? !!python/tuple [HP, Black, Android, 1G, 480*800]
+    : 0.986875, ? !!python/tuple [HP, Black, Android, 1G, 600*1024] : 0.991875, ? !!python/tuple [HP, Black, Android,
+      1G, 800*1280] : 0.9975, ? !!python/tuple [HP, Black, Android, 2G, 1280*1280] : 0.914375, ? !!python/tuple [
+      HP, Black, Android, 2G, 240*400] : 0.903125, ? !!python/tuple [HP, Black, Android, 2G, 480*800]
+    : 0.920625, ? !!python/tuple [HP, Black, Android, 2G, 600*1024] : 0.935625, ? !!python/tuple [HP, Black, Android,
+      2G, 800*1280] : 0.969375, ? !!python/tuple [HP, Black, Android, 4G, 1280*1280] : 0.95, ? !!python/tuple [
+      HP, Black, Android, 4G, 240*400] : 0.941875, ? !!python/tuple [HP, Black, Android, 4G, 480*800]
+    : 0.956875, ? !!python/tuple [HP, Black, Android, 4G, 600*1024] : 0.968125, ? !!python/tuple [HP, Black, Android,
+      4G, 800*1280] : 0.98375, ? !!python/tuple [HP, Black, Android, 510M, 1280*1280] : 0.898125,
+    ? !!python/tuple [HP, Black, Android, 510M, 240*400] : 0.8875, ? !!python/tuple [HP, Black, Android, 510M, 480*800]
+    : 0.90875, ? !!python/tuple [HP, Black, Android, 510M, 600*1024] : 0.92375, ? !!python/tuple [HP, Black, Android,
+      510M, 800*1280] : 0.961875, ? !!python/tuple [HP, Black, Apple, 1G, 1280*1280] : 0.54375, ? !!python/tuple [
+      HP, Black, Apple, 1G, 240*400] : 0.52375, ? !!python/tuple [HP, Black, Apple, 1G, 480*800]
+    : 0.55875, ? !!python/tuple [HP, Black, Apple, 1G, 600*1024] : 0.586875, ? !!python/tuple [HP, Black, Apple,
+      1G, 800*1280] : 0.654375, ? !!python/tuple [HP, Black, Apple, 2G, 1280*1280] : 0.28125, ? !!python/tuple [
+      HP, Black, Apple, 2G, 240*400] : 0.2625, ? !!python/tuple [HP, Black, Apple, 2G, 480*800] : 0.29875,
+    ? !!python/tuple [HP, Black, Apple, 2G, 600*1024] : 0.34375, ? !!python/tuple [HP, Black, Apple, 2G, 800*1280]
+    : 0.458125, ? !!python/tuple [HP, Black, Apple, 4G, 1280*1280] : 0.3875, ? !!python/tuple [HP, Black, Apple,
+      4G, 240*400] : 0.363125, ? !!python/tuple [HP, Black, Apple, 4G, 480*800] : 0.40875, ? !!python/tuple [HP,
+      Black, Apple, 4G, 600*1024] : 0.449375, ? !!python/tuple [HP, Black, Apple, 4G, 800*1280] : 0.549375,
+    ? !!python/tuple [HP, Black, Apple, 510M, 1280*1280] : 0.251875, ? !!python/tuple [HP, Black, Apple, 510M, 240*400]
+    : 0.234375, ? !!python/tuple [HP, Black, Apple, 510M, 480*800] : 0.270625, ? !!python/tuple [HP, Black, Apple,
+      510M, 600*1024] : 0.308125, ? !!python/tuple [HP, Black, Apple, 510M, 800*1280] : 0.4275, ? !!python/tuple [
+      HP, Black, BlackBerry, 1G, 1280*1280] : 0.779375, ? !!python/tuple [HP, Black, BlackBerry,
+      1G, 240*400] : 0.76875, ? !!python/tuple [HP, Black, BlackBerry, 1G, 480*800] : 0.791875, ? !!python/tuple [
+      HP, Black, BlackBerry, 1G, 600*1024] : 0.816875, ? !!python/tuple [HP, Black, BlackBerry, 1G,
+      800*1280] : 0.86625, ? !!python/tuple [HP, Black, BlackBerry, 2G, 1280*1280] : 0.651875, ? !!python/tuple [
+      HP, Black, BlackBerry, 2G, 240*400] : 0.638125, ? !!python/tuple [HP, Black, BlackBerry, 2G,
+      480*800] : 0.661875, ? !!python/tuple [HP, Black, BlackBerry, 2G, 600*1024] : 0.68125, ? !!python/tuple [
+      HP, Black, BlackBerry, 2G, 800*1280] : 0.733125, ? !!python/tuple [HP, Black, BlackBerry, 4G,
+      1280*1280] : 0.6975, ? !!python/tuple [HP, Black, BlackBerry, 4G, 240*400] : 0.6875, ? !!python/tuple [HP,
+      Black, BlackBerry, 4G, 480*800] : 0.706875, ? !!python/tuple [HP, Black, BlackBerry, 4G, 600*1024]
+    : 0.73, ? !!python/tuple [HP, Black, BlackBerry, 4G, 800*1280] : 0.783125, ? !!python/tuple [HP, Black, BlackBerry,
+      510M, 1280*1280] : 0.631875, ? !!python/tuple [HP, Black, BlackBerry, 510M, 240*400] : 0.6175,
+    ? !!python/tuple [HP, Black, BlackBerry, 510M, 480*800] : 0.645, ? !!python/tuple [HP, Black, BlackBerry, 510M,
+      600*1024] : 0.666875, ? !!python/tuple [HP, Black, BlackBerry, 510M, 800*1280] : 0.715625,
+    ? !!python/tuple [HP, Black, Windows Mobile, 1G, 1280*1280] : 0.615, ? !!python/tuple [HP, Black, Windows Mobile,
+      1G, 240*400] : 0.599375, ? !!python/tuple [HP, Black, Windows Mobile, 1G, 480*800] : 0.629375,
+    ? !!python/tuple [HP, Black, Windows Mobile, 1G, 600*1024] : 0.65375, ? !!python/tuple [HP, Black, Windows Mobile,
+      1G, 800*1280] : 0.7025, ? !!python/tuple [HP, Black, Windows Mobile, 2G, 1280*1280] : 0.395,
+    ? !!python/tuple [HP, Black, Windows Mobile, 2G, 240*400] : 0.37, ? !!python/tuple [HP, Black, Windows Mobile,
+      2G, 480*800] : 0.41625, ? !!python/tuple [HP, Black, Windows Mobile, 2G, 600*1024] : 0.4575,
+    ? !!python/tuple [HP, Black, Windows Mobile, 2G, 800*1280] : 0.554375, ? !!python/tuple [HP, Black, Windows
+        Mobile, 4G, 1280*1280] : 0.49375, ? !!python/tuple [HP, Black, Windows Mobile, 4G, 240*400]
+    : 0.4725, ? !!python/tuple [HP, Black, Windows Mobile, 4G, 480*800] : 0.51375, ? !!python/tuple [HP, Black,
+      Windows Mobile, 4G, 600*1024] : 0.54875, ? !!python/tuple [HP, Black, Windows Mobile, 4G, 800*1280]
+    : 0.620625, ? !!python/tuple [HP, Black, Windows Mobile, 510M, 1280*1280] : 0.35625, ? !!python/tuple [HP, Black,
+      Windows Mobile, 510M, 240*400] : 0.330625, ? !!python/tuple [HP, Black, Windows Mobile, 510M,
+      480*800] : 0.3825, ? !!python/tuple [HP, Black, Windows Mobile, 510M, 600*1024] : 0.425625,
+    ? !!python/tuple [HP, Black, Windows Mobile, 510M, 800*1280] : 0.52875, ? !!python/tuple [HP, Grey, Android,
+      1G, 1280*1280] : 0.98625, ? !!python/tuple [HP, Grey, Android, 1G, 240*400] : 0.98125, ? !!python/tuple [
+      HP, Grey, Android, 1G, 480*800] : 0.989375, ? !!python/tuple [HP, Grey, Android, 1G, 600*1024]
+    : 0.99375, ? !!python/tuple [HP, Grey, Android, 1G, 800*1280] : 0.99875, ? !!python/tuple [HP, Grey, Android,
+      2G, 1280*1280] : 0.92, ? !!python/tuple [HP, Grey, Android, 2G, 240*400] : 0.9125, ? !!python/tuple [HP, Grey,
+      Android, 2G, 480*800] : 0.928125, ? !!python/tuple [HP, Grey, Android, 2G, 600*1024] : 0.944375,
+    ? !!python/tuple [HP, Grey, Android, 2G, 800*1280] : 0.97375, ? !!python/tuple [HP, Grey, Android, 4G, 1280*1280]
+    : 0.95625, ? !!python/tuple [HP, Grey, Android, 4G, 240*400] : 0.94875, ? !!python/tuple [HP, Grey, Android,
+      4G, 480*800] : 0.9625, ? !!python/tuple [HP, Grey, Android, 4G, 600*1024] : 0.9725, ? !!python/tuple [HP,
+      Grey, Android, 4G, 800*1280] : 0.9875, ? !!python/tuple [HP, Grey, Android, 510M, 1280*1280]
+    : 0.906875, ? !!python/tuple [HP, Grey, Android, 510M, 240*400] : 0.896875, ? !!python/tuple [HP, Grey, Android,
+      510M, 480*800] : 0.91625, ? !!python/tuple [HP, Grey, Android, 510M, 600*1024] : 0.931875,
+    ? !!python/tuple [HP, Grey, Android, 510M, 800*1280] : 0.96625, ? !!python/tuple [HP, Grey, Apple, 1G, 1280*1280]
+    : 0.5575, ? !!python/tuple [HP, Grey, Apple, 1G, 240*400] : 0.54125, ? !!python/tuple [HP, Grey, Apple, 1G,
+      480*800] : 0.5725, ? !!python/tuple [HP, Grey, Apple, 1G, 600*1024] : 0.598125, ? !!python/tuple [HP, Grey,
+      Apple, 1G, 800*1280] : 0.66375, ? !!python/tuple [HP, Grey, Apple, 2G, 1280*1280] : 0.2975,
+    ? !!python/tuple [HP, Grey, Apple, 2G, 240*400] : 0.27875, ? !!python/tuple [HP, Grey, Apple, 2G, 480*800] : 0.3175,
+    ? !!python/tuple [HP, Grey, Apple, 2G, 600*1024] : 0.36875, ? !!python/tuple [HP, Grey, Apple, 2G, 800*1280]
+    : 0.47875, ? !!python/tuple [HP, Grey, Apple, 4G, 1280*1280] : 0.40625, ? !!python/tuple [HP, Grey, Apple, 4G,
+      240*400] : 0.385625, ? !!python/tuple [HP, Grey, Apple, 4G, 480*800] : 0.428125, ? !!python/tuple [HP, Grey,
+      Apple, 4G, 600*1024] : 0.470625, ? !!python/tuple [HP, Grey, Apple, 4G, 800*1280] : 0.564375,
+    ? !!python/tuple [HP, Grey, Apple, 510M, 1280*1280] : 0.269375, ? !!python/tuple [HP, Grey, Apple, 510M, 240*400]
+    : 0.250625, ? !!python/tuple [HP, Grey, Apple, 510M, 480*800] : 0.2875, ? !!python/tuple [HP, Grey, Apple, 510M,
+      600*1024] : 0.329375, ? !!python/tuple [HP, Grey, Apple, 510M, 800*1280] : 0.445, ? !!python/tuple [HP, Grey,
+      BlackBerry, 1G, 1280*1280] : 0.790625, ? !!python/tuple [HP, Grey, BlackBerry, 1G, 240*400]
+    : 0.77625, ? !!python/tuple [HP, Grey, BlackBerry, 1G, 480*800] : 0.801875, ? !!python/tuple [HP, Grey, BlackBerry,
+      1G, 600*1024] : 0.828125, ? !!python/tuple [HP, Grey, BlackBerry, 1G, 800*1280] : 0.875, ? !!python/tuple [
+      HP, Grey, BlackBerry, 2G, 1280*1280] : 0.66125, ? !!python/tuple [HP, Grey, BlackBerry, 2G,
+      240*400] : 0.65, ? !!python/tuple [HP, Grey, BlackBerry, 2G, 480*800] : 0.671875, ? !!python/tuple [HP, Grey,
+      BlackBerry, 2G, 600*1024] : 0.69, ? !!python/tuple [HP, Grey, BlackBerry, 2G, 800*1280] : 0.744375,
+    ? !!python/tuple [HP, Grey, BlackBerry, 4G, 1280*1280] : 0.705625, ? !!python/tuple [HP, Grey, BlackBerry, 4G,
+      240*400] : 0.695625, ? !!python/tuple [HP, Grey, BlackBerry, 4G, 480*800] : 0.7175, ? !!python/tuple [HP,
+      Grey, BlackBerry, 4G, 600*1024] : 0.74125, ? !!python/tuple [HP, Grey, BlackBerry, 4G, 800*1280]
+    : 0.794375, ? !!python/tuple [HP, Grey, BlackBerry, 510M, 1280*1280] : 0.643125, ? !!python/tuple [HP, Grey,
+      BlackBerry, 510M, 240*400] : 0.630625, ? !!python/tuple [HP, Grey, BlackBerry, 510M, 480*800]
+    : 0.655625, ? !!python/tuple [HP, Grey, BlackBerry, 510M, 600*1024] : 0.676875, ? !!python/tuple [HP, Grey,
+      BlackBerry, 510M, 800*1280] : 0.725625, ? !!python/tuple [HP, Grey, Windows Mobile, 1G, 1280*1280]
+    : 0.628125, ? !!python/tuple [HP, Grey, Windows Mobile, 1G, 240*400] : 0.61125, ? !!python/tuple [HP, Grey,
+      Windows Mobile, 1G, 480*800] : 0.640625, ? !!python/tuple [HP, Grey, Windows Mobile, 1G, 600*1024]
+    : 0.663125, ? !!python/tuple [HP, Grey, Windows Mobile, 1G, 800*1280] : 0.711875, ? !!python/tuple [HP, Grey,
+      Windows Mobile, 2G, 1280*1280] : 0.415, ? !!python/tuple [HP, Grey, Windows Mobile, 2G, 240*400]
+    : 0.391875, ? !!python/tuple [HP, Grey, Windows Mobile, 2G, 480*800] : 0.435, ? !!python/tuple [HP, Grey, Windows
+        Mobile, 2G, 600*1024] : 0.4775, ? !!python/tuple [HP, Grey, Windows Mobile, 2G, 800*1280]
+    : 0.57, ? !!python/tuple [HP, Grey, Windows Mobile, 4G, 1280*1280] : 0.51125, ? !!python/tuple [HP, Grey, Windows
+        Mobile, 4G, 240*400] : 0.49125, ? !!python/tuple [HP, Grey, Windows Mobile, 4G, 480*800]
+    : 0.53, ? !!python/tuple [HP, Grey, Windows Mobile, 4G, 600*1024] : 0.56375, ? !!python/tuple [HP, Grey, Windows
+        Mobile, 4G, 800*1280] : 0.634375, ? !!python/tuple [HP, Grey, Windows Mobile, 510M, 1280*1280]
+    : 0.380625, ? !!python/tuple [HP, Grey, Windows Mobile, 510M, 240*400] : 0.35375, ? !!python/tuple [HP, Grey,
+      Windows Mobile, 510M, 480*800] : 0.4025, ? !!python/tuple [HP, Grey, Windows Mobile, 510M,
+      600*1024] : 0.444375, ? !!python/tuple [HP, Grey, Windows Mobile, 510M, 800*1280] : 0.545,
+    ? !!python/tuple [HP, Red, Android, 1G, 1280*1280] : 0.98875, ? !!python/tuple [HP, Red, Android, 1G, 240*400]
+    : 0.985, ? !!python/tuple [HP, Red, Android, 1G, 480*800] : 0.99125, ? !!python/tuple [HP, Red, Android, 1G,
+      600*1024] : 0.995625, ? !!python/tuple [HP, Red, Android, 1G, 800*1280] : 0.999375, ? !!python/tuple [HP,
+      Red, Android, 2G, 1280*1280] : 0.9275, ? !!python/tuple [HP, Red, Android, 2G, 240*400] : 0.91875,
+    ? !!python/tuple [HP, Red, Android, 2G, 480*800] : 0.935, ? !!python/tuple [HP, Red, Android, 2G, 600*1024]
+    : 0.95125, ? !!python/tuple [HP, Red, Android, 2G, 800*1280] : 0.97625, ? !!python/tuple [HP, Red, Android,
+      4G, 1280*1280] : 0.960625, ? !!python/tuple [HP, Red, Android, 4G, 240*400] : 0.955, ? !!python/tuple [HP,
+      Red, Android, 4G, 480*800] : 0.966875, ? !!python/tuple [HP, Red, Android, 4G, 600*1024] : 0.974375,
+    ? !!python/tuple [HP, Red, Android, 4G, 800*1280] : 0.99, ? !!python/tuple [HP, Red, Android, 510M, 1280*1280]
+    : 0.915625, ? !!python/tuple [HP, Red, Android, 510M, 240*400] : 0.905625, ? !!python/tuple [HP, Red, Android,
+      510M, 480*800] : 0.9225, ? !!python/tuple [HP, Red, Android, 510M, 600*1024] : 0.94, ? !!python/tuple [HP,
+      Red, Android, 510M, 800*1280] : 0.970625, ? !!python/tuple [HP, Red, Apple, 1G, 1280*1280]
+    : 0.571875, ? !!python/tuple [HP, Red, Apple, 1G, 240*400] : 0.55625, ? !!python/tuple [HP, Red, Apple, 1G,
+      480*800] : 0.58375, ? !!python/tuple [HP, Red, Apple, 1G, 600*1024] : 0.609375, ? !!python/tuple [HP, Red,
+      Apple, 1G, 800*1280] : 0.67375, ? !!python/tuple [HP, Red, Apple, 2G, 1280*1280] : 0.316875,
+    ? !!python/tuple [HP, Red, Apple, 2G, 240*400] : 0.29625, ? !!python/tuple [HP, Red, Apple, 2G, 480*800] : 0.340625,
+    ? !!python/tuple [HP, Red, Apple, 2G, 600*1024] : 0.390625, ? !!python/tuple [HP, Red, Apple, 2G, 800*1280]
+    : 0.49875, ? !!python/tuple [HP, Red, Apple, 4G, 1280*1280] : 0.423125, ? !!python/tuple [HP, Red, Apple, 4G,
+      240*400] : 0.40375, ? !!python/tuple [HP, Red, Apple, 4G, 480*800] : 0.445625, ? !!python/tuple [HP, Red,
+      Apple, 4G, 600*1024] : 0.4875, ? !!python/tuple [HP, Red, Apple, 4G, 800*1280] : 0.576875,
+    ? !!python/tuple [HP, Red, Apple, 510M, 1280*1280] : 0.28625, ? !!python/tuple [HP, Red, Apple, 510M, 240*400]
+    : 0.2675, ? !!python/tuple [HP, Red, Apple, 510M, 480*800] : 0.305, ? !!python/tuple [HP, Red, Apple, 510M,
+      600*1024] : 0.3525, ? !!python/tuple [HP, Red, Apple, 510M, 800*1280] : 0.465625, ? !!python/tuple [HP, Red,
+      BlackBerry, 1G, 1280*1280] : 0.800625, ? !!python/tuple [HP, Red, BlackBerry, 1G, 240*400]
+    : 0.788125, ? !!python/tuple [HP, Red, BlackBerry, 1G, 480*800] : 0.814375, ? !!python/tuple [HP, Red, BlackBerry,
+      1G, 600*1024] : 0.84, ? !!python/tuple [HP, Red, BlackBerry, 1G, 800*1280] : 0.8825, ? !!python/tuple [HP,
+      Red, BlackBerry, 2G, 1280*1280] : 0.67125, ? !!python/tuple [HP, Red, BlackBerry, 2G, 240*400]
+    : 0.66, ? !!python/tuple [HP, Red, BlackBerry, 2G, 480*800] : 0.680625, ? !!python/tuple [HP, Red, BlackBerry,
+      2G, 600*1024] : 0.69875, ? !!python/tuple [HP, Red, BlackBerry, 2G, 800*1280] : 0.75375, ? !!python/tuple [
+      HP, Red, BlackBerry, 4G, 1280*1280] : 0.71375, ? !!python/tuple [HP, Red, BlackBerry, 4G, 240*400]
+    : 0.70375, ? !!python/tuple [HP, Red, BlackBerry, 4G, 480*800] : 0.726875, ? !!python/tuple [HP, Red, BlackBerry,
+      4G, 600*1024] : 0.749375, ? !!python/tuple [HP, Red, BlackBerry, 4G, 800*1280] : 0.805, ? !!python/tuple [
+      HP, Red, BlackBerry, 510M, 1280*1280] : 0.655, ? !!python/tuple [HP, Red, BlackBerry, 510M,
+      240*400] : 0.641875, ? !!python/tuple [HP, Red, BlackBerry, 510M, 480*800] : 0.665, ? !!python/tuple [HP,
+      Red, BlackBerry, 510M, 600*1024] : 0.685625, ? !!python/tuple [HP, Red, BlackBerry, 510M, 800*1280]
+    : 0.735625, ? !!python/tuple [HP, Red, Windows Mobile, 1G, 1280*1280] : 0.639375, ? !!python/tuple [HP, Red,
+      Windows Mobile, 1G, 240*400] : 0.625625, ? !!python/tuple [HP, Red, Windows Mobile, 1G, 480*800]
+    : 0.6525, ? !!python/tuple [HP, Red, Windows Mobile, 1G, 600*1024] : 0.673125, ? !!python/tuple [HP, Red, Windows
+        Mobile, 1G, 800*1280] : 0.723125, ? !!python/tuple [HP, Red, Windows Mobile, 2G, 1280*1280]
+    : 0.43375, ? !!python/tuple [HP, Red, Windows Mobile, 2G, 240*400] : 0.413125, ? !!python/tuple [HP, Red, Windows
+        Mobile, 2G, 480*800] : 0.455625, ? !!python/tuple [HP, Red, Windows Mobile, 2G, 600*1024]
+    : 0.498125, ? !!python/tuple [HP, Red, Windows Mobile, 2G, 800*1280] : 0.581875, ? !!python/tuple [HP, Red,
+      Windows Mobile, 4G, 1280*1280] : 0.525625, ? !!python/tuple [HP, Red, Windows Mobile, 4G, 240*400]
+    : 0.50875, ? !!python/tuple [HP, Red, Windows Mobile, 4G, 480*800] : 0.54625, ? !!python/tuple [HP, Red, Windows
+        Mobile, 4G, 600*1024] : 0.575625, ? !!python/tuple [HP, Red, Windows Mobile, 4G, 800*1280]
+    : 0.64625, ? !!python/tuple [HP, Red, Windows Mobile, 510M, 1280*1280] : 0.40125, ? !!python/tuple [HP, Red,
+      Windows Mobile, 510M, 240*400] : 0.378125, ? !!python/tuple [HP, Red, Windows Mobile, 510M,
+      480*800] : 0.4225, ? !!python/tuple [HP, Red, Windows Mobile, 510M, 600*1024] : 0.465, ? !!python/tuple [
+      HP, Red, Windows Mobile, 510M, 800*1280] : 0.56, ? !!python/tuple [HP, Silver, Android, 1G,
+      1280*1280] : 0.984375, ? !!python/tuple [HP, Silver, Android, 1G, 240*400] : 0.98, ? !!python/tuple [HP, Silver,
+      Android, 1G, 480*800] : 0.988125, ? !!python/tuple [HP, Silver, Android, 1G, 600*1024] : 0.993125,
+    ? !!python/tuple [HP, Silver, Android, 1G, 800*1280] : 0.998125, ? !!python/tuple [HP, Silver, Android, 2G,
+      1280*1280] : 0.916875, ? !!python/tuple [HP, Silver, Android, 2G, 240*400] : 0.9075, ? !!python/tuple [HP,
+      Silver, Android, 2G, 480*800] : 0.923125, ? !!python/tuple [HP, Silver, Android, 2G, 600*1024]
+    : 0.940625, ? !!python/tuple [HP, Silver, Android, 2G, 800*1280] : 0.97125, ? !!python/tuple [HP, Silver, Android,
+      4G, 1280*1280] : 0.951875, ? !!python/tuple [HP, Silver, Android, 4G, 240*400] : 0.945, ? !!python/tuple [
+      HP, Silver, Android, 4G, 480*800] : 0.95875, ? !!python/tuple [HP, Silver, Android, 4G, 600*1024]
+    : 0.97, ? !!python/tuple [HP, Silver, Android, 4G, 800*1280] : 0.985625, ? !!python/tuple [HP, Silver, Android,
+      510M, 1280*1280] : 0.9025, ? !!python/tuple [HP, Silver, Android, 510M, 240*400] : 0.893125,
+    ? !!python/tuple [HP, Silver, Android, 510M, 480*800] : 0.91375, ? !!python/tuple [HP, Silver, Android, 510M,
+      600*1024] : 0.92875, ? !!python/tuple [HP, Silver, Android, 510M, 800*1280] : 0.964375, ? !!python/tuple [
+      HP, Silver, Apple, 1G, 1280*1280] : 0.550625, ? !!python/tuple [HP, Silver, Apple, 1G, 240*400]
+    : 0.533125, ? !!python/tuple [HP, Silver, Apple, 1G, 480*800] : 0.56625, ? !!python/tuple [HP, Silver, Apple,
+      1G, 600*1024] : 0.59375, ? !!python/tuple [HP, Silver, Apple, 1G, 800*1280] : 0.659375, ? !!python/tuple [
+      HP, Silver, Apple, 2G, 1280*1280] : 0.28875, ? !!python/tuple [HP, Silver, Apple, 2G, 240*400]
+    : 0.27, ? !!python/tuple [HP, Silver, Apple, 2G, 480*800] : 0.306875, ? !!python/tuple [HP, Silver, Apple, 2G,
+      600*1024] : 0.356875, ? !!python/tuple [HP, Silver, Apple, 2G, 800*1280] : 0.46875, ? !!python/tuple [HP,
+      Silver, Apple, 4G, 1280*1280] : 0.395625, ? !!python/tuple [HP, Silver, Apple, 4G, 240*400]
+    : 0.373125, ? !!python/tuple [HP, Silver, Apple, 4G, 480*800] : 0.418125, ? !!python/tuple [HP, Silver, Apple,
+      4G, 600*1024] : 0.45875, ? !!python/tuple [HP, Silver, Apple, 4G, 800*1280] : 0.556875, ? !!python/tuple [
+      HP, Silver, Apple, 510M, 1280*1280] : 0.260625, ? !!python/tuple [HP, Silver, Apple, 510M,
+      240*400] : 0.24375, ? !!python/tuple [HP, Silver, Apple, 510M, 480*800] : 0.28, ? !!python/tuple [HP, Silver,
+      Apple, 510M, 600*1024] : 0.318125, ? !!python/tuple [HP, Silver, Apple, 510M, 800*1280] : 0.436875,
+    ? !!python/tuple [HP, Silver, BlackBerry, 1G, 1280*1280] : 0.785625, ? !!python/tuple [HP, Silver, BlackBerry,
+      1G, 240*400] : 0.7725, ? !!python/tuple [HP, Silver, BlackBerry, 1G, 480*800] : 0.7975, ? !!python/tuple [
+      HP, Silver, BlackBerry, 1G, 600*1024] : 0.82375, ? !!python/tuple [HP, Silver, BlackBerry,
+      1G, 800*1280] : 0.87125, ? !!python/tuple [HP, Silver, BlackBerry, 2G, 1280*1280] : 0.656875,
+    ? !!python/tuple [HP, Silver, BlackBerry, 2G, 240*400] : 0.644375, ? !!python/tuple [HP, Silver, BlackBerry,
+      2G, 480*800] : 0.66625, ? !!python/tuple [HP, Silver, BlackBerry, 2G, 600*1024] : 0.68625,
+    ? !!python/tuple [HP, Silver, BlackBerry, 2G, 800*1280] : 0.738125, ? !!python/tuple [HP, Silver, BlackBerry,
+      4G, 1280*1280] : 0.7, ? !!python/tuple [HP, Silver, BlackBerry, 4G, 240*400] : 0.690625, ? !!python/tuple [
+      HP, Silver, BlackBerry, 4G, 480*800] : 0.710625, ? !!python/tuple [HP, Silver, BlackBerry,
+      4G, 600*1024] : 0.735, ? !!python/tuple [HP, Silver, BlackBerry, 4G, 800*1280] : 0.78875, ? !!python/tuple [
+      HP, Silver, BlackBerry, 510M, 1280*1280] : 0.6375, ? !!python/tuple [HP, Silver, BlackBerry,
+      510M, 240*400] : 0.624375, ? !!python/tuple [HP, Silver, BlackBerry, 510M, 480*800] : 0.65125,
+    ? !!python/tuple [HP, Silver, BlackBerry, 510M, 600*1024] : 0.6725, ? !!python/tuple [HP, Silver, BlackBerry,
+      510M, 800*1280] : 0.72, ? !!python/tuple [HP, Silver, Windows Mobile, 1G, 1280*1280] : 0.621875,
+    ? !!python/tuple [HP, Silver, Windows Mobile, 1G, 240*400] : 0.60625, ? !!python/tuple [HP, Silver, Windows
+        Mobile, 1G, 480*800] : 0.635625, ? !!python/tuple [HP, Silver, Windows Mobile, 1G, 600*1024]
+    : 0.65875, ? !!python/tuple [HP, Silver, Windows Mobile, 1G, 800*1280] : 0.708125, ? !!python/tuple [HP, Silver,
+      Windows Mobile, 2G, 1280*1280] : 0.405, ? !!python/tuple [HP, Silver, Windows Mobile, 2G, 240*400]
+    : 0.38125, ? !!python/tuple [HP, Silver, Windows Mobile, 2G, 480*800] : 0.424375, ? !!python/tuple [HP, Silver,
+      Windows Mobile, 2G, 600*1024] : 0.466875, ? !!python/tuple [HP, Silver, Windows Mobile, 2G,
+      800*1280] : 0.56125, ? !!python/tuple [HP, Silver, Windows Mobile, 4G, 1280*1280] : 0.50125,
+    ? !!python/tuple [HP, Silver, Windows Mobile, 4G, 240*400] : 0.480625, ? !!python/tuple [HP, Silver, Windows
+        Mobile, 4G, 480*800] : 0.52125, ? !!python/tuple [HP, Silver, Windows Mobile, 4G, 600*1024]
+    : 0.555625, ? !!python/tuple [HP, Silver, Windows Mobile, 4G, 800*1280] : 0.62625, ? !!python/tuple [HP, Silver,
+      Windows Mobile, 510M, 1280*1280] : 0.368125, ? !!python/tuple [HP, Silver, Windows Mobile,
+      510M, 240*400] : 0.341875, ? !!python/tuple [HP, Silver, Windows Mobile, 510M, 480*800] : 0.39375,
+    ? !!python/tuple [HP, Silver, Windows Mobile, 510M, 600*1024] : 0.43625, ? !!python/tuple [HP, Silver, Windows
+        Mobile, 510M, 800*1280] : 0.538125, ? !!python/tuple [HP, White, Android, 1G, 1280*1280]
+    : 0.994375, ? !!python/tuple [HP, White, Android, 1G, 240*400] : 0.9925, ? !!python/tuple [HP, White, Android,
+      1G, 480*800] : 0.99625, ? !!python/tuple [HP, White, Android, 1G, 600*1024] : 0.996875, ? !!python/tuple [
+      HP, White, Android, 1G, 800*1280] : 1.0, ? !!python/tuple [HP, White, Android, 2G, 1280*1280]
+    : 0.94625, ? !!python/tuple [HP, White, Android, 2G, 240*400] : 0.9375, ? !!python/tuple [HP, White, Android,
+      2G, 480*800] : 0.953125, ? !!python/tuple [HP, White, Android, 2G, 600*1024] : 0.965625, ? !!python/tuple [
+      HP, White, Android, 2G, 800*1280] : 0.9825, ? !!python/tuple [HP, White, Android, 4G, 1280*1280]
+    : 0.973125, ? !!python/tuple [HP, White, Android, 4G, 240*400] : 0.96875, ? !!python/tuple [HP, White, Android,
+      4G, 480*800] : 0.975625, ? !!python/tuple [HP, White, Android, 4G, 600*1024] : 0.980625, ? !!python/tuple [
+      HP, White, Android, 4G, 800*1280] : 0.995, ? !!python/tuple [HP, White, Android, 510M, 1280*1280]
+    : 0.9325, ? !!python/tuple [HP, White, Android, 510M, 240*400] : 0.925625, ? !!python/tuple [HP, White, Android,
+      510M, 480*800] : 0.943125, ? !!python/tuple [HP, White, Android, 510M, 600*1024] : 0.9575,
+    ? !!python/tuple [HP, White, Android, 510M, 800*1280] : 0.9775, ? !!python/tuple [HP, White, Apple, 1G, 1280*1280]
+    : 0.6025, ? !!python/tuple [HP, White, Apple, 1G, 240*400] : 0.589375, ? !!python/tuple [HP, White, Apple, 1G,
+      480*800] : 0.616875, ? !!python/tuple [HP, White, Apple, 1G, 600*1024] : 0.64375, ? !!python/tuple [HP, White,
+      Apple, 1G, 800*1280] : 0.695, ? !!python/tuple [HP, White, Apple, 2G, 1280*1280] : 0.375, ? !!python/tuple [
+      HP, White, Apple, 2G, 240*400] : 0.348125, ? !!python/tuple [HP, White, Apple, 2G, 480*800]
+    : 0.398125, ? !!python/tuple [HP, White, Apple, 2G, 600*1024] : 0.439375, ? !!python/tuple [HP, White, Apple,
+      2G, 800*1280] : 0.543125, ? !!python/tuple [HP, White, Apple, 4G, 1280*1280] : 0.475625, ? !!python/tuple [
+      HP, White, Apple, 4G, 240*400] : 0.45375, ? !!python/tuple [HP, White, Apple, 4G, 480*800]
+    : 0.49625, ? !!python/tuple [HP, White, Apple, 4G, 600*1024] : 0.53375, ? !!python/tuple [HP, White, Apple,
+      4G, 800*1280] : 0.608125, ? !!python/tuple [HP, White, Apple, 510M, 1280*1280] : 0.335625,
+    ? !!python/tuple [HP, White, Apple, 510M, 240*400] : 0.31375, ? !!python/tuple [HP, White, Apple, 510M, 480*800]
+    : 0.364375, ? !!python/tuple [HP, White, Apple, 510M, 600*1024] : 0.409375, ? !!python/tuple [HP, White, Apple,
+      510M, 800*1280] : 0.515625, ? !!python/tuple [HP, White, BlackBerry, 1G, 1280*1280] : 0.83,
+    ? !!python/tuple [HP, White, BlackBerry, 1G, 240*400] : 0.818125, ? !!python/tuple [HP, White, BlackBerry, 1G,
+      480*800] : 0.841875, ? !!python/tuple [HP, White, BlackBerry, 1G, 600*1024] : 0.85875, ? !!python/tuple [
+      HP, White, BlackBerry, 1G, 800*1280] : 0.908125, ? !!python/tuple [HP, White, BlackBerry, 2G,
+      1280*1280] : 0.691875, ? !!python/tuple [HP, White, BlackBerry, 2G, 240*400] : 0.683125, ? !!python/tuple [
+      HP, White, BlackBerry, 2G, 480*800] : 0.70125, ? !!python/tuple [HP, White, BlackBerry, 2G,
+      600*1024] : 0.724375, ? !!python/tuple [HP, White, BlackBerry, 2G, 800*1280] : 0.7775, ? !!python/tuple [
+      HP, White, BlackBerry, 4G, 1280*1280] : 0.743125, ? !!python/tuple [HP, White, BlackBerry,
+      4G, 240*400] : 0.730625, ? !!python/tuple [HP, White, BlackBerry, 4G, 480*800] : 0.753125,
+    ? !!python/tuple [HP, White, BlackBerry, 4G, 600*1024] : 0.773125, ? !!python/tuple [HP, White, BlackBerry,
+      4G, 800*1280] : 0.835, ? !!python/tuple [HP, White, BlackBerry, 510M, 1280*1280] : 0.678125,
+    ? !!python/tuple [HP, White, BlackBerry, 510M, 240*400] : 0.66875, ? !!python/tuple [HP, White, BlackBerry,
+      510M, 480*800] : 0.68875, ? !!python/tuple [HP, White, BlackBerry, 510M, 600*1024] : 0.7075,
+    ? !!python/tuple [HP, White, BlackBerry, 510M, 800*1280] : 0.7625, ? !!python/tuple [HP, White, Windows Mobile,
+      1G, 1280*1280] : 0.665625, ? !!python/tuple [HP, White, Windows Mobile, 1G, 240*400] : 0.65625,
+    ? !!python/tuple [HP, White, Windows Mobile, 1G, 480*800] : 0.6775, ? !!python/tuple [HP, White, Windows Mobile,
+      1G, 600*1024] : 0.694375, ? !!python/tuple [HP, White, Windows Mobile, 1G, 800*1280] : 0.75,
+    ? !!python/tuple [HP, White, Windows Mobile, 2G, 1280*1280] : 0.4825, ? !!python/tuple [HP, White, Windows Mobile,
+      2G, 240*400] : 0.461875, ? !!python/tuple [HP, White, Windows Mobile, 2G, 480*800] : 0.504375,
+    ? !!python/tuple [HP, White, Windows Mobile, 2G, 600*1024] : 0.541875, ? !!python/tuple [HP, White, Windows
+        Mobile, 2G, 800*1280] : 0.613125, ? !!python/tuple [HP, White, Windows Mobile, 4G, 1280*1280]
+    : 0.566875, ? !!python/tuple [HP, White, Windows Mobile, 4G, 240*400] : 0.551875, ? !!python/tuple [HP, White,
+      Windows Mobile, 4G, 480*800] : 0.580625, ? !!python/tuple [HP, White, Windows Mobile, 4G, 600*1024]
+    : 0.606875, ? !!python/tuple [HP, White, Windows Mobile, 4G, 800*1280] : 0.67, ? !!python/tuple [HP, White,
+      Windows Mobile, 510M, 1280*1280] : 0.45, ? !!python/tuple [HP, White, Windows Mobile, 510M,
+      240*400] : 0.43, ? !!python/tuple [HP, White, Windows Mobile, 510M, 480*800] : 0.474375, ? !!python/tuple [
+      HP, White, Windows Mobile, 510M, 600*1024] : 0.515, ? !!python/tuple [HP, White, Windows Mobile,
+      510M, 800*1280] : 0.5925, ? !!python/tuple [Motorola, Black, Android, 1G, 1280*1280] : 0.930625,
+    ? !!python/tuple [Motorola, Black, Android, 1G, 240*400] : 0.921875, ? !!python/tuple [Motorola, Black, Android,
+      1G, 480*800] : 0.939375, ? !!python/tuple [Motorola, Black, Android, 1G, 600*1024] : 0.954375,
+    ? !!python/tuple [Motorola, Black, Android, 1G, 800*1280] : 0.976875, ? !!python/tuple [Motorola, Black, Android,
+      2G, 1280*1280] : 0.81375, ? !!python/tuple [Motorola, Black, Android, 2G, 240*400] : 0.799375,
+    ? !!python/tuple [Motorola, Black, Android, 2G, 480*800] : 0.8275, ? !!python/tuple [Motorola, Black, Android,
+      2G, 600*1024] : 0.8475, ? !!python/tuple [Motorola, Black, Android, 2G, 800*1280] : 0.89375,
+    ? !!python/tuple [Motorola, Black, Android, 4G, 1280*1280] : 0.86, ? !!python/tuple [Motorola, Black, Android,
+      4G, 240*400] : 0.85125, ? !!python/tuple [Motorola, Black, Android, 4G, 480*800] : 0.87, ? !!python/tuple [
+      Motorola, Black, Android, 4G, 600*1024] : 0.890625, ? !!python/tuple [Motorola, Black, Android,
+      4G, 800*1280] : 0.933125, ? !!python/tuple [Motorola, Black, Android, 510M, 1280*1280] : 0.793125,
+    ? !!python/tuple [Motorola, Black, Android, 510M, 240*400] : 0.780625, ? !!python/tuple [Motorola, Black, Android,
+      510M, 480*800] : 0.808125, ? !!python/tuple [Motorola, Black, Android, 510M, 600*1024] : 0.8325,
+    ? !!python/tuple [Motorola, Black, Android, 510M, 800*1280] : 0.87875, ? !!python/tuple [Motorola, Black, Apple,
+      1G, 1280*1280] : 0.32625, ? !!python/tuple [Motorola, Black, Apple, 1G, 240*400] : 0.30375,
+    ? !!python/tuple [Motorola, Black, Apple, 1G, 480*800] : 0.351875, ? !!python/tuple [Motorola, Black, Apple,
+      1G, 600*1024] : 0.400625, ? !!python/tuple [Motorola, Black, Apple, 1G, 800*1280] : 0.50625,
+    ? !!python/tuple [Motorola, Black, Apple, 2G, 1280*1280] : 0.1025, ? !!python/tuple [Motorola, Black, Apple,
+      2G, 240*400] : 0.085, ? !!python/tuple [Motorola, Black, Apple, 2G, 480*800] : 0.123125, ? !!python/tuple [
+      Motorola, Black, Apple, 2G, 600*1024] : 0.154375, ? !!python/tuple [Motorola, Black, Apple,
+      2G, 800*1280] : 0.245625, ? !!python/tuple [Motorola, Black, Apple, 4G, 1280*1280] : 0.181875,
+    ? !!python/tuple [Motorola, Black, Apple, 4G, 240*400] : 0.16375, ? !!python/tuple [Motorola, Black, Apple,
+      4G, 480*800] : 0.203125, ? !!python/tuple [Motorola, Black, Apple, 4G, 600*1024] : 0.23875,
+    ? !!python/tuple [Motorola, Black, Apple, 4G, 800*1280] : 0.336875, ? !!python/tuple [Motorola, Black, Apple,
+      510M, 1280*1280] : 0.07375, ? !!python/tuple [Motorola, Black, Apple, 510M, 240*400] : 0.05875,
+    ? !!python/tuple [Motorola, Black, Apple, 510M, 480*800] : 0.09375, ? !!python/tuple [Motorola, Black, Apple,
+      510M, 600*1024] : 0.12875, ? !!python/tuple [Motorola, Black, Apple, 510M, 800*1280] : 0.21875,
+    ? !!python/tuple [Motorola, Black, BlackBerry, 1G, 1280*1280] : 0.675625, ? !!python/tuple [Motorola, Black,
+      BlackBerry, 1G, 240*400] : 0.664375, ? !!python/tuple [Motorola, Black, BlackBerry, 1G, 480*800]
+    : 0.685, ? !!python/tuple [Motorola, Black, BlackBerry, 1G, 600*1024] : 0.703125, ? !!python/tuple [Motorola,
+      Black, BlackBerry, 1G, 800*1280] : 0.758125, ? !!python/tuple [Motorola, Black, BlackBerry,
+      2G, 1280*1280] : 0.500625, ? !!python/tuple [Motorola, Black, BlackBerry, 2G, 240*400] : 0.479375,
+    ? !!python/tuple [Motorola, Black, BlackBerry, 2G, 480*800] : 0.520625, ? !!python/tuple [Motorola, Black, BlackBerry,
+      2G, 600*1024] : 0.555, ? !!python/tuple [Motorola, Black, BlackBerry, 2G, 800*1280] : 0.625,
+    ? !!python/tuple [Motorola, Black, BlackBerry, 4G, 1280*1280] : 0.57875, ? !!python/tuple [Motorola, Black,
+      BlackBerry, 4G, 240*400] : 0.565, ? !!python/tuple [Motorola, Black, BlackBerry, 4G, 480*800]
+    : 0.591875, ? !!python/tuple [Motorola, Black, BlackBerry, 4G, 600*1024] : 0.62125, ? !!python/tuple [Motorola,
+      Black, BlackBerry, 4G, 800*1280] : 0.67875, ? !!python/tuple [Motorola, Black, BlackBerry,
+      510M, 1280*1280] : 0.468125, ? !!python/tuple [Motorola, Black, BlackBerry, 510M, 240*400]
+    : 0.446875, ? !!python/tuple [Motorola, Black, BlackBerry, 510M, 480*800] : 0.490625, ? !!python/tuple [Motorola,
+      Black, BlackBerry, 510M, 600*1024] : 0.529375, ? !!python/tuple [Motorola, Black, BlackBerry,
+      510M, 800*1280] : 0.60375, ? !!python/tuple [Motorola, Black, Windows Mobile, 1G, 1280*1280]
+    : 0.4425, ? !!python/tuple [Motorola, Black, Windows Mobile, 1G, 240*400] : 0.421875, ? !!python/tuple [Motorola,
+      Black, Windows Mobile, 1G, 480*800] : 0.464375, ? !!python/tuple [Motorola, Black, Windows
+        Mobile, 1G, 600*1024] : 0.505625, ? !!python/tuple [Motorola, Black, Windows Mobile, 1G,
+      800*1280] : 0.58875, ? !!python/tuple [Motorola, Black, Windows Mobile, 2G, 1280*1280] : 0.18875,
+    ? !!python/tuple [Motorola, Black, Windows Mobile, 2G, 240*400] : 0.17, ? !!python/tuple [Motorola, Black, Windows
+        Mobile, 2G, 480*800] : 0.209375, ? !!python/tuple [Motorola, Black, Windows Mobile, 2G, 600*1024]
+    : 0.245, ? !!python/tuple [Motorola, Black, Windows Mobile, 2G, 800*1280] : 0.345625, ? !!python/tuple [Motorola,
+      Black, Windows Mobile, 4G, 1280*1280] : 0.274375, ? !!python/tuple [Motorola, Black, Windows
+        Mobile, 4G, 240*400] : 0.25625, ? !!python/tuple [Motorola, Black, Windows Mobile, 4G, 480*800]
+    : 0.2925, ? !!python/tuple [Motorola, Black, Windows Mobile, 4G, 600*1024] : 0.33625, ? !!python/tuple [Motorola,
+      Black, Windows Mobile, 4G, 800*1280] : 0.451875, ? !!python/tuple [Motorola, Black, Windows
+        Mobile, 510M, 1280*1280] : 0.159375, ? !!python/tuple [Motorola, Black, Windows Mobile, 510M,
+      240*400] : 0.14375, ? !!python/tuple [Motorola, Black, Windows Mobile, 510M, 480*800] : 0.179375,
+    ? !!python/tuple [Motorola, Black, Windows Mobile, 510M, 600*1024] : 0.2175, ? !!python/tuple [Motorola, Black,
+      Windows Mobile, 510M, 800*1280] : 0.311875, ? !!python/tuple [Motorola, Grey, Android, 1G,
+      1280*1280] : 0.938125, ? !!python/tuple [Motorola, Grey, Android, 1G, 240*400] : 0.929375,
+    ? !!python/tuple [Motorola, Grey, Android, 1G, 480*800] : 0.9475, ? !!python/tuple [Motorola, Grey, Android,
+      1G, 600*1024] : 0.96, ? !!python/tuple [Motorola, Grey, Android, 1G, 800*1280] : 0.979375,
+    ? !!python/tuple [Motorola, Grey, Android, 2G, 1280*1280] : 0.825625, ? !!python/tuple [Motorola, Grey, Android,
+      2G, 240*400] : 0.8125, ? !!python/tuple [Motorola, Grey, Android, 2G, 480*800] : 0.838125,
+    ? !!python/tuple [Motorola, Grey, Android, 2G, 600*1024] : 0.855, ? !!python/tuple [Motorola, Grey, Android,
+      2G, 800*1280] : 0.90375, ? !!python/tuple [Motorola, Grey, Android, 4G, 1280*1280] : 0.86875,
+    ? !!python/tuple [Motorola, Grey, Android, 4G, 240*400] : 0.859375, ? !!python/tuple [Motorola, Grey, Android,
+      4G, 480*800] : 0.88, ? !!python/tuple [Motorola, Grey, Android, 4G, 600*1024] : 0.900625, ? !!python/tuple [
+      Motorola, Grey, Android, 4G, 800*1280] : 0.9425, ? !!python/tuple [Motorola, Grey, Android,
+      510M, 1280*1280] : 0.804375, ? !!python/tuple [Motorola, Grey, Android, 510M, 240*400] : 0.7925,
+    ? !!python/tuple [Motorola, Grey, Android, 510M, 480*800] : 0.819375, ? !!python/tuple [Motorola, Grey, Android,
+      510M, 600*1024] : 0.8425, ? !!python/tuple [Motorola, Grey, Android, 510M, 800*1280] : 0.888125,
+    ? !!python/tuple [Motorola, Grey, Apple, 1G, 1280*1280] : 0.349375, ? !!python/tuple [Motorola, Grey, Apple,
+      1G, 240*400] : 0.32375, ? !!python/tuple [Motorola, Grey, Apple, 1G, 480*800] : 0.3775, ? !!python/tuple [
+      Motorola, Grey, Apple, 1G, 600*1024] : 0.42125, ? !!python/tuple [Motorola, Grey, Apple, 1G,
+      800*1280] : 0.524375, ? !!python/tuple [Motorola, Grey, Apple, 2G, 1280*1280] : 0.119375, ? !!python/tuple [
+      Motorola, Grey, Apple, 2G, 240*400] : 0.100625, ? !!python/tuple [Motorola, Grey, Apple, 2G,
+      480*800] : 0.136875, ? !!python/tuple [Motorola, Grey, Apple, 2G, 600*1024] : 0.169375, ? !!python/tuple [
+      Motorola, Grey, Apple, 2G, 800*1280] : 0.263125, ? !!python/tuple [Motorola, Grey, Apple, 4G,
+      1280*1280] : 0.199375, ? !!python/tuple [Motorola, Grey, Apple, 4G, 240*400] : 0.180625, ? !!python/tuple [
+      Motorola, Grey, Apple, 4G, 480*800] : 0.22, ? !!python/tuple [Motorola, Grey, Apple, 4G, 600*1024]
+    : 0.255625, ? !!python/tuple [Motorola, Grey, Apple, 4G, 800*1280] : 0.36375, ? !!python/tuple [Motorola, Grey,
+      Apple, 510M, 1280*1280] : 0.09, ? !!python/tuple [Motorola, Grey, Apple, 510M, 240*400] : 0.0725,
+    ? !!python/tuple [Motorola, Grey, Apple, 510M, 480*800] : 0.109375, ? !!python/tuple [Motorola, Grey, Apple,
+      510M, 600*1024] : 0.143125, ? !!python/tuple [Motorola, Grey, Apple, 510M, 800*1280] : 0.235,
+    ? !!python/tuple [Motorola, Grey, BlackBerry, 1G, 1280*1280] : 0.68375, ? !!python/tuple [Motorola, Grey, BlackBerry,
+      1G, 240*400] : 0.674375, ? !!python/tuple [Motorola, Grey, BlackBerry, 1G, 480*800] : 0.693125,
+    ? !!python/tuple [Motorola, Grey, BlackBerry, 1G, 600*1024] : 0.7125, ? !!python/tuple [Motorola, Grey, BlackBerry,
+      1G, 800*1280] : 0.769375, ? !!python/tuple [Motorola, Grey, BlackBerry, 2G, 1280*1280] : 0.51875,
+    ? !!python/tuple [Motorola, Grey, BlackBerry, 2G, 240*400] : 0.499375, ? !!python/tuple [Motorola, Grey, BlackBerry,
+      2G, 480*800] : 0.5375, ? !!python/tuple [Motorola, Grey, BlackBerry, 2G, 600*1024] : 0.570625,
+    ? !!python/tuple [Motorola, Grey, BlackBerry, 2G, 800*1280] : 0.63875, ? !!python/tuple [Motorola, Grey, BlackBerry,
+      4G, 1280*1280] : 0.590625, ? !!python/tuple [Motorola, Grey, BlackBerry, 4G, 240*400] : 0.578125,
+    ? !!python/tuple [Motorola, Grey, BlackBerry, 4G, 480*800] : 0.605, ? !!python/tuple [Motorola, Grey, BlackBerry,
+      4G, 600*1024] : 0.635, ? !!python/tuple [Motorola, Grey, BlackBerry, 4G, 800*1280] : 0.688125,
+    ? !!python/tuple [Motorola, Grey, BlackBerry, 510M, 1280*1280] : 0.486875, ? !!python/tuple [Motorola, Grey,
+      BlackBerry, 510M, 240*400] : 0.46625, ? !!python/tuple [Motorola, Grey, BlackBerry, 510M, 480*800]
+    : 0.508125, ? !!python/tuple [Motorola, Grey, BlackBerry, 510M, 600*1024] : 0.545625, ? !!python/tuple [Motorola,
+      Grey, BlackBerry, 510M, 800*1280] : 0.618125, ? !!python/tuple [Motorola, Grey, Windows Mobile,
+      1G, 1280*1280] : 0.4625, ? !!python/tuple [Motorola, Grey, Windows Mobile, 1G, 240*400] : 0.44,
+    ? !!python/tuple [Motorola, Grey, Windows Mobile, 1G, 480*800] : 0.48375, ? !!python/tuple [Motorola, Grey,
+      Windows Mobile, 1G, 600*1024] : 0.5225, ? !!python/tuple [Motorola, Grey, Windows Mobile, 1G,
+      800*1280] : 0.600625, ? !!python/tuple [Motorola, Grey, Windows Mobile, 2G, 1280*1280] : 0.2075,
+    ? !!python/tuple [Motorola, Grey, Windows Mobile, 2G, 240*400] : 0.1875, ? !!python/tuple [Motorola, Grey, Windows
+        Mobile, 2G, 480*800] : 0.225625, ? !!python/tuple [Motorola, Grey, Windows Mobile, 2G, 600*1024]
+    : 0.261875, ? !!python/tuple [Motorola, Grey, Windows Mobile, 2G, 800*1280] : 0.371875, ? !!python/tuple [Motorola,
+      Grey, Windows Mobile, 4G, 1280*1280] : 0.29125, ? !!python/tuple [Motorola, Grey, Windows Mobile,
+      4G, 240*400] : 0.27375, ? !!python/tuple [Motorola, Grey, Windows Mobile, 4G, 480*800] : 0.313125,
+    ? !!python/tuple [Motorola, Grey, Windows Mobile, 4G, 600*1024] : 0.3625, ? !!python/tuple [Motorola, Grey,
+      Windows Mobile, 4G, 800*1280] : 0.47375, ? !!python/tuple [Motorola, Grey, Windows Mobile,
+      510M, 1280*1280] : 0.176875, ? !!python/tuple [Motorola, Grey, Windows Mobile, 510M, 240*400]
+    : 0.15875, ? !!python/tuple [Motorola, Grey, Windows Mobile, 510M, 480*800] : 0.196875, ? !!python/tuple [Motorola,
+      Grey, Windows Mobile, 510M, 600*1024] : 0.23375, ? !!python/tuple [Motorola, Grey, Windows
+        Mobile, 510M, 800*1280] : 0.331875, ? !!python/tuple [Motorola, Red, Android, 1G, 1280*1280]
+    : 0.945625, ? !!python/tuple [Motorola, Red, Android, 1G, 240*400] : 0.93625, ? !!python/tuple [Motorola, Red,
+      Android, 1G, 480*800] : 0.9525, ? !!python/tuple [Motorola, Red, Android, 1G, 600*1024] : 0.965,
+    ? !!python/tuple [Motorola, Red, Android, 1G, 800*1280] : 0.981875, ? !!python/tuple [Motorola, Red, Android,
+      2G, 1280*1280] : 0.836875, ? !!python/tuple [Motorola, Red, Android, 2G, 240*400] : 0.825,
+    ? !!python/tuple [Motorola, Red, Android, 2G, 480*800] : 0.84625, ? !!python/tuple [Motorola, Red, Android,
+      2G, 600*1024] : 0.8625, ? !!python/tuple [Motorola, Red, Android, 2G, 800*1280] : 0.913125,
+    ? !!python/tuple [Motorola, Red, Android, 4G, 1280*1280] : 0.878125, ? !!python/tuple [Motorola, Red, Android,
+      4G, 240*400] : 0.868125, ? !!python/tuple [Motorola, Red, Android, 4G, 480*800] : 0.889375,
+    ? !!python/tuple [Motorola, Red, Android, 4G, 600*1024] : 0.910625, ? !!python/tuple [Motorola, Red, Android,
+      4G, 800*1280] : 0.949375, ? !!python/tuple [Motorola, Red, Android, 510M, 1280*1280] : 0.8175,
+    ? !!python/tuple [Motorola, Red, Android, 510M, 240*400] : 0.80375, ? !!python/tuple [Motorola, Red, Android,
+      510M, 480*800] : 0.829375, ? !!python/tuple [Motorola, Red, Android, 510M, 600*1024] : 0.849375,
+    ? !!python/tuple [Motorola, Red, Android, 510M, 800*1280] : 0.8975, ? !!python/tuple [Motorola, Red, Apple,
+      1G, 1280*1280] : 0.374375, ? !!python/tuple [Motorola, Red, Apple, 1G, 240*400] : 0.346875,
+    ? !!python/tuple [Motorola, Red, Apple, 1G, 480*800] : 0.3975, ? !!python/tuple [Motorola, Red, Apple, 1G, 600*1024]
+    : 0.43875, ? !!python/tuple [Motorola, Red, Apple, 1G, 800*1280] : 0.5425, ? !!python/tuple [Motorola, Red,
+      Apple, 2G, 1280*1280] : 0.134375, ? !!python/tuple [Motorola, Red, Apple, 2G, 240*400] : 0.118125,
+    ? !!python/tuple [Motorola, Red, Apple, 2G, 480*800] : 0.151875, ? !!python/tuple [Motorola, Red, Apple, 2G,
+      600*1024] : 0.186875, ? !!python/tuple [Motorola, Red, Apple, 2G, 800*1280] : 0.279375, ? !!python/tuple [
+      Motorola, Red, Apple, 4G, 1280*1280] : 0.215, ? !!python/tuple [Motorola, Red, Apple, 4G, 240*400]
+    : 0.1975, ? !!python/tuple [Motorola, Red, Apple, 4G, 480*800] : 0.23625, ? !!python/tuple [Motorola, Red, Apple,
+      4G, 600*1024] : 0.2725, ? !!python/tuple [Motorola, Red, Apple, 4G, 800*1280] : 0.386875, ? !!python/tuple [
+      Motorola, Red, Apple, 510M, 1280*1280] : 0.106875, ? !!python/tuple [Motorola, Red, Apple,
+      510M, 240*400] : 0.08875, ? !!python/tuple [Motorola, Red, Apple, 510M, 480*800] : 0.125625,
+    ? !!python/tuple [Motorola, Red, Apple, 510M, 600*1024] : 0.158125, ? !!python/tuple [Motorola, Red, Apple,
+      510M, 800*1280] : 0.25125, ? !!python/tuple [Motorola, Red, BlackBerry, 1G, 1280*1280] : 0.69125,
+    ? !!python/tuple [Motorola, Red, BlackBerry, 1G, 240*400] : 0.681875, ? !!python/tuple [Motorola, Red, BlackBerry,
+      1G, 480*800] : 0.700625, ? !!python/tuple [Motorola, Red, BlackBerry, 1G, 600*1024] : 0.72375,
+    ? !!python/tuple [Motorola, Red, BlackBerry, 1G, 800*1280] : 0.776875, ? !!python/tuple [Motorola, Red, BlackBerry,
+      2G, 1280*1280] : 0.53625, ? !!python/tuple [Motorola, Red, BlackBerry, 2G, 240*400] : 0.518125,
+    ? !!python/tuple [Motorola, Red, BlackBerry, 2G, 480*800] : 0.553125, ? !!python/tuple [Motorola, Red, BlackBerry,
+      2G, 600*1024] : 0.5825, ? !!python/tuple [Motorola, Red, BlackBerry, 2G, 800*1280] : 0.650625,
+    ? !!python/tuple [Motorola, Red, BlackBerry, 4G, 1280*1280] : 0.603125, ? !!python/tuple [Motorola, Red, BlackBerry,
+      4G, 240*400] : 0.59, ? !!python/tuple [Motorola, Red, BlackBerry, 4G, 480*800] : 0.619375,
+    ? !!python/tuple [Motorola, Red, BlackBerry, 4G, 600*1024] : 0.6475, ? !!python/tuple [Motorola, Red, BlackBerry,
+      4G, 800*1280] : 0.696875, ? !!python/tuple [Motorola, Red, BlackBerry, 510M, 1280*1280] : 0.506875,
+    ? !!python/tuple [Motorola, Red, BlackBerry, 510M, 240*400] : 0.485625, ? !!python/tuple [Motorola, Red, BlackBerry,
+      510M, 480*800] : 0.525, ? !!python/tuple [Motorola, Red, BlackBerry, 510M, 600*1024] : 0.560625,
+    ? !!python/tuple [Motorola, Red, BlackBerry, 510M, 800*1280] : 0.63125, ? !!python/tuple [Motorola, Red, Windows
+        Mobile, 1G, 1280*1280] : 0.481875, ? !!python/tuple [Motorola, Red, Windows Mobile, 1G, 240*400]
+    : 0.460625, ? !!python/tuple [Motorola, Red, Windows Mobile, 1G, 480*800] : 0.50375, ? !!python/tuple [Motorola,
+      Red, Windows Mobile, 1G, 600*1024] : 0.540625, ? !!python/tuple [Motorola, Red, Windows Mobile,
+      1G, 800*1280] : 0.6125, ? !!python/tuple [Motorola, Red, Windows Mobile, 2G, 1280*1280] : 0.224375,
+    ? !!python/tuple [Motorola, Red, Windows Mobile, 2G, 240*400] : 0.206875, ? !!python/tuple [Motorola, Red, Windows
+        Mobile, 2G, 480*800] : 0.243125, ? !!python/tuple [Motorola, Red, Windows Mobile, 2G, 600*1024]
+    : 0.278125, ? !!python/tuple [Motorola, Red, Windows Mobile, 2G, 800*1280] : 0.393125, ? !!python/tuple [Motorola,
+      Red, Windows Mobile, 4G, 1280*1280] : 0.3075, ? !!python/tuple [Motorola, Red, Windows Mobile,
+      4G, 240*400] : 0.289375, ? !!python/tuple [Motorola, Red, Windows Mobile, 4G, 480*800] : 0.333125,
+    ? !!python/tuple [Motorola, Red, Windows Mobile, 4G, 600*1024] : 0.385, ? !!python/tuple [Motorola, Red, Windows
+        Mobile, 4G, 800*1280] : 0.4925, ? !!python/tuple [Motorola, Red, Windows Mobile, 510M, 1280*1280]
+    : 0.195625, ? !!python/tuple [Motorola, Red, Windows Mobile, 510M, 240*400] : 0.17625, ? !!python/tuple [Motorola,
+      Red, Windows Mobile, 510M, 480*800] : 0.214375, ? !!python/tuple [Motorola, Red, Windows Mobile,
+      510M, 600*1024] : 0.25, ? !!python/tuple [Motorola, Red, Windows Mobile, 510M, 800*1280] : 0.355,
+    ? !!python/tuple [Motorola, Silver, Android, 1G, 1280*1280] : 0.93375, ? !!python/tuple [Motorola, Silver, Android,
+      1G, 240*400] : 0.92625, ? !!python/tuple [Motorola, Silver, Android, 1G, 480*800] : 0.94375,
+    ? !!python/tuple [Motorola, Silver, Android, 1G, 600*1024] : 0.958125, ? !!python/tuple [Motorola, Silver, Android,
+      1G, 800*1280] : 0.978125, ? !!python/tuple [Motorola, Silver, Android, 2G, 1280*1280] : 0.82,
+    ? !!python/tuple [Motorola, Silver, Android, 2G, 240*400] : 0.805625, ? !!python/tuple [Motorola, Silver, Android,
+      2G, 480*800] : 0.83125, ? !!python/tuple [Motorola, Silver, Android, 2G, 600*1024] : 0.85,
+    ? !!python/tuple [Motorola, Silver, Android, 2G, 800*1280] : 0.899375, ? !!python/tuple [Motorola, Silver, Android,
+      4G, 1280*1280] : 0.863125, ? !!python/tuple [Motorola, Silver, Android, 4G, 240*400] : 0.855625,
+    ? !!python/tuple [Motorola, Silver, Android, 4G, 480*800] : 0.87375, ? !!python/tuple [Motorola, Silver, Android,
+      4G, 600*1024] : 0.894375, ? !!python/tuple [Motorola, Silver, Android, 4G, 800*1280] : 0.936875,
+    ? !!python/tuple [Motorola, Silver, Android, 510M, 1280*1280] : 0.79875, ? !!python/tuple [Motorola, Silver,
+      Android, 510M, 240*400] : 0.786875, ? !!python/tuple [Motorola, Silver, Android, 510M, 480*800]
+    : 0.813125, ? !!python/tuple [Motorola, Silver, Android, 510M, 600*1024] : 0.83875, ? !!python/tuple [Motorola,
+      Silver, Android, 510M, 800*1280] : 0.881875, ? !!python/tuple [Motorola, Silver, Apple, 1G,
+      1280*1280] : 0.3375, ? !!python/tuple [Motorola, Silver, Apple, 1G, 240*400] : 0.315, ? !!python/tuple [Motorola,
+      Silver, Apple, 1G, 480*800] : 0.365625, ? !!python/tuple [Motorola, Silver, Apple, 1G, 600*1024]
+    : 0.4125, ? !!python/tuple [Motorola, Silver, Apple, 1G, 800*1280] : 0.516875, ? !!python/tuple [Motorola, Silver,
+      Apple, 2G, 1280*1280] : 0.11, ? !!python/tuple [Motorola, Silver, Apple, 2G, 240*400] : 0.091875,
+    ? !!python/tuple [Motorola, Silver, Apple, 2G, 480*800] : 0.1275, ? !!python/tuple [Motorola, Silver, Apple,
+      2G, 600*1024] : 0.160625, ? !!python/tuple [Motorola, Silver, Apple, 2G, 800*1280] : 0.254375,
+    ? !!python/tuple [Motorola, Silver, Apple, 4G, 1280*1280] : 0.189375, ? !!python/tuple [Motorola, Silver, Apple,
+      4G, 240*400] : 0.17125, ? !!python/tuple [Motorola, Silver, Apple, 4G, 480*800] : 0.21, ? !!python/tuple [
+      Motorola, Silver, Apple, 4G, 600*1024] : 0.24625, ? !!python/tuple [Motorola, Silver, Apple,
+      4G, 800*1280] : 0.3475, ? !!python/tuple [Motorola, Silver, Apple, 510M, 1280*1280] : 0.081875,
+    ? !!python/tuple [Motorola, Silver, Apple, 510M, 240*400] : 0.065625, ? !!python/tuple [Motorola, Silver, Apple,
+      510M, 480*800] : 0.10125, ? !!python/tuple [Motorola, Silver, Apple, 510M, 600*1024] : 0.1375,
+    ? !!python/tuple [Motorola, Silver, Apple, 510M, 800*1280] : 0.226875, ? !!python/tuple [Motorola, Silver, BlackBerry,
+      1G, 1280*1280] : 0.679375, ? !!python/tuple [Motorola, Silver, BlackBerry, 1G, 240*400] : 0.669375,
+    ? !!python/tuple [Motorola, Silver, BlackBerry, 1G, 480*800] : 0.689375, ? !!python/tuple [Motorola, Silver,
+      BlackBerry, 1G, 600*1024] : 0.70875, ? !!python/tuple [Motorola, Silver, BlackBerry, 1G, 800*1280]
+    : 0.764375, ? !!python/tuple [Motorola, Silver, BlackBerry, 2G, 1280*1280] : 0.51, ? !!python/tuple [Motorola,
+      Silver, BlackBerry, 2G, 240*400] : 0.48875, ? !!python/tuple [Motorola, Silver, BlackBerry,
+      2G, 480*800] : 0.5275, ? !!python/tuple [Motorola, Silver, BlackBerry, 2G, 600*1024] : 0.561875,
+    ? !!python/tuple [Motorola, Silver, BlackBerry, 2G, 800*1280] : 0.633125, ? !!python/tuple [Motorola, Silver,
+      BlackBerry, 4G, 1280*1280] : 0.583125, ? !!python/tuple [Motorola, Silver, BlackBerry, 4G,
+      240*400] : 0.57125, ? !!python/tuple [Motorola, Silver, BlackBerry, 4G, 480*800] : 0.596875,
+    ? !!python/tuple [Motorola, Silver, BlackBerry, 4G, 600*1024] : 0.626875, ? !!python/tuple [Motorola, Silver,
+      BlackBerry, 4G, 800*1280] : 0.6825, ? !!python/tuple [Motorola, Silver, BlackBerry, 510M, 1280*1280]
+    : 0.478125, ? !!python/tuple [Motorola, Silver, BlackBerry, 510M, 240*400] : 0.45625, ? !!python/tuple [Motorola,
+      Silver, BlackBerry, 510M, 480*800] : 0.5, ? !!python/tuple [Motorola, Silver, BlackBerry, 510M,
+      600*1024] : 0.53875, ? !!python/tuple [Motorola, Silver, BlackBerry, 510M, 800*1280] : 0.60875,
+    ? !!python/tuple [Motorola, Silver, Windows Mobile, 1G, 1280*1280] : 0.454375, ? !!python/tuple [Motorola, Silver,
+      Windows Mobile, 1G, 240*400] : 0.431875, ? !!python/tuple [Motorola, Silver, Windows Mobile,
+      1G, 480*800] : 0.47625, ? !!python/tuple [Motorola, Silver, Windows Mobile, 1G, 600*1024] : 0.51625,
+    ? !!python/tuple [Motorola, Silver, Windows Mobile, 1G, 800*1280] : 0.595625, ? !!python/tuple [Motorola, Silver,
+      Windows Mobile, 2G, 1280*1280] : 0.198125, ? !!python/tuple [Motorola, Silver, Windows Mobile,
+      2G, 240*400] : 0.1775, ? !!python/tuple [Motorola, Silver, Windows Mobile, 2G, 480*800] : 0.21625,
+    ? !!python/tuple [Motorola, Silver, Windows Mobile, 2G, 600*1024] : 0.253125, ? !!python/tuple [Motorola, Silver,
+      Windows Mobile, 2G, 800*1280] : 0.360625, ? !!python/tuple [Motorola, Silver, Windows Mobile,
+      4G, 1280*1280] : 0.281875, ? !!python/tuple [Motorola, Silver, Windows Mobile, 4G, 240*400]
+    : 0.26375, ? !!python/tuple [Motorola, Silver, Windows Mobile, 4G, 480*800] : 0.3, ? !!python/tuple [Motorola,
+      Silver, Windows Mobile, 4G, 600*1024] : 0.34625, ? !!python/tuple [Motorola, Silver, Windows
+        Mobile, 4G, 800*1280] : 0.46125, ? !!python/tuple [Motorola, Silver, Windows Mobile, 510M,
+      1280*1280] : 0.16875, ? !!python/tuple [Motorola, Silver, Windows Mobile, 510M, 240*400] : 0.1525,
+    ? !!python/tuple [Motorola, Silver, Windows Mobile, 510M, 480*800] : 0.188125, ? !!python/tuple [Motorola, Silver,
+      Windows Mobile, 510M, 600*1024] : 0.22625, ? !!python/tuple [Motorola, Silver, Windows Mobile,
+      510M, 800*1280] : 0.320625, ? !!python/tuple [Motorola, White, Android, 1G, 1280*1280] : 0.96125,
+    ? !!python/tuple [Motorola, White, Android, 1G, 240*400] : 0.955625, ? !!python/tuple [Motorola, White, Android,
+      1G, 480*800] : 0.9675, ? !!python/tuple [Motorola, White, Android, 1G, 600*1024] : 0.975, ? !!python/tuple [
+      Motorola, White, Android, 1G, 800*1280] : 0.990625, ? !!python/tuple [Motorola, White, Android,
+      2G, 1280*1280] : 0.85625, ? !!python/tuple [Motorola, White, Android, 2G, 240*400] : 0.848125,
+    ? !!python/tuple [Motorola, White, Android, 2G, 480*800] : 0.865, ? !!python/tuple [Motorola, White, Android,
+      2G, 600*1024] : 0.885, ? !!python/tuple [Motorola, White, Android, 2G, 800*1280] : 0.93, ? !!python/tuple [
+      Motorola, White, Android, 4G, 1280*1280] : 0.90125, ? !!python/tuple [Motorola, White, Android,
+      4G, 240*400] : 0.891875, ? !!python/tuple [Motorola, White, Android, 4G, 480*800] : 0.911875,
+    ? !!python/tuple [Motorola, White, Android, 4G, 600*1024] : 0.926875, ? !!python/tuple [Motorola, White, Android,
+      4G, 800*1280] : 0.96375, ? !!python/tuple [Motorola, White, Android, 510M, 1280*1280] : 0.844375,
+    ? !!python/tuple [Motorola, White, Android, 510M, 240*400] : 0.83375, ? !!python/tuple [Motorola, White, Android,
+      510M, 480*800] : 0.851875, ? !!python/tuple [Motorola, White, Android, 510M, 600*1024] : 0.870625,
+    ? !!python/tuple [Motorola, White, Android, 510M, 800*1280] : 0.918125, ? !!python/tuple [Motorola, White, Apple,
+      1G, 1280*1280] : 0.42375, ? !!python/tuple [Motorola, White, Apple, 1G, 240*400] : 0.404375,
+    ? !!python/tuple [Motorola, White, Apple, 1G, 480*800] : 0.44625, ? !!python/tuple [Motorola, White, Apple,
+      1G, 600*1024] : 0.488125, ? !!python/tuple [Motorola, White, Apple, 1G, 800*1280] : 0.5775,
+    ? !!python/tuple [Motorola, White, Apple, 2G, 1280*1280] : 0.1725, ? !!python/tuple [Motorola, White, Apple,
+      2G, 240*400] : 0.15625, ? !!python/tuple [Motorola, White, Apple, 2G, 480*800] : 0.193125,
+    ? !!python/tuple [Motorola, White, Apple, 2G, 600*1024] : 0.230625, ? !!python/tuple [Motorola, White, Apple,
+      2G, 800*1280] : 0.325625, ? !!python/tuple [Motorola, White, Apple, 4G, 1280*1280] : 0.258125,
+    ? !!python/tuple [Motorola, White, Apple, 4G, 240*400] : 0.24125, ? !!python/tuple [Motorola, White, Apple,
+      4G, 480*800] : 0.2775, ? !!python/tuple [Motorola, White, Apple, 4G, 600*1024] : 0.31625, ? !!python/tuple [
+      Motorola, White, Apple, 4G, 800*1280] : 0.433125, ? !!python/tuple [Motorola, White, Apple,
+      510M, 1280*1280] : 0.14875, ? !!python/tuple [Motorola, White, Apple, 510M, 240*400] : 0.13125,
+    ? !!python/tuple [Motorola, White, Apple, 510M, 480*800] : 0.165, ? !!python/tuple [Motorola, White, Apple,
+      510M, 600*1024] : 0.20375, ? !!python/tuple [Motorola, White, Apple, 510M, 800*1280] : 0.29375,
+    ? !!python/tuple [Motorola, White, BlackBerry, 1G, 1280*1280] : 0.714375, ? !!python/tuple [Motorola, White,
+      BlackBerry, 1G, 240*400] : 0.704375, ? !!python/tuple [Motorola, White, BlackBerry, 1G, 480*800]
+    : 0.7275, ? !!python/tuple [Motorola, White, BlackBerry, 1G, 600*1024] : 0.750625, ? !!python/tuple [Motorola,
+      White, BlackBerry, 1G, 800*1280] : 0.806875, ? !!python/tuple [Motorola, White, BlackBerry,
+      2G, 1280*1280] : 0.573125, ? !!python/tuple [Motorola, White, BlackBerry, 2G, 240*400] : 0.558125,
+    ? !!python/tuple [Motorola, White, BlackBerry, 2G, 480*800] : 0.585625, ? !!python/tuple [Motorola, White, BlackBerry,
+      2G, 600*1024] : 0.61375, ? !!python/tuple [Motorola, White, BlackBerry, 2G, 800*1280] : 0.675,
+    ? !!python/tuple [Motorola, White, BlackBerry, 4G, 1280*1280] : 0.63625, ? !!python/tuple [Motorola, White,
+      BlackBerry, 4G, 240*400] : 0.623125, ? !!python/tuple [Motorola, White, BlackBerry, 4G, 480*800]
+    : 0.649375, ? !!python/tuple [Motorola, White, BlackBerry, 4G, 600*1024] : 0.670625, ? !!python/tuple [Motorola,
+      White, BlackBerry, 4G, 800*1280] : 0.719375, ? !!python/tuple [Motorola, White, BlackBerry,
+      510M, 1280*1280] : 0.55, ? !!python/tuple [Motorola, White, BlackBerry, 510M, 240*400] : 0.531875,
+    ? !!python/tuple [Motorola, White, BlackBerry, 510M, 480*800] : 0.565625, ? !!python/tuple [Motorola, White,
+      BlackBerry, 510M, 600*1024] : 0.593125, ? !!python/tuple [Motorola, White, BlackBerry, 510M,
+      800*1280] : 0.658125, ? !!python/tuple [Motorola, White, Windows Mobile, 1G, 1280*1280] : 0.52625,
+    ? !!python/tuple [Motorola, White, Windows Mobile, 1G, 240*400] : 0.509375, ? !!python/tuple [Motorola, White,
+      Windows Mobile, 1G, 480*800] : 0.546875, ? !!python/tuple [Motorola, White, Windows Mobile,
+      1G, 600*1024] : 0.57625, ? !!python/tuple [Motorola, White, Windows Mobile, 1G, 800*1280] : 0.648125,
+    ? !!python/tuple [Motorola, White, Windows Mobile, 2G, 1280*1280] : 0.265625, ? !!python/tuple [Motorola, White,
+      Windows Mobile, 2G, 240*400] : 0.2475, ? !!python/tuple [Motorola, White, Windows Mobile, 2G,
+      480*800] : 0.28375, ? !!python/tuple [Motorola, White, Windows Mobile, 2G, 600*1024] : 0.324375,
+    ? !!python/tuple [Motorola, White, Windows Mobile, 2G, 800*1280] : 0.441875, ? !!python/tuple [Motorola, White,
+      Windows Mobile, 4G, 1280*1280] : 0.36625, ? !!python/tuple [Motorola, White, Windows Mobile,
+      4G, 240*400] : 0.33875, ? !!python/tuple [Motorola, White, Windows Mobile, 4G, 480*800] : 0.389375,
+    ? !!python/tuple [Motorola, White, Windows Mobile, 4G, 600*1024] : 0.4325, ? !!python/tuple [Motorola, White,
+      Windows Mobile, 4G, 800*1280] : 0.535625, ? !!python/tuple [Motorola, White, Windows Mobile,
+      510M, 1280*1280] : 0.239375, ? !!python/tuple [Motorola, White, Windows Mobile, 510M, 240*400]
+    : 0.220625, ? !!python/tuple [Motorola, White, Windows Mobile, 510M, 480*800] : 0.256875, ? !!python/tuple [
+      Motorola, White, Windows Mobile, 510M, 600*1024] : 0.293125, ? !!python/tuple [Motorola, White,
+      Windows Mobile, 510M, 800*1280] : 0.411875, ? !!python/tuple [Nokia, Black, Android, 1G, 1280*1280]
+    : 0.8775, ? !!python/tuple [Nokia, Black, Android, 1G, 240*400] : 0.866875, ? !!python/tuple [Nokia, Black,
+      Android, 1G, 480*800] : 0.88625, ? !!python/tuple [Nokia, Black, Android, 1G, 600*1024] : 0.90625,
+    ? !!python/tuple [Nokia, Black, Android, 1G, 800*1280] : 0.948125, ? !!python/tuple [Nokia, Black, Android,
+      2G, 1280*1280] : 0.7475, ? !!python/tuple [Nokia, Black, Android, 2G, 240*400] : 0.73375, ? !!python/tuple [
+      Nokia, Black, Android, 2G, 480*800] : 0.75625, ? !!python/tuple [Nokia, Black, Android, 2G,
+      600*1024] : 0.775, ? !!python/tuple [Nokia, Black, Android, 2G, 800*1280] : 0.839375, ? !!python/tuple [Nokia,
+      Black, Android, 4G, 1280*1280] : 0.796875, ? !!python/tuple [Nokia, Black, Android, 4G, 240*400]
+    : 0.78375, ? !!python/tuple [Nokia, Black, Android, 4G, 480*800] : 0.81, ? !!python/tuple [Nokia, Black, Android,
+      4G, 600*1024] : 0.834375, ? !!python/tuple [Nokia, Black, Android, 4G, 800*1280] : 0.880625,
+    ? !!python/tuple [Nokia, Black, Android, 510M, 1280*1280] : 0.72875, ? !!python/tuple [Nokia, Black, Android,
+      510M, 240*400] : 0.71625, ? !!python/tuple [Nokia, Black, Android, 510M, 480*800] : 0.74, ? !!python/tuple [
+      Nokia, Black, Android, 510M, 600*1024] : 0.760625, ? !!python/tuple [Nokia, Black, Android,
+      510M, 800*1280] : 0.82125, ? !!python/tuple [Nokia, Black, Apple, 1G, 1280*1280] : 0.21375,
+    ? !!python/tuple [Nokia, Black, Apple, 1G, 240*400] : 0.194375, ? !!python/tuple [Nokia, Black, Apple, 1G, 480*800]
+    : 0.231875, ? !!python/tuple [Nokia, Black, Apple, 1G, 600*1024] : 0.26875, ? !!python/tuple [Nokia, Black,
+      Apple, 1G, 800*1280] : 0.379375, ? !!python/tuple [Nokia, Black, Apple, 2G, 1280*1280] : 0.024375,
+    ? !!python/tuple [Nokia, Black, Apple, 2G, 240*400] : 0.015, ? !!python/tuple [Nokia, Black, Apple, 2G, 480*800]
+    : 0.03125, ? !!python/tuple [Nokia, Black, Apple, 2G, 600*1024] : 0.05375, ? !!python/tuple [Nokia, Black, Apple,
+      2G, 800*1280] : 0.13875, ? !!python/tuple [Nokia, Black, Apple, 4G, 1280*1280] : 0.079375,
+    ? !!python/tuple [Nokia, Black, Apple, 4G, 240*400] : 0.0625, ? !!python/tuple [Nokia, Black, Apple, 4G, 480*800]
+    : 0.09625, ? !!python/tuple [Nokia, Black, Apple, 4G, 600*1024] : 0.131875, ? !!python/tuple [Nokia, Black,
+      Apple, 4G, 800*1280] : 0.221875, ? !!python/tuple [Nokia, Black, Apple, 510M, 1280*1280] : 0.011875,
+    ? !!python/tuple [Nokia, Black, Apple, 510M, 240*400] : 0.005625, ? !!python/tuple [Nokia, Black, Apple, 510M,
+      480*800] : 0.01875, ? !!python/tuple [Nokia, Black, Apple, 510M, 600*1024] : 0.03625, ? !!python/tuple [Nokia,
+      Black, Apple, 510M, 800*1280] : 0.113125, ? !!python/tuple [Nokia, Black, BlackBerry, 1G, 1280*1280]
+    : 0.601875, ? !!python/tuple [Nokia, Black, BlackBerry, 1G, 240*400] : 0.5875, ? !!python/tuple [Nokia, Black,
+      BlackBerry, 1G, 480*800] : 0.615625, ? !!python/tuple [Nokia, Black, BlackBerry, 1G, 600*1024]
+    : 0.6425, ? !!python/tuple [Nokia, Black, BlackBerry, 1G, 800*1280] : 0.69375, ? !!python/tuple [Nokia, Black,
+      BlackBerry, 2G, 1280*1280] : 0.37375, ? !!python/tuple [Nokia, Black, BlackBerry, 2G, 240*400]
+    : 0.344375, ? !!python/tuple [Nokia, Black, BlackBerry, 2G, 480*800] : 0.39625, ? !!python/tuple [Nokia, Black,
+      BlackBerry, 2G, 600*1024] : 0.4375, ? !!python/tuple [Nokia, Black, BlackBerry, 2G, 800*1280]
+    : 0.539375, ? !!python/tuple [Nokia, Black, BlackBerry, 4G, 1280*1280] : 0.475, ? !!python/tuple [Nokia, Black,
+      BlackBerry, 4G, 240*400] : 0.450625, ? !!python/tuple [Nokia, Black, BlackBerry, 4G, 480*800]
+    : 0.494375, ? !!python/tuple [Nokia, Black, BlackBerry, 4G, 600*1024] : 0.5325, ? !!python/tuple [Nokia, Black,
+      BlackBerry, 4G, 800*1280] : 0.605625, ? !!python/tuple [Nokia, Black, BlackBerry, 510M, 1280*1280]
+    : 0.33375, ? !!python/tuple [Nokia, Black, BlackBerry, 510M, 240*400] : 0.31, ? !!python/tuple [Nokia, Black,
+      BlackBerry, 510M, 480*800] : 0.359375, ? !!python/tuple [Nokia, Black, BlackBerry, 510M, 600*1024]
+    : 0.4075, ? !!python/tuple [Nokia, Black, BlackBerry, 510M, 800*1280] : 0.511875, ? !!python/tuple [Nokia, Black,
+      Windows Mobile, 1G, 1280*1280] : 0.304375, ? !!python/tuple [Nokia, Black, Windows Mobile,
+      1G, 240*400] : 0.285625, ? !!python/tuple [Nokia, Black, Windows Mobile, 1G, 480*800] : 0.326875,
+    ? !!python/tuple [Nokia, Black, Windows Mobile, 1G, 600*1024] : 0.37875, ? !!python/tuple [Nokia, Black, Windows
+        Mobile, 1G, 800*1280] : 0.48625, ? !!python/tuple [Nokia, Black, Windows Mobile, 2G, 1280*1280]
+    : 0.08625, ? !!python/tuple [Nokia, Black, Windows Mobile, 2G, 240*400] : 0.068125, ? !!python/tuple [Nokia,
+      Black, Windows Mobile, 2G, 480*800] : 0.103125, ? !!python/tuple [Nokia, Black, Windows Mobile,
+      2G, 600*1024] : 0.138125, ? !!python/tuple [Nokia, Black, Windows Mobile, 2G, 800*1280] : 0.2275,
+    ? !!python/tuple [Nokia, Black, Windows Mobile, 4G, 1280*1280] : 0.164375, ? !!python/tuple [Nokia, Black, Windows
+        Mobile, 4G, 240*400] : 0.1475, ? !!python/tuple [Nokia, Black, Windows Mobile, 4G, 480*800]
+    : 0.1825, ? !!python/tuple [Nokia, Black, Windows Mobile, 4G, 600*1024] : 0.22125, ? !!python/tuple [Nokia,
+      Black, Windows Mobile, 4G, 800*1280] : 0.314375, ? !!python/tuple [Nokia, Black, Windows Mobile,
+      510M, 1280*1280] : 0.06, ? !!python/tuple [Nokia, Black, Windows Mobile, 510M, 240*400] : 0.04625,
+    ? !!python/tuple [Nokia, Black, Windows Mobile, 510M, 480*800] : 0.075625, ? !!python/tuple [Nokia, Black, Windows
+        Mobile, 510M, 600*1024] : 0.111875, ? !!python/tuple [Nokia, Black, Windows Mobile, 510M,
+      800*1280] : 0.2, ? !!python/tuple [Nokia, Grey, Android, 1G, 1280*1280] : 0.885625, ? !!python/tuple [Nokia,
+      Grey, Android, 1G, 240*400] : 0.875625, ? !!python/tuple [Nokia, Grey, Android, 1G, 480*800]
+    : 0.895625, ? !!python/tuple [Nokia, Grey, Android, 1G, 600*1024] : 0.915, ? !!python/tuple [Nokia, Grey, Android,
+      1G, 800*1280] : 0.95375, ? !!python/tuple [Nokia, Grey, Android, 2G, 1280*1280] : 0.755625,
+    ? !!python/tuple [Nokia, Grey, Android, 2G, 240*400] : 0.745, ? !!python/tuple [Nokia, Grey, Android, 2G, 480*800]
+    : 0.765625, ? !!python/tuple [Nokia, Grey, Android, 2G, 600*1024] : 0.7875, ? !!python/tuple [Nokia, Grey, Android,
+      2G, 800*1280] : 0.846875, ? !!python/tuple [Nokia, Grey, Android, 4G, 1280*1280] : 0.809375,
+    ? !!python/tuple [Nokia, Grey, Android, 4G, 240*400] : 0.795, ? !!python/tuple [Nokia, Grey, Android, 4G, 480*800]
+    : 0.8225, ? !!python/tuple [Nokia, Grey, Android, 4G, 600*1024] : 0.84375, ? !!python/tuple [Nokia, Grey, Android,
+      4G, 800*1280] : 0.89, ? !!python/tuple [Nokia, Grey, Android, 510M, 1280*1280] : 0.7375, ? !!python/tuple [
+      Nokia, Grey, Android, 510M, 240*400] : 0.72625, ? !!python/tuple [Nokia, Grey, Android, 510M,
+      480*800] : 0.74875, ? !!python/tuple [Nokia, Grey, Android, 510M, 600*1024] : 0.77, ? !!python/tuple [Nokia,
+      Grey, Android, 510M, 800*1280] : 0.830625, ? !!python/tuple [Nokia, Grey, Apple, 1G, 1280*1280]
+    : 0.23125, ? !!python/tuple [Nokia, Grey, Apple, 1G, 240*400] : 0.21125, ? !!python/tuple [Nokia, Grey, Apple,
+      1G, 480*800] : 0.248125, ? !!python/tuple [Nokia, Grey, Apple, 1G, 600*1024] : 0.285, ? !!python/tuple [Nokia,
+      Grey, Apple, 1G, 800*1280] : 0.4, ? !!python/tuple [Nokia, Grey, Apple, 2G, 1280*1280] : 0.03,
+    ? !!python/tuple [Nokia, Grey, Apple, 2G, 240*400] : 0.021875, ? !!python/tuple [Nokia, Grey, Apple, 2G, 480*800]
+    : 0.04, ? !!python/tuple [Nokia, Grey, Apple, 2G, 600*1024] : 0.0675, ? !!python/tuple [Nokia, Grey, Apple,
+      2G, 800*1280] : 0.15375, ? !!python/tuple [Nokia, Grey, Apple, 4G, 1280*1280] : 0.095625, ? !!python/tuple [
+      Nokia, Grey, Apple, 4G, 240*400] : 0.0775, ? !!python/tuple [Nokia, Grey, Apple, 4G, 480*800]
+    : 0.114375, ? !!python/tuple [Nokia, Grey, Apple, 4G, 600*1024] : 0.146875, ? !!python/tuple [Nokia, Grey, Apple,
+      4G, 800*1280] : 0.238125, ? !!python/tuple [Nokia, Grey, Apple, 510M, 1280*1280] : 0.0175,
+    ? !!python/tuple [Nokia, Grey, Apple, 510M, 240*400] : 0.010625, ? !!python/tuple [Nokia, Grey, Apple, 510M,
+      480*800] : 0.025625, ? !!python/tuple [Nokia, Grey, Apple, 510M, 600*1024] : 0.045625, ? !!python/tuple [
+      Nokia, Grey, Apple, 510M, 800*1280] : 0.126875, ? !!python/tuple [Nokia, Grey, BlackBerry,
+      1G, 1280*1280] : 0.614375, ? !!python/tuple [Nokia, Grey, BlackBerry, 1G, 240*400] : 0.59875,
+    ? !!python/tuple [Nokia, Grey, BlackBerry, 1G, 480*800] : 0.62875, ? !!python/tuple [Nokia, Grey, BlackBerry,
+      1G, 600*1024] : 0.653125, ? !!python/tuple [Nokia, Grey, BlackBerry, 1G, 800*1280] : 0.701875,
+    ? !!python/tuple [Nokia, Grey, BlackBerry, 2G, 1280*1280] : 0.394375, ? !!python/tuple [Nokia, Grey, BlackBerry,
+      2G, 240*400] : 0.369375, ? !!python/tuple [Nokia, Grey, BlackBerry, 2G, 480*800] : 0.415625,
+    ? !!python/tuple [Nokia, Grey, BlackBerry, 2G, 600*1024] : 0.456875, ? !!python/tuple [Nokia, Grey, BlackBerry,
+      2G, 800*1280] : 0.55375, ? !!python/tuple [Nokia, Grey, BlackBerry, 4G, 1280*1280] : 0.493125,
+    ? !!python/tuple [Nokia, Grey, BlackBerry, 4G, 240*400] : 0.47125, ? !!python/tuple [Nokia, Grey, BlackBerry,
+      4G, 480*800] : 0.513125, ? !!python/tuple [Nokia, Grey, BlackBerry, 4G, 600*1024] : 0.548125,
+    ? !!python/tuple [Nokia, Grey, BlackBerry, 4G, 800*1280] : 0.62, ? !!python/tuple [Nokia, Grey, BlackBerry,
+      510M, 1280*1280] : 0.355625, ? !!python/tuple [Nokia, Grey, BlackBerry, 510M, 240*400] : 0.33,
+    ? !!python/tuple [Nokia, Grey, BlackBerry, 510M, 480*800] : 0.381875, ? !!python/tuple [Nokia, Grey, BlackBerry,
+      510M, 600*1024] : 0.425, ? !!python/tuple [Nokia, Grey, BlackBerry, 510M, 800*1280] : 0.526875,
+    ? !!python/tuple [Nokia, Grey, Windows Mobile, 1G, 1280*1280] : 0.325, ? !!python/tuple [Nokia, Grey, Windows
+        Mobile, 1G, 240*400] : 0.301875, ? !!python/tuple [Nokia, Grey, Windows Mobile, 1G, 480*800]
+    : 0.35, ? !!python/tuple [Nokia, Grey, Windows Mobile, 1G, 600*1024] : 0.399375, ? !!python/tuple [Nokia, Grey,
+      Windows Mobile, 1G, 800*1280] : 0.505, ? !!python/tuple [Nokia, Grey, Windows Mobile, 2G, 1280*1280]
+    : 0.101875, ? !!python/tuple [Nokia, Grey, Windows Mobile, 2G, 240*400] : 0.0825, ? !!python/tuple [Nokia, Grey,
+      Windows Mobile, 2G, 480*800] : 0.12, ? !!python/tuple [Nokia, Grey, Windows Mobile, 2G, 600*1024]
+    : 0.153125, ? !!python/tuple [Nokia, Grey, Windows Mobile, 2G, 800*1280] : 0.244375, ? !!python/tuple [Nokia,
+      Grey, Windows Mobile, 4G, 1280*1280] : 0.18125, ? !!python/tuple [Nokia, Grey, Windows Mobile,
+      4G, 240*400] : 0.161875, ? !!python/tuple [Nokia, Grey, Windows Mobile, 4G, 480*800] : 0.20125,
+    ? !!python/tuple [Nokia, Grey, Windows Mobile, 4G, 600*1024] : 0.2375, ? !!python/tuple [Nokia, Grey, Windows
+        Mobile, 4G, 800*1280] : 0.335, ? !!python/tuple [Nokia, Grey, Windows Mobile, 510M, 1280*1280]
+    : 0.073125, ? !!python/tuple [Nokia, Grey, Windows Mobile, 510M, 240*400] : 0.0575, ? !!python/tuple [Nokia,
+      Grey, Windows Mobile, 510M, 480*800] : 0.090625, ? !!python/tuple [Nokia, Grey, Windows Mobile,
+      510M, 600*1024] : 0.12625, ? !!python/tuple [Nokia, Grey, Windows Mobile, 510M, 800*1280] : 0.215625,
+    ? !!python/tuple [Nokia, Red, Android, 1G, 1280*1280] : 0.895, ? !!python/tuple [Nokia, Red, Android, 1G, 240*400]
+    : 0.883125, ? !!python/tuple [Nokia, Red, Android, 1G, 480*800] : 0.904375, ? !!python/tuple [Nokia, Red, Android,
+      1G, 600*1024] : 0.92125, ? !!python/tuple [Nokia, Red, Android, 1G, 800*1280] : 0.959375, ? !!python/tuple [
+      Nokia, Red, Android, 2G, 1280*1280] : 0.765, ? !!python/tuple [Nokia, Red, Android, 2G, 240*400]
+    : 0.754375, ? !!python/tuple [Nokia, Red, Android, 2G, 480*800] : 0.77375, ? !!python/tuple [Nokia, Red, Android,
+      2G, 600*1024] : 0.798125, ? !!python/tuple [Nokia, Red, Android, 2G, 800*1280] : 0.854375,
+    ? !!python/tuple [Nokia, Red, Android, 4G, 1280*1280] : 0.820625, ? !!python/tuple [Nokia, Red, Android, 4G,
+      240*400] : 0.80625, ? !!python/tuple [Nokia, Red, Android, 4G, 480*800] : 0.831875, ? !!python/tuple [Nokia,
+      Red, Android, 4G, 600*1024] : 0.850625, ? !!python/tuple [Nokia, Red, Android, 4G, 800*1280]
+    : 0.9, ? !!python/tuple [Nokia, Red, Android, 510M, 1280*1280] : 0.748125, ? !!python/tuple [Nokia, Red, Android,
+      510M, 240*400] : 0.73625, ? !!python/tuple [Nokia, Red, Android, 510M, 480*800] : 0.75875,
+    ? !!python/tuple [Nokia, Red, Android, 510M, 600*1024] : 0.78, ? !!python/tuple [Nokia, Red, Android, 510M,
+      800*1280] : 0.84125, ? !!python/tuple [Nokia, Red, Apple, 1G, 1280*1280] : 0.246875, ? !!python/tuple [Nokia,
+      Red, Apple, 1G, 240*400] : 0.22875, ? !!python/tuple [Nokia, Red, Apple, 1G, 480*800] : 0.264375,
+    ? !!python/tuple [Nokia, Red, Apple, 1G, 600*1024] : 0.30125, ? !!python/tuple [Nokia, Red, Apple, 1G, 800*1280]
+    : 0.42, ? !!python/tuple [Nokia, Red, Apple, 2G, 1280*1280] : 0.039375, ? !!python/tuple [Nokia, Red, Apple,
+      2G, 240*400] : 0.02875, ? !!python/tuple [Nokia, Red, Apple, 2G, 480*800] : 0.05, ? !!python/tuple [Nokia,
+      Red, Apple, 2G, 600*1024] : 0.08125, ? !!python/tuple [Nokia, Red, Apple, 2G, 800*1280] : 0.168125,
+    ? !!python/tuple [Nokia, Red, Apple, 4G, 1280*1280] : 0.110625, ? !!python/tuple [Nokia, Red, Apple, 4G, 240*400]
+    : 0.0925, ? !!python/tuple [Nokia, Red, Apple, 4G, 480*800] : 0.128125, ? !!python/tuple [Nokia, Red, Apple,
+      4G, 600*1024] : 0.16125, ? !!python/tuple [Nokia, Red, Apple, 4G, 800*1280] : 0.255, ? !!python/tuple [Nokia,
+      Red, Apple, 510M, 1280*1280] : 0.025, ? !!python/tuple [Nokia, Red, Apple, 510M, 240*400] : 0.01625,
+    ? !!python/tuple [Nokia, Red, Apple, 510M, 480*800] : 0.033125, ? !!python/tuple [Nokia, Red, Apple, 510M, 600*1024]
+    : 0.056875, ? !!python/tuple [Nokia, Red, Apple, 510M, 800*1280] : 0.1425, ? !!python/tuple [Nokia, Red, BlackBerry,
+      1G, 1280*1280] : 0.6275, ? !!python/tuple [Nokia, Red, BlackBerry, 1G, 240*400] : 0.61, ? !!python/tuple [
+      Nokia, Red, BlackBerry, 1G, 480*800] : 0.64, ? !!python/tuple [Nokia, Red, BlackBerry, 1G,
+      600*1024] : 0.6625, ? !!python/tuple [Nokia, Red, BlackBerry, 1G, 800*1280] : 0.71125, ? !!python/tuple [
+      Nokia, Red, BlackBerry, 2G, 1280*1280] : 0.414375, ? !!python/tuple [Nokia, Red, BlackBerry,
+      2G, 240*400] : 0.39125, ? !!python/tuple [Nokia, Red, BlackBerry, 2G, 480*800] : 0.434375,
+    ? !!python/tuple [Nokia, Red, BlackBerry, 2G, 600*1024] : 0.476875, ? !!python/tuple [Nokia, Red, BlackBerry,
+      2G, 800*1280] : 0.569375, ? !!python/tuple [Nokia, Red, BlackBerry, 4G, 1280*1280] : 0.510625,
+    ? !!python/tuple [Nokia, Red, BlackBerry, 4G, 240*400] : 0.489375, ? !!python/tuple [Nokia, Red, BlackBerry,
+      4G, 480*800] : 0.528125, ? !!python/tuple [Nokia, Red, BlackBerry, 4G, 600*1024] : 0.5625,
+    ? !!python/tuple [Nokia, Red, BlackBerry, 4G, 800*1280] : 0.63375, ? !!python/tuple [Nokia, Red, BlackBerry,
+      510M, 1280*1280] : 0.38, ? !!python/tuple [Nokia, Red, BlackBerry, 510M, 240*400] : 0.353125,
+    ? !!python/tuple [Nokia, Red, BlackBerry, 510M, 480*800] : 0.401875, ? !!python/tuple [Nokia, Red, BlackBerry,
+      510M, 600*1024] : 0.44375, ? !!python/tuple [Nokia, Red, BlackBerry, 510M, 800*1280] : 0.544375,
+    ? !!python/tuple [Nokia, Red, Windows Mobile, 1G, 1280*1280] : 0.34875, ? !!python/tuple [Nokia, Red, Windows
+        Mobile, 1G, 240*400] : 0.321875, ? !!python/tuple [Nokia, Red, Windows Mobile, 1G, 480*800]
+    : 0.375625, ? !!python/tuple [Nokia, Red, Windows Mobile, 1G, 600*1024] : 0.419375, ? !!python/tuple [Nokia,
+      Red, Windows Mobile, 1G, 800*1280] : 0.521875, ? !!python/tuple [Nokia, Red, Windows Mobile,
+      2G, 1280*1280] : 0.11875, ? !!python/tuple [Nokia, Red, Windows Mobile, 2G, 240*400] : 0.099375,
+    ? !!python/tuple [Nokia, Red, Windows Mobile, 2G, 480*800] : 0.135, ? !!python/tuple [Nokia, Red, Windows Mobile,
+      2G, 600*1024] : 0.1675, ? !!python/tuple [Nokia, Red, Windows Mobile, 2G, 800*1280] : 0.26125,
+    ? !!python/tuple [Nokia, Red, Windows Mobile, 4G, 1280*1280] : 0.19875, ? !!python/tuple [Nokia, Red, Windows
+        Mobile, 4G, 240*400] : 0.178125, ? !!python/tuple [Nokia, Red, Windows Mobile, 4G, 480*800]
+    : 0.216875, ? !!python/tuple [Nokia, Red, Windows Mobile, 4G, 600*1024] : 0.25375, ? !!python/tuple [Nokia,
+      Red, Windows Mobile, 4G, 800*1280] : 0.361875, ? !!python/tuple [Nokia, Red, Windows Mobile,
+      510M, 1280*1280] : 0.089375, ? !!python/tuple [Nokia, Red, Windows Mobile, 510M, 240*400] : 0.07125,
+    ? !!python/tuple [Nokia, Red, Windows Mobile, 510M, 480*800] : 0.1075, ? !!python/tuple [Nokia, Red, Windows
+        Mobile, 510M, 600*1024] : 0.141875, ? !!python/tuple [Nokia, Red, Windows Mobile, 510M, 800*1280]
+    : 0.233125, ? !!python/tuple [Nokia, Silver, Android, 1G, 1280*1280] : 0.88125, ? !!python/tuple [Nokia, Silver,
+      Android, 1G, 240*400] : 0.871875, ? !!python/tuple [Nokia, Silver, Android, 1G, 480*800] : 0.89125,
+    ? !!python/tuple [Nokia, Silver, Android, 1G, 600*1024] : 0.91125, ? !!python/tuple [Nokia, Silver, Android,
+      1G, 800*1280] : 0.950625, ? !!python/tuple [Nokia, Silver, Android, 2G, 1280*1280] : 0.751875,
+    ? !!python/tuple [Nokia, Silver, Android, 2G, 240*400] : 0.73875, ? !!python/tuple [Nokia, Silver, Android,
+      2G, 480*800] : 0.76, ? !!python/tuple [Nokia, Silver, Android, 2G, 600*1024] : 0.781875, ? !!python/tuple [
+      Nokia, Silver, Android, 2G, 800*1280] : 0.843125, ? !!python/tuple [Nokia, Silver, Android,
+      4G, 1280*1280] : 0.80125, ? !!python/tuple [Nokia, Silver, Android, 4G, 240*400] : 0.789375,
+    ? !!python/tuple [Nokia, Silver, Android, 4G, 480*800] : 0.815625, ? !!python/tuple [Nokia, Silver, Android,
+      4G, 600*1024] : 0.840625, ? !!python/tuple [Nokia, Silver, Android, 4G, 800*1280] : 0.88375,
+    ? !!python/tuple [Nokia, Silver, Android, 510M, 1280*1280] : 0.731875, ? !!python/tuple [Nokia, Silver, Android,
+      510M, 240*400] : 0.720625, ? !!python/tuple [Nokia, Silver, Android, 510M, 480*800] : 0.745625,
+    ? !!python/tuple [Nokia, Silver, Android, 510M, 600*1024] : 0.76625, ? !!python/tuple [Nokia, Silver, Android,
+      510M, 800*1280] : 0.82625, ? !!python/tuple [Nokia, Silver, Apple, 1G, 1280*1280] : 0.2225,
+    ? !!python/tuple [Nokia, Silver, Apple, 1G, 240*400] : 0.204375, ? !!python/tuple [Nokia, Silver, Apple, 1G,
+      480*800] : 0.240625, ? !!python/tuple [Nokia, Silver, Apple, 1G, 600*1024] : 0.276875, ? !!python/tuple [
+      Nokia, Silver, Apple, 1G, 800*1280] : 0.39, ? !!python/tuple [Nokia, Silver, Apple, 2G, 1280*1280]
+    : 0.026875, ? !!python/tuple [Nokia, Silver, Apple, 2G, 240*400] : 0.018125, ? !!python/tuple [Nokia, Silver,
+      Apple, 2G, 480*800] : 0.035, ? !!python/tuple [Nokia, Silver, Apple, 2G, 600*1024] : 0.06125,
+    ? !!python/tuple [Nokia, Silver, Apple, 2G, 800*1280] : 0.145625, ? !!python/tuple [Nokia, Silver, Apple, 4G,
+      1280*1280] : 0.086875, ? !!python/tuple [Nokia, Silver, Apple, 4G, 240*400] : 0.069375, ? !!python/tuple [
+      Nokia, Silver, Apple, 4G, 480*800] : 0.105, ? !!python/tuple [Nokia, Silver, Apple, 4G, 600*1024]
+    : 0.14, ? !!python/tuple [Nokia, Silver, Apple, 4G, 800*1280] : 0.229375, ? !!python/tuple [Nokia, Silver, Apple,
+      510M, 1280*1280] : 0.01375, ? !!python/tuple [Nokia, Silver, Apple, 510M, 240*400] : 0.0075,
+    ? !!python/tuple [Nokia, Silver, Apple, 510M, 480*800] : 0.0225, ? !!python/tuple [Nokia, Silver, Apple, 510M,
+      600*1024] : 0.04125, ? !!python/tuple [Nokia, Silver, Apple, 510M, 800*1280] : 0.121875, ? !!python/tuple [
+      Nokia, Silver, BlackBerry, 1G, 1280*1280] : 0.6075, ? !!python/tuple [Nokia, Silver, BlackBerry,
+      1G, 240*400] : 0.594375, ? !!python/tuple [Nokia, Silver, BlackBerry, 1G, 480*800] : 0.6225,
+    ? !!python/tuple [Nokia, Silver, BlackBerry, 1G, 600*1024] : 0.64875, ? !!python/tuple [Nokia, Silver, BlackBerry,
+      1G, 800*1280] : 0.698125, ? !!python/tuple [Nokia, Silver, BlackBerry, 2G, 1280*1280] : 0.38625,
+    ? !!python/tuple [Nokia, Silver, BlackBerry, 2G, 240*400] : 0.35875, ? !!python/tuple [Nokia, Silver, BlackBerry,
+      2G, 480*800] : 0.406875, ? !!python/tuple [Nokia, Silver, BlackBerry, 2G, 600*1024] : 0.448125,
+    ? !!python/tuple [Nokia, Silver, BlackBerry, 2G, 800*1280] : 0.5475, ? !!python/tuple [Nokia, Silver, BlackBerry,
+      4G, 1280*1280] : 0.48125, ? !!python/tuple [Nokia, Silver, BlackBerry, 4G, 240*400] : 0.459375,
+    ? !!python/tuple [Nokia, Silver, BlackBerry, 4G, 480*800] : 0.5025, ? !!python/tuple [Nokia, Silver, BlackBerry,
+      4G, 600*1024] : 0.54, ? !!python/tuple [Nokia, Silver, BlackBerry, 4G, 800*1280] : 0.610625,
+    ? !!python/tuple [Nokia, Silver, BlackBerry, 510M, 1280*1280] : 0.3425, ? !!python/tuple [Nokia, Silver, BlackBerry,
+      510M, 240*400] : 0.31875, ? !!python/tuple [Nokia, Silver, BlackBerry, 510M, 480*800] : 0.370625,
+    ? !!python/tuple [Nokia, Silver, BlackBerry, 510M, 600*1024] : 0.416875, ? !!python/tuple [Nokia, Silver, BlackBerry,
+      510M, 800*1280] : 0.519375, ? !!python/tuple [Nokia, Silver, Windows Mobile, 1G, 1280*1280]
+    : 0.315625, ? !!python/tuple [Nokia, Silver, Windows Mobile, 1G, 240*400] : 0.294375, ? !!python/tuple [Nokia,
+      Silver, Windows Mobile, 1G, 480*800] : 0.338125, ? !!python/tuple [Nokia, Silver, Windows Mobile,
+      1G, 600*1024] : 0.38875, ? !!python/tuple [Nokia, Silver, Windows Mobile, 1G, 800*1280] : 0.4975,
+    ? !!python/tuple [Nokia, Silver, Windows Mobile, 2G, 1280*1280] : 0.095, ? !!python/tuple [Nokia, Silver, Windows
+        Mobile, 2G, 240*400] : 0.075, ? !!python/tuple [Nokia, Silver, Windows Mobile, 2G, 480*800]
+    : 0.11125, ? !!python/tuple [Nokia, Silver, Windows Mobile, 2G, 600*1024] : 0.145, ? !!python/tuple [Nokia,
+      Silver, Windows Mobile, 2G, 800*1280] : 0.236875, ? !!python/tuple [Nokia, Silver, Windows
+        Mobile, 4G, 1280*1280] : 0.171875, ? !!python/tuple [Nokia, Silver, Windows Mobile, 4G, 240*400]
+    : 0.155, ? !!python/tuple [Nokia, Silver, Windows Mobile, 4G, 480*800] : 0.190625, ? !!python/tuple [Nokia,
+      Silver, Windows Mobile, 4G, 600*1024] : 0.228125, ? !!python/tuple [Nokia, Silver, Windows
+        Mobile, 4G, 800*1280] : 0.3225, ? !!python/tuple [Nokia, Silver, Windows Mobile, 510M, 1280*1280]
+    : 0.06625, ? !!python/tuple [Nokia, Silver, Windows Mobile, 510M, 240*400] : 0.05125, ? !!python/tuple [Nokia,
+      Silver, Windows Mobile, 510M, 480*800] : 0.083125, ? !!python/tuple [Nokia, Silver, Windows
+        Mobile, 510M, 600*1024] : 0.120625, ? !!python/tuple [Nokia, Silver, Windows Mobile, 510M,
+      800*1280] : 0.208125, ? !!python/tuple [Nokia, White, Android, 1G, 1280*1280] : 0.9175, ? !!python/tuple [
+      Nokia, White, Android, 1G, 240*400] : 0.909375, ? !!python/tuple [Nokia, White, Android, 1G,
+      480*800] : 0.924375, ? !!python/tuple [Nokia, White, Android, 1G, 600*1024] : 0.94125, ? !!python/tuple [
+      Nokia, White, Android, 1G, 800*1280] : 0.971875, ? !!python/tuple [Nokia, White, Android, 2G,
+      1280*1280] : 0.79125, ? !!python/tuple [Nokia, White, Android, 2G, 240*400] : 0.778125, ? !!python/tuple [
+      Nokia, White, Android, 2G, 480*800] : 0.8025, ? !!python/tuple [Nokia, White, Android, 2G,
+      600*1024] : 0.82875, ? !!python/tuple [Nokia, White, Android, 2G, 800*1280] : 0.876875, ? !!python/tuple [
+      Nokia, White, Android, 4G, 1280*1280] : 0.845625, ? !!python/tuple [Nokia, White, Android,
+      4G, 240*400] : 0.835625, ? !!python/tuple [Nokia, White, Android, 4G, 480*800] : 0.853125,
+    ? !!python/tuple [Nokia, White, Android, 4G, 600*1024] : 0.873125, ? !!python/tuple [Nokia, White, Android,
+      4G, 800*1280] : 0.919375, ? !!python/tuple [Nokia, White, Android, 510M, 1280*1280] : 0.771875,
+    ? !!python/tuple [Nokia, White, Android, 510M, 240*400] : 0.763125, ? !!python/tuple [Nokia, White, Android,
+      510M, 480*800] : 0.785, ? !!python/tuple [Nokia, White, Android, 510M, 600*1024] : 0.81125,
+    ? !!python/tuple [Nokia, White, Android, 510M, 800*1280] : 0.86125, ? !!python/tuple [Nokia, White, Apple, 1G,
+      1280*1280] : 0.29, ? !!python/tuple [Nokia, White, Apple, 1G, 240*400] : 0.27125, ? !!python/tuple [Nokia,
+      White, Apple, 1G, 480*800] : 0.30875, ? !!python/tuple [Nokia, White, Apple, 1G, 600*1024]
+    : 0.358125, ? !!python/tuple [Nokia, White, Apple, 1G, 800*1280] : 0.47, ? !!python/tuple [Nokia, White, Apple,
+      2G, 1280*1280] : 0.070625, ? !!python/tuple [Nokia, White, Apple, 2G, 240*400] : 0.055, ? !!python/tuple [
+      Nokia, White, Apple, 2G, 480*800] : 0.0875, ? !!python/tuple [Nokia, White, Apple, 2G, 600*1024]
+    : 0.125, ? !!python/tuple [Nokia, White, Apple, 2G, 800*1280] : 0.213125, ? !!python/tuple [Nokia, White, Apple,
+      4G, 1280*1280] : 0.15125, ? !!python/tuple [Nokia, White, Apple, 4G, 240*400] : 0.133125, ? !!python/tuple [
+      Nokia, White, Apple, 4G, 480*800] : 0.16625, ? !!python/tuple [Nokia, White, Apple, 4G, 600*1024]
+    : 0.20625, ? !!python/tuple [Nokia, White, Apple, 4G, 800*1280] : 0.296875, ? !!python/tuple [Nokia, White,
+      Apple, 510M, 1280*1280] : 0.049375, ? !!python/tuple [Nokia, White, Apple, 510M, 240*400] : 0.038125,
+    ? !!python/tuple [Nokia, White, Apple, 510M, 480*800] : 0.06375, ? !!python/tuple [Nokia, White, Apple, 510M,
+      600*1024] : 0.098125, ? !!python/tuple [Nokia, White, Apple, 510M, 800*1280] : 0.185, ? !!python/tuple [Nokia,
+      White, BlackBerry, 1G, 1280*1280] : 0.6575, ? !!python/tuple [Nokia, White, BlackBerry, 1G,
+      240*400] : 0.645625, ? !!python/tuple [Nokia, White, BlackBerry, 1G, 480*800] : 0.6675, ? !!python/tuple [
+      Nokia, White, BlackBerry, 1G, 600*1024] : 0.686875, ? !!python/tuple [Nokia, White, BlackBerry,
+      1G, 800*1280] : 0.739375, ? !!python/tuple [Nokia, White, BlackBerry, 2G, 1280*1280] : 0.463125,
+    ? !!python/tuple [Nokia, White, BlackBerry, 2G, 240*400] : 0.440625, ? !!python/tuple [Nokia, White, BlackBerry,
+      2G, 480*800] : 0.484375, ? !!python/tuple [Nokia, White, BlackBerry, 2G, 600*1024] : 0.523125,
+    ? !!python/tuple [Nokia, White, BlackBerry, 2G, 800*1280] : 0.60125, ? !!python/tuple [Nokia, White, BlackBerry,
+      4G, 1280*1280] : 0.5525, ? !!python/tuple [Nokia, White, BlackBerry, 4G, 240*400] : 0.534375,
+    ? !!python/tuple [Nokia, White, BlackBerry, 4G, 480*800] : 0.568125, ? !!python/tuple [Nokia, White, BlackBerry,
+      4G, 600*1024] : 0.59625, ? !!python/tuple [Nokia, White, BlackBerry, 4G, 800*1280] : 0.660625,
+    ? !!python/tuple [Nokia, White, BlackBerry, 510M, 1280*1280] : 0.43125, ? !!python/tuple [Nokia, White, BlackBerry,
+      510M, 240*400] : 0.410625, ? !!python/tuple [Nokia, White, BlackBerry, 510M, 480*800] : 0.4525,
+    ? !!python/tuple [Nokia, White, BlackBerry, 510M, 600*1024] : 0.495625, ? !!python/tuple [Nokia, White, BlackBerry,
+      510M, 800*1280] : 0.58, ? !!python/tuple [Nokia, White, Windows Mobile, 1G, 1280*1280] : 0.405625,
+    ? !!python/tuple [Nokia, White, Windows Mobile, 1G, 240*400] : 0.383125, ? !!python/tuple [Nokia, White, Windows
+        Mobile, 1G, 480*800] : 0.42625, ? !!python/tuple [Nokia, White, Windows Mobile, 1G, 600*1024]
+    : 0.4675, ? !!python/tuple [Nokia, White, Windows Mobile, 1G, 800*1280] : 0.563125, ? !!python/tuple [Nokia,
+      White, Windows Mobile, 2G, 1280*1280] : 0.156875, ? !!python/tuple [Nokia, White, Windows Mobile,
+      2G, 240*400] : 0.140625, ? !!python/tuple [Nokia, White, Windows Mobile, 2G, 480*800] : 0.173125,
+    ? !!python/tuple [Nokia, White, Windows Mobile, 2G, 600*1024] : 0.211875, ? !!python/tuple [Nokia, White, Windows
+        Mobile, 2G, 800*1280] : 0.303125, ? !!python/tuple [Nokia, White, Windows Mobile, 4G, 1280*1280]
+    : 0.2425, ? !!python/tuple [Nokia, White, Windows Mobile, 4G, 240*400] : 0.223125, ? !!python/tuple [Nokia,
+      White, Windows Mobile, 4G, 480*800] : 0.25875, ? !!python/tuple [Nokia, White, Windows Mobile,
+      4G, 600*1024] : 0.295625, ? !!python/tuple [Nokia, White, Windows Mobile, 4G, 800*1280] : 0.41375,
+    ? !!python/tuple [Nokia, White, Windows Mobile, 510M, 1280*1280] : 0.1325, ? !!python/tuple [Nokia, White, Windows
+        Mobile, 510M, 240*400] : 0.11625, ? !!python/tuple [Nokia, White, Windows Mobile, 510M, 480*800]
+    : 0.149375, ? !!python/tuple [Nokia, White, Windows Mobile, 510M, 600*1024] : 0.184375, ? !!python/tuple [Nokia,
+      White, Windows Mobile, 510M, 800*1280] : 0.275625}, name: Phone-prof2, reserved_value: 0.0,
+  type: MappingUtilityFunction}

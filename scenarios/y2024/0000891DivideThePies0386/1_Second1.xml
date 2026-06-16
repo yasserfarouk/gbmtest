@@ -1,0 +1,46 @@
+<utility_space type="any" number_of_issues="3">
+<objective index="1" etype="objective" type="objective" description="" name="any">
+<issue index="1" etype="discrete" type="discrete" vtype="discrete" name="i1">
+    <item index="1" value="v1" evaluation="0.10533024578156969" />
+    <item index="2" value="v2" evaluation="1.0059486525014618" />
+    <item index="3" value="v3" evaluation="0.6870980488915516" />
+    <item index="4" value="v4" evaluation="0.7933815834281882" />
+    <item index="5" value="v5" evaluation="0.10533024578156969" />
+    <item index="6" value="v6" evaluation="-0.2895030733806446" />
+    <item index="7" value="v7" evaluation="0.9117642518535577" />
+    <item index="8" value="v8" evaluation="1.0059486525014618" />
+    <item index="9" value="v9" evaluation="0.6870980488915516" />
+    <item index="10" value="v10" evaluation="0.2992528468182303" />
+    <item index="11" value="v11" evaluation="0.46378261587739555" />
+</issue>
+<issue index="2" etype="discrete" type="discrete" vtype="discrete" name="i2">
+    <item index="1" value="v1" evaluation="0.9658630434749836" />
+    <item index="2" value="v2" evaluation="0.718272728322047" />
+    <item index="3" value="v3" evaluation="0.9162769023752416" />
+    <item index="4" value="v4" evaluation="0.9871688036014191" />
+    <item index="5" value="v5" evaluation="0.8888381273660971" />
+    <item index="6" value="v6" evaluation="0.62445583964218" />
+    <item index="7" value="v7" evaluation="0.6651922055465894" />
+    <item index="8" value="v8" evaluation="0.8534128775209587" />
+    <item index="9" value="v9" evaluation="0.699420171935496" />
+</issue>
+<issue index="3" etype="discrete" type="discrete" vtype="discrete" name="i3">
+    <item index="1" value="v1" evaluation="0.12857988289577754" />
+    <item index="2" value="v2" evaluation="-0.2895030733806446" />
+    <item index="3" value="v3" evaluation="1.0059486525014618" />
+    <item index="4" value="v4" evaluation="0.4612580945748207" />
+    <item index="5" value="v5" evaluation="0.477497505335275" />
+    <item index="6" value="v6" evaluation="0.6692482268811369" />
+    <item index="7" value="v7" evaluation="0.27152119004106434" />
+    <item index="8" value="v8" evaluation="1.0059486525014618" />
+    <item index="9" value="v9" evaluation="-0.10443854111177223" />
+</issue>
+<weight index="1" value="0.5626271629612859">
+</weight>
+<weight index="2" value="0.3167572078520939">
+</weight>
+<weight index="3" value="0.1206156291866203">
+</weight>
+</objective>
+<reservation value="0.42765646493520326" />
+</utility_space>

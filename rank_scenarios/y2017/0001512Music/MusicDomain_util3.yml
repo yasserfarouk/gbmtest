@@ -1,0 +1,880 @@
+{reserved_value: 0.0, name: MusicDomain_util3, mapping: {? !!python/tuple [Mozart, Piano, Sunday,
+      Japan] : 849.0, ? !!python/tuple [Mozart, Piano, Sunday, America] : 558.0, ? !!python/tuple [Mozart, Piano,
+      Sunday, France] : 631.0, ? !!python/tuple [Mozart, Piano, Sunday, Italy] : 776.0, ? !!python/tuple [Mozart,
+      Piano, Sunday, Austria] : 486.0, ? !!python/tuple [Mozart, Piano, Sunday, Germany] : 703.0,
+    ? !!python/tuple [Mozart, Piano, Monday, Japan] : 654.0, ? !!python/tuple [Mozart, Piano, Monday, America] : 370.0,
+    ? !!python/tuple [Mozart, Piano, Monday, France] : 439.0, ? !!python/tuple [Mozart, Piano, Monday, Italy] : 581.0,
+    ? !!python/tuple [Mozart, Piano, Monday, Austria] : 304.0, ? !!python/tuple [Mozart, Piano, Monday, Germany]
+    : 509.0, ? !!python/tuple [Mozart, Piano, Tuesday, Japan] : 556.0, ? !!python/tuple [Mozart, Piano, Tuesday,
+      America] : 284.0, ? !!python/tuple [Mozart, Piano, Tuesday, France] : 348.0, ? !!python/tuple [Mozart, Piano,
+      Tuesday, Italy] : 484.0, ? !!python/tuple [Mozart, Piano, Tuesday, Austria] : 225.0, ? !!python/tuple [Mozart,
+      Piano, Tuesday, Germany] : 414.0, ? !!python/tuple [Mozart, Piano, Wednesday, Japan] : 752.0,
+    ? !!python/tuple [Mozart, Piano, Wednesday, America] : 462.0, ? !!python/tuple [Mozart, Piano, Wednesday, France]
+    : 534.0, ? !!python/tuple [Mozart, Piano, Wednesday, Italy] : 679.0, ? !!python/tuple [Mozart, Piano, Wednesday,
+      Austria] : 392.0, ? !!python/tuple [Mozart, Piano, Wednesday, Germany] : 606.0, ? !!python/tuple [Mozart,
+      Piano, Thursday, Japan] : 460.0, ? !!python/tuple [Mozart, Piano, Thursday, America] : 208.0,
+    ? !!python/tuple [Mozart, Piano, Thursday, France] : 264.0, ? !!python/tuple [Mozart, Piano, Thursday, Italy]
+    : 390.0, ? !!python/tuple [Mozart, Piano, Thursday, Austria] : 157.0, ? !!python/tuple [Mozart, Piano, Thursday,
+      Germany] : 324.0, ? !!python/tuple [Mozart, Piano, Friday, Japan] : 946.0, ? !!python/tuple [Mozart, Piano,
+      Friday, America] : 656.0, ? !!python/tuple [Mozart, Piano, Friday, France] : 729.0, ? !!python/tuple [Mozart,
+      Piano, Friday, Italy] : 873.0, ? !!python/tuple [Mozart, Piano, Friday, Austria] : 583.0, ? !!python/tuple [
+      Mozart, Piano, Friday, Germany] : 801.0, ? !!python/tuple [Mozart, Piano, Saturday, Japan]
+    : 368.0, ? !!python/tuple [Mozart, Piano, Saturday, America] : 143.0, ? !!python/tuple [Mozart, Piano, Saturday,
+      France] : 190.0, ? !!python/tuple [Mozart, Piano, Saturday, Italy] : 302.0, ? !!python/tuple [Mozart, Piano,
+      Saturday, Austria] : 102.0, ? !!python/tuple [Mozart, Piano, Saturday, Germany] : 242.0, ? !!python/tuple [
+      Mozart, Violin, Sunday, Japan] : 949.0, ? !!python/tuple [Mozart, Violin, Sunday, America]
+    : 659.0, ? !!python/tuple [Mozart, Violin, Sunday, France] : 731.0, ? !!python/tuple [Mozart, Violin, Sunday,
+      Italy] : 876.0, ? !!python/tuple [Mozart, Violin, Sunday, Austria] : 586.0, ? !!python/tuple [Mozart, Violin,
+      Sunday, Germany] : 804.0, ? !!python/tuple [Mozart, Violin, Monday, Japan] : 755.0, ? !!python/tuple [Mozart,
+      Violin, Monday, America] : 466.0, ? !!python/tuple [Mozart, Violin, Monday, France] : 537.0,
+    ? !!python/tuple [Mozart, Violin, Monday, Italy] : 682.0, ? !!python/tuple [Mozart, Violin, Monday, Austria]
+    : 396.0, ? !!python/tuple [Mozart, Violin, Monday, Germany] : 609.0, ? !!python/tuple [Mozart, Violin, Tuesday,
+      Japan] : 658.0, ? !!python/tuple [Mozart, Violin, Tuesday, America] : 374.0, ? !!python/tuple [Mozart, Violin,
+      Tuesday, France] : 443.0, ? !!python/tuple [Mozart, Violin, Tuesday, Italy] : 585.0, ? !!python/tuple [Mozart,
+      Violin, Tuesday, Austria] : 308.0, ? !!python/tuple [Mozart, Violin, Tuesday, Germany] : 513.0,
+    ? !!python/tuple [Mozart, Violin, Wednesday, Japan] : 852.0, ? !!python/tuple [Mozart, Violin, Wednesday, America]
+    : 562.0, ? !!python/tuple [Mozart, Violin, Wednesday, France] : 634.0, ? !!python/tuple [Mozart, Violin, Wednesday,
+      Italy] : 779.0, ? !!python/tuple [Mozart, Violin, Wednesday, Austria] : 490.0, ? !!python/tuple [Mozart, Violin,
+      Wednesday, Germany] : 706.0, ? !!python/tuple [Mozart, Violin, Thursday, Japan] : 560.0, ? !!python/tuple [
+      Mozart, Violin, Thursday, America] : 288.0, ? !!python/tuple [Mozart, Violin, Thursday, France]
+    : 352.0, ? !!python/tuple [Mozart, Violin, Thursday, Italy] : 488.0, ? !!python/tuple [Mozart, Violin, Thursday,
+      Austria] : 229.0, ? !!python/tuple [Mozart, Violin, Thursday, Germany] : 418.0, ? !!python/tuple [Mozart,
+      Violin, Friday, Japan] : 1044.0, ? !!python/tuple [Mozart, Violin, Friday, America] : 756.0,
+    ? !!python/tuple [Mozart, Violin, Friday, France] : 828.0, ? !!python/tuple [Mozart, Violin, Friday, Italy]
+    : 973.0, ? !!python/tuple [Mozart, Violin, Friday, Austria] : 683.0, ? !!python/tuple [Mozart, Violin, Friday,
+      Germany] : 901.0, ? !!python/tuple [Mozart, Violin, Saturday, Japan] : 464.0, ? !!python/tuple [Mozart, Violin,
+      Saturday, America] : 211.0, ? !!python/tuple [Mozart, Violin, Saturday, France] : 267.0, ? !!python/tuple [
+      Mozart, Violin, Saturday, Italy] : 394.0, ? !!python/tuple [Mozart, Violin, Saturday, Austria]
+    : 160.0, ? !!python/tuple [Mozart, Violin, Saturday, Germany] : 328.0, ? !!python/tuple [Mozart, Orchestra,
+      Sunday, Japan] : 646.0, ? !!python/tuple [Mozart, Orchestra, Sunday, America] : 362.0, ? !!python/tuple [
+      Mozart, Orchestra, Sunday, France] : 431.0, ? !!python/tuple [Mozart, Orchestra, Sunday, Italy]
+    : 573.0, ? !!python/tuple [Mozart, Orchestra, Sunday, Austria] : 296.0, ? !!python/tuple [Mozart, Orchestra,
+      Sunday, Germany] : 501.0, ? !!python/tuple [Mozart, Orchestra, Monday, Japan] : 452.0, ? !!python/tuple [
+      Mozart, Orchestra, Monday, America] : 201.0, ? !!python/tuple [Mozart, Orchestra, Monday, France]
+    : 257.0, ? !!python/tuple [Mozart, Orchestra, Monday, Italy] : 382.0, ? !!python/tuple [Mozart, Orchestra, Monday,
+      Austria] : 150.0, ? !!python/tuple [Mozart, Orchestra, Monday, Germany] : 317.0, ? !!python/tuple [Mozart,
+      Orchestra, Tuesday, Japan] : 360.0, ? !!python/tuple [Mozart, Orchestra, Tuesday, America]
+    : 137.0, ? !!python/tuple [Mozart, Orchestra, Tuesday, France] : 184.0, ? !!python/tuple [Mozart, Orchestra,
+      Tuesday, Italy] : 294.0, ? !!python/tuple [Mozart, Orchestra, Tuesday, Austria] : 96.0, ? !!python/tuple [
+      Mozart, Orchestra, Tuesday, Germany] : 235.0, ? !!python/tuple [Mozart, Orchestra, Wednesday,
+      Japan] : 548.0, ? !!python/tuple [Mozart, Orchestra, Wednesday, America] : 276.0, ? !!python/tuple [Mozart,
+      Orchestra, Wednesday, France] : 340.0, ? !!python/tuple [Mozart, Orchestra, Wednesday, Italy]
+    : 476.0, ? !!python/tuple [Mozart, Orchestra, Wednesday, Austria] : 217.0, ? !!python/tuple [Mozart, Orchestra,
+      Wednesday, Germany] : 406.0, ? !!python/tuple [Mozart, Orchestra, Thursday, Japan] : 275.0,
+    ? !!python/tuple [Mozart, Orchestra, Thursday, America] : 87.0, ? !!python/tuple [Mozart, Orchestra, Thursday,
+      France] : 123.0, ? !!python/tuple [Mozart, Orchestra, Thursday, Italy] : 216.0, ? !!python/tuple [Mozart,
+      Orchestra, Thursday, Austria] : 56.0, ? !!python/tuple [Mozart, Orchestra, Thursday, Germany]
+    : 165.0, ? !!python/tuple [Mozart, Orchestra, Friday, Japan] : 744.0, ? !!python/tuple [Mozart, Orchestra, Friday,
+      America] : 454.0, ? !!python/tuple [Mozart, Orchestra, Friday, France] : 526.0, ? !!python/tuple [Mozart,
+      Orchestra, Friday, Italy] : 671.0, ? !!python/tuple [Mozart, Orchestra, Friday, Austria] : 384.0,
+    ? !!python/tuple [Mozart, Orchestra, Friday, Germany] : 598.0, ? !!python/tuple [Mozart, Orchestra, Saturday,
+      Japan] : 200.0, ? !!python/tuple [Mozart, Orchestra, Saturday, America] : 50.0, ? !!python/tuple [Mozart,
+      Orchestra, Saturday, France] : 76.0, ? !!python/tuple [Mozart, Orchestra, Saturday, Italy]
+    : 149.0, ? !!python/tuple [Mozart, Orchestra, Saturday, Austria] : 29.0, ? !!python/tuple [Mozart, Orchestra,
+      Saturday, Germany] : 108.0, ? !!python/tuple [Mozart, Opera, Sunday, Japan] : 748.0, ? !!python/tuple [Mozart,
+      Opera, Sunday, America] : 458.0, ? !!python/tuple [Mozart, Opera, Sunday, France] : 530.0,
+    ? !!python/tuple [Mozart, Opera, Sunday, Italy] : 675.0, ? !!python/tuple [Mozart, Opera, Sunday, Austria] : 388.0,
+    ? !!python/tuple [Mozart, Opera, Sunday, Germany] : 602.0, ? !!python/tuple [Mozart, Opera, Monday, Japan] : 552.0,
+    ? !!python/tuple [Mozart, Opera, Monday, America] : 280.0, ? !!python/tuple [Mozart, Opera, Monday, France]
+    : 344.0, ? !!python/tuple [Mozart, Opera, Monday, Italy] : 480.0, ? !!python/tuple [Mozart, Opera, Monday, Austria]
+    : 221.0, ? !!python/tuple [Mozart, Opera, Monday, Germany] : 410.0, ? !!python/tuple [Mozart, Opera, Tuesday,
+      Japan] : 456.0, ? !!python/tuple [Mozart, Opera, Tuesday, America] : 204.0, ? !!python/tuple [Mozart, Opera,
+      Tuesday, France] : 260.0, ? !!python/tuple [Mozart, Opera, Tuesday, Italy] : 386.0, ? !!python/tuple [Mozart,
+      Opera, Tuesday, Austria] : 153.0, ? !!python/tuple [Mozart, Opera, Tuesday, Germany] : 320.0,
+    ? !!python/tuple [Mozart, Opera, Wednesday, Japan] : 650.0, ? !!python/tuple [Mozart, Opera, Wednesday, America]
+    : 366.0, ? !!python/tuple [Mozart, Opera, Wednesday, France] : 435.0, ? !!python/tuple [Mozart, Opera, Wednesday,
+      Italy] : 577.0, ? !!python/tuple [Mozart, Opera, Wednesday, Austria] : 300.0, ? !!python/tuple [Mozart, Opera,
+      Wednesday, Germany] : 505.0, ? !!python/tuple [Mozart, Opera, Thursday, Japan] : 364.0, ? !!python/tuple [
+      Mozart, Opera, Thursday, America] : 140.0, ? !!python/tuple [Mozart, Opera, Thursday, France]
+    : 187.0, ? !!python/tuple [Mozart, Opera, Thursday, Italy] : 298.0, ? !!python/tuple [Mozart, Opera, Thursday,
+      Austria] : 99.0, ? !!python/tuple [Mozart, Opera, Thursday, Germany] : 238.0, ? !!python/tuple [Mozart, Opera,
+      Friday, Japan] : 846.0, ? !!python/tuple [Mozart, Opera, Friday, America] : 554.0, ? !!python/tuple [Mozart,
+      Opera, Friday, France] : 627.0, ? !!python/tuple [Mozart, Opera, Friday, Italy] : 773.0, ? !!python/tuple [
+      Mozart, Opera, Friday, Austria] : 482.0, ? !!python/tuple [Mozart, Opera, Friday, Germany]
+    : 700.0, ? !!python/tuple [Mozart, Opera, Saturday, Japan] : 278.0, ? !!python/tuple [Mozart, Opera, Saturday,
+      America] : 89.0, ? !!python/tuple [Mozart, Opera, Saturday, France] : 125.0, ? !!python/tuple [Mozart, Opera,
+      Saturday, Italy] : 219.0, ? !!python/tuple [Mozart, Opera, Saturday, Austria] : 58.0, ? !!python/tuple [Mozart,
+      Opera, Saturday, Germany] : 167.0, ? !!python/tuple [Beethoven, Piano, Sunday, Japan] : 1016.0,
+    ? !!python/tuple [Beethoven, Piano, Sunday, America] : 726.0, ? !!python/tuple [Beethoven, Piano, Sunday, France]
+    : 799.0, ? !!python/tuple [Beethoven, Piano, Sunday, Italy] : 944.0, ? !!python/tuple [Beethoven, Piano, Sunday,
+      Austria] : 653.0, ? !!python/tuple [Beethoven, Piano, Sunday, Germany] : 871.0, ? !!python/tuple [Beethoven,
+      Piano, Monday, Japan] : 822.0, ? !!python/tuple [Beethoven, Piano, Monday, America] : 531.0,
+    ? !!python/tuple [Beethoven, Piano, Monday, France] : 603.0, ? !!python/tuple [Beethoven, Piano, Monday, Italy]
+    : 749.0, ? !!python/tuple [Beethoven, Piano, Monday, Austria] : 459.0, ? !!python/tuple [Beethoven, Piano, Monday,
+      Germany] : 676.0, ? !!python/tuple [Beethoven, Piano, Tuesday, Japan] : 724.0, ? !!python/tuple [Beethoven,
+      Piano, Tuesday, America] : 436.0, ? !!python/tuple [Beethoven, Piano, Tuesday, France] : 506.0,
+    ? !!python/tuple [Beethoven, Piano, Tuesday, Italy] : 651.0, ? !!python/tuple [Beethoven, Piano, Tuesday, Austria]
+    : 367.0, ? !!python/tuple [Beethoven, Piano, Tuesday, Germany] : 578.0, ? !!python/tuple [Beethoven, Piano,
+      Wednesday, Japan] : 920.0, ? !!python/tuple [Beethoven, Piano, Wednesday, America] : 628.0,
+    ? !!python/tuple [Beethoven, Piano, Wednesday, France] : 701.0, ? !!python/tuple [Beethoven, Piano, Wednesday,
+      Italy] : 847.0, ? !!python/tuple [Beethoven, Piano, Wednesday, Austria] : 555.0, ? !!python/tuple [Beethoven,
+      Piano, Wednesday, Germany] : 774.0, ? !!python/tuple [Beethoven, Piano, Thursday, Japan] : 626.0,
+    ? !!python/tuple [Beethoven, Piano, Thursday, America] : 345.0, ? !!python/tuple [Beethoven, Piano, Thursday,
+      France] : 411.0, ? !!python/tuple [Beethoven, Piano, Thursday, Italy] : 553.0, ? !!python/tuple [Beethoven,
+      Piano, Thursday, Austria] : 281.0, ? !!python/tuple [Beethoven, Piano, Thursday, Germany] : 481.0,
+    ? !!python/tuple [Beethoven, Piano, Friday, Japan] : 1110.0, ? !!python/tuple [Beethoven, Piano, Friday, America]
+    : 824.0, ? !!python/tuple [Beethoven, Piano, Friday, France] : 897.0, ? !!python/tuple [Beethoven, Piano, Friday,
+      Italy] : 1040.0, ? !!python/tuple [Beethoven, Piano, Friday, Austria] : 751.0, ? !!python/tuple [Beethoven,
+      Piano, Friday, Germany] : 969.0, ? !!python/tuple [Beethoven, Piano, Saturday, Japan] : 529.0,
+    ? !!python/tuple [Beethoven, Piano, Saturday, America] : 261.0, ? !!python/tuple [Beethoven, Piano, Saturday,
+      France] : 321.0, ? !!python/tuple [Beethoven, Piano, Saturday, Italy] : 457.0, ? !!python/tuple [Beethoven,
+      Piano, Saturday, Austria] : 205.0, ? !!python/tuple [Beethoven, Piano, Saturday, Germany] : 387.0,
+    ? !!python/tuple [Beethoven, Violin, Sunday, Japan] : 1112.0, ? !!python/tuple [Beethoven, Violin, Sunday, America]
+    : 827.0, ? !!python/tuple [Beethoven, Violin, Sunday, France] : 899.0, ? !!python/tuple [Beethoven, Violin,
+      Sunday, Italy] : 1042.0, ? !!python/tuple [Beethoven, Violin, Sunday, Austria] : 754.0, ? !!python/tuple [
+      Beethoven, Violin, Sunday, Germany] : 971.0, ? !!python/tuple [Beethoven, Violin, Monday, Japan]
+    : 923.0, ? !!python/tuple [Beethoven, Violin, Monday, America] : 632.0, ? !!python/tuple [Beethoven, Violin,
+      Monday, France] : 704.0, ? !!python/tuple [Beethoven, Violin, Monday, Italy] : 850.0, ? !!python/tuple [Beethoven,
+      Violin, Monday, Austria] : 559.0, ? !!python/tuple [Beethoven, Violin, Monday, Germany] : 777.0,
+    ? !!python/tuple [Beethoven, Violin, Tuesday, Japan] : 826.0, ? !!python/tuple [Beethoven, Violin, Tuesday,
+      America] : 535.0, ? !!python/tuple [Beethoven, Violin, Tuesday, France] : 607.0, ? !!python/tuple [Beethoven,
+      Violin, Tuesday, Italy] : 753.0, ? !!python/tuple [Beethoven, Violin, Tuesday, Austria] : 463.0,
+    ? !!python/tuple [Beethoven, Violin, Tuesday, Germany] : 680.0, ? !!python/tuple [Beethoven, Violin, Wednesday,
+      Japan] : 1019.0, ? !!python/tuple [Beethoven, Violin, Wednesday, America] : 730.0, ? !!python/tuple [Beethoven,
+      Violin, Wednesday, France] : 802.0, ? !!python/tuple [Beethoven, Violin, Wednesday, Italy]
+    : 947.0, ? !!python/tuple [Beethoven, Violin, Wednesday, Austria] : 657.0, ? !!python/tuple [Beethoven, Violin,
+      Wednesday, Germany] : 874.0, ? !!python/tuple [Beethoven, Violin, Thursday, Japan] : 728.0,
+    ? !!python/tuple [Beethoven, Violin, Thursday, America] : 440.0, ? !!python/tuple [Beethoven, Violin, Thursday,
+      France] : 510.0, ? !!python/tuple [Beethoven, Violin, Thursday, Italy] : 655.0, ? !!python/tuple [Beethoven,
+      Violin, Thursday, Austria] : 371.0, ? !!python/tuple [Beethoven, Violin, Thursday, Germany]
+    : 582.0, ? !!python/tuple [Beethoven, Violin, Friday, Japan] : 1200.0, ? !!python/tuple [Beethoven, Violin,
+      Friday, America] : 924.0, ? !!python/tuple [Beethoven, Violin, Friday, France] : 995.0, ? !!python/tuple [
+      Beethoven, Violin, Friday, Italy] : 1135.0, ? !!python/tuple [Beethoven, Violin, Friday, Austria]
+    : 851.0, ? !!python/tuple [Beethoven, Violin, Friday, Germany] : 1066.0, ? !!python/tuple [Beethoven, Violin,
+      Saturday, Japan] : 630.0, ? !!python/tuple [Beethoven, Violin, Saturday, America] : 349.0,
+    ? !!python/tuple [Beethoven, Violin, Saturday, France] : 415.0, ? !!python/tuple [Beethoven, Violin, Saturday,
+      Italy] : 557.0, ? !!python/tuple [Beethoven, Violin, Saturday, Austria] : 285.0, ? !!python/tuple [Beethoven,
+      Violin, Saturday, Germany] : 485.0, ? !!python/tuple [Beethoven, Orchestra, Sunday, Japan]
+    : 814.0, ? !!python/tuple [Beethoven, Orchestra, Sunday, America] : 523.0, ? !!python/tuple [Beethoven, Orchestra,
+      Sunday, France] : 595.0, ? !!python/tuple [Beethoven, Orchestra, Sunday, Italy] : 741.0, ? !!python/tuple [
+      Beethoven, Orchestra, Sunday, Austria] : 451.0, ? !!python/tuple [Beethoven, Orchestra, Sunday,
+      Germany] : 668.0, ? !!python/tuple [Beethoven, Orchestra, Monday, Japan] : 618.0, ? !!python/tuple [Beethoven,
+      Orchestra, Monday, America] : 338.0, ? !!python/tuple [Beethoven, Orchestra, Monday, France]
+    : 404.0, ? !!python/tuple [Beethoven, Orchestra, Monday, Italy] : 545.0, ? !!python/tuple [Beethoven, Orchestra,
+      Monday, Austria] : 274.0, ? !!python/tuple [Beethoven, Orchestra, Monday, Germany] : 474.0,
+    ? !!python/tuple [Beethoven, Orchestra, Tuesday, Japan] : 521.0, ? !!python/tuple [Beethoven, Orchestra, Tuesday,
+      America] : 255.0, ? !!python/tuple [Beethoven, Orchestra, Tuesday, France] : 315.0, ? !!python/tuple [Beethoven,
+      Orchestra, Tuesday, Italy] : 449.0, ? !!python/tuple [Beethoven, Orchestra, Tuesday, Austria]
+    : 199.0, ? !!python/tuple [Beethoven, Orchestra, Tuesday, Germany] : 380.0, ? !!python/tuple [Beethoven, Orchestra,
+      Wednesday, Japan] : 716.0, ? !!python/tuple [Beethoven, Orchestra, Wednesday, America] : 428.0,
+    ? !!python/tuple [Beethoven, Orchestra, Wednesday, France] : 498.0, ? !!python/tuple [Beethoven, Orchestra,
+      Wednesday, Italy] : 643.0, ? !!python/tuple [Beethoven, Orchestra, Wednesday, Austria] : 359.0,
+    ? !!python/tuple [Beethoven, Orchestra, Wednesday, Germany] : 570.0, ? !!python/tuple [Beethoven, Orchestra,
+      Thursday, Japan] : 427.0, ? !!python/tuple [Beethoven, Orchestra, Thursday, America] : 183.0,
+    ? !!python/tuple [Beethoven, Orchestra, Thursday, France] : 234.0, ? !!python/tuple [Beethoven, Orchestra, Thursday,
+      Italy] : 358.0, ? !!python/tuple [Beethoven, Orchestra, Thursday, Austria] : 136.0, ? !!python/tuple [Beethoven,
+      Orchestra, Thursday, Germany] : 293.0, ? !!python/tuple [Beethoven, Orchestra, Friday, Japan]
+    : 912.0, ? !!python/tuple [Beethoven, Orchestra, Friday, America] : 620.0, ? !!python/tuple [Beethoven, Orchestra,
+      Friday, France] : 693.0, ? !!python/tuple [Beethoven, Orchestra, Friday, Italy] : 839.0, ? !!python/tuple [
+      Beethoven, Orchestra, Friday, Austria] : 547.0, ? !!python/tuple [Beethoven, Orchestra, Friday,
+      Germany] : 766.0, ? !!python/tuple [Beethoven, Orchestra, Saturday, Japan] : 337.0, ? !!python/tuple [Beethoven,
+      Orchestra, Saturday, America] : 122.0, ? !!python/tuple [Beethoven, Orchestra, Saturday, France]
+    : 164.0, ? !!python/tuple [Beethoven, Orchestra, Saturday, Italy] : 273.0, ? !!python/tuple [Beethoven, Orchestra,
+      Saturday, Austria] : 86.0, ? !!python/tuple [Beethoven, Orchestra, Saturday, Germany] : 215.0,
+    ? !!python/tuple [Beethoven, Opera, Sunday, Japan] : 916.0, ? !!python/tuple [Beethoven, Opera, Sunday, America]
+    : 624.0, ? !!python/tuple [Beethoven, Opera, Sunday, France] : 697.0, ? !!python/tuple [Beethoven, Opera, Sunday,
+      Italy] : 843.0, ? !!python/tuple [Beethoven, Opera, Sunday, Austria] : 551.0, ? !!python/tuple [Beethoven,
+      Opera, Sunday, Germany] : 770.0, ? !!python/tuple [Beethoven, Opera, Monday, Japan] : 720.0,
+    ? !!python/tuple [Beethoven, Opera, Monday, America] : 432.0, ? !!python/tuple [Beethoven, Opera, Monday, France]
+    : 502.0, ? !!python/tuple [Beethoven, Opera, Monday, Italy] : 647.0, ? !!python/tuple [Beethoven, Opera, Monday,
+      Austria] : 363.0, ? !!python/tuple [Beethoven, Opera, Monday, Germany] : 574.0, ? !!python/tuple [Beethoven,
+      Opera, Tuesday, Japan] : 622.0, ? !!python/tuple [Beethoven, Opera, Tuesday, America] : 341.0,
+    ? !!python/tuple [Beethoven, Opera, Tuesday, France] : 407.0, ? !!python/tuple [Beethoven, Opera, Tuesday, Italy]
+    : 549.0, ? !!python/tuple [Beethoven, Opera, Tuesday, Austria] : 277.0, ? !!python/tuple [Beethoven, Opera,
+      Tuesday, Germany] : 477.0, ? !!python/tuple [Beethoven, Opera, Wednesday, Japan] : 818.0, ? !!python/tuple [
+      Beethoven, Opera, Wednesday, America] : 527.0, ? !!python/tuple [Beethoven, Opera, Wednesday,
+      France] : 599.0, ? !!python/tuple [Beethoven, Opera, Wednesday, Italy] : 745.0, ? !!python/tuple [Beethoven,
+      Opera, Wednesday, Austria] : 455.0, ? !!python/tuple [Beethoven, Opera, Wednesday, Germany]
+    : 672.0, ? !!python/tuple [Beethoven, Opera, Thursday, Japan] : 525.0, ? !!python/tuple [Beethoven, Opera, Thursday,
+      America] : 258.0, ? !!python/tuple [Beethoven, Opera, Thursday, France] : 318.0, ? !!python/tuple [Beethoven,
+      Opera, Thursday, Italy] : 453.0, ? !!python/tuple [Beethoven, Opera, Thursday, Austria] : 202.0,
+    ? !!python/tuple [Beethoven, Opera, Thursday, Germany] : 383.0, ? !!python/tuple [Beethoven, Opera, Friday,
+      Japan] : 1013.0, ? !!python/tuple [Beethoven, Opera, Friday, America] : 722.0, ? !!python/tuple [Beethoven,
+      Opera, Friday, France] : 795.0, ? !!python/tuple [Beethoven, Opera, Friday, Italy] : 941.0,
+    ? !!python/tuple [Beethoven, Opera, Friday, Austria] : 649.0, ? !!python/tuple [Beethoven, Opera, Friday, Germany]
+    : 868.0, ? !!python/tuple [Beethoven, Opera, Saturday, Japan] : 430.0, ? !!python/tuple [Beethoven, Opera, Saturday,
+      America] : 185.0, ? !!python/tuple [Beethoven, Opera, Saturday, France] : 236.0, ? !!python/tuple [Beethoven,
+      Opera, Saturday, Italy] : 361.0, ? !!python/tuple [Beethoven, Opera, Saturday, Austria] : 138.0,
+    ? !!python/tuple [Beethoven, Opera, Saturday, Germany] : 295.0, ? !!python/tuple [Chopin, Piano, Sunday, Japan]
+    : 1174.0, ? !!python/tuple [Chopin, Piano, Sunday, America] : 894.0, ? !!python/tuple [Chopin, Piano, Sunday,
+      France] : 967.0, ? !!python/tuple [Chopin, Piano, Sunday, Italy] : 1108.0, ? !!python/tuple [Chopin, Piano,
+      Sunday, Austria] : 821.0, ? !!python/tuple [Chopin, Piano, Sunday, Germany] : 1038.0, ? !!python/tuple [Chopin,
+      Piano, Monday, Japan] : 989.0, ? !!python/tuple [Chopin, Piano, Monday, America] : 698.0, ? !!python/tuple [
+      Chopin, Piano, Monday, France] : 771.0, ? !!python/tuple [Chopin, Piano, Monday, Italy] : 917.0,
+    ? !!python/tuple [Chopin, Piano, Monday, Austria] : 625.0, ? !!python/tuple [Chopin, Piano, Monday, Germany]
+    : 844.0, ? !!python/tuple [Chopin, Piano, Tuesday, Japan] : 892.0, ? !!python/tuple [Chopin, Piano, Tuesday,
+      America] : 600.0, ? !!python/tuple [Chopin, Piano, Tuesday, France] : 673.0, ? !!python/tuple [Chopin, Piano,
+      Tuesday, Italy] : 819.0, ? !!python/tuple [Chopin, Piano, Tuesday, Austria] : 528.0, ? !!python/tuple [Chopin,
+      Piano, Tuesday, Germany] : 746.0, ? !!python/tuple [Chopin, Piano, Wednesday, Japan] : 1084.0,
+    ? !!python/tuple [Chopin, Piano, Wednesday, America] : 796.0, ? !!python/tuple [Chopin, Piano, Wednesday, France]
+    : 869.0, ? !!python/tuple [Chopin, Piano, Wednesday, Italy] : 1014.0, ? !!python/tuple [Chopin, Piano, Wednesday,
+      Austria] : 723.0, ? !!python/tuple [Chopin, Piano, Wednesday, Germany] : 942.0, ? !!python/tuple [Chopin,
+      Piano, Thursday, Japan] : 794.0, ? !!python/tuple [Chopin, Piano, Thursday, America] : 503.0,
+    ? !!python/tuple [Chopin, Piano, Thursday, France] : 575.0, ? !!python/tuple [Chopin, Piano, Thursday, Italy]
+    : 721.0, ? !!python/tuple [Chopin, Piano, Thursday, Austria] : 433.0, ? !!python/tuple [Chopin, Piano, Thursday,
+      Germany] : 648.0, ? !!python/tuple [Chopin, Piano, Friday, Japan] : 1257.0, ? !!python/tuple [Chopin, Piano,
+      Friday, America] : 991.0, ? !!python/tuple [Chopin, Piano, Friday, France] : 1063.0, ? !!python/tuple [Chopin,
+      Piano, Friday, Italy] : 1197.0, ? !!python/tuple [Chopin, Piano, Friday, Austria] : 919.0,
+    ? !!python/tuple [Chopin, Piano, Friday, Germany] : 1132.0, ? !!python/tuple [Chopin, Piano, Saturday, Japan]
+    : 696.0, ? !!python/tuple [Chopin, Piano, Saturday, America] : 408.0, ? !!python/tuple [Chopin, Piano, Saturday,
+      France] : 478.0, ? !!python/tuple [Chopin, Piano, Saturday, Italy] : 623.0, ? !!python/tuple [Chopin, Piano,
+      Saturday, Austria] : 342.0, ? !!python/tuple [Chopin, Piano, Saturday, Germany] : 550.0, ? !!python/tuple [
+      Chopin, Violin, Sunday, Japan] : 1259.0, ? !!python/tuple [Chopin, Violin, Sunday, America]
+    : 994.0, ? !!python/tuple [Chopin, Violin, Sunday, France] : 1065.0, ? !!python/tuple [Chopin, Violin, Sunday,
+      Italy] : 1199.0, ? !!python/tuple [Chopin, Violin, Sunday, Austria] : 922.0, ? !!python/tuple [Chopin, Violin,
+      Sunday, Germany] : 1134.0, ? !!python/tuple [Chopin, Violin, Monday, Japan] : 1087.0, ? !!python/tuple [Chopin,
+      Violin, Monday, America] : 800.0, ? !!python/tuple [Chopin, Violin, Monday, France] : 872.0,
+    ? !!python/tuple [Chopin, Violin, Monday, Italy] : 1017.0, ? !!python/tuple [Chopin, Violin, Monday, Austria]
+    : 727.0, ? !!python/tuple [Chopin, Violin, Monday, Germany] : 945.0, ? !!python/tuple [Chopin, Violin, Tuesday,
+      Japan] : 993.0, ? !!python/tuple [Chopin, Violin, Tuesday, America] : 702.0, ? !!python/tuple [Chopin, Violin,
+      Tuesday, France] : 775.0, ? !!python/tuple [Chopin, Violin, Tuesday, Italy] : 921.0, ? !!python/tuple [Chopin,
+      Violin, Tuesday, Austria] : 629.0, ? !!python/tuple [Chopin, Violin, Tuesday, Germany] : 848.0,
+    ? !!python/tuple [Chopin, Violin, Wednesday, Japan] : 1177.0, ? !!python/tuple [Chopin, Violin, Wednesday, America]
+    : 898.0, ? !!python/tuple [Chopin, Violin, Wednesday, France] : 970.0, ? !!python/tuple [Chopin, Violin, Wednesday,
+      Italy] : 1111.0, ? !!python/tuple [Chopin, Violin, Wednesday, Austria] : 825.0, ? !!python/tuple [Chopin,
+      Violin, Wednesday, Germany] : 1041.0, ? !!python/tuple [Chopin, Violin, Thursday, Japan] : 896.0,
+    ? !!python/tuple [Chopin, Violin, Thursday, America] : 604.0, ? !!python/tuple [Chopin, Violin, Thursday, France]
+    : 677.0, ? !!python/tuple [Chopin, Violin, Thursday, Italy] : 823.0, ? !!python/tuple [Chopin, Violin, Thursday,
+      Austria] : 532.0, ? !!python/tuple [Chopin, Violin, Thursday, Germany] : 750.0, ? !!python/tuple [Chopin,
+      Violin, Friday, Japan] : 1331.0, ? !!python/tuple [Chopin, Violin, Friday, America] : 1088.0,
+    ? !!python/tuple [Chopin, Violin, Friday, France] : 1156.0, ? !!python/tuple [Chopin, Violin, Friday, Italy]
+    : 1280.0, ? !!python/tuple [Chopin, Violin, Friday, Austria] : 1018.0, ? !!python/tuple [Chopin, Violin, Friday,
+      Germany] : 1221.0, ? !!python/tuple [Chopin, Violin, Saturday, Japan] : 798.0, ? !!python/tuple [Chopin, Violin,
+      Saturday, America] : 507.0, ? !!python/tuple [Chopin, Violin, Saturday, France] : 579.0, ? !!python/tuple [
+      Chopin, Violin, Saturday, Italy] : 725.0, ? !!python/tuple [Chopin, Violin, Saturday, Austria]
+    : 437.0, ? !!python/tuple [Chopin, Violin, Saturday, Germany] : 652.0, ? !!python/tuple [Chopin, Orchestra,
+      Sunday, Japan] : 981.0, ? !!python/tuple [Chopin, Orchestra, Sunday, America] : 690.0, ? !!python/tuple [
+      Chopin, Orchestra, Sunday, France] : 763.0, ? !!python/tuple [Chopin, Orchestra, Sunday, Italy]
+    : 909.0, ? !!python/tuple [Chopin, Orchestra, Sunday, Austria] : 617.0, ? !!python/tuple [Chopin, Orchestra,
+      Sunday, Germany] : 836.0, ? !!python/tuple [Chopin, Orchestra, Monday, Japan] : 786.0, ? !!python/tuple [
+      Chopin, Orchestra, Monday, America] : 496.0, ? !!python/tuple [Chopin, Orchestra, Monday, France]
+    : 568.0, ? !!python/tuple [Chopin, Orchestra, Monday, Italy] : 713.0, ? !!python/tuple [Chopin, Orchestra, Monday,
+      Austria] : 426.0, ? !!python/tuple [Chopin, Orchestra, Monday, Germany] : 641.0, ? !!python/tuple [Chopin,
+      Orchestra, Tuesday, Japan] : 688.0, ? !!python/tuple [Chopin, Orchestra, Tuesday, America]
+    : 402.0, ? !!python/tuple [Chopin, Orchestra, Tuesday, France] : 472.0, ? !!python/tuple [Chopin, Orchestra,
+      Tuesday, Italy] : 615.0, ? !!python/tuple [Chopin, Orchestra, Tuesday, Austria] : 336.0, ? !!python/tuple [
+      Chopin, Orchestra, Tuesday, Germany] : 543.0, ? !!python/tuple [Chopin, Orchestra, Wednesday,
+      Japan] : 884.0, ? !!python/tuple [Chopin, Orchestra, Wednesday, America] : 592.0, ? !!python/tuple [Chopin,
+      Orchestra, Wednesday, France] : 665.0, ? !!python/tuple [Chopin, Orchestra, Wednesday, Italy]
+    : 811.0, ? !!python/tuple [Chopin, Orchestra, Wednesday, Austria] : 520.0, ? !!python/tuple [Chopin, Orchestra,
+      Wednesday, Germany] : 738.0, ? !!python/tuple [Chopin, Orchestra, Thursday, Japan] : 591.0,
+    ? !!python/tuple [Chopin, Orchestra, Thursday, America] : 314.0, ? !!python/tuple [Chopin, Orchestra, Thursday,
+      France] : 379.0, ? !!python/tuple [Chopin, Orchestra, Thursday, Italy] : 519.0, ? !!python/tuple [Chopin,
+      Orchestra, Thursday, Austria] : 254.0, ? !!python/tuple [Chopin, Orchestra, Thursday, Germany]
+    : 448.0, ? !!python/tuple [Chopin, Orchestra, Friday, Japan] : 1076.0, ? !!python/tuple [Chopin, Orchestra,
+      Friday, America] : 788.0, ? !!python/tuple [Chopin, Orchestra, Friday, France] : 861.0, ? !!python/tuple [
+      Chopin, Orchestra, Friday, Italy] : 1006.0, ? !!python/tuple [Chopin, Orchestra, Friday, Austria]
+    : 715.0, ? !!python/tuple [Chopin, Orchestra, Friday, Germany] : 934.0, ? !!python/tuple [Chopin, Orchestra,
+      Saturday, Japan] : 495.0, ? !!python/tuple [Chopin, Orchestra, Saturday, America] : 233.0,
+    ? !!python/tuple [Chopin, Orchestra, Saturday, France] : 292.0, ? !!python/tuple [Chopin, Orchestra, Saturday,
+      Italy] : 425.0, ? !!python/tuple [Chopin, Orchestra, Saturday, Austria] : 182.0, ? !!python/tuple [Chopin,
+      Orchestra, Saturday, Germany] : 357.0, ? !!python/tuple [Chopin, Opera, Sunday, Japan] : 1080.0,
+    ? !!python/tuple [Chopin, Opera, Sunday, America] : 792.0, ? !!python/tuple [Chopin, Opera, Sunday, France]
+    : 865.0, ? !!python/tuple [Chopin, Opera, Sunday, Italy] : 1010.0, ? !!python/tuple [Chopin, Opera, Sunday,
+      Austria] : 719.0, ? !!python/tuple [Chopin, Opera, Sunday, Germany] : 938.0, ? !!python/tuple [Chopin, Opera,
+      Monday, Japan] : 888.0, ? !!python/tuple [Chopin, Opera, Monday, America] : 596.0, ? !!python/tuple [Chopin,
+      Opera, Monday, France] : 669.0, ? !!python/tuple [Chopin, Opera, Monday, Italy] : 815.0, ? !!python/tuple [
+      Chopin, Opera, Monday, Austria] : 524.0, ? !!python/tuple [Chopin, Opera, Monday, Germany]
+    : 742.0, ? !!python/tuple [Chopin, Opera, Tuesday, Japan] : 790.0, ? !!python/tuple [Chopin, Opera, Tuesday,
+      America] : 499.0, ? !!python/tuple [Chopin, Opera, Tuesday, France] : 571.0, ? !!python/tuple [Chopin, Opera,
+      Tuesday, Italy] : 717.0, ? !!python/tuple [Chopin, Opera, Tuesday, Austria] : 429.0, ? !!python/tuple [Chopin,
+      Opera, Tuesday, Germany] : 644.0, ? !!python/tuple [Chopin, Opera, Wednesday, Japan] : 985.0,
+    ? !!python/tuple [Chopin, Opera, Wednesday, America] : 694.0, ? !!python/tuple [Chopin, Opera, Wednesday, France]
+    : 767.0, ? !!python/tuple [Chopin, Opera, Wednesday, Italy] : 913.0, ? !!python/tuple [Chopin, Opera, Wednesday,
+      Austria] : 621.0, ? !!python/tuple [Chopin, Opera, Wednesday, Germany] : 840.0, ? !!python/tuple [Chopin,
+      Opera, Thursday, Japan] : 692.0, ? !!python/tuple [Chopin, Opera, Thursday, America] : 405.0,
+    ? !!python/tuple [Chopin, Opera, Thursday, France] : 475.0, ? !!python/tuple [Chopin, Opera, Thursday, Italy]
+    : 619.0, ? !!python/tuple [Chopin, Opera, Thursday, Austria] : 339.0, ? !!python/tuple [Chopin, Opera, Thursday,
+      Germany] : 546.0, ? !!python/tuple [Chopin, Opera, Friday, Japan] : 1171.0, ? !!python/tuple [Chopin, Opera,
+      Friday, America] : 890.0, ? !!python/tuple [Chopin, Opera, Friday, France] : 963.0, ? !!python/tuple [Chopin,
+      Opera, Friday, Italy] : 1105.0, ? !!python/tuple [Chopin, Opera, Friday, Austria] : 817.0,
+    ? !!python/tuple [Chopin, Opera, Friday, Germany] : 1035.0, ? !!python/tuple [Chopin, Opera, Saturday, Japan]
+    : 594.0, ? !!python/tuple [Chopin, Opera, Saturday, America] : 316.0, ? !!python/tuple [Chopin, Opera, Saturday,
+      France] : 381.0, ? !!python/tuple [Chopin, Opera, Saturday, Italy] : 522.0, ? !!python/tuple [Chopin, Opera,
+      Saturday, Austria] : 256.0, ? !!python/tuple [Chopin, Opera, Saturday, Germany] : 450.0, ? !!python/tuple [
+      Vivaldi, Piano, Sunday, Japan] : 514.0, ? !!python/tuple [Vivaldi, Piano, Sunday, America]
+    : 250.0, ? !!python/tuple [Vivaldi, Piano, Sunday, France] : 310.0, ? !!python/tuple [Vivaldi, Piano, Sunday,
+      Italy] : 444.0, ? !!python/tuple [Vivaldi, Piano, Sunday, Austria] : 196.0, ? !!python/tuple [Vivaldi, Piano,
+      Sunday, Germany] : 375.0, ? !!python/tuple [Vivaldi, Piano, Monday, Japan] : 330.0, ? !!python/tuple [Vivaldi,
+      Piano, Monday, America] : 119.0, ? !!python/tuple [Vivaldi, Piano, Monday, France] : 161.0,
+    ? !!python/tuple [Vivaldi, Piano, Monday, Italy] : 268.0, ? !!python/tuple [Vivaldi, Piano, Monday, Austria]
+    : 84.0, ? !!python/tuple [Vivaldi, Piano, Monday, Germany] : 212.0, ? !!python/tuple [Vivaldi, Piano, Tuesday,
+      Japan] : 248.0, ? !!python/tuple [Vivaldi, Piano, Tuesday, America] : 73.0, ? !!python/tuple [Vivaldi, Piano,
+      Tuesday, France] : 105.0, ? !!python/tuple [Vivaldi, Piano, Tuesday, Italy] : 194.0, ? !!python/tuple [Vivaldi,
+      Piano, Tuesday, Austria] : 48.0, ? !!python/tuple [Vivaldi, Piano, Tuesday, Germany] : 146.0,
+    ? !!python/tuple [Vivaldi, Piano, Wednesday, Japan] : 420.0, ? !!python/tuple [Vivaldi, Piano, Wednesday, America]
+    : 178.0, ? !!python/tuple [Vivaldi, Piano, Wednesday, France] : 230.0, ? !!python/tuple [Vivaldi, Piano, Wednesday,
+      Italy] : 353.0, ? !!python/tuple [Vivaldi, Piano, Wednesday, Austria] : 133.0, ? !!python/tuple [Vivaldi,
+      Piano, Wednesday, Germany] : 289.0, ? !!python/tuple [Vivaldi, Piano, Thursday, Japan] : 177.0,
+    ? !!python/tuple [Vivaldi, Piano, Thursday, America] : 41.0, ? !!python/tuple [Vivaldi, Piano, Thursday, France]
+    : 63.0, ? !!python/tuple [Vivaldi, Piano, Thursday, Italy] : 132.0, ? !!python/tuple [Vivaldi, Piano, Thursday,
+      Austria] : 24.0, ? !!python/tuple [Vivaldi, Piano, Thursday, Germany] : 94.0, ? !!python/tuple [Vivaldi, Piano,
+      Friday, Japan] : 610.0, ? !!python/tuple [Vivaldi, Piano, Friday, America] : 332.0, ? !!python/tuple [Vivaldi,
+      Piano, Friday, France] : 398.0, ? !!python/tuple [Vivaldi, Piano, Friday, Italy] : 538.0, ? !!python/tuple [
+      Vivaldi, Piano, Friday, Austria] : 270.0, ? !!python/tuple [Vivaldi, Piano, Friday, Germany]
+    : 467.0, ? !!python/tuple [Vivaldi, Piano, Saturday, Japan] : 118.0, ? !!python/tuple [Vivaldi, Piano, Saturday,
+      America] : 20.0, ? !!python/tuple [Vivaldi, Piano, Saturday, France] : 34.0, ? !!python/tuple [Vivaldi, Piano,
+      Saturday, Italy] : 83.0, ? !!python/tuple [Vivaldi, Piano, Saturday, Austria] : 11.0, ? !!python/tuple [Vivaldi,
+      Piano, Saturday, Germany] : 55.0, ? !!python/tuple [Vivaldi, Violin, Sunday, Japan] : 613.0,
+    ? !!python/tuple [Vivaldi, Violin, Sunday, America] : 335.0, ? !!python/tuple [Vivaldi, Violin, Sunday, France]
+    : 400.0, ? !!python/tuple [Vivaldi, Violin, Sunday, Italy] : 541.0, ? !!python/tuple [Vivaldi, Violin, Sunday,
+      Austria] : 272.0, ? !!python/tuple [Vivaldi, Violin, Sunday, Germany] : 470.0, ? !!python/tuple [Vivaldi,
+      Violin, Monday, Japan] : 423.0, ? !!python/tuple [Vivaldi, Violin, Monday, America] : 181.0,
+    ? !!python/tuple [Vivaldi, Violin, Monday, France] : 232.0, ? !!python/tuple [Vivaldi, Violin, Monday, Italy]
+    : 355.0, ? !!python/tuple [Vivaldi, Violin, Monday, Austria] : 135.0, ? !!python/tuple [Vivaldi, Violin, Monday,
+      Germany] : 291.0, ? !!python/tuple [Vivaldi, Violin, Tuesday, Japan] : 334.0, ? !!python/tuple [Vivaldi, Violin,
+      Tuesday, America] : 121.0, ? !!python/tuple [Vivaldi, Violin, Tuesday, France] : 163.0, ? !!python/tuple [
+      Vivaldi, Violin, Tuesday, Italy] : 271.0, ? !!python/tuple [Vivaldi, Violin, Tuesday, Austria]
+    : 85.0, ? !!python/tuple [Vivaldi, Violin, Tuesday, Germany] : 214.0, ? !!python/tuple [Vivaldi, Violin, Wednesday,
+      Japan] : 517.0, ? !!python/tuple [Vivaldi, Violin, Wednesday, America] : 253.0, ? !!python/tuple [Vivaldi,
+      Violin, Wednesday, France] : 312.0, ? !!python/tuple [Vivaldi, Violin, Wednesday, Italy] : 446.0,
+    ? !!python/tuple [Vivaldi, Violin, Wednesday, Austria] : 198.0, ? !!python/tuple [Vivaldi, Violin, Wednesday,
+      Germany] : 377.0, ? !!python/tuple [Vivaldi, Violin, Thursday, Japan] : 252.0, ? !!python/tuple [Vivaldi,
+      Violin, Thursday, America] : 75.0, ? !!python/tuple [Vivaldi, Violin, Thursday, France] : 107.0,
+    ? !!python/tuple [Vivaldi, Violin, Thursday, Italy] : 197.0, ? !!python/tuple [Vivaldi, Violin, Thursday, Austria]
+    : 49.0, ? !!python/tuple [Vivaldi, Violin, Thursday, Germany] : 148.0, ? !!python/tuple [Vivaldi, Violin, Friday,
+      Japan] : 710.0, ? !!python/tuple [Vivaldi, Violin, Friday, America] : 424.0, ? !!python/tuple [Vivaldi, Violin,
+      Friday, France] : 493.0, ? !!python/tuple [Vivaldi, Violin, Friday, Italy] : 638.0, ? !!python/tuple [Vivaldi,
+      Violin, Friday, Austria] : 356.0, ? !!python/tuple [Vivaldi, Violin, Friday, Germany] : 565.0,
+    ? !!python/tuple [Vivaldi, Violin, Saturday, Japan] : 180.0, ? !!python/tuple [Vivaldi, Violin, Saturday, America]
+    : 42.0, ? !!python/tuple [Vivaldi, Violin, Saturday, France] : 64.0, ? !!python/tuple [Vivaldi, Violin, Saturday,
+      Italy] : 134.0, ? !!python/tuple [Vivaldi, Violin, Saturday, Austria] : 25.0, ? !!python/tuple [Vivaldi, Violin,
+      Saturday, Germany] : 95.0, ? !!python/tuple [Vivaldi, Orchestra, Sunday, Japan] : 322.0, ? !!python/tuple [
+      Vivaldi, Orchestra, Sunday, America] : 113.0, ? !!python/tuple [Vivaldi, Orchestra, Sunday,
+      France] : 155.0, ? !!python/tuple [Vivaldi, Orchestra, Sunday, Italy] : 262.0, ? !!python/tuple [Vivaldi,
+      Orchestra, Sunday, Austria] : 80.0, ? !!python/tuple [Vivaldi, Orchestra, Sunday, Germany]
+    : 206.0, ? !!python/tuple [Vivaldi, Orchestra, Monday, Japan] : 169.0, ? !!python/tuple [Vivaldi, Orchestra,
+      Monday, America] : 37.0, ? !!python/tuple [Vivaldi, Orchestra, Monday, France] : 59.0, ? !!python/tuple [
+      Vivaldi, Orchestra, Monday, Italy] : 126.0, ? !!python/tuple [Vivaldi, Orchestra, Monday, Austria]
+    : 22.0, ? !!python/tuple [Vivaldi, Orchestra, Monday, Germany] : 90.0, ? !!python/tuple [Vivaldi, Orchestra,
+      Tuesday, Japan] : 111.0, ? !!python/tuple [Vivaldi, Orchestra, Tuesday, America] : 17.0, ? !!python/tuple [
+      Vivaldi, Orchestra, Tuesday, France] : 31.0, ? !!python/tuple [Vivaldi, Orchestra, Tuesday,
+      Italy] : 78.0, ? !!python/tuple [Vivaldi, Orchestra, Tuesday, Austria] : 9.0, ? !!python/tuple [Vivaldi, Orchestra,
+      Tuesday, Germany] : 52.0, ? !!python/tuple [Vivaldi, Orchestra, Wednesday, Japan] : 240.0,
+    ? !!python/tuple [Vivaldi, Orchestra, Wednesday, America] : 68.0, ? !!python/tuple [Vivaldi, Orchestra, Wednesday,
+      France] : 100.0, ? !!python/tuple [Vivaldi, Orchestra, Wednesday, Italy] : 188.0, ? !!python/tuple [Vivaldi,
+      Orchestra, Wednesday, Austria] : 45.0, ? !!python/tuple [Vivaldi, Orchestra, Wednesday, Germany]
+    : 141.0, ? !!python/tuple [Vivaldi, Orchestra, Thursday, Japan] : 67.0, ? !!python/tuple [Vivaldi, Orchestra,
+      Thursday, America] : 7.0, ? !!python/tuple [Vivaldi, Orchestra, Thursday, France] : 14.0, ? !!python/tuple [
+      Vivaldi, Orchestra, Thursday, Italy] : 44.0, ? !!python/tuple [Vivaldi, Orchestra, Thursday,
+      Austria] : 3.0, ? !!python/tuple [Vivaldi, Orchestra, Thursday, Germany] : 27.0, ? !!python/tuple [Vivaldi,
+      Orchestra, Friday, Japan] : 412.0, ? !!python/tuple [Vivaldi, Orchestra, Friday, America] : 171.0,
+    ? !!python/tuple [Vivaldi, Orchestra, Friday, France] : 223.0, ? !!python/tuple [Vivaldi, Orchestra, Friday,
+      Italy] : 346.0, ? !!python/tuple [Vivaldi, Orchestra, Friday, Austria] : 128.0, ? !!python/tuple [Vivaldi,
+      Orchestra, Friday, Germany] : 282.0, ? !!python/tuple [Vivaldi, Orchestra, Saturday, Japan]
+    : 36.0, ? !!python/tuple [Vivaldi, Orchestra, Saturday, America] : 2.0, ? !!python/tuple [Vivaldi, Orchestra,
+      Saturday, France] : 5.0, ? !!python/tuple [Vivaldi, Orchestra, Saturday, Italy] : 21.0, ? !!python/tuple [
+      Vivaldi, Orchestra, Saturday, Austria] : 1.0, ? !!python/tuple [Vivaldi, Orchestra, Saturday,
+      Germany] : 12.0, ? !!python/tuple [Vivaldi, Opera, Sunday, Japan] : 416.0, ? !!python/tuple [Vivaldi, Opera,
+      Sunday, America] : 175.0, ? !!python/tuple [Vivaldi, Opera, Sunday, France] : 227.0, ? !!python/tuple [Vivaldi,
+      Opera, Sunday, Italy] : 350.0, ? !!python/tuple [Vivaldi, Opera, Sunday, Austria] : 131.0,
+    ? !!python/tuple [Vivaldi, Opera, Sunday, Germany] : 286.0, ? !!python/tuple [Vivaldi, Opera, Monday, Japan]
+    : 244.0, ? !!python/tuple [Vivaldi, Opera, Monday, America] : 71.0, ? !!python/tuple [Vivaldi, Opera, Monday,
+      France] : 103.0, ? !!python/tuple [Vivaldi, Opera, Monday, Italy] : 191.0, ? !!python/tuple [Vivaldi, Opera,
+      Monday, Austria] : 47.0, ? !!python/tuple [Vivaldi, Opera, Monday, Germany] : 144.0, ? !!python/tuple [Vivaldi,
+      Opera, Tuesday, Japan] : 173.0, ? !!python/tuple [Vivaldi, Opera, Tuesday, America] : 39.0,
+    ? !!python/tuple [Vivaldi, Opera, Tuesday, France] : 61.0, ? !!python/tuple [Vivaldi, Opera, Tuesday, Italy]
+    : 129.0, ? !!python/tuple [Vivaldi, Opera, Tuesday, Austria] : 23.0, ? !!python/tuple [Vivaldi, Opera, Tuesday,
+      Germany] : 92.0, ? !!python/tuple [Vivaldi, Opera, Wednesday, Japan] : 326.0, ? !!python/tuple [Vivaldi, Opera,
+      Wednesday, America] : 116.0, ? !!python/tuple [Vivaldi, Opera, Wednesday, France] : 158.0,
+    ? !!python/tuple [Vivaldi, Opera, Wednesday, Italy] : 265.0, ? !!python/tuple [Vivaldi, Opera, Wednesday, Austria]
+    : 82.0, ? !!python/tuple [Vivaldi, Opera, Wednesday, Germany] : 209.0, ? !!python/tuple [Vivaldi, Opera, Thursday,
+      Japan] : 115.0, ? !!python/tuple [Vivaldi, Opera, Thursday, America] : 19.0, ? !!python/tuple [Vivaldi, Opera,
+      Thursday, France] : 33.0, ? !!python/tuple [Vivaldi, Opera, Thursday, Italy] : 81.0, ? !!python/tuple [Vivaldi,
+      Opera, Thursday, Austria] : 10.0, ? !!python/tuple [Vivaldi, Opera, Thursday, Germany] : 54.0,
+    ? !!python/tuple [Vivaldi, Opera, Friday, Japan] : 511.0, ? !!python/tuple [Vivaldi, Opera, Friday, America]
+    : 246.0, ? !!python/tuple [Vivaldi, Opera, Friday, France] : 306.0, ? !!python/tuple [Vivaldi, Opera, Friday,
+      Italy] : 441.0, ? !!python/tuple [Vivaldi, Opera, Friday, Austria] : 193.0, ? !!python/tuple [Vivaldi, Opera,
+      Friday, Germany] : 372.0, ? !!python/tuple [Vivaldi, Opera, Saturday, Japan] : 70.0, ? !!python/tuple [Vivaldi,
+      Opera, Saturday, America] : 8.0, ? !!python/tuple [Vivaldi, Opera, Saturday, France] : 15.0,
+    ? !!python/tuple [Vivaldi, Opera, Saturday, Italy] : 46.0, ? !!python/tuple [Vivaldi, Opera, Saturday, Austria]
+    : 4.0, ? !!python/tuple [Vivaldi, Opera, Saturday, Germany] : 28.0, ? !!python/tuple [List, Piano, Sunday, Japan]
+    : 681.0, ? !!python/tuple [List, Piano, Sunday, America] : 395.0, ? !!python/tuple [List, Piano, Sunday, France]
+    : 465.0, ? !!python/tuple [List, Piano, Sunday, Italy] : 608.0, ? !!python/tuple [List, Piano, Sunday, Austria]
+    : 329.0, ? !!python/tuple [List, Piano, Sunday, Germany] : 536.0, ? !!python/tuple [List, Piano, Monday, Japan]
+    : 487.0, ? !!python/tuple [List, Piano, Monday, America] : 228.0, ? !!python/tuple [List, Piano, Monday, France]
+    : 287.0, ? !!python/tuple [List, Piano, Monday, Italy] : 417.0, ? !!python/tuple [List, Piano, Monday, Austria]
+    : 176.0, ? !!python/tuple [List, Piano, Monday, Germany] : 351.0, ? !!python/tuple [List, Piano, Tuesday, Japan]
+    : 393.0, ? !!python/tuple [List, Piano, Tuesday, America] : 159.0, ? !!python/tuple [List, Piano, Tuesday, France]
+    : 210.0, ? !!python/tuple [List, Piano, Tuesday, Italy] : 327.0, ? !!python/tuple [List, Piano, Tuesday, Austria]
+    : 117.0, ? !!python/tuple [List, Piano, Tuesday, Germany] : 266.0, ? !!python/tuple [List, Piano, Wednesday,
+      Japan] : 584.0, ? !!python/tuple [List, Piano, Wednesday, America] : 307.0, ? !!python/tuple [List, Piano,
+      Wednesday, France] : 373.0, ? !!python/tuple [List, Piano, Wednesday, Italy] : 512.0, ? !!python/tuple [List,
+      Piano, Wednesday, Austria] : 247.0, ? !!python/tuple [List, Piano, Wednesday, Germany] : 442.0,
+    ? !!python/tuple [List, Piano, Thursday, Japan] : 305.0, ? !!python/tuple [List, Piano, Thursday, America] : 104.0,
+    ? !!python/tuple [List, Piano, Thursday, France] : 145.0, ? !!python/tuple [List, Piano, Thursday, Italy] : 245.0,
+    ? !!python/tuple [List, Piano, Thursday, Austria] : 72.0, ? !!python/tuple [List, Piano, Thursday, Germany]
+    : 192.0, ? !!python/tuple [List, Piano, Friday, Japan] : 778.0, ? !!python/tuple [List, Piano, Friday, America]
+    : 489.0, ? !!python/tuple [List, Piano, Friday, France] : 561.0, ? !!python/tuple [List, Piano, Friday, Italy]
+    : 705.0, ? !!python/tuple [List, Piano, Friday, Austria] : 419.0, ? !!python/tuple [List, Piano, Friday, Germany]
+    : 633.0, ? !!python/tuple [List, Piano, Saturday, Japan] : 226.0, ? !!python/tuple [List, Piano, Saturday, America]
+    : 62.0, ? !!python/tuple [List, Piano, Saturday, France] : 93.0, ? !!python/tuple [List, Piano, Saturday, Italy]
+    : 174.0, ? !!python/tuple [List, Piano, Saturday, Austria] : 40.0, ? !!python/tuple [List, Piano, Saturday,
+      Germany] : 130.0, ? !!python/tuple [List, Violin, Sunday, Japan] : 781.0, ? !!python/tuple [List, Violin,
+      Sunday, America] : 492.0, ? !!python/tuple [List, Violin, Sunday, France] : 563.0, ? !!python/tuple [List,
+      Violin, Sunday, Italy] : 708.0, ? !!python/tuple [List, Violin, Sunday, Austria] : 422.0, ? !!python/tuple [
+      List, Violin, Sunday, Germany] : 636.0, ? !!python/tuple [List, Violin, Monday, Japan] : 587.0,
+    ? !!python/tuple [List, Violin, Monday, America] : 311.0, ? !!python/tuple [List, Violin, Monday, France] : 376.0,
+    ? !!python/tuple [List, Violin, Monday, Italy] : 515.0, ? !!python/tuple [List, Violin, Monday, Austria] : 251.0,
+    ? !!python/tuple [List, Violin, Monday, Germany] : 445.0, ? !!python/tuple [List, Violin, Tuesday, Japan] : 491.0,
+    ? !!python/tuple [List, Violin, Tuesday, America] : 231.0, ? !!python/tuple [List, Violin, Tuesday, France]
+    : 290.0, ? !!python/tuple [List, Violin, Tuesday, Italy] : 421.0, ? !!python/tuple [List, Violin, Tuesday, Austria]
+    : 179.0, ? !!python/tuple [List, Violin, Tuesday, Germany] : 354.0, ? !!python/tuple [List, Violin, Wednesday,
+      Japan] : 684.0, ? !!python/tuple [List, Violin, Wednesday, America] : 399.0, ? !!python/tuple [List, Violin,
+      Wednesday, France] : 468.0, ? !!python/tuple [List, Violin, Wednesday, Italy] : 611.0, ? !!python/tuple [
+      List, Violin, Wednesday, Austria] : 333.0, ? !!python/tuple [List, Violin, Wednesday, Germany]
+    : 539.0, ? !!python/tuple [List, Violin, Thursday, Japan] : 397.0, ? !!python/tuple [List, Violin, Thursday,
+      America] : 162.0, ? !!python/tuple [List, Violin, Thursday, France] : 213.0, ? !!python/tuple [List, Violin,
+      Thursday, Italy] : 331.0, ? !!python/tuple [List, Violin, Thursday, Austria] : 120.0, ? !!python/tuple [List,
+      Violin, Thursday, Germany] : 269.0, ? !!python/tuple [List, Violin, Friday, Japan] : 878.0,
+    ? !!python/tuple [List, Violin, Friday, America] : 588.0, ? !!python/tuple [List, Violin, Friday, France] : 660.0,
+    ? !!python/tuple [List, Violin, Friday, Italy] : 806.0, ? !!python/tuple [List, Violin, Friday, Austria] : 516.0,
+    ? !!python/tuple [List, Violin, Friday, Germany] : 733.0, ? !!python/tuple [List, Violin, Saturday, Japan] : 309.0,
+    ? !!python/tuple [List, Violin, Saturday, America] : 106.0, ? !!python/tuple [List, Violin, Saturday, France]
+    : 147.0, ? !!python/tuple [List, Violin, Saturday, Italy] : 249.0, ? !!python/tuple [List, Violin, Saturday,
+      Austria] : 74.0, ? !!python/tuple [List, Violin, Saturday, Germany] : 195.0, ? !!python/tuple [List, Orchestra,
+      Sunday, Japan] : 479.0, ? !!python/tuple [List, Orchestra, Sunday, America] : 220.0, ? !!python/tuple [List,
+      Orchestra, Sunday, France] : 279.0, ? !!python/tuple [List, Orchestra, Sunday, Italy] : 409.0,
+    ? !!python/tuple [List, Orchestra, Sunday, Austria] : 168.0, ? !!python/tuple [List, Orchestra, Sunday, Germany]
+    : 343.0, ? !!python/tuple [List, Orchestra, Monday, Japan] : 297.0, ? !!python/tuple [List, Orchestra, Monday,
+      America] : 98.0, ? !!python/tuple [List, Orchestra, Monday, France] : 139.0, ? !!python/tuple [List, Orchestra,
+      Monday, Italy] : 237.0, ? !!python/tuple [List, Orchestra, Monday, Austria] : 66.0, ? !!python/tuple [List,
+      Orchestra, Monday, Germany] : 186.0, ? !!python/tuple [List, Orchestra, Tuesday, Japan] : 218.0,
+    ? !!python/tuple [List, Orchestra, Tuesday, America] : 57.0, ? !!python/tuple [List, Orchestra, Tuesday, France]
+    : 88.0, ? !!python/tuple [List, Orchestra, Tuesday, Italy] : 166.0, ? !!python/tuple [List, Orchestra, Tuesday,
+      Austria] : 35.0, ? !!python/tuple [List, Orchestra, Tuesday, Germany] : 124.0, ? !!python/tuple [List, Orchestra,
+      Wednesday, Japan] : 385.0, ? !!python/tuple [List, Orchestra, Wednesday, America] : 152.0,
+    ? !!python/tuple [List, Orchestra, Wednesday, France] : 203.0, ? !!python/tuple [List, Orchestra, Wednesday,
+      Italy] : 319.0, ? !!python/tuple [List, Orchestra, Wednesday, Austria] : 110.0, ? !!python/tuple [List, Orchestra,
+      Wednesday, Germany] : 259.0, ? !!python/tuple [List, Orchestra, Thursday, Japan] : 151.0, ? !!python/tuple [
+      List, Orchestra, Thursday, America] : 30.0, ? !!python/tuple [List, Orchestra, Thursday, France]
+    : 51.0, ? !!python/tuple [List, Orchestra, Thursday, Italy] : 109.0, ? !!python/tuple [List, Orchestra, Thursday,
+      Austria] : 16.0, ? !!python/tuple [List, Orchestra, Thursday, Germany] : 77.0, ? !!python/tuple [List, Orchestra,
+      Friday, Japan] : 576.0, ? !!python/tuple [List, Orchestra, Friday, America] : 299.0, ? !!python/tuple [List,
+      Orchestra, Friday, France] : 365.0, ? !!python/tuple [List, Orchestra, Friday, Italy] : 504.0,
+    ? !!python/tuple [List, Orchestra, Friday, Austria] : 239.0, ? !!python/tuple [List, Orchestra, Friday, Germany]
+    : 434.0, ? !!python/tuple [List, Orchestra, Saturday, Japan] : 97.0, ? !!python/tuple [List, Orchestra, Saturday,
+      America] : 13.0, ? !!python/tuple [List, Orchestra, Saturday, France] : 26.0, ? !!python/tuple [List, Orchestra,
+      Saturday, Italy] : 65.0, ? !!python/tuple [List, Orchestra, Saturday, Austria] : 6.0, ? !!python/tuple [List,
+      Orchestra, Saturday, Germany] : 43.0, ? !!python/tuple [List, Opera, Sunday, Japan] : 580.0,
+    ? !!python/tuple [List, Opera, Sunday, America] : 303.0, ? !!python/tuple [List, Opera, Sunday, France] : 369.0,
+    ? !!python/tuple [List, Opera, Sunday, Italy] : 508.0, ? !!python/tuple [List, Opera, Sunday, Austria] : 243.0,
+    ? !!python/tuple [List, Opera, Sunday, Germany] : 438.0, ? !!python/tuple [List, Opera, Monday, Japan] : 389.0,
+    ? !!python/tuple [List, Opera, Monday, America] : 156.0, ? !!python/tuple [List, Opera, Monday, France] : 207.0,
+    ? !!python/tuple [List, Opera, Monday, Italy] : 323.0, ? !!python/tuple [List, Opera, Monday, Austria] : 114.0,
+    ? !!python/tuple [List, Opera, Monday, Germany] : 263.0, ? !!python/tuple [List, Opera, Tuesday, Japan] : 301.0,
+    ? !!python/tuple [List, Opera, Tuesday, America] : 101.0, ? !!python/tuple [List, Opera, Tuesday, France] : 142.0,
+    ? !!python/tuple [List, Opera, Tuesday, Italy] : 241.0, ? !!python/tuple [List, Opera, Tuesday, Austria] : 69.0,
+    ? !!python/tuple [List, Opera, Tuesday, Germany] : 189.0, ? !!python/tuple [List, Opera, Wednesday, Japan] : 483.0,
+    ? !!python/tuple [List, Opera, Wednesday, America] : 224.0, ? !!python/tuple [List, Opera, Wednesday, France]
+    : 283.0, ? !!python/tuple [List, Opera, Wednesday, Italy] : 413.0, ? !!python/tuple [List, Opera, Wednesday,
+      Austria] : 172.0, ? !!python/tuple [List, Opera, Wednesday, Germany] : 347.0, ? !!python/tuple [List, Opera,
+      Thursday, Japan] : 222.0, ? !!python/tuple [List, Opera, Thursday, America] : 60.0, ? !!python/tuple [List,
+      Opera, Thursday, France] : 91.0, ? !!python/tuple [List, Opera, Thursday, Italy] : 170.0, ? !!python/tuple [
+      List, Opera, Thursday, Austria] : 38.0, ? !!python/tuple [List, Opera, Thursday, Germany] : 127.0,
+    ? !!python/tuple [List, Opera, Friday, Japan] : 678.0, ? !!python/tuple [List, Opera, Friday, America] : 391.0,
+    ? !!python/tuple [List, Opera, Friday, France] : 461.0, ? !!python/tuple [List, Opera, Friday, Italy] : 605.0,
+    ? !!python/tuple [List, Opera, Friday, Austria] : 325.0, ? !!python/tuple [List, Opera, Friday, Germany] : 533.0,
+    ? !!python/tuple [List, Opera, Saturday, Japan] : 154.0, ? !!python/tuple [List, Opera, Saturday, America] : 32.0,
+    ? !!python/tuple [List, Opera, Saturday, France] : 53.0, ? !!python/tuple [List, Opera, Saturday, Italy] : 112.0,
+    ? !!python/tuple [List, Opera, Saturday, Austria] : 18.0, ? !!python/tuple [List, Opera, Saturday, Germany]
+    : 79.0, ? !!python/tuple [Paganini, Piano, Sunday, Japan] : 1311.0, ? !!python/tuple [Paganini, Piano, Sunday,
+      America] : 1060.0, ? !!python/tuple [Paganini, Piano, Sunday, France] : 1130.0, ? !!python/tuple [Paganini,
+      Piano, Sunday, Italy] : 1255.0, ? !!python/tuple [Paganini, Piano, Sunday, Austria] : 988.0,
+    ? !!python/tuple [Paganini, Piano, Sunday, Germany] : 1195.0, ? !!python/tuple [Paganini, Piano, Monday, Japan]
+    : 1150.0, ? !!python/tuple [Paganini, Piano, Monday, America] : 866.0, ? !!python/tuple [Paganini, Piano, Monday,
+      France] : 939.0, ? !!python/tuple [Paganini, Piano, Monday, Italy] : 1081.0, ? !!python/tuple [Paganini, Piano,
+      Monday, Austria] : 793.0, ? !!python/tuple [Paganini, Piano, Monday, Germany] : 1011.0, ? !!python/tuple [
+      Paganini, Piano, Tuesday, Japan] : 1058.0, ? !!python/tuple [Paganini, Piano, Tuesday, America]
+    : 768.0, ? !!python/tuple [Paganini, Piano, Tuesday, France] : 841.0, ? !!python/tuple [Paganini, Piano, Tuesday,
+      Italy] : 986.0, ? !!python/tuple [Paganini, Piano, Tuesday, Austria] : 695.0, ? !!python/tuple [Paganini,
+      Piano, Tuesday, Germany] : 914.0, ? !!python/tuple [Paganini, Piano, Wednesday, Japan] : 1236.0,
+    ? !!python/tuple [Paganini, Piano, Wednesday, America] : 964.0, ? !!python/tuple [Paganini, Piano, Wednesday,
+      France] : 1036.0, ? !!python/tuple [Paganini, Piano, Wednesday, Italy] : 1172.0, ? !!python/tuple [Paganini,
+      Piano, Wednesday, Austria] : 891.0, ? !!python/tuple [Paganini, Piano, Wednesday, Germany]
+    : 1106.0, ? !!python/tuple [Paganini, Piano, Thursday, Japan] : 962.0, ? !!python/tuple [Paganini, Piano, Thursday,
+      America] : 670.0, ? !!python/tuple [Paganini, Piano, Thursday, France] : 743.0, ? !!python/tuple [Paganini,
+      Piano, Thursday, Italy] : 889.0, ? !!python/tuple [Paganini, Piano, Thursday, Austria] : 597.0,
+    ? !!python/tuple [Paganini, Piano, Thursday, Germany] : 816.0, ? !!python/tuple [Paganini, Piano, Friday, Japan]
+    : 1375.0, ? !!python/tuple [Paganini, Piano, Friday, America] : 1152.0, ? !!python/tuple [Paganini, Piano, Friday,
+      France] : 1218.0, ? !!python/tuple [Paganini, Piano, Friday, Italy] : 1328.0, ? !!python/tuple [Paganini,
+      Piano, Friday, Austria] : 1083.0, ? !!python/tuple [Paganini, Piano, Friday, Germany] : 1277.0,
+    ? !!python/tuple [Paganini, Piano, Saturday, Japan] : 864.0, ? !!python/tuple [Paganini, Piano, Saturday, America]
+    : 572.0, ? !!python/tuple [Paganini, Piano, Saturday, France] : 645.0, ? !!python/tuple [Paganini, Piano, Saturday,
+      Italy] : 791.0, ? !!python/tuple [Paganini, Piano, Saturday, Austria] : 500.0, ? !!python/tuple [Paganini,
+      Piano, Saturday, Germany] : 718.0, ? !!python/tuple [Paganini, Violin, Sunday, Japan] : 1377.0,
+    ? !!python/tuple [Paganini, Violin, Sunday, America] : 1155.0, ? !!python/tuple [Paganini, Violin, Sunday, France]
+    : 1220.0, ? !!python/tuple [Paganini, Violin, Sunday, Italy] : 1330.0, ? !!python/tuple [Paganini, Violin, Sunday,
+      Austria] : 1086.0, ? !!python/tuple [Paganini, Violin, Sunday, Germany] : 1279.0, ? !!python/tuple [Paganini,
+      Violin, Monday, Japan] : 1239.0, ? !!python/tuple [Paganini, Violin, Monday, America] : 968.0,
+    ? !!python/tuple [Paganini, Violin, Monday, France] : 1039.0, ? !!python/tuple [Paganini, Violin, Monday, Italy]
+    : 1175.0, ? !!python/tuple [Paganini, Violin, Monday, Austria] : 895.0, ? !!python/tuple [Paganini, Violin,
+      Monday, Germany] : 1109.0, ? !!python/tuple [Paganini, Violin, Tuesday, Japan] : 1154.0, ? !!python/tuple [
+      Paganini, Violin, Tuesday, America] : 870.0, ? !!python/tuple [Paganini, Violin, Tuesday, France]
+    : 943.0, ? !!python/tuple [Paganini, Violin, Tuesday, Italy] : 1085.0, ? !!python/tuple [Paganini, Violin, Tuesday,
+      Austria] : 797.0, ? !!python/tuple [Paganini, Violin, Tuesday, Germany] : 1015.0, ? !!python/tuple [Paganini,
+      Violin, Wednesday, Japan] : 1314.0, ? !!python/tuple [Paganini, Violin, Wednesday, America]
+    : 1064.0, ? !!python/tuple [Paganini, Violin, Wednesday, France] : 1133.0, ? !!python/tuple [Paganini, Violin,
+      Wednesday, Italy] : 1258.0, ? !!python/tuple [Paganini, Violin, Wednesday, Austria] : 992.0,
+    ? !!python/tuple [Paganini, Violin, Wednesday, Germany] : 1198.0, ? !!python/tuple [Paganini, Violin, Thursday,
+      Japan] : 1062.0, ? !!python/tuple [Paganini, Violin, Thursday, America] : 772.0, ? !!python/tuple [Paganini,
+      Violin, Thursday, France] : 845.0, ? !!python/tuple [Paganini, Violin, Thursday, Italy] : 990.0,
+    ? !!python/tuple [Paganini, Violin, Thursday, Austria] : 699.0, ? !!python/tuple [Paganini, Violin, Thursday,
+      Germany] : 918.0, ? !!python/tuple [Paganini, Violin, Friday, Japan] : 1427.0, ? !!python/tuple [Paganini,
+      Violin, Friday, America] : 1240.0, ? !!python/tuple [Paganini, Violin, Friday, France] : 1298.0,
+    ? !!python/tuple [Paganini, Violin, Friday, Italy] : 1391.0, ? !!python/tuple [Paganini, Violin, Friday, Austria]
+    : 1176.0, ? !!python/tuple [Paganini, Violin, Friday, Germany] : 1349.0, ? !!python/tuple [Paganini, Violin,
+      Saturday, Japan] : 966.0, ? !!python/tuple [Paganini, Violin, Saturday, America] : 674.0, ? !!python/tuple [
+      Paganini, Violin, Saturday, France] : 747.0, ? !!python/tuple [Paganini, Violin, Saturday,
+      Italy] : 893.0, ? !!python/tuple [Paganini, Violin, Saturday, Austria] : 601.0, ? !!python/tuple [Paganini,
+      Violin, Saturday, Germany] : 820.0, ? !!python/tuple [Paganini, Orchestra, Sunday, Japan] : 1142.0,
+    ? !!python/tuple [Paganini, Orchestra, Sunday, America] : 858.0, ? !!python/tuple [Paganini, Orchestra, Sunday,
+      France] : 931.0, ? !!python/tuple [Paganini, Orchestra, Sunday, Italy] : 1073.0, ? !!python/tuple [Paganini,
+      Orchestra, Sunday, Austria] : 785.0, ? !!python/tuple [Paganini, Orchestra, Sunday, Germany]
+    : 1003.0, ? !!python/tuple [Paganini, Orchestra, Monday, Japan] : 954.0, ? !!python/tuple [Paganini, Orchestra,
+      Monday, America] : 663.0, ? !!python/tuple [Paganini, Orchestra, Monday, France] : 736.0, ? !!python/tuple [
+      Paganini, Orchestra, Monday, Italy] : 881.0, ? !!python/tuple [Paganini, Orchestra, Monday,
+      Austria] : 590.0, ? !!python/tuple [Paganini, Orchestra, Monday, Germany] : 809.0, ? !!python/tuple [Paganini,
+      Orchestra, Tuesday, Japan] : 856.0, ? !!python/tuple [Paganini, Orchestra, Tuesday, America]
+    : 566.0, ? !!python/tuple [Paganini, Orchestra, Tuesday, France] : 639.0, ? !!python/tuple [Paganini, Orchestra,
+      Tuesday, Italy] : 783.0, ? !!python/tuple [Paganini, Orchestra, Tuesday, Austria] : 494.0,
+    ? !!python/tuple [Paganini, Orchestra, Tuesday, Germany] : 711.0, ? !!python/tuple [Paganini, Orchestra, Wednesday,
+      Japan] : 1050.0, ? !!python/tuple [Paganini, Orchestra, Wednesday, America] : 760.0, ? !!python/tuple [Paganini,
+      Orchestra, Wednesday, France] : 833.0, ? !!python/tuple [Paganini, Orchestra, Wednesday, Italy]
+    : 978.0, ? !!python/tuple [Paganini, Orchestra, Wednesday, Austria] : 687.0, ? !!python/tuple [Paganini, Orchestra,
+      Wednesday, Germany] : 906.0, ? !!python/tuple [Paganini, Orchestra, Thursday, Japan] : 759.0,
+    ? !!python/tuple [Paganini, Orchestra, Thursday, America] : 471.0, ? !!python/tuple [Paganini, Orchestra, Thursday,
+      France] : 542.0, ? !!python/tuple [Paganini, Orchestra, Thursday, Italy] : 686.0, ? !!python/tuple [Paganini,
+      Orchestra, Thursday, Austria] : 401.0, ? !!python/tuple [Paganini, Orchestra, Thursday, Germany]
+    : 614.0, ? !!python/tuple [Paganini, Orchestra, Friday, Japan] : 1228.0, ? !!python/tuple [Paganini, Orchestra,
+      Friday, America] : 956.0, ? !!python/tuple [Paganini, Orchestra, Friday, France] : 1028.0,
+    ? !!python/tuple [Paganini, Orchestra, Friday, Italy] : 1164.0, ? !!python/tuple [Paganini, Orchestra, Friday,
+      Austria] : 883.0, ? !!python/tuple [Paganini, Orchestra, Friday, Germany] : 1098.0, ? !!python/tuple [Paganini,
+      Orchestra, Saturday, Japan] : 662.0, ? !!python/tuple [Paganini, Orchestra, Saturday, America]
+    : 378.0, ? !!python/tuple [Paganini, Orchestra, Saturday, France] : 447.0, ? !!python/tuple [Paganini, Orchestra,
+      Saturday, Italy] : 589.0, ? !!python/tuple [Paganini, Orchestra, Saturday, Austria] : 313.0,
+    ? !!python/tuple [Paganini, Orchestra, Saturday, Germany] : 518.0, ? !!python/tuple [Paganini, Opera, Sunday,
+      Japan] : 1232.0, ? !!python/tuple [Paganini, Opera, Sunday, America] : 960.0, ? !!python/tuple [Paganini,
+      Opera, Sunday, France] : 1032.0, ? !!python/tuple [Paganini, Opera, Sunday, Italy] : 1168.0,
+    ? !!python/tuple [Paganini, Opera, Sunday, Austria] : 887.0, ? !!python/tuple [Paganini, Opera, Sunday, Germany]
+    : 1102.0, ? !!python/tuple [Paganini, Opera, Monday, Japan] : 1054.0, ? !!python/tuple [Paganini, Opera, Monday,
+      America] : 764.0, ? !!python/tuple [Paganini, Opera, Monday, France] : 837.0, ? !!python/tuple [Paganini,
+      Opera, Monday, Italy] : 982.0, ? !!python/tuple [Paganini, Opera, Monday, Austria] : 691.0,
+    ? !!python/tuple [Paganini, Opera, Monday, Germany] : 910.0, ? !!python/tuple [Paganini, Opera, Tuesday, Japan]
+    : 958.0, ? !!python/tuple [Paganini, Opera, Tuesday, America] : 666.0, ? !!python/tuple [Paganini, Opera, Tuesday,
+      France] : 739.0, ? !!python/tuple [Paganini, Opera, Tuesday, Italy] : 885.0, ? !!python/tuple [Paganini, Opera,
+      Tuesday, Austria] : 593.0, ? !!python/tuple [Paganini, Opera, Tuesday, Germany] : 812.0, ? !!python/tuple [
+      Paganini, Opera, Wednesday, Japan] : 1146.0, ? !!python/tuple [Paganini, Opera, Wednesday,
+      America] : 862.0, ? !!python/tuple [Paganini, Opera, Wednesday, France] : 935.0, ? !!python/tuple [Paganini,
+      Opera, Wednesday, Italy] : 1077.0, ? !!python/tuple [Paganini, Opera, Wednesday, Austria] : 789.0,
+    ? !!python/tuple [Paganini, Opera, Wednesday, Germany] : 1007.0, ? !!python/tuple [Paganini, Opera, Thursday,
+      Japan] : 860.0, ? !!python/tuple [Paganini, Opera, Thursday, America] : 569.0, ? !!python/tuple [Paganini,
+      Opera, Thursday, France] : 642.0, ? !!python/tuple [Paganini, Opera, Thursday, Italy] : 787.0,
+    ? !!python/tuple [Paganini, Opera, Thursday, Austria] : 497.0, ? !!python/tuple [Paganini, Opera, Thursday,
+      Germany] : 714.0, ? !!python/tuple [Paganini, Opera, Friday, Japan] : 1308.0, ? !!python/tuple [Paganini,
+      Opera, Friday, America] : 1056.0, ? !!python/tuple [Paganini, Opera, Friday, France] : 1126.0,
+    ? !!python/tuple [Paganini, Opera, Friday, Italy] : 1252.0, ? !!python/tuple [Paganini, Opera, Friday, Austria]
+    : 984.0, ? !!python/tuple [Paganini, Opera, Friday, Germany] : 1192.0, ? !!python/tuple [Paganini, Opera, Saturday,
+      Japan] : 762.0, ? !!python/tuple [Paganini, Opera, Saturday, America] : 473.0, ? !!python/tuple [Paganini,
+      Opera, Saturday, France] : 544.0, ? !!python/tuple [Paganini, Opera, Saturday, Italy] : 689.0,
+    ? !!python/tuple [Paganini, Opera, Saturday, Austria] : 403.0, ? !!python/tuple [Paganini, Opera, Saturday,
+      Germany] : 616.0, ? !!python/tuple [Bach, Piano, Sunday, Japan] : 1475.0, ? !!python/tuple [Bach, Piano, Sunday,
+      America] : 1343.0, ? !!python/tuple [Bach, Piano, Sunday, France] : 1386.0, ? !!python/tuple [Bach, Piano,
+      Sunday, Italy] : 1453.0, ? !!python/tuple [Bach, Piano, Sunday, Austria] : 1291.0, ? !!python/tuple [Bach,
+      Piano, Sunday, Germany] : 1422.0, ? !!python/tuple [Bach, Piano, Monday, Japan] : 1399.0, ? !!python/tuple [
+      Bach, Piano, Monday, America] : 1190.0, ? !!python/tuple [Bach, Piano, Monday, France] : 1250.0,
+    ? !!python/tuple [Bach, Piano, Monday, Italy] : 1357.0, ? !!python/tuple [Bach, Piano, Monday, Austria] : 1124.0,
+    ? !!python/tuple [Bach, Piano, Monday, Germany] : 1306.0, ? !!python/tuple [Bach, Piano, Tuesday, Japan] : 1341.0,
+    ? !!python/tuple [Bach, Piano, Tuesday, America] : 1100.0, ? !!python/tuple [Bach, Piano, Tuesday, France] : 1166.0,
+    ? !!python/tuple [Bach, Piano, Tuesday, Italy] : 1289.0, ? !!python/tuple [Bach, Piano, Tuesday, Austria] : 1030.0,
+    ? !!python/tuple [Bach, Piano, Tuesday, Germany] : 1230.0, ? !!python/tuple [Bach, Piano, Wednesday, Japan]
+    : 1444.0, ? !!python/tuple [Bach, Piano, Wednesday, America] : 1272.0, ? !!python/tuple [Bach, Piano, Wednesday,
+      France] : 1324.0, ? !!python/tuple [Bach, Piano, Wednesday, Italy] : 1412.0, ? !!python/tuple [Bach, Piano,
+      Wednesday, Austria] : 1212.0, ? !!python/tuple [Bach, Piano, Wednesday, Germany] : 1371.0,
+    ? !!python/tuple [Bach, Piano, Thursday, Japan] : 1270.0, ? !!python/tuple [Bach, Piano, Thursday, America]
+    : 1005.0, ? !!python/tuple [Bach, Piano, Thursday, France] : 1075.0, ? !!python/tuple [Bach, Piano, Thursday,
+      Italy] : 1210.0, ? !!python/tuple [Bach, Piano, Thursday, Austria] : 933.0, ? !!python/tuple [Bach, Piano,
+      Thursday, Germany] : 1144.0, ? !!python/tuple [Bach, Piano, Friday, Japan] : 1495.0, ? !!python/tuple [Bach,
+      Piano, Friday, America] : 1401.0, ? !!python/tuple [Bach, Piano, Friday, France] : 1434.0,
+    ? !!python/tuple [Bach, Piano, Friday, Italy] : 1481.0, ? !!python/tuple [Bach, Piano, Friday, Austria] : 1359.0,
+    ? !!python/tuple [Bach, Piano, Friday, Germany] : 1460.0, ? !!python/tuple [Bach, Piano, Saturday, Japan] : 1188.0,
+    ? !!python/tuple [Bach, Piano, Saturday, America] : 908.0, ? !!python/tuple [Bach, Piano, Saturday, France]
+    : 980.0, ? !!python/tuple [Bach, Piano, Saturday, Italy] : 1122.0, ? !!python/tuple [Bach, Piano, Saturday,
+      Austria] : 835.0, ? !!python/tuple [Bach, Piano, Saturday, Germany] : 1052.0, ? !!python/tuple [Bach, Violin,
+      Sunday, Japan] : 1497.0, ? !!python/tuple [Bach, Violin, Sunday, America] : 1404.0, ? !!python/tuple [Bach,
+      Violin, Sunday, France] : 1436.0, ? !!python/tuple [Bach, Violin, Sunday, Italy] : 1483.0,
+    ? !!python/tuple [Bach, Violin, Sunday, Austria] : 1362.0, ? !!python/tuple [Bach, Violin, Sunday, Germany]
+    : 1462.0, ? !!python/tuple [Bach, Violin, Monday, Japan] : 1447.0, ? !!python/tuple [Bach, Violin, Monday, America]
+    : 1276.0, ? !!python/tuple [Bach, Violin, Monday, France] : 1327.0, ? !!python/tuple [Bach, Violin, Monday,
+      Italy] : 1415.0, ? !!python/tuple [Bach, Violin, Monday, Austria] : 1216.0, ? !!python/tuple [Bach, Violin,
+      Monday, Germany] : 1374.0, ? !!python/tuple [Bach, Violin, Tuesday, Japan] : 1403.0, ? !!python/tuple [Bach,
+      Violin, Tuesday, America] : 1194.0, ? !!python/tuple [Bach, Violin, Tuesday, France] : 1254.0,
+    ? !!python/tuple [Bach, Violin, Tuesday, Italy] : 1361.0, ? !!python/tuple [Bach, Violin, Tuesday, Austria]
+    : 1128.0, ? !!python/tuple [Bach, Violin, Tuesday, Germany] : 1310.0, ? !!python/tuple [Bach, Violin, Wednesday,
+      Japan] : 1478.0, ? !!python/tuple [Bach, Violin, Wednesday, America] : 1347.0, ? !!python/tuple [Bach, Violin,
+      Wednesday, France] : 1389.0, ? !!python/tuple [Bach, Violin, Wednesday, Italy] : 1456.0, ? !!python/tuple [
+      Bach, Violin, Wednesday, Austria] : 1295.0, ? !!python/tuple [Bach, Violin, Wednesday, Germany]
+    : 1425.0, ? !!python/tuple [Bach, Violin, Thursday, Japan] : 1345.0, ? !!python/tuple [Bach, Violin, Thursday,
+      America] : 1104.0, ? !!python/tuple [Bach, Violin, Thursday, France] : 1170.0, ? !!python/tuple [Bach, Violin,
+      Thursday, Italy] : 1293.0, ? !!python/tuple [Bach, Violin, Thursday, Austria] : 1034.0, ? !!python/tuple [
+      Bach, Violin, Thursday, Germany] : 1234.0, ? !!python/tuple [Bach, Violin, Friday, Japan] : 1507.0,
+    ? !!python/tuple [Bach, Violin, Friday, America] : 1448.0, ? !!python/tuple [Bach, Violin, Friday, France] : 1470.0,
+    ? !!python/tuple [Bach, Violin, Friday, Italy] : 1500.0, ? !!python/tuple [Bach, Violin, Friday, Austria] : 1416.0,
+    ? !!python/tuple [Bach, Violin, Friday, Germany] : 1487.0, ? !!python/tuple [Bach, Violin, Saturday, Japan]
+    : 1274.0, ? !!python/tuple [Bach, Violin, Saturday, America] : 1009.0, ? !!python/tuple [Bach, Violin, Saturday,
+      France] : 1079.0, ? !!python/tuple [Bach, Violin, Saturday, Italy] : 1214.0, ? !!python/tuple [Bach, Violin,
+      Saturday, Austria] : 937.0, ? !!python/tuple [Bach, Violin, Saturday, Germany] : 1148.0, ? !!python/tuple [
+      Bach, Orchestra, Sunday, Japan] : 1393.0, ? !!python/tuple [Bach, Orchestra, Sunday, America]
+    : 1182.0, ? !!python/tuple [Bach, Orchestra, Sunday, France] : 1244.0, ? !!python/tuple [Bach, Orchestra, Sunday,
+      Italy] : 1351.0, ? !!python/tuple [Bach, Orchestra, Sunday, Austria] : 1116.0, ? !!python/tuple [Bach, Orchestra,
+      Sunday, Germany] : 1300.0, ? !!python/tuple [Bach, Orchestra, Monday, Japan] : 1262.0, ? !!python/tuple [
+      Bach, Orchestra, Monday, America] : 998.0, ? !!python/tuple [Bach, Orchestra, Monday, France]
+    : 1068.0, ? !!python/tuple [Bach, Orchestra, Monday, Italy] : 1202.0, ? !!python/tuple [Bach, Orchestra, Monday,
+      Austria] : 926.0, ? !!python/tuple [Bach, Orchestra, Monday, Germany] : 1137.0, ? !!python/tuple [Bach, Orchestra,
+      Tuesday, Japan] : 1180.0, ? !!python/tuple [Bach, Orchestra, Tuesday, America] : 902.0, ? !!python/tuple [
+      Bach, Orchestra, Tuesday, France] : 974.0, ? !!python/tuple [Bach, Orchestra, Tuesday, Italy]
+    : 1114.0, ? !!python/tuple [Bach, Orchestra, Tuesday, Austria] : 829.0, ? !!python/tuple [Bach, Orchestra, Tuesday,
+      Germany] : 1045.0, ? !!python/tuple [Bach, Orchestra, Wednesday, Japan] : 1334.0, ? !!python/tuple [Bach,
+      Orchestra, Wednesday, America] : 1092.0, ? !!python/tuple [Bach, Orchestra, Wednesday, France]
+    : 1159.0, ? !!python/tuple [Bach, Orchestra, Wednesday, Italy] : 1282.0, ? !!python/tuple [Bach, Orchestra,
+      Wednesday, Austria] : 1022.0, ? !!python/tuple [Bach, Orchestra, Wednesday, Germany] : 1223.0,
+    ? !!python/tuple [Bach, Orchestra, Thursday, Japan] : 1091.0, ? !!python/tuple [Bach, Orchestra, Thursday, America]
+    : 805.0, ? !!python/tuple [Bach, Orchestra, Thursday, France] : 877.0, ? !!python/tuple [Bach, Orchestra, Thursday,
+      Italy] : 1021.0, ? !!python/tuple [Bach, Orchestra, Thursday, Austria] : 732.0, ? !!python/tuple [Bach, Orchestra,
+      Thursday, Germany] : 950.0, ? !!python/tuple [Bach, Orchestra, Friday, Japan] : 1439.0, ? !!python/tuple [
+      Bach, Orchestra, Friday, America] : 1264.0, ? !!python/tuple [Bach, Orchestra, Friday, France]
+    : 1318.0, ? !!python/tuple [Bach, Orchestra, Friday, Italy] : 1407.0, ? !!python/tuple [Bach, Orchestra, Friday,
+      Austria] : 1204.0, ? !!python/tuple [Bach, Orchestra, Friday, Germany] : 1366.0, ? !!python/tuple [Bach, Orchestra,
+      Saturday, Japan] : 997.0, ? !!python/tuple [Bach, Orchestra, Saturday, America] : 707.0, ? !!python/tuple [
+      Bach, Orchestra, Saturday, France] : 780.0, ? !!python/tuple [Bach, Orchestra, Saturday, Italy]
+    : 925.0, ? !!python/tuple [Bach, Orchestra, Saturday, Austria] : 635.0, ? !!python/tuple [Bach, Orchestra, Saturday,
+      Germany] : 853.0, ? !!python/tuple [Bach, Opera, Sunday, Japan] : 1441.0, ? !!python/tuple [Bach, Opera, Sunday,
+      America] : 1268.0, ? !!python/tuple [Bach, Opera, Sunday, France] : 1321.0, ? !!python/tuple [Bach, Opera,
+      Sunday, Italy] : 1409.0, ? !!python/tuple [Bach, Opera, Sunday, Austria] : 1208.0, ? !!python/tuple [Bach,
+      Opera, Sunday, Germany] : 1368.0, ? !!python/tuple [Bach, Opera, Monday, Japan] : 1337.0, ? !!python/tuple [
+      Bach, Opera, Monday, America] : 1096.0, ? !!python/tuple [Bach, Opera, Monday, France] : 1162.0,
+    ? !!python/tuple [Bach, Opera, Monday, Italy] : 1285.0, ? !!python/tuple [Bach, Opera, Monday, Austria] : 1026.0,
+    ? !!python/tuple [Bach, Opera, Monday, Germany] : 1226.0, ? !!python/tuple [Bach, Opera, Tuesday, Japan] : 1266.0,
+    ? !!python/tuple [Bach, Opera, Tuesday, America] : 1001.0, ? !!python/tuple [Bach, Opera, Tuesday, France] : 1071.0,
+    ? !!python/tuple [Bach, Opera, Tuesday, Italy] : 1206.0, ? !!python/tuple [Bach, Opera, Tuesday, Austria] : 929.0,
+    ? !!python/tuple [Bach, Opera, Tuesday, Germany] : 1140.0, ? !!python/tuple [Bach, Opera, Wednesday, Japan]
+    : 1396.0, ? !!python/tuple [Bach, Opera, Wednesday, America] : 1186.0, ? !!python/tuple [Bach, Opera, Wednesday,
+      France] : 1247.0, ? !!python/tuple [Bach, Opera, Wednesday, Italy] : 1354.0, ? !!python/tuple [Bach, Opera,
+      Wednesday, Austria] : 1120.0, ? !!python/tuple [Bach, Opera, Wednesday, Germany] : 1303.0,
+    ? !!python/tuple [Bach, Opera, Thursday, Japan] : 1184.0, ? !!python/tuple [Bach, Opera, Thursday, America]
+    : 905.0, ? !!python/tuple [Bach, Opera, Thursday, France] : 977.0, ? !!python/tuple [Bach, Opera, Thursday,
+      Italy] : 1118.0, ? !!python/tuple [Bach, Opera, Thursday, Austria] : 832.0, ? !!python/tuple [Bach, Opera,
+      Thursday, Germany] : 1048.0, ? !!python/tuple [Bach, Opera, Friday, Japan] : 1473.0, ? !!python/tuple [Bach,
+      Opera, Friday, America] : 1339.0, ? !!python/tuple [Bach, Opera, Friday, France] : 1383.0,
+    ? !!python/tuple [Bach, Opera, Friday, Italy] : 1451.0, ? !!python/tuple [Bach, Opera, Friday, Austria] : 1287.0,
+    ? !!python/tuple [Bach, Opera, Friday, Germany] : 1420.0, ? !!python/tuple [Bach, Opera, Saturday, Japan] : 1094.0,
+    ? !!python/tuple [Bach, Opera, Saturday, America] : 808.0, ? !!python/tuple [Bach, Opera, Saturday, France]
+    : 880.0, ? !!python/tuple [Bach, Opera, Saturday, Italy] : 1024.0, ? !!python/tuple [Bach, Opera, Saturday,
+      Austria] : 735.0, ? !!python/tuple [Bach, Opera, Saturday, Germany] : 952.0, ? !!python/tuple [Schubert, Piano,
+      Sunday, Japan] : 1414.0, ? !!python/tuple [Schubert, Piano, Sunday, America] : 1215.0, ? !!python/tuple [
+      Schubert, Piano, Sunday, France] : 1275.0, ? !!python/tuple [Schubert, Piano, Sunday, Italy]
+    : 1373.0, ? !!python/tuple [Schubert, Piano, Sunday, Austria] : 1149.0, ? !!python/tuple [Schubert, Piano, Sunday,
+      Germany] : 1326.0, ? !!python/tuple [Schubert, Piano, Monday, Japan] : 1292.0, ? !!python/tuple [Schubert,
+      Piano, Monday, America] : 1033.0, ? !!python/tuple [Schubert, Piano, Monday, France] : 1103.0,
+    ? !!python/tuple [Schubert, Piano, Monday, Italy] : 1233.0, ? !!python/tuple [Schubert, Piano, Monday, Austria]
+    : 961.0, ? !!python/tuple [Schubert, Piano, Monday, Germany] : 1169.0, ? !!python/tuple [Schubert, Piano, Tuesday,
+      Japan] : 1213.0, ? !!python/tuple [Schubert, Piano, Tuesday, America] : 936.0, ? !!python/tuple [Schubert,
+      Piano, Tuesday, France] : 1008.0, ? !!python/tuple [Schubert, Piano, Tuesday, Italy] : 1147.0,
+    ? !!python/tuple [Schubert, Piano, Tuesday, Austria] : 863.0, ? !!python/tuple [Schubert, Piano, Tuesday, Germany]
+    : 1078.0, ? !!python/tuple [Schubert, Piano, Wednesday, Japan] : 1360.0, ? !!python/tuple [Schubert, Piano,
+      Wednesday, America] : 1127.0, ? !!python/tuple [Schubert, Piano, Wednesday, France] : 1193.0,
+    ? !!python/tuple [Schubert, Piano, Wednesday, Italy] : 1309.0, ? !!python/tuple [Schubert, Piano, Wednesday,
+      Austria] : 1057.0, ? !!python/tuple [Schubert, Piano, Wednesday, Germany] : 1253.0, ? !!python/tuple [Schubert,
+      Piano, Thursday, Japan] : 1125.0, ? !!python/tuple [Schubert, Piano, Thursday, America] : 838.0,
+    ? !!python/tuple [Schubert, Piano, Thursday, France] : 911.0, ? !!python/tuple [Schubert, Piano, Thursday, Italy]
+    : 1055.0, ? !!python/tuple [Schubert, Piano, Thursday, Austria] : 765.0, ? !!python/tuple [Schubert, Piano,
+      Thursday, Germany] : 983.0, ? !!python/tuple [Schubert, Piano, Friday, Japan] : 1455.0, ? !!python/tuple [
+      Schubert, Piano, Friday, America] : 1294.0, ? !!python/tuple [Schubert, Piano, Friday, France]
+    : 1346.0, ? !!python/tuple [Schubert, Piano, Friday, Italy] : 1424.0, ? !!python/tuple [Schubert, Piano, Friday,
+      Austria] : 1235.0, ? !!python/tuple [Schubert, Piano, Friday, Germany] : 1388.0, ? !!python/tuple [Schubert,
+      Piano, Saturday, Japan] : 1031.0, ? !!python/tuple [Schubert, Piano, Saturday, America] : 740.0,
+    ? !!python/tuple [Schubert, Piano, Saturday, France] : 813.0, ? !!python/tuple [Schubert, Piano, Saturday, Italy]
+    : 959.0, ? !!python/tuple [Schubert, Piano, Saturday, Austria] : 667.0, ? !!python/tuple [Schubert, Piano, Saturday,
+      Germany] : 886.0, ? !!python/tuple [Schubert, Violin, Sunday, Japan] : 1457.0, ? !!python/tuple [Schubert,
+      Violin, Sunday, America] : 1297.0, ? !!python/tuple [Schubert, Violin, Sunday, France] : 1348.0,
+    ? !!python/tuple [Schubert, Violin, Sunday, Italy] : 1426.0, ? !!python/tuple [Schubert, Violin, Sunday, Austria]
+    : 1238.0, ? !!python/tuple [Schubert, Violin, Sunday, Germany] : 1390.0, ? !!python/tuple [Schubert, Violin,
+      Monday, Japan] : 1363.0, ? !!python/tuple [Schubert, Violin, Monday, America] : 1131.0, ? !!python/tuple [
+      Schubert, Violin, Monday, France] : 1196.0, ? !!python/tuple [Schubert, Violin, Monday, Italy]
+    : 1312.0, ? !!python/tuple [Schubert, Violin, Monday, Austria] : 1061.0, ? !!python/tuple [Schubert, Violin,
+      Monday, Germany] : 1256.0, ? !!python/tuple [Schubert, Violin, Tuesday, Japan] : 1296.0, ? !!python/tuple [
+      Schubert, Violin, Tuesday, America] : 1037.0, ? !!python/tuple [Schubert, Violin, Tuesday,
+      France] : 1107.0, ? !!python/tuple [Schubert, Violin, Tuesday, Italy] : 1237.0, ? !!python/tuple [Schubert,
+      Violin, Tuesday, Austria] : 965.0, ? !!python/tuple [Schubert, Violin, Tuesday, Germany] : 1173.0,
+    ? !!python/tuple [Schubert, Violin, Wednesday, Japan] : 1417.0, ? !!python/tuple [Schubert, Violin, Wednesday,
+      America] : 1219.0, ? !!python/tuple [Schubert, Violin, Wednesday, France] : 1278.0, ? !!python/tuple [Schubert,
+      Violin, Wednesday, Italy] : 1376.0, ? !!python/tuple [Schubert, Violin, Wednesday, Austria]
+    : 1153.0, ? !!python/tuple [Schubert, Violin, Wednesday, Germany] : 1329.0, ? !!python/tuple [Schubert, Violin,
+      Thursday, Japan] : 1217.0, ? !!python/tuple [Schubert, Violin, Thursday, America] : 940.0,
+    ? !!python/tuple [Schubert, Violin, Thursday, France] : 1012.0, ? !!python/tuple [Schubert, Violin, Thursday,
+      Italy] : 1151.0, ? !!python/tuple [Schubert, Violin, Thursday, Austria] : 867.0, ? !!python/tuple [Schubert,
+      Violin, Thursday, Germany] : 1082.0, ? !!python/tuple [Schubert, Violin, Friday, Japan] : 1484.0,
+    ? !!python/tuple [Schubert, Violin, Friday, America] : 1364.0, ? !!python/tuple [Schubert, Violin, Friday, France]
+    : 1405.0, ? !!python/tuple [Schubert, Violin, Friday, Italy] : 1463.0, ? !!python/tuple [Schubert, Violin, Friday,
+      Austria] : 1313.0, ? !!python/tuple [Schubert, Violin, Friday, Germany] : 1437.0, ? !!python/tuple [Schubert,
+      Violin, Saturday, Japan] : 1129.0, ? !!python/tuple [Schubert, Violin, Saturday, America] : 842.0,
+    ? !!python/tuple [Schubert, Violin, Saturday, France] : 915.0, ? !!python/tuple [Schubert, Violin, Saturday,
+      Italy] : 1059.0, ? !!python/tuple [Schubert, Violin, Saturday, Austria] : 769.0, ? !!python/tuple [Schubert,
+      Violin, Saturday, Germany] : 987.0, ? !!python/tuple [Schubert, Orchestra, Sunday, Japan] : 1284.0,
+    ? !!python/tuple [Schubert, Orchestra, Sunday, America] : 1025.0, ? !!python/tuple [Schubert, Orchestra, Sunday,
+      France] : 1095.0, ? !!python/tuple [Schubert, Orchestra, Sunday, Italy] : 1225.0, ? !!python/tuple [Schubert,
+      Orchestra, Sunday, Austria] : 953.0, ? !!python/tuple [Schubert, Orchestra, Sunday, Germany]
+    : 1161.0, ? !!python/tuple [Schubert, Orchestra, Monday, Japan] : 1117.0, ? !!python/tuple [Schubert, Orchestra,
+      Monday, America] : 831.0, ? !!python/tuple [Schubert, Orchestra, Monday, France] : 904.0, ? !!python/tuple [
+      Schubert, Orchestra, Monday, Italy] : 1047.0, ? !!python/tuple [Schubert, Orchestra, Monday,
+      Austria] : 758.0, ? !!python/tuple [Schubert, Orchestra, Monday, Germany] : 976.0, ? !!python/tuple [Schubert,
+      Orchestra, Tuesday, Japan] : 1023.0, ? !!python/tuple [Schubert, Orchestra, Tuesday, America]
+    : 734.0, ? !!python/tuple [Schubert, Orchestra, Tuesday, France] : 807.0, ? !!python/tuple [Schubert, Orchestra,
+      Tuesday, Italy] : 951.0, ? !!python/tuple [Schubert, Orchestra, Tuesday, Austria] : 661.0,
+    ? !!python/tuple [Schubert, Orchestra, Tuesday, Germany] : 879.0, ? !!python/tuple [Schubert, Orchestra, Wednesday,
+      Japan] : 1205.0, ? !!python/tuple [Schubert, Orchestra, Wednesday, America] : 928.0, ? !!python/tuple [Schubert,
+      Orchestra, Wednesday, France] : 1000.0, ? !!python/tuple [Schubert, Orchestra, Wednesday, Italy]
+    : 1139.0, ? !!python/tuple [Schubert, Orchestra, Wednesday, Austria] : 855.0, ? !!python/tuple [Schubert, Orchestra,
+      Wednesday, Germany] : 1070.0, ? !!python/tuple [Schubert, Orchestra, Thursday, Japan] : 927.0,
+    ? !!python/tuple [Schubert, Orchestra, Thursday, America] : 637.0, ? !!python/tuple [Schubert, Orchestra, Thursday,
+      France] : 709.0, ? !!python/tuple [Schubert, Orchestra, Thursday, Italy] : 854.0, ? !!python/tuple [Schubert,
+      Orchestra, Thursday, Austria] : 564.0, ? !!python/tuple [Schubert, Orchestra, Thursday, Germany]
+    : 782.0, ? !!python/tuple [Schubert, Orchestra, Friday, Japan] : 1353.0, ? !!python/tuple [Schubert, Orchestra,
+      Friday, America] : 1119.0, ? !!python/tuple [Schubert, Orchestra, Friday, France] : 1185.0,
+    ? !!python/tuple [Schubert, Orchestra, Friday, Italy] : 1302.0, ? !!python/tuple [Schubert, Orchestra, Friday,
+      Austria] : 1049.0, ? !!python/tuple [Schubert, Orchestra, Friday, Germany] : 1246.0, ? !!python/tuple [Schubert,
+      Orchestra, Saturday, Japan] : 830.0, ? !!python/tuple [Schubert, Orchestra, Saturday, America]
+    : 540.0, ? !!python/tuple [Schubert, Orchestra, Saturday, France] : 612.0, ? !!python/tuple [Schubert, Orchestra,
+      Saturday, Italy] : 757.0, ? !!python/tuple [Schubert, Orchestra, Saturday, Austria] : 469.0,
+    ? !!python/tuple [Schubert, Orchestra, Saturday, Germany] : 685.0, ? !!python/tuple [Schubert, Opera, Sunday,
+      Japan] : 1356.0, ? !!python/tuple [Schubert, Opera, Sunday, America] : 1123.0, ? !!python/tuple [Schubert,
+      Opera, Sunday, France] : 1189.0, ? !!python/tuple [Schubert, Opera, Sunday, Italy] : 1305.0,
+    ? !!python/tuple [Schubert, Opera, Sunday, Austria] : 1053.0, ? !!python/tuple [Schubert, Opera, Sunday, Germany]
+    : 1249.0, ? !!python/tuple [Schubert, Opera, Monday, Japan] : 1209.0, ? !!python/tuple [Schubert, Opera, Monday,
+      America] : 932.0, ? !!python/tuple [Schubert, Opera, Monday, France] : 1004.0, ? !!python/tuple [Schubert,
+      Opera, Monday, Italy] : 1143.0, ? !!python/tuple [Schubert, Opera, Monday, Austria] : 859.0,
+    ? !!python/tuple [Schubert, Opera, Monday, Germany] : 1074.0, ? !!python/tuple [Schubert, Opera, Tuesday, Japan]
+    : 1121.0, ? !!python/tuple [Schubert, Opera, Tuesday, America] : 834.0, ? !!python/tuple [Schubert, Opera, Tuesday,
+      France] : 907.0, ? !!python/tuple [Schubert, Opera, Tuesday, Italy] : 1051.0, ? !!python/tuple [Schubert,
+      Opera, Tuesday, Austria] : 761.0, ? !!python/tuple [Schubert, Opera, Tuesday, Germany] : 979.0,
+    ? !!python/tuple [Schubert, Opera, Wednesday, Japan] : 1288.0, ? !!python/tuple [Schubert, Opera, Wednesday,
+      America] : 1029.0, ? !!python/tuple [Schubert, Opera, Wednesday, France] : 1099.0, ? !!python/tuple [Schubert,
+      Opera, Wednesday, Italy] : 1229.0, ? !!python/tuple [Schubert, Opera, Wednesday, Austria] : 957.0,
+    ? !!python/tuple [Schubert, Opera, Wednesday, Germany] : 1165.0, ? !!python/tuple [Schubert, Opera, Thursday,
+      Japan] : 1027.0, ? !!python/tuple [Schubert, Opera, Thursday, America] : 737.0, ? !!python/tuple [Schubert,
+      Opera, Thursday, France] : 810.0, ? !!python/tuple [Schubert, Opera, Thursday, Italy] : 955.0,
+    ? !!python/tuple [Schubert, Opera, Thursday, Austria] : 664.0, ? !!python/tuple [Schubert, Opera, Thursday,
+      Germany] : 882.0, ? !!python/tuple [Schubert, Opera, Friday, Japan] : 1411.0, ? !!python/tuple [Schubert,
+      Opera, Friday, America] : 1211.0, ? !!python/tuple [Schubert, Opera, Friday, France] : 1271.0,
+    ? !!python/tuple [Schubert, Opera, Friday, Italy] : 1370.0, ? !!python/tuple [Schubert, Opera, Friday, Austria]
+    : 1145.0, ? !!python/tuple [Schubert, Opera, Friday, Germany] : 1323.0, ? !!python/tuple [Schubert, Opera, Saturday,
+      Japan] : 930.0, ? !!python/tuple [Schubert, Opera, Saturday, America] : 640.0, ? !!python/tuple [Schubert,
+      Opera, Saturday, France] : 712.0, ? !!python/tuple [Schubert, Opera, Saturday, Italy] : 857.0,
+    ? !!python/tuple [Schubert, Opera, Saturday, Austria] : 567.0, ? !!python/tuple [Schubert, Opera, Saturday,
+      Germany] : 784.0, ? !!python/tuple [Tchaikovsky, Piano, Sunday, Japan] : 1503.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Sunday, America] : 1432.0, ? !!python/tuple [Tchaikovsky, Piano, Sunday, France] : 1459.0,
+    ? !!python/tuple [Tchaikovsky, Piano, Sunday, Italy] : 1494.0, ? !!python/tuple [Tchaikovsky, Piano, Sunday,
+      Austria] : 1398.0, ? !!python/tuple [Tchaikovsky, Piano, Sunday, Germany] : 1480.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Monday, Japan] : 1466.0, ? !!python/tuple [Tchaikovsky, Piano, Monday, America] : 1322.0,
+    ? !!python/tuple [Tchaikovsky, Piano, Monday, France] : 1369.0, ? !!python/tuple [Tchaikovsky, Piano, Monday,
+      Italy] : 1442.0, ? !!python/tuple [Tchaikovsky, Piano, Monday, Austria] : 1269.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Monday, Germany] : 1410.0, ? !!python/tuple [Tchaikovsky, Piano, Tuesday, Japan] : 1431.0,
+    ? !!python/tuple [Tchaikovsky, Piano, Tuesday, America] : 1248.0, ? !!python/tuple [Tchaikovsky, Piano, Tuesday,
+      France] : 1304.0, ? !!python/tuple [Tchaikovsky, Piano, Tuesday, Italy] : 1397.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Tuesday, Austria] : 1187.0, ? !!python/tuple [Tchaikovsky, Piano, Tuesday, Germany]
+    : 1355.0, ? !!python/tuple [Tchaikovsky, Piano, Wednesday, Japan] : 1490.0, ? !!python/tuple [Tchaikovsky, Piano,
+      Wednesday, America] : 1384.0, ? !!python/tuple [Tchaikovsky, Piano, Wednesday, France] : 1421.0,
+    ? !!python/tuple [Tchaikovsky, Piano, Wednesday, Italy] : 1474.0, ? !!python/tuple [Tchaikovsky, Piano, Wednesday,
+      Austria] : 1340.0, ? !!python/tuple [Tchaikovsky, Piano, Wednesday, Germany] : 1452.0, ? !!python/tuple [
+      Tchaikovsky, Piano, Thursday, Japan] : 1382.0, ? !!python/tuple [Tchaikovsky, Piano, Thursday,
+      America] : 1163.0, ? !!python/tuple [Tchaikovsky, Piano, Thursday, France] : 1227.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Thursday, Italy] : 1338.0, ? !!python/tuple [Tchaikovsky, Piano, Thursday, Austria]
+    : 1097.0, ? !!python/tuple [Tchaikovsky, Piano, Thursday, Germany] : 1286.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Friday, Japan] : 1509.0, ? !!python/tuple [Tchaikovsky, Piano, Friday, America] : 1467.0,
+    ? !!python/tuple [Tchaikovsky, Piano, Friday, France] : 1485.0, ? !!python/tuple [Tchaikovsky, Piano, Friday,
+      Italy] : 1505.0, ? !!python/tuple [Tchaikovsky, Piano, Friday, Austria] : 1443.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Friday, Germany] : 1498.0, ? !!python/tuple [Tchaikovsky, Piano, Saturday, Japan] : 1320.0,
+    ? !!python/tuple [Tchaikovsky, Piano, Saturday, America] : 1072.0, ? !!python/tuple [Tchaikovsky, Piano, Saturday,
+      France] : 1141.0, ? !!python/tuple [Tchaikovsky, Piano, Saturday, Italy] : 1267.0, ? !!python/tuple [Tchaikovsky,
+      Piano, Saturday, Austria] : 1002.0, ? !!python/tuple [Tchaikovsky, Piano, Saturday, Germany]
+    : 1207.0, ? !!python/tuple [Tchaikovsky, Violin, Sunday, Japan] : 1510.0, ? !!python/tuple [Tchaikovsky, Violin,
+      Sunday, America] : 1469.0, ? !!python/tuple [Tchaikovsky, Violin, Sunday, France] : 1486.0,
+    ? !!python/tuple [Tchaikovsky, Violin, Sunday, Italy] : 1506.0, ? !!python/tuple [Tchaikovsky, Violin, Sunday,
+      Austria] : 1446.0, ? !!python/tuple [Tchaikovsky, Violin, Sunday, Germany] : 1499.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Monday, Japan] : 1491.0, ? !!python/tuple [Tchaikovsky, Violin, Monday, America] : 1387.0,
+    ? !!python/tuple [Tchaikovsky, Violin, Monday, France] : 1423.0, ? !!python/tuple [Tchaikovsky, Violin, Monday,
+      Italy] : 1476.0, ? !!python/tuple [Tchaikovsky, Violin, Monday, Austria] : 1344.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Monday, Germany] : 1454.0, ? !!python/tuple [Tchaikovsky, Violin, Tuesday, Japan] : 1468.0,
+    ? !!python/tuple [Tchaikovsky, Violin, Tuesday, America] : 1325.0, ? !!python/tuple [Tchaikovsky, Violin, Tuesday,
+      France] : 1372.0, ? !!python/tuple [Tchaikovsky, Violin, Tuesday, Italy] : 1445.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Tuesday, Austria] : 1273.0, ? !!python/tuple [Tchaikovsky, Violin, Tuesday, Germany]
+    : 1413.0, ? !!python/tuple [Tchaikovsky, Violin, Wednesday, Japan] : 1504.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Wednesday, America] : 1435.0, ? !!python/tuple [Tchaikovsky, Violin, Wednesday, France]
+    : 1461.0, ? !!python/tuple [Tchaikovsky, Violin, Wednesday, Italy] : 1496.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Wednesday, Austria] : 1402.0, ? !!python/tuple [Tchaikovsky, Violin, Wednesday, Germany]
+    : 1482.0, ? !!python/tuple [Tchaikovsky, Violin, Thursday, Japan] : 1433.0, ? !!python/tuple [Tchaikovsky, Violin,
+      Thursday, America] : 1251.0, ? !!python/tuple [Tchaikovsky, Violin, Thursday, France] : 1307.0,
+    ? !!python/tuple [Tchaikovsky, Violin, Thursday, Italy] : 1400.0, ? !!python/tuple [Tchaikovsky, Violin, Thursday,
+      Austria] : 1191.0, ? !!python/tuple [Tchaikovsky, Violin, Thursday, Germany] : 1358.0, ? !!python/tuple [
+      Tchaikovsky, Violin, Friday, Japan] : 1512.0, ? !!python/tuple [Tchaikovsky, Violin, Friday,
+      America] : 1492.0, ? !!python/tuple [Tchaikovsky, Violin, Friday, France] : 1501.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Friday, Italy] : 1511.0, ? !!python/tuple [Tchaikovsky, Violin, Friday, Austria] : 1477.0,
+    ? !!python/tuple [Tchaikovsky, Violin, Friday, Germany] : 1508.0, ? !!python/tuple [Tchaikovsky, Violin, Saturday,
+      Japan] : 1385.0, ? !!python/tuple [Tchaikovsky, Violin, Saturday, America] : 1167.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Saturday, France] : 1231.0, ? !!python/tuple [Tchaikovsky, Violin, Saturday, Italy]
+    : 1342.0, ? !!python/tuple [Tchaikovsky, Violin, Saturday, Austria] : 1101.0, ? !!python/tuple [Tchaikovsky,
+      Violin, Saturday, Germany] : 1290.0, ? !!python/tuple [Tchaikovsky, Orchestra, Sunday, Japan]
+    : 1464.0, ? !!python/tuple [Tchaikovsky, Orchestra, Sunday, America] : 1316.0, ? !!python/tuple [Tchaikovsky,
+      Orchestra, Sunday, France] : 1365.0, ? !!python/tuple [Tchaikovsky, Orchestra, Sunday, Italy]
+    : 1438.0, ? !!python/tuple [Tchaikovsky, Orchestra, Sunday, Austria] : 1261.0, ? !!python/tuple [Tchaikovsky,
+      Orchestra, Sunday, Germany] : 1406.0, ? !!python/tuple [Tchaikovsky, Orchestra, Monday, Japan]
+    : 1378.0, ? !!python/tuple [Tchaikovsky, Orchestra, Monday, America] : 1158.0, ? !!python/tuple [Tchaikovsky,
+      Orchestra, Monday, France] : 1222.0, ? !!python/tuple [Tchaikovsky, Orchestra, Monday, Italy]
+    : 1332.0, ? !!python/tuple [Tchaikovsky, Orchestra, Monday, Austria] : 1090.0, ? !!python/tuple [Tchaikovsky,
+      Orchestra, Monday, Germany] : 1281.0, ? !!python/tuple [Tchaikovsky, Orchestra, Tuesday, Japan]
+    : 1315.0, ? !!python/tuple [Tchaikovsky, Orchestra, Tuesday, America] : 1067.0, ? !!python/tuple [Tchaikovsky,
+      Orchestra, Tuesday, France] : 1136.0, ? !!python/tuple [Tchaikovsky, Orchestra, Tuesday, Italy]
+    : 1260.0, ? !!python/tuple [Tchaikovsky, Orchestra, Tuesday, Austria] : 996.0, ? !!python/tuple [Tchaikovsky,
+      Orchestra, Tuesday, Germany] : 1201.0, ? !!python/tuple [Tchaikovsky, Orchestra, Wednesday,
+      Japan] : 1428.0, ? !!python/tuple [Tchaikovsky, Orchestra, Wednesday, America] : 1242.0, ? !!python/tuple [
+      Tchaikovsky, Orchestra, Wednesday, France] : 1299.0, ? !!python/tuple [Tchaikovsky, Orchestra,
+      Wednesday, Italy] : 1392.0, ? !!python/tuple [Tchaikovsky, Orchestra, Wednesday, Austria] : 1179.0,
+    ? !!python/tuple [Tchaikovsky, Orchestra, Wednesday, Germany] : 1350.0, ? !!python/tuple [Tchaikovsky, Orchestra,
+      Thursday, Japan] : 1241.0, ? !!python/tuple [Tchaikovsky, Orchestra, Thursday, America] : 972.0,
+    ? !!python/tuple [Tchaikovsky, Orchestra, Thursday, France] : 1043.0, ? !!python/tuple [Tchaikovsky, Orchestra,
+      Thursday, Italy] : 1178.0, ? !!python/tuple [Tchaikovsky, Orchestra, Thursday, Austria] : 900.0,
+    ? !!python/tuple [Tchaikovsky, Orchestra, Thursday, Germany] : 1113.0, ? !!python/tuple [Tchaikovsky, Orchestra,
+      Friday, Japan] : 1488.0, ? !!python/tuple [Tchaikovsky, Orchestra, Friday, America] : 1379.0,
+    ? !!python/tuple [Tchaikovsky, Orchestra, Friday, France] : 1418.0, ? !!python/tuple [Tchaikovsky, Orchestra,
+      Friday, Italy] : 1471.0, ? !!python/tuple [Tchaikovsky, Orchestra, Friday, Austria] : 1333.0,
+    ? !!python/tuple [Tchaikovsky, Orchestra, Friday, Germany] : 1449.0, ? !!python/tuple [Tchaikovsky, Orchestra,
+      Saturday, Japan] : 1157.0, ? !!python/tuple [Tchaikovsky, Orchestra, Saturday, America] : 875.0,
+    ? !!python/tuple [Tchaikovsky, Orchestra, Saturday, France] : 948.0, ? !!python/tuple [Tchaikovsky, Orchestra,
+      Saturday, Italy] : 1089.0, ? !!python/tuple [Tchaikovsky, Orchestra, Saturday, Austria] : 803.0,
+    ? !!python/tuple [Tchaikovsky, Orchestra, Saturday, Germany] : 1020.0, ? !!python/tuple [Tchaikovsky, Opera,
+      Sunday, Japan] : 1489.0, ? !!python/tuple [Tchaikovsky, Opera, Sunday, America] : 1381.0, ? !!python/tuple [
+      Tchaikovsky, Opera, Sunday, France] : 1419.0, ? !!python/tuple [Tchaikovsky, Opera, Sunday,
+      Italy] : 1472.0, ? !!python/tuple [Tchaikovsky, Opera, Sunday, Austria] : 1336.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Sunday, Germany] : 1450.0, ? !!python/tuple [Tchaikovsky, Opera, Monday, Japan] : 1429.0,
+    ? !!python/tuple [Tchaikovsky, Opera, Monday, America] : 1245.0, ? !!python/tuple [Tchaikovsky, Opera, Monday,
+      France] : 1301.0, ? !!python/tuple [Tchaikovsky, Opera, Monday, Italy] : 1394.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Monday, Austria] : 1183.0, ? !!python/tuple [Tchaikovsky, Opera, Monday, Germany] : 1352.0,
+    ? !!python/tuple [Tchaikovsky, Opera, Tuesday, Japan] : 1380.0, ? !!python/tuple [Tchaikovsky, Opera, Tuesday,
+      America] : 1160.0, ? !!python/tuple [Tchaikovsky, Opera, Tuesday, France] : 1224.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Tuesday, Italy] : 1335.0, ? !!python/tuple [Tchaikovsky, Opera, Tuesday, Austria] : 1093.0,
+    ? !!python/tuple [Tchaikovsky, Opera, Tuesday, Germany] : 1283.0, ? !!python/tuple [Tchaikovsky, Opera, Wednesday,
+      Japan] : 1465.0, ? !!python/tuple [Tchaikovsky, Opera, Wednesday, America] : 1319.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Wednesday, France] : 1367.0, ? !!python/tuple [Tchaikovsky, Opera, Wednesday, Italy]
+    : 1440.0, ? !!python/tuple [Tchaikovsky, Opera, Wednesday, Austria] : 1265.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Wednesday, Germany] : 1408.0, ? !!python/tuple [Tchaikovsky, Opera, Thursday, Japan]
+    : 1317.0, ? !!python/tuple [Tchaikovsky, Opera, Thursday, America] : 1069.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Thursday, France] : 1138.0, ? !!python/tuple [Tchaikovsky, Opera, Thursday, Italy] : 1263.0,
+    ? !!python/tuple [Tchaikovsky, Opera, Thursday, Austria] : 999.0, ? !!python/tuple [Tchaikovsky, Opera, Thursday,
+      Germany] : 1203.0, ? !!python/tuple [Tchaikovsky, Opera, Friday, Japan] : 1502.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Friday, America] : 1430.0, ? !!python/tuple [Tchaikovsky, Opera, Friday, France] : 1458.0,
+    ? !!python/tuple [Tchaikovsky, Opera, Friday, Italy] : 1493.0, ? !!python/tuple [Tchaikovsky, Opera, Friday,
+      Austria] : 1395.0, ? !!python/tuple [Tchaikovsky, Opera, Friday, Germany] : 1479.0, ? !!python/tuple [Tchaikovsky,
+      Opera, Saturday, Japan] : 1243.0, ? !!python/tuple [Tchaikovsky, Opera, Saturday, America]
+    : 975.0, ? !!python/tuple [Tchaikovsky, Opera, Saturday, France] : 1046.0, ? !!python/tuple [Tchaikovsky, Opera,
+      Saturday, Italy] : 1181.0, ? !!python/tuple [Tchaikovsky, Opera, Saturday, Austria] : 903.0,
+    ? !!python/tuple [Tchaikovsky, Opera, Saturday, Germany] : 1115.0}, default: null, type: MappingUtilityFunction}

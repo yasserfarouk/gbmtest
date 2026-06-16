@@ -1,0 +1,2384 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.30855018587360594,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ]
+      ],
+      "opposition": 0.27110942748874195,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ],
+        [
+          0.6914498141263941,
+          0.8904109589041097
+        ],
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ],
+        [
+          0.4721189591078067,
+          0.9589041095890412
+        ],
+        [
+          0.4423791821561338,
+          0.9760273972602741
+        ],
+        [
+          0.30855018587360594,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.39928345178092123,
+      "max_welfare": 0.7465753414657536,
+      "modified_kalai_dist": 0.783273506731504,
+      "nash_dist": 0.6345478473014546,
+      "pareto_dist": 0.39928345178092123
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.7176639636301387,
+      "max_welfare_optimality": 0.46004189126508777,
+      "modified_kalai_optimality": 0.4461419918663867,
+      "nash_optimality": 0.5513069141858156,
+      "pareto_optimality": 0.7176639636301387
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.10052910052910052,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          116.0,
+          561.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          242.0,
+          545.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          242.0,
+          545.0
+        ]
+      ],
+      "opposition": 0.12573711465151288,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          272.0,
+          526.0
+        ],
+        [
+          242.0,
+          545.0
+        ],
+        [
+          198.0,
+          557.0
+        ],
+        [
+          133.0,
+          560.0
+        ],
+        [
+          116.0,
+          561.0
+        ],
+        [
+          57.0,
+          562.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          305.0
+        ],
+        [
+          0.0,
+          562.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.10052910052910052,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      305.0,
+      562.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 147.2718574617364,
+      "max_welfare": 469.999999999,
+      "modified_kalai_dist": 276.9295939413879,
+      "nash_dist": 252.69942619737387,
+      "pareto_dist": 108.5587398605566
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.7695103922804386,
+      "max_welfare_optimality": 0.588972431076441,
+      "modified_kalai_optimality": 0.566587978357835,
+      "nash_optimality": 0.6045096964277521,
+      "pareto_optimality": 0.8300988267803261
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      469.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.7465753424657535
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.4423791821561338,
+          0.9760273972602741
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6914498141263941,
+          0.8904109589041097
+        ]
+      ],
+      "opposition": 0.27110942748874195,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ],
+        [
+          0.9107806691449815,
+          0.6917808219178083
+        ],
+        [
+          0.6914498141263941,
+          0.8904109589041097
+        ],
+        [
+          0.825278810408922,
+          0.7363013698630138
+        ],
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ],
+        [
+          0.9553903345724908,
+          0.5821917808219179
+        ],
+        [
+          0.4721189591078067,
+          0.9589041095890412
+        ],
+        [
+          0.4423791821561338,
+          0.9760273972602741
+        ],
+        [
+          0.30855018587360594,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.6374106396096625,
+      "max_welfare": 0.5171232866712329,
+      "modified_kalai_dist": 0.8436478678172067,
+      "nash_dist": 0.7857776608766559,
+      "pareto_dist": 0.573038512780054
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5492826143315531,
+      "max_welfare_optimality": 0.3186528694483607,
+      "modified_kalai_optimality": 0.4034508717328811,
+      "nash_optimality": 0.4443712874892134,
+      "pareto_optimality": 0.5948005817321698
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5013227513227513,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          242.0,
+          545.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          304.0,
+          356.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "opposition": 0.12573711465151288,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          272.0,
+          526.0
+        ],
+        [
+          242.0,
+          545.0
+        ],
+        [
+          198.0,
+          557.0
+        ],
+        [
+          287.0,
+          461.0
+        ],
+        [
+          300.0,
+          432.0
+        ],
+        [
+          133.0,
+          560.0
+        ],
+        [
+          116.0,
+          561.0
+        ],
+        [
+          304.0,
+          356.0
+        ],
+        [
+          57.0,
+          562.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          305.0
+        ],
+        [
+          0.0,
+          562.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5013227513227513,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      305.0,
+      562.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 333.13810949887136,
+      "max_welfare": 315.999999999,
+      "modified_kalai_dist": 305.761344843664,
+      "nash_dist": 343.4559651549846,
+      "pareto_dist": 253.26863208876065
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.478618158973237,
+      "max_welfare_optimality": 0.3959899749360902,
+      "modified_kalai_optimality": 0.5214644967241474,
+      "nash_optimality": 0.46247007376759963,
+      "pareto_optimality": 0.6036188538399108
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      315.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.5171232876712328
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6914498141263941,
+          0.8904109589041097
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "opposition": 0.27110942748874195,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One day",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ],
+        [
+          0.9107806691449815,
+          0.6917808219178083
+        ],
+        [
+          0.6914498141263941,
+          0.8904109589041097
+        ],
+        [
+          0.825278810408922,
+          0.7363013698630138
+        ],
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ],
+        [
+          0.9553903345724908,
+          0.5821917808219179
+        ],
+        [
+          1.0,
+          0.47260273972602745
+        ],
+        [
+          0.4721189591078067,
+          0.9589041095890412
+        ],
+        [
+          0.4423791821561338,
+          0.9760273972602741
+        ],
+        [
+          0.30855018587360594,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.9195314604389522,
+      "max_welfare": 0.28424657434246575,
+      "modified_kalai_dist": 0.9586958337260119,
+      "nash_dist": 0.9586958337260119,
+      "pareto_dist": 0.7794268296182302
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.34979306880924743,
+      "max_welfare_optimality": 0.17515356372392155,
+      "modified_kalai_optimality": 0.32209967487704627,
+      "nash_optimality": 0.32209967487704627,
+      "pareto_optimality": 0.4488620033382177
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9004629629629629,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          300.0,
+          432.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          304.0,
+          356.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          272.0,
+          526.0
+        ]
+      ],
+      "opposition": 0.12573711465151288,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One day",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          272.0,
+          526.0
+        ],
+        [
+          242.0,
+          545.0
+        ],
+        [
+          198.0,
+          557.0
+        ],
+        [
+          287.0,
+          461.0
+        ],
+        [
+          300.0,
+          432.0
+        ],
+        [
+          133.0,
+          560.0
+        ],
+        [
+          116.0,
+          561.0
+        ],
+        [
+          304.0,
+          356.0
+        ],
+        [
+          57.0,
+          562.0
+        ],
+        [
+          305.0,
+          280.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          305.0
+        ],
+        [
+          0.0,
+          562.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9004629629629629,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      305.0,
+      562.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 420.0309512412127,
+      "max_welfare": 137.999999999,
+      "modified_kalai_dist": 373.8582619129956,
+      "nash_dist": 474.09070862076805,
+      "pareto_dist": 335.953865881326
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.3426254625272527,
+      "max_welfare_optimality": 0.1729323308258145,
+      "modified_kalai_optimality": 0.41488859028323266,
+      "nash_optimality": 0.25801858320500504,
+      "pareto_optimality": 0.47421132527661947
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      137.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.2842465753424658
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "opposition": 0.27110942748874195,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One day",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ],
+        [
+          0.9107806691449815,
+          0.6917808219178083
+        ],
+        [
+          0.6914498141263941,
+          0.8904109589041097
+        ],
+        [
+          0.825278810408922,
+          0.7363013698630138
+        ],
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ],
+        [
+          0.9553903345724908,
+          0.5821917808219179
+        ],
+        [
+          1.0,
+          0.47260273972602745
+        ],
+        [
+          0.4721189591078067,
+          0.9589041095890412
+        ],
+        [
+          0.4423791821561338,
+          0.9760273972602741
+        ],
+        [
+          0.30855018587360594,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1485575704167696,
+      "max_welfare": -2e-09,
+      "modified_kalai_dist": 1.1485575704167696,
+      "nash_dist": 1.1485575704167696,
+      "pareto_dist": 1.0465195745038587
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.18784715337515667,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.18784715337515667,
+      "nash_optimality": 0.18784715337515667,
+      "pareto_optimality": 0.2599989122238612
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          304.0,
+          357.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          272.0,
+          527.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          272.0,
+          527.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          304.0,
+          357.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          272.0,
+          527.0
+        ]
+      ],
+      "opposition": 0.1256791885011918,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One day",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          272.0,
+          527.0
+        ],
+        [
+          242.0,
+          546.0
+        ],
+        [
+          198.0,
+          558.0
+        ],
+        [
+          287.0,
+          462.0
+        ],
+        [
+          300.0,
+          433.0
+        ],
+        [
+          133.0,
+          561.0
+        ],
+        [
+          116.0,
+          562.0
+        ],
+        [
+          304.0,
+          357.0
+        ],
+        [
+          57.0,
+          563.0
+        ],
+        [
+          305.0,
+          281.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          305.0
+        ],
+        [
+          1.0,
+          563.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      305.0,
+      563.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 467.4879677610088,
+      "max_welfare": 1.999999998,
+      "modified_kalai_dist": 467.4879677610088,
+      "nash_dist": 591.7068530966951,
+      "pareto_dist": 413.29892330027667
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.26835228291430113,
+      "max_welfare_optimality": 0.002503128908635799,
+      "modified_kalai_optimality": 0.26835228291430113,
+      "nash_optimality": 0.07394200897705305,
+      "pareto_optimality": 0.35316150455189144
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      0.999999999
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ]
+      ],
+      "opposition": 0.27110942748874195,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One day",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7769516728624535,
+          0.8458904109589042
+        ],
+        [
+          0.9107806691449815,
+          0.6917808219178083
+        ],
+        [
+          0.6914498141263941,
+          0.8904109589041097
+        ],
+        [
+          0.825278810408922,
+          0.7363013698630138
+        ],
+        [
+          0.6059479553903346,
+          0.9349315068493151
+        ],
+        [
+          0.9553903345724908,
+          0.5821917808219179
+        ],
+        [
+          1.0,
+          0.47260273972602745
+        ],
+        [
+          0.4721189591078067,
+          0.9589041095890412
+        ],
+        [
+          0.4423791821561338,
+          0.9760273972602741
+        ],
+        [
+          0.30855018587360594,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.635633885217439,
+      "max_welfare": -0.6902403625808424,
+      "modified_kalai_dist": 1.635633885217439,
+      "nash_dist": 1.635633885217439,
+      "pareto_dist": 1.4836538470327416
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0,
+      "nash_optimality": 0,
+      "pareto_optimality": 0
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          304.0,
+          357.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          272.0,
+          527.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          272.0,
+          527.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          304.0,
+          357.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "nash_utils": [
+        [
+          272.0,
+          527.0
+        ]
+      ],
+      "opposition": 0.1256791885011918,
+      "pareto_outcomes": [
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Combination",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Afternoon",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Tulips"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One night",
+          "Public transport",
+          "Tulips"
+        ],
+        [
+          "Shopping",
+          "Evening",
+          "Sunday",
+          "One week",
+          "Car",
+          "Waterpipe"
+        ],
+        [
+          "Museum",
+          "Afternoon",
+          "Sunday",
+          "One day",
+          "Public transport",
+          "Tulips"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          272.0,
+          527.0
+        ],
+        [
+          242.0,
+          546.0
+        ],
+        [
+          198.0,
+          558.0
+        ],
+        [
+          287.0,
+          462.0
+        ],
+        [
+          300.0,
+          433.0
+        ],
+        [
+          133.0,
+          561.0
+        ],
+        [
+          116.0,
+          562.0
+        ],
+        [
+          304.0,
+          357.0
+        ],
+        [
+          57.0,
+          563.0
+        ],
+        [
+          305.0,
+          281.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          305.0
+        ],
+        [
+          1.0,
+          563.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      305.0,
+      563.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 468.89764341485017,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 468.89764341485017,
+      "nash_dist": 593.0539604454218,
+      "pareto_dist": 414.71194822430664
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.26614605292531535,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.26614605292531535,
+      "nash_optimality": 0.07183370227327679,
+      "pareto_optimality": 0.35095003274695247
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      0.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.3717472118959108,
+      -0.31849315068493156
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 3024,
+  "n_ufuns": 2,
+  "name": "0003024Amsterdam",
+  "path": "/Users/yasser/code/projects/gbmtest/scenarios/y2011/0003024Amsterdam",
+  "year": 2011
+}

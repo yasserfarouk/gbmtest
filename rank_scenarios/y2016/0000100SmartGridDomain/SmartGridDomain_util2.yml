@@ -1,0 +1,60 @@
+{default: null, mapping: {? !!python/tuple [Price 1, 1 Month, Energy Amount 1] : 0.6, ? !!python/tuple [Price 1,
+      1 Month, Energy Amount 2] : 0.46, ? !!python/tuple [Price 1, 1 Month, Energy Amount 3] : 0.33,
+    ? !!python/tuple [Price 1, 1 Month, Energy Amount 4] : 0.22, ? !!python/tuple [Price 1, 1 Month, Energy Amount
+        5] : 0.05, ? !!python/tuple [Price 1, 1 Year, Energy Amount 1] : 0.89, ? !!python/tuple [Price 1, 1 Year,
+      Energy Amount 2] : 0.82, ? !!python/tuple [Price 1, 1 Year, Energy Amount 3] : 0.71, ? !!python/tuple [Price
+        1, 1 Year, Energy Amount 4] : 0.58, ? !!python/tuple [Price 1, 1 Year, Energy Amount 5] : 0.2,
+    ? !!python/tuple [Price 1, 2 Years, Energy Amount 1] : 0.76, ? !!python/tuple [Price 1, 2 Years, Energy Amount
+        2] : 0.65, ? !!python/tuple [Price 1, 2 Years, Energy Amount 3] : 0.51, ? !!python/tuple [Price 1, 2 Years,
+      Energy Amount 4] : 0.39, ? !!python/tuple [Price 1, 2 Years, Energy Amount 5] : 0.11, ? !!python/tuple [Price
+        1, 5 Years, Energy Amount 1] : 0.48, ? !!python/tuple [Price 1, 5 Years, Energy Amount 2]
+    : 0.36, ? !!python/tuple [Price 1, 5 Years, Energy Amount 3] : 0.25, ? !!python/tuple [Price 1, 5 Years, Energy
+        Amount 4] : 0.16, ? !!python/tuple [Price 1, 5 Years, Energy Amount 5] : 0.03, ? !!python/tuple [Price 1,
+      6 Months, Energy Amount 1] : 0.68, ? !!python/tuple [Price 1, 6 Months, Energy Amount 2] : 0.55,
+    ? !!python/tuple [Price 1, 6 Months, Energy Amount 3] : 0.42, ? !!python/tuple [Price 1, 6 Months, Energy Amount
+        4] : 0.29, ? !!python/tuple [Price 1, 6 Months, Energy Amount 5] : 0.08, ? !!python/tuple [Price 2, 1 Month,
+      Energy Amount 1] : 0.93, ? !!python/tuple [Price 2, 1 Month, Energy Amount 2] : 0.85, ? !!python/tuple [Price
+        2, 1 Month, Energy Amount 3] : 0.75, ? !!python/tuple [Price 2, 1 Month, Energy Amount 4]
+    : 0.62, ? !!python/tuple [Price 2, 1 Month, Energy Amount 5] : 0.23, ? !!python/tuple [Price 2, 1 Year, Energy
+        Amount 1] : 1.0, ? !!python/tuple [Price 2, 1 Year, Energy Amount 2] : 0.99, ? !!python/tuple [Price 2,
+      1 Year, Energy Amount 3] : 0.97, ? !!python/tuple [Price 2, 1 Year, Energy Amount 4] : 0.92,
+    ? !!python/tuple [Price 2, 1 Year, Energy Amount 5] : 0.59, ? !!python/tuple [Price 2, 2 Years, Energy Amount
+        1] : 0.98, ? !!python/tuple [Price 2, 2 Years, Energy Amount 2] : 0.94, ? !!python/tuple [Price 2, 2 Years,
+      Energy Amount 3] : 0.88, ? !!python/tuple [Price 2, 2 Years, Energy Amount 4] : 0.79, ? !!python/tuple [Price
+        2, 2 Years, Energy Amount 5] : 0.4, ? !!python/tuple [Price 2, 5 Years, Energy Amount 1]
+    : 0.87, ? !!python/tuple [Price 2, 5 Years, Energy Amount 2] : 0.78, ? !!python/tuple [Price 2, 5 Years, Energy
+        Amount 3] : 0.67, ? !!python/tuple [Price 2, 5 Years, Energy Amount 4] : 0.53, ? !!python/tuple [Price 2,
+      5 Years, Energy Amount 5] : 0.18, ? !!python/tuple [Price 2, 6 Months, Energy Amount 1] : 0.96,
+    ? !!python/tuple [Price 2, 6 Months, Energy Amount 2] : 0.91, ? !!python/tuple [Price 2, 6 Months, Energy Amount
+        3] : 0.84, ? !!python/tuple [Price 2, 6 Months, Energy Amount 4] : 0.73, ? !!python/tuple [Price 2, 6 Months,
+      Energy Amount 5] : 0.31, ? !!python/tuple [Price 3, 1 Month, Energy Amount 1] : 0.74, ? !!python/tuple [Price
+        3, 1 Month, Energy Amount 2] : 0.61, ? !!python/tuple [Price 3, 1 Month, Energy Amount 3]
+    : 0.47, ? !!python/tuple [Price 3, 1 Month, Energy Amount 4] : 0.34, ? !!python/tuple [Price 3, 1 Month, Energy
+        Amount 5] : 0.09, ? !!python/tuple [Price 3, 1 Year, Energy Amount 1] : 0.95, ? !!python/tuple [Price 3,
+      1 Year, Energy Amount 2] : 0.9, ? !!python/tuple [Price 3, 1 Year, Energy Amount 3] : 0.83,
+    ? !!python/tuple [Price 3, 1 Year, Energy Amount 4] : 0.72, ? !!python/tuple [Price 3, 1 Year, Energy Amount
+        5] : 0.3, ? !!python/tuple [Price 3, 2 Years, Energy Amount 1] : 0.86, ? !!python/tuple [Price 3, 2 Years,
+      Energy Amount 2] : 0.77, ? !!python/tuple [Price 3, 2 Years, Energy Amount 3] : 0.66, ? !!python/tuple [Price
+        3, 2 Years, Energy Amount 4] : 0.52, ? !!python/tuple [Price 3, 2 Years, Energy Amount 5]
+    : 0.17, ? !!python/tuple [Price 3, 5 Years, Energy Amount 1] : 0.64, ? !!python/tuple [Price 3, 5 Years, Energy
+        Amount 2] : 0.5, ? !!python/tuple [Price 3, 5 Years, Energy Amount 3] : 0.38, ? !!python/tuple [Price 3,
+      5 Years, Energy Amount 4] : 0.27, ? !!python/tuple [Price 3, 5 Years, Energy Amount 5] : 0.07,
+    ? !!python/tuple [Price 3, 6 Months, Energy Amount 1] : 0.81, ? !!python/tuple [Price 3, 6 Months, Energy Amount
+        2] : 0.7, ? !!python/tuple [Price 3, 6 Months, Energy Amount 3] : 0.57, ? !!python/tuple [Price 3, 6 Months,
+      Energy Amount 4] : 0.44, ? !!python/tuple [Price 3, 6 Months, Energy Amount 5] : 0.13, ? !!python/tuple [
+      Price 4, 1 Month, Energy Amount 1] : 0.45, ? !!python/tuple [Price 4, 1 Month, Energy Amount
+        2] : 0.32, ? !!python/tuple [Price 4, 1 Month, Energy Amount 3] : 0.21, ? !!python/tuple [Price 4, 1 Month,
+      Energy Amount 4] : 0.14, ? !!python/tuple [Price 4, 1 Month, Energy Amount 5] : 0.02, ? !!python/tuple [Price
+        4, 1 Year, Energy Amount 1] : 0.8, ? !!python/tuple [Price 4, 1 Year, Energy Amount 2] : 0.69,
+    ? !!python/tuple [Price 4, 1 Year, Energy Amount 3] : 0.56, ? !!python/tuple [Price 4, 1 Year, Energy Amount
+        4] : 0.43, ? !!python/tuple [Price 4, 1 Year, Energy Amount 5] : 0.12, ? !!python/tuple [Price 4, 2 Years,
+      Energy Amount 1] : 0.63, ? !!python/tuple [Price 4, 2 Years, Energy Amount 2] : 0.49, ? !!python/tuple [Price
+        4, 2 Years, Energy Amount 3] : 0.37, ? !!python/tuple [Price 4, 2 Years, Energy Amount 4]
+    : 0.26, ? !!python/tuple [Price 4, 2 Years, Energy Amount 5] : 0.06, ? !!python/tuple [Price 4, 5 Years, Energy
+        Amount 1] : 0.35, ? !!python/tuple [Price 4, 5 Years, Energy Amount 2] : 0.24, ? !!python/tuple [Price 4,
+      5 Years, Energy Amount 3] : 0.15, ? !!python/tuple [Price 4, 5 Years, Energy Amount 4] : 0.1,
+    ? !!python/tuple [Price 4, 5 Years, Energy Amount 5] : 0.01, ? !!python/tuple [Price 4, 6 Months, Energy Amount
+        1] : 0.54, ? !!python/tuple [Price 4, 6 Months, Energy Amount 2] : 0.41, ? !!python/tuple [Price 4, 6 Months,
+      Energy Amount 3] : 0.28, ? !!python/tuple [Price 4, 6 Months, Energy Amount 4] : 0.19, ? !!python/tuple [
+      Price 4, 6 Months, Energy Amount 5] : 0.04}, name: SmartGridDomain_util2, reserved_value: 0.01,
+  type: MappingUtilityFunction}

@@ -1,0 +1,408 @@
+{default: null, mapping: {? !!python/tuple ['33%,33%,33%', Big, Big, Commercial] : 0.9330357142857143,
+    ? !!python/tuple ['33%,33%,33%', Big, Big, Farming] : 0.9933035714285714, ? !!python/tuple ['33%,33%,33%', Big,
+      Big, Housing] : 0.7410714285714286, ? !!python/tuple ['33%,33%,33%', Big, Big, Industrial]
+    : 0.9084821428571429, ? !!python/tuple ['33%,33%,33%', Big, Medium, Commercial] : 0.8727678571428571,
+    ? !!python/tuple ['33%,33%,33%', Big, Medium, Farming] : 0.9776785714285714, ? !!python/tuple ['33%,33%,33%',
+      Big, Medium, Housing] : 0.6183035714285714, ? !!python/tuple ['33%,33%,33%', Big, Medium, Industrial]
+    : 0.8325892857142857, ? !!python/tuple ['33%,33%,33%', Big, None, Commercial] : 0.53125, ? !!python/tuple [
+      '33%,33%,33%', Big, None, Farming] : 0.8125, ? !!python/tuple ['33%,33%,33%', Big, None, Housing]
+    : 0.24553571428571427, ? !!python/tuple ['33%,33%,33%', Big, None, Industrial] : 0.4799107142857143,
+    ? !!python/tuple ['33%,33%,33%', Big, Small, Commercial] : 0.6897321428571429, ? !!python/tuple ['33%,33%,33%',
+      Big, Small, Farming] : 0.9040178571428571, ? !!python/tuple ['33%,33%,33%', Big, Small, Housing]
+    : 0.38839285714285715, ? !!python/tuple ['33%,33%,33%', Big, Small, Industrial] : 0.6383928571428571,
+    ? !!python/tuple ['33%,33%,33%', Medium, Big, Commercial] : 0.8861607142857143, ? !!python/tuple ['33%,33%,33%',
+      Medium, Big, Farming] : 0.9799107142857143, ? !!python/tuple ['33%,33%,33%', Medium, Big, Housing]
+    : 0.6450892857142857, ? !!python/tuple ['33%,33%,33%', Medium, Big, Industrial] : 0.8549107142857143,
+    ? !!python/tuple ['33%,33%,33%', Medium, Medium, Commercial] : 0.8035714285714286, ? !!python/tuple ['33%,33%,33%',
+      Medium, Medium, Farming] : 0.9508928571428571, ? !!python/tuple ['33%,33%,33%', Medium, Medium,
+      Housing] : 0.5111607142857143, ? !!python/tuple ['33%,33%,33%', Medium, Medium, Industrial]
+    : 0.7544642857142857, ? !!python/tuple ['33%,33%,33%', Medium, None, Commercial] : 0.42410714285714285,
+    ? !!python/tuple ['33%,33%,33%', Medium, None, Farming] : 0.7232142857142857, ? !!python/tuple ['33%,33%,33%',
+      Medium, None, Housing] : 0.15848214285714285, ? !!python/tuple ['33%,33%,33%', Medium, None,
+      Industrial] : 0.375, ? !!python/tuple ['33%,33%,33%', Medium, Small, Commercial] : 0.59375,
+    ? !!python/tuple ['33%,33%,33%', Medium, Small, Farming] : 0.84375, ? !!python/tuple ['33%,33%,33%', Medium,
+      Small, Housing] : 0.2857142857142857, ? !!python/tuple ['33%,33%,33%', Medium, Small, Industrial]
+    : 0.5401785714285714, ? !!python/tuple ['33%,33%,33%', None, Big, Commercial] : 0.6049107142857143,
+    ? !!python/tuple ['33%,33%,33%', None, Big, Farming] : 0.8504464285714286, ? !!python/tuple ['33%,33%,33%',
+      None, Big, Housing] : 0.29910714285714285, ? !!python/tuple ['33%,33%,33%', None, Big, Industrial]
+    : 0.5513392857142857, ? !!python/tuple ['33%,33%,33%', None, Medium, Commercial] : 0.46651785714285715,
+    ? !!python/tuple ['33%,33%,33%', None, Medium, Farming] : 0.75, ? !!python/tuple ['33%,33%,33%', None, Medium,
+      Housing] : 0.18526785714285715, ? !!python/tuple ['33%,33%,33%', None, Medium, Industrial]
+    : 0.40401785714285715, ? !!python/tuple ['33%,33%,33%', None, None, Commercial] : 0.13169642857142858,
+    ? !!python/tuple ['33%,33%,33%', None, None, Farming] : 0.36830357142857145, ? !!python/tuple ['33%,33%,33%',
+      None, None, Housing] : 0.024553571428571428, ? !!python/tuple ['33%,33%,33%', None, None, Industrial]
+    : 0.09821428571428571, ? !!python/tuple ['33%,33%,33%', None, Small, Commercial] : 0.24107142857142858,
+    ? !!python/tuple ['33%,33%,33%', None, Small, Farming] : 0.5290178571428571, ? !!python/tuple ['33%,33%,33%',
+      None, Small, Housing] : 0.06473214285714286, ? !!python/tuple ['33%,33%,33%', None, Small,
+      Industrial] : 0.19866071428571427, ? !!python/tuple ['33%,33%,33%', Small, Big, Commercial]
+    : 0.8214285714285714, ? !!python/tuple ['33%,33%,33%', Small, Big, Farming] : 0.9620535714285714,
+    ? !!python/tuple ['33%,33%,33%', Small, Big, Housing] : 0.5558035714285714, ? !!python/tuple ['33%,33%,33%',
+      Small, Big, Industrial] : 0.7879464285714286, ? !!python/tuple ['33%,33%,33%', Small, Medium,
+      Commercial] : 0.7142857142857143, ? !!python/tuple ['33%,33%,33%', Small, Medium, Farming]
+    : 0.9196428571428571, ? !!python/tuple ['33%,33%,33%', Small, Medium, Housing] : 0.40848214285714285,
+    ? !!python/tuple ['33%,33%,33%', Small, Medium, Industrial] : 0.6674107142857143, ? !!python/tuple ['33%,33%,33%',
+      Small, None, Commercial] : 0.33035714285714285, ? !!python/tuple ['33%,33%,33%', Small, None,
+      Farming] : 0.6294642857142857, ? !!python/tuple ['33%,33%,33%', Small, None, Housing] : 0.10267857142857142,
+    ? !!python/tuple ['33%,33%,33%', Small, None, Industrial] : 0.2767857142857143, ? !!python/tuple ['33%,33%,33%',
+      Small, Small, Commercial] : 0.484375, ? !!python/tuple ['33%,33%,33%', Small, Small, Farming]
+    : 0.7745535714285714, ? !!python/tuple ['33%,33%,33%', Small, Small, Housing] : 0.20982142857142858,
+    ? !!python/tuple ['33%,33%,33%', Small, Small, Industrial] : 0.43526785714285715, ? !!python/tuple [all to one(cons.
+        comp.), Big, Big, Commercial] : 0.8928571428571429, ? !!python/tuple [all to one(cons. comp.),
+      Big, Big, Farming] : 0.984375, ? !!python/tuple [all to one(cons. comp.), Big, Big, Housing]
+    : 0.6540178571428571, ? !!python/tuple [all to one(cons. comp.), Big, Big, Industrial] : 0.8616071428571429,
+    ? !!python/tuple [all to one(cons. comp.), Big, Medium, Commercial] : 0.8102678571428571, ? !!python/tuple [
+      all to one(cons. comp.), Big, Medium, Farming] : 0.9553571428571429, ? !!python/tuple [all
+        to one(cons. comp.), Big, Medium, Housing] : 0.5178571428571429, ? !!python/tuple [all to
+        one(cons. comp.), Big, Medium, Industrial] : 0.7611607142857143, ? !!python/tuple [all to
+        one(cons. comp.), Big, None, Commercial] : 0.43973214285714285, ? !!python/tuple [all to
+        one(cons. comp.), Big, None, Farming] : 0.7299107142857143, ? !!python/tuple [all to one(cons.
+        comp.), Big, None, Housing] : 0.171875, ? !!python/tuple [all to one(cons. comp.), Big, None,
+      Industrial] : 0.38169642857142855, ? !!python/tuple [all to one(cons. comp.), Big, Small, Commercial]
+    : 0.6026785714285714, ? !!python/tuple [all to one(cons. comp.), Big, Small, Farming] : 0.8482142857142857,
+    ? !!python/tuple [all to one(cons. comp.), Big, Small, Housing] : 0.296875, ? !!python/tuple [all to one(cons.
+        comp.), Big, Small, Industrial] : 0.546875, ? !!python/tuple [all to one(cons. comp.), Medium,
+      Big, Commercial] : 0.828125, ? !!python/tuple [all to one(cons. comp.), Medium, Big, Farming]
+    : 0.9665178571428571, ? !!python/tuple [all to one(cons. comp.), Medium, Big, Housing] : 0.5625,
+    ? !!python/tuple [all to one(cons. comp.), Medium, Big, Industrial] : 0.7946428571428571, ? !!python/tuple [
+      all to one(cons. comp.), Medium, Medium, Commercial] : 0.7209821428571429, ? !!python/tuple [
+      all to one(cons. comp.), Medium, Medium, Farming] : 0.9241071428571429, ? !!python/tuple [
+      all to one(cons. comp.), Medium, Medium, Housing] : 0.41294642857142855, ? !!python/tuple [
+      all to one(cons. comp.), Medium, Medium, Industrial] : 0.6741071428571429, ? !!python/tuple [
+      all to one(cons. comp.), Medium, None, Commercial] : 0.3392857142857143, ? !!python/tuple [
+      all to one(cons. comp.), Medium, None, Farming] : 0.6361607142857143, ? !!python/tuple [all
+        to one(cons. comp.), Medium, None, Housing] : 0.10714285714285714, ? !!python/tuple [all
+        to one(cons. comp.), Medium, None, Industrial] : 0.28348214285714285, ? !!python/tuple [
+      all to one(cons. comp.), Medium, Small, Commercial] : 0.49330357142857145, ? !!python/tuple [
+      all to one(cons. comp.), Medium, Small, Farming] : 0.7790178571428571, ? !!python/tuple [all
+        to one(cons. comp.), Medium, Small, Housing] : 0.21651785714285715, ? !!python/tuple [all
+        to one(cons. comp.), Medium, Small, Industrial] : 0.4486607142857143, ? !!python/tuple [
+      all to one(cons. comp.), None, Big, Commercial] : 0.5022321428571429, ? !!python/tuple [all
+        to one(cons. comp.), None, Big, Farming] : 0.7857142857142857, ? !!python/tuple [all to one(cons.
+        comp.), None, Big, Housing] : 0.22767857142857142, ? !!python/tuple [all to one(cons. comp.),
+      None, Big, Industrial] : 0.4575892857142857, ? !!python/tuple [all to one(cons. comp.), None,
+      Medium, Commercial] : 0.359375, ? !!python/tuple [all to one(cons. comp.), None, Medium, Farming]
+    : 0.6651785714285714, ? !!python/tuple [all to one(cons. comp.), None, Medium, Housing] : 0.125,
+    ? !!python/tuple [all to one(cons. comp.), None, Medium, Industrial] : 0.3169642857142857, ? !!python/tuple [
+      all to one(cons. comp.), None, None, Commercial] : 0.08705357142857142, ? !!python/tuple [
+      all to one(cons. comp.), None, None, Farming] : 0.27455357142857145, ? !!python/tuple [all
+        to one(cons. comp.), None, None, Housing] : 0.011160714285714286, ? !!python/tuple [all to
+        one(cons. comp.), None, None, Industrial] : 0.0625, ? !!python/tuple [all to one(cons. comp.),
+      None, Small, Commercial] : 0.16741071428571427, ? !!python/tuple [all to one(cons. comp.),
+      None, Small, Farming] : 0.43080357142857145, ? !!python/tuple [all to one(cons. comp.), None,
+      Small, Housing] : 0.04017857142857143, ? !!python/tuple [all to one(cons. comp.), None, Small,
+      Industrial] : 0.140625, ? !!python/tuple [all to one(cons. comp.), Small, Big, Commercial]
+    : 0.7455357142857143, ? !!python/tuple [all to one(cons. comp.), Small, Big, Farming] : 0.9375,
+    ? !!python/tuple [all to one(cons. comp.), Small, Big, Housing] : 0.46205357142857145, ? !!python/tuple [all
+        to one(cons. comp.), Small, Big, Industrial] : 0.703125, ? !!python/tuple [all to one(cons.
+        comp.), Small, Medium, Commercial] : 0.6227678571428571, ? !!python/tuple [all to one(cons.
+        comp.), Small, Medium, Farming] : 0.8772321428571429, ? !!python/tuple [all to one(cons.
+        comp.), Small, Medium, Housing] : 0.32142857142857145, ? !!python/tuple [all to one(cons.
+        comp.), Small, Medium, Industrial] : 0.578125, ? !!python/tuple [all to one(cons. comp.),
+      Small, None, Commercial] : 0.25, ? !!python/tuple [all to one(cons. comp.), Small, None, Farming]
+    : 0.5357142857142857, ? !!python/tuple [all to one(cons. comp.), Small, None, Housing] : 0.06919642857142858,
+    ? !!python/tuple [all to one(cons. comp.), Small, None, Industrial] : 0.20535714285714285, ? !!python/tuple [
+      all to one(cons. comp.), Small, Small, Commercial] : 0.39285714285714285, ? !!python/tuple [
+      all to one(cons. comp.), Small, Small, Farming] : 0.6941964285714286, ? !!python/tuple [all
+        to one(cons. comp.), Small, Small, Housing] : 0.14732142857142858, ? !!python/tuple [all
+        to one(cons. comp.), Small, Small, Industrial] : 0.34375, ? !!python/tuple [all to one(farmer),
+      Big, Big, Commercial] : 0.9732142857142857, ? !!python/tuple [all to one(farmer), Big, Big,
+      Farming] : 1.0, ? !!python/tuple [all to one(farmer), Big, Big, Housing] : 0.8526785714285714,
+    ? !!python/tuple [all to one(farmer), Big, Big, Industrial] : 0.9598214285714286, ? !!python/tuple [all to one(farmer),
+      Big, Medium, Commercial] : 0.9397321428571429, ? !!python/tuple [all to one(farmer), Big, Medium,
+      Farming] : 0.9955357142857143, ? !!python/tuple [all to one(farmer), Big, Medium, Housing]
+    : 0.7522321428571429, ? !!python/tuple [all to one(farmer), Big, Medium, Industrial] : 0.9174107142857143,
+    ? !!python/tuple [all to one(farmer), Big, None, Commercial] : 0.6830357142857143, ? !!python/tuple [all to
+        one(farmer), Big, None, Farming] : 0.9017857142857143, ? !!python/tuple [all to one(farmer),
+      Big, None, Housing] : 0.37276785714285715, ? !!python/tuple [all to one(farmer), Big, None,
+      Industrial] : 0.6272321428571429, ? !!python/tuple [all to one(farmer), Big, Small, Commercial]
+    : 0.8147321428571429, ? !!python/tuple [all to one(farmer), Big, Small, Farming] : 0.9575892857142857,
+    ? !!python/tuple [all to one(farmer), Big, Small, Housing] : 0.5379464285714286, ? !!python/tuple [all to one(farmer),
+      Big, Small, Industrial] : 0.7700892857142857, ? !!python/tuple [all to one(farmer), Medium,
+      Big, Commercial] : 0.9441964285714286, ? !!python/tuple [all to one(farmer), Medium, Big, Farming]
+    : 0.9977678571428571, ? !!python/tuple [all to one(farmer), Medium, Big, Housing] : 0.78125,
+    ? !!python/tuple [all to one(farmer), Medium, Big, Industrial] : 0.9308035714285714, ? !!python/tuple [all to
+        one(farmer), Medium, Medium, Commercial] : 0.8950892857142857, ? !!python/tuple [all to one(farmer),
+      Medium, Medium, Farming] : 0.9866071428571429, ? !!python/tuple [all to one(farmer), Medium,
+      Medium, Housing] : 0.6607142857142857, ? !!python/tuple [all to one(farmer), Medium, Medium,
+      Industrial] : 0.8705357142857143, ? !!python/tuple [all to one(farmer), Medium, None, Commercial]
+    : 0.5870535714285714, ? !!python/tuple [all to one(farmer), Medium, None, Farming] : 0.8415178571428571,
+    ? !!python/tuple [all to one(farmer), Medium, None, Housing] : 0.2700892857142857, ? !!python/tuple [all to
+        one(farmer), Medium, None, Industrial] : 0.5267857142857143, ? !!python/tuple [all to one(farmer),
+      Medium, Small, Commercial] : 0.7254464285714286, ? !!python/tuple [all to one(farmer), Medium,
+      Small, Farming] : 0.9263392857142857, ? !!python/tuple [all to one(farmer), Medium, Small,
+      Housing] : 0.4263392857142857, ? !!python/tuple [all to one(farmer), Medium, Small, Industrial]
+    : 0.6852678571428571, ? !!python/tuple [all to one(farmer), None, Big, Commercial] : 0.734375,
+    ? !!python/tuple [all to one(farmer), None, Big, Farming] : 0.9285714285714286, ? !!python/tuple [all to one(farmer),
+      None, Big, Housing] : 0.44419642857142855, ? !!python/tuple [all to one(farmer), None, Big,
+      Industrial] : 0.6964285714285714, ? !!python/tuple [all to one(farmer), None, Medium, Commercial]
+    : 0.6138392857142857, ? !!python/tuple [all to one(farmer), None, Medium, Farming] : 0.8683035714285714,
+    ? !!python/tuple [all to one(farmer), None, Medium, Housing] : 0.3125, ? !!python/tuple [all to one(farmer),
+      None, Medium, Industrial] : 0.5714285714285714, ? !!python/tuple [all to one(farmer), None,
+      None, Commercial] : 0.23883928571428573, ? !!python/tuple [all to one(farmer), None, None,
+      Farming] : 0.5245535714285714, ? !!python/tuple [all to one(farmer), None, None, Housing] : 0.05803571428571429,
+    ? !!python/tuple [all to one(farmer), None, None, Industrial] : 0.19419642857142858, ? !!python/tuple [all to
+        one(farmer), None, Small, Commercial] : 0.3705357142857143, ? !!python/tuple [all to one(farmer),
+      None, Small, Farming] : 0.6808035714285714, ? !!python/tuple [all to one(farmer), None, Small,
+      Housing] : 0.13392857142857142, ? !!python/tuple [all to one(farmer), None, Small, Industrial]
+    : 0.32589285714285715, ? !!python/tuple [all to one(farmer), Small, Big, Commercial] : 0.90625,
+    ? !!python/tuple [all to one(farmer), Small, Big, Farming] : 0.9888392857142857, ? !!python/tuple [all to one(farmer),
+      Small, Big, Housing] : 0.6986607142857143, ? !!python/tuple [all to one(farmer), Small, Big,
+      Industrial] : 0.8839285714285714, ? !!python/tuple [all to one(farmer), Small, Medium, Commercial]
+    : 0.8303571428571429, ? !!python/tuple [all to one(farmer), Small, Medium, Farming] : 0.96875,
+    ? !!python/tuple [all to one(farmer), Small, Medium, Housing] : 0.5736607142857143, ? !!python/tuple [all to
+        one(farmer), Small, Medium, Industrial] : 0.8013392857142857, ? !!python/tuple [all to one(farmer),
+      Small, None, Commercial] : 0.47544642857142855, ? !!python/tuple [all to one(farmer), Small,
+      None, Farming] : 0.7678571428571429, ? !!python/tuple [all to one(farmer), Small, None, Housing]
+    : 0.19642857142857142, ? !!python/tuple [all to one(farmer), Small, None, Industrial] : 0.421875,
+    ? !!python/tuple [all to one(farmer), Small, Small, Commercial] : 0.6316964285714286, ? !!python/tuple [all
+        to one(farmer), Small, Small, Farming] : 0.8794642857142857, ? !!python/tuple [all to one(farmer),
+      Small, Small, Housing] : 0.3325892857142857, ? !!python/tuple [all to one(farmer), Small, Small,
+      Industrial] : 0.5892857142857143, ? !!python/tuple [all to one(municipality), Big, Big, Commercial]
+    : 0.7098214285714286, ? !!python/tuple [all to one(municipality), Big, Big, Farming] : 0.9151785714285714,
+    ? !!python/tuple [all to one(municipality), Big, Big, Housing] : 0.4017857142857143, ? !!python/tuple [all to
+        one(municipality), Big, Big, Industrial] : 0.6584821428571429, ? !!python/tuple [all to one(municipality),
+      Big, Medium, Commercial] : 0.5848214285714286, ? !!python/tuple [all to one(municipality),
+      Big, Medium, Farming] : 0.8392857142857143, ? !!python/tuple [all to one(municipality), Big,
+      Medium, Housing] : 0.26785714285714285, ? !!python/tuple [all to one(municipality), Big, Medium,
+      Industrial] : 0.5223214285714286, ? !!python/tuple [all to one(municipality), Big, None, Commercial]
+    : 0.22321428571428573, ? !!python/tuple [all to one(municipality), Big, None, Farming] : 0.4955357142857143,
+    ? !!python/tuple [all to one(municipality), Big, None, Housing] : 0.05357142857142857, ? !!python/tuple [all
+        to one(municipality), Big, None, Industrial] : 0.17857142857142858, ? !!python/tuple [all
+        to one(municipality), Big, Small, Commercial] : 0.35044642857142855, ? !!python/tuple [all
+        to one(municipality), Big, Small, Farming] : 0.6473214285714286, ? !!python/tuple [all to
+        one(municipality), Big, Small, Housing] : 0.11830357142857142, ? !!python/tuple [all to one(municipality),
+      Big, Small, Industrial] : 0.30357142857142855, ? !!python/tuple [all to one(municipality),
+      Medium, Big, Commercial] : 0.6116071428571429, ? !!python/tuple [all to one(municipality),
+      Medium, Big, Farming] : 0.8660714285714286, ? !!python/tuple [all to one(municipality), Medium,
+      Big, Housing] : 0.31026785714285715, ? !!python/tuple [all to one(municipality), Medium, Big,
+      Industrial] : 0.5691964285714286, ? !!python/tuple [all to one(municipality), Medium, Medium,
+      Commercial] : 0.4732142857142857, ? !!python/tuple [all to one(municipality), Medium, Medium,
+      Farming] : 0.765625, ? !!python/tuple [all to one(municipality), Medium, Medium, Housing] : 0.19196428571428573,
+    ? !!python/tuple [all to one(municipality), Medium, Medium, Industrial] : 0.41964285714285715,
+    ? !!python/tuple [all to one(municipality), Medium, None, Commercial] : 0.14955357142857142,
+    ? !!python/tuple [all to one(municipality), Medium, None, Farming] : 0.3950892857142857, ? !!python/tuple [
+      all to one(municipality), Medium, None, Housing] : 0.03125, ? !!python/tuple [all to one(municipality),
+      Medium, None, Industrial] : 0.11383928571428571, ? !!python/tuple [all to one(municipality),
+      Medium, Small, Commercial] : 0.2611607142857143, ? !!python/tuple [all to one(municipality),
+      Medium, Small, Farming] : 0.5580357142857143, ? !!python/tuple [all to one(municipality), Medium,
+      Small, Housing] : 0.078125, ? !!python/tuple [all to one(municipality), Medium, Small, Industrial]
+    : 0.22991071428571427, ? !!python/tuple [all to one(municipality), None, Big, Commercial] : 0.26339285714285715,
+    ? !!python/tuple [all to one(municipality), None, Big, Farming] : 0.5647321428571429, ? !!python/tuple [all
+        to one(municipality), None, Big, Housing] : 0.08035714285714286, ? !!python/tuple [all to
+        one(municipality), None, Big, Industrial] : 0.23214285714285715, ? !!python/tuple [all to
+        one(municipality), None, Medium, Commercial] : 0.15625, ? !!python/tuple [all to one(municipality),
+      None, Medium, Farming] : 0.41517857142857145, ? !!python/tuple [all to one(municipality), None,
+      Medium, Housing] : 0.033482142857142856, ? !!python/tuple [all to one(municipality), None,
+      Medium, Industrial] : 0.12723214285714285, ? !!python/tuple [all to one(municipality), None,
+      None, Commercial] : 0.022321428571428572, ? !!python/tuple [all to one(municipality), None,
+      None, Farming] : 0.109375, ? !!python/tuple [all to one(municipality), None, None, Housing]
+    : 0.002232142857142857, ? !!python/tuple [all to one(municipality), None, None, Industrial] : 0.013392857142857142,
+    ? !!python/tuple [all to one(municipality), None, Small, Commercial] : 0.05133928571428571, ? !!python/tuple [
+      all to one(municipality), None, Small, Farming] : 0.21875, ? !!python/tuple [all to one(municipality),
+      None, Small, Housing] : 0.006696428571428571, ? !!python/tuple [all to one(municipality), None,
+      Small, Industrial] : 0.04241071428571429, ? !!python/tuple [all to one(municipality), Small,
+      Big, Commercial] : 0.5089285714285714, ? !!python/tuple [all to one(municipality), Small, Big,
+      Farming] : 0.7991071428571429, ? !!python/tuple [all to one(municipality), Small, Big, Housing]
+    : 0.234375, ? !!python/tuple [all to one(municipality), Small, Big, Industrial] : 0.4642857142857143,
+    ? !!python/tuple [all to one(municipality), Small, Medium, Commercial] : 0.36607142857142855,
+    ? !!python/tuple [all to one(municipality), Small, Medium, Farming] : 0.6785714285714286, ? !!python/tuple [
+      all to one(municipality), Small, Medium, Housing] : 0.12946428571428573, ? !!python/tuple [
+      all to one(municipality), Small, Medium, Industrial] : 0.3236607142857143, ? !!python/tuple [
+      all to one(municipality), Small, None, Commercial] : 0.09598214285714286, ? !!python/tuple [
+      all to one(municipality), Small, None, Farming] : 0.2924107142857143, ? !!python/tuple [all
+        to one(municipality), Small, None, Housing] : 0.017857142857142856, ? !!python/tuple [all
+        to one(municipality), Small, None, Industrial] : 0.07366071428571429, ? !!python/tuple [
+      all to one(municipality), Small, Small, Commercial] : 0.18303571428571427, ? !!python/tuple [
+      all to one(municipality), Small, Small, Farming] : 0.453125, ? !!python/tuple [all to one(municipality),
+      Small, Small, Housing] : 0.044642857142857144, ? !!python/tuple [all to one(municipality),
+      Small, Small, Industrial] : 0.15178571428571427, ? !!python/tuple [all to two(farmer and cons.
+        comp.), Big, Big, Commercial] : 0.9107142857142857, ? !!python/tuple [all to two(farmer and
+        cons. comp.), Big, Big, Farming] : 0.9910714285714286, ? !!python/tuple [all to two(farmer
+        and cons. comp.), Big, Big, Housing] : 0.7053571428571429, ? !!python/tuple [all to two(farmer
+        and cons. comp.), Big, Big, Industrial] : 0.8883928571428571, ? !!python/tuple [all to two(farmer
+        and cons. comp.), Big, Medium, Commercial] : 0.8348214285714286, ? !!python/tuple [all to
+        two(farmer and cons. comp.), Big, Medium, Farming] : 0.9709821428571429, ? !!python/tuple [
+      all to two(farmer and cons. comp.), Big, Medium, Housing] : 0.5803571428571429,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, Medium, Industrial] : 0.8058035714285714,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, None, Commercial] : 0.48214285714285715,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, None, Farming] : 0.7723214285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, None, Housing] : 0.20758928571428573,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, None, Industrial] : 0.4330357142857143,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, Small, Commercial] : 0.640625, ? !!python/tuple [
+      all to two(farmer and cons. comp.), Big, Small, Farming] : 0.8816964285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, Small, Housing] : 0.34598214285714285,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Big, Small, Industrial] : 0.5959821428571429,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Big, Commercial] : 0.8571428571428571,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Big, Farming] : 0.9754464285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Big, Housing] : 0.6071428571428571,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Big, Industrial] : 0.8236607142857143,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Medium, Commercial] : 0.7566964285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Medium, Farming] : 0.9419642857142857,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Medium, Housing] : 0.46875, ? !!python/tuple [
+      all to two(farmer and cons. comp.), Medium, Medium, Industrial] : 0.7165178571428571,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, None, Commercial] : 0.37723214285714285,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, None, Farming] : 0.6875, ? !!python/tuple [all
+        to two(farmer and cons. comp.), Medium, None, Housing] : 0.13616071428571427,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, None, Industrial] : 0.33482142857142855,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Small, Commercial] : 0.5424107142857143,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Small, Farming] : 0.8169642857142857,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Small, Housing] : 0.25223214285714285,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Medium, Small, Industrial] : 0.48660714285714285,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Big, Commercial] : 0.5535714285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Big, Farming] : 0.8191964285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Big, Housing] : 0.25892857142857145,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Big, Industrial] : 0.49776785714285715,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Medium, Commercial] : 0.40625, ? !!python/tuple [
+      all to two(farmer and cons. comp.), None, Medium, Farming] : 0.7120535714285714,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Medium, Housing] : 0.15401785714285715,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Medium, Industrial] : 0.3549107142857143,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, None, Commercial] : 0.10044642857142858,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, None, Farming] : 0.328125, ? !!python/tuple [all
+        to two(farmer and cons. comp.), None, None, Housing] : 0.020089285714285716,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, None, Industrial] : 0.08258928571428571,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Small, Commercial] : 0.20089285714285715,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Small, Farming] : 0.47767857142857145,
+    ? !!python/tuple [all to two(farmer and cons. comp.), None, Small, Housing] : 0.046875, ? !!python/tuple [all
+        to two(farmer and cons. comp.), None, Small, Industrial] : 0.16071428571428573,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Big, Commercial] : 0.7901785714285714,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Big, Farming] : 0.9464285714285714,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Big, Housing] : 0.5044642857142857,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Big, Industrial] : 0.7388392857142857,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Medium, Commercial] : 0.6696428571428571,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Medium, Farming] : 0.8973214285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Medium, Housing] : 0.36160714285714285,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Medium, Industrial] : 0.6160714285714286,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, None, Commercial] : 0.27901785714285715,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, None, Farming] : 0.5915178571428571,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, None, Housing] : 0.08928571428571429,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, None, Industrial] : 0.24330357142857142,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Small, Commercial] : 0.4419642857142857,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Small, Farming] : 0.7321428571428571,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Small, Housing] : 0.17410714285714285,
+    ? !!python/tuple [all to two(farmer and cons. comp.), Small, Small, Industrial] : 0.38392857142857145,
+    ? !!python/tuple [all to two(farmer and mun.), Big, Big, Commercial] : 0.8928571428571429, ? !!python/tuple [
+      all to two(farmer and mun.), Big, Big, Farming] : 0.984375, ? !!python/tuple [all to two(farmer
+        and mun.), Big, Big, Housing] : 0.6540178571428571, ? !!python/tuple [all to two(farmer and
+        mun.), Big, Big, Industrial] : 0.8616071428571429, ? !!python/tuple [all to two(farmer and
+        mun.), Big, Medium, Commercial] : 0.8102678571428571, ? !!python/tuple [all to two(farmer
+        and mun.), Big, Medium, Farming] : 0.9553571428571429, ? !!python/tuple [all to two(farmer
+        and mun.), Big, Medium, Housing] : 0.5178571428571429, ? !!python/tuple [all to two(farmer
+        and mun.), Big, Medium, Industrial] : 0.7611607142857143, ? !!python/tuple [all to two(farmer
+        and mun.), Big, None, Commercial] : 0.43973214285714285, ? !!python/tuple [all to two(farmer
+        and mun.), Big, None, Farming] : 0.7299107142857143, ? !!python/tuple [all to two(farmer
+        and mun.), Big, None, Housing] : 0.171875, ? !!python/tuple [all to two(farmer and mun.),
+      Big, None, Industrial] : 0.38169642857142855, ? !!python/tuple [all to two(farmer and mun.),
+      Big, Small, Commercial] : 0.6026785714285714, ? !!python/tuple [all to two(farmer and mun.),
+      Big, Small, Farming] : 0.8482142857142857, ? !!python/tuple [all to two(farmer and mun.), Big,
+      Small, Housing] : 0.296875, ? !!python/tuple [all to two(farmer and mun.), Big, Small, Industrial]
+    : 0.546875, ? !!python/tuple [all to two(farmer and mun.), Medium, Big, Commercial] : 0.828125,
+    ? !!python/tuple [all to two(farmer and mun.), Medium, Big, Farming] : 0.9665178571428571, ? !!python/tuple [
+      all to two(farmer and mun.), Medium, Big, Housing] : 0.5625, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Big, Industrial] : 0.7946428571428571, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Medium, Commercial] : 0.7209821428571429, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Medium, Farming] : 0.9241071428571429, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Medium, Housing] : 0.41294642857142855, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Medium, Industrial] : 0.6741071428571429, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, None, Commercial] : 0.3392857142857143, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, None, Farming] : 0.6361607142857143, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, None, Housing] : 0.10714285714285714, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, None, Industrial] : 0.28348214285714285, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Small, Commercial] : 0.49330357142857145, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Small, Farming] : 0.7790178571428571, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Small, Housing] : 0.21651785714285715, ? !!python/tuple [all to two(farmer
+        and mun.), Medium, Small, Industrial] : 0.4486607142857143, ? !!python/tuple [all to two(farmer
+        and mun.), None, Big, Commercial] : 0.5022321428571429, ? !!python/tuple [all to two(farmer
+        and mun.), None, Big, Farming] : 0.7857142857142857, ? !!python/tuple [all to two(farmer
+        and mun.), None, Big, Housing] : 0.22767857142857142, ? !!python/tuple [all to two(farmer
+        and mun.), None, Big, Industrial] : 0.4575892857142857, ? !!python/tuple [all to two(farmer
+        and mun.), None, Medium, Commercial] : 0.359375, ? !!python/tuple [all to two(farmer and
+        mun.), None, Medium, Farming] : 0.6651785714285714, ? !!python/tuple [all to two(farmer and
+        mun.), None, Medium, Housing] : 0.125, ? !!python/tuple [all to two(farmer and mun.), None,
+      Medium, Industrial] : 0.3169642857142857, ? !!python/tuple [all to two(farmer and mun.), None,
+      None, Commercial] : 0.08705357142857142, ? !!python/tuple [all to two(farmer and mun.), None,
+      None, Farming] : 0.27455357142857145, ? !!python/tuple [all to two(farmer and mun.), None,
+      None, Housing] : 0.011160714285714286, ? !!python/tuple [all to two(farmer and mun.), None,
+      None, Industrial] : 0.0625, ? !!python/tuple [all to two(farmer and mun.), None, Small, Commercial]
+    : 0.16741071428571427, ? !!python/tuple [all to two(farmer and mun.), None, Small, Farming] : 0.43080357142857145,
+    ? !!python/tuple [all to two(farmer and mun.), None, Small, Housing] : 0.04017857142857143, ? !!python/tuple [
+      all to two(farmer and mun.), None, Small, Industrial] : 0.140625, ? !!python/tuple [all to
+        two(farmer and mun.), Small, Big, Commercial] : 0.7455357142857143, ? !!python/tuple [all
+        to two(farmer and mun.), Small, Big, Farming] : 0.9375, ? !!python/tuple [all to two(farmer
+        and mun.), Small, Big, Housing] : 0.46205357142857145, ? !!python/tuple [all to two(farmer
+        and mun.), Small, Big, Industrial] : 0.703125, ? !!python/tuple [all to two(farmer and mun.),
+      Small, Medium, Commercial] : 0.6227678571428571, ? !!python/tuple [all to two(farmer and mun.),
+      Small, Medium, Farming] : 0.8772321428571429, ? !!python/tuple [all to two(farmer and mun.),
+      Small, Medium, Housing] : 0.32142857142857145, ? !!python/tuple [all to two(farmer and mun.),
+      Small, Medium, Industrial] : 0.578125, ? !!python/tuple [all to two(farmer and mun.), Small,
+      None, Commercial] : 0.25, ? !!python/tuple [all to two(farmer and mun.), Small, None, Farming]
+    : 0.5357142857142857, ? !!python/tuple [all to two(farmer and mun.), Small, None, Housing] : 0.06919642857142858,
+    ? !!python/tuple [all to two(farmer and mun.), Small, None, Industrial] : 0.20535714285714285,
+    ? !!python/tuple [all to two(farmer and mun.), Small, Small, Commercial] : 0.39285714285714285,
+    ? !!python/tuple [all to two(farmer and mun.), Small, Small, Farming] : 0.6941964285714286, ? !!python/tuple [
+      all to two(farmer and mun.), Small, Small, Housing] : 0.14732142857142858, ? !!python/tuple [
+      all to two(farmer and mun.), Small, Small, Industrial] : 0.34375, ? !!python/tuple [all to
+        two(mun. and cons. comp.), Big, Big, Commercial] : 0.796875, ? !!python/tuple [all to two(mun.
+        and cons. comp.), Big, Big, Farming] : 0.9486607142857143, ? !!python/tuple [all to two(mun.
+        and cons. comp.), Big, Big, Housing] : 0.5066964285714286, ? !!python/tuple [all to two(mun.
+        and cons. comp.), Big, Big, Industrial] : 0.7477678571428571, ? !!python/tuple [all to two(mun.
+        and cons. comp.), Big, Medium, Commercial] : 0.6763392857142857, ? !!python/tuple [all to
+        two(mun. and cons. comp.), Big, Medium, Farming] : 0.8995535714285714, ? !!python/tuple [
+      all to two(mun. and cons. comp.), Big, Medium, Housing] : 0.3638392857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Big, Medium, Industrial] : 0.625, ? !!python/tuple [all
+        to two(mun. and cons. comp.), Big, None, Commercial] : 0.29017857142857145,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Big, None, Farming] : 0.5982142857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Big, None, Housing] : 0.09375, ? !!python/tuple [all to
+        two(mun. and cons. comp.), Big, None, Industrial] : 0.2544642857142857, ? !!python/tuple [
+      all to two(mun. and cons. comp.), Big, Small, Commercial] : 0.45089285714285715,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Big, Small, Farming] : 0.7366071428571429,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Big, Small, Housing] : 0.18080357142857142,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Big, Small, Industrial] : 0.39732142857142855,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Big, Commercial] : 0.7075892857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Big, Farming] : 0.9129464285714286,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Big, Housing] : 0.39955357142857145,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Big, Industrial] : 0.65625, ? !!python/tuple [all
+        to two(mun. and cons. comp.), Medium, Medium, Commercial] : 0.5825892857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Medium, Farming] : 0.8370535714285714,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Medium, Housing] : 0.265625, ? !!python/tuple [
+      all to two(mun. and cons. comp.), Medium, Medium, Industrial] : 0.5200892857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, None, Commercial] : 0.21205357142857142,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, None, Farming] : 0.4888392857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, None, Housing] : 0.049107142857142856,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, None, Industrial] : 0.17633928571428573,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Small, Commercial] : 0.3482142857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Small, Farming] : 0.6428571428571429,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Small, Housing] : 0.11607142857142858,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Medium, Small, Industrial] : 0.3013392857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Big, Commercial] : 0.35267857142857145,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Big, Farming] : 0.6495535714285714,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Big, Housing] : 0.12053571428571429,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Big, Industrial] : 0.30580357142857145,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Medium, Commercial] : 0.23660714285714285,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Medium, Farming] : 0.5133928571428571,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Medium, Housing] : 0.05580357142857143,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Medium, Industrial] : 0.1875, ? !!python/tuple [all
+        to two(mun. and cons. comp.), None, None, Commercial] : 0.03571428571428571,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, None, Farming] : 0.16294642857142858,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, None, Housing] : 0.004464285714285714,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, None, Industrial] : 0.026785714285714284,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Small, Commercial] : 0.09151785714285714,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Small, Farming] : 0.28794642857142855,
+    ? !!python/tuple [all to two(mun. and cons. comp.), None, Small, Housing] : 0.015625, ? !!python/tuple [all
+        to two(mun. and cons. comp.), None, Small, Industrial] : 0.07142857142857142,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Big, Commercial] : 0.609375, ? !!python/tuple [all
+        to two(mun. and cons. comp.), Small, Big, Farming] : 0.8638392857142857, ? !!python/tuple [
+      all to two(mun. and cons. comp.), Small, Big, Housing] : 0.3080357142857143,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Big, Industrial] : 0.5669642857142857,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Medium, Commercial] : 0.47098214285714285,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Medium, Farming] : 0.7633928571428571,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Medium, Housing] : 0.18973214285714285,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Medium, Industrial] : 0.4174107142857143,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, None, Commercial] : 0.14285714285714285,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, None, Farming] : 0.3861607142857143,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, None, Housing] : 0.029017857142857144,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, None, Industrial] : 0.11160714285714286,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Small, Commercial] : 0.25669642857142855,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Small, Farming] : 0.5491071428571429,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Small, Housing] : 0.07589285714285714,
+    ? !!python/tuple [all to two(mun. and cons. comp.), Small, Small, Industrial] : 0.22098214285714285},
+  name: Group4_util6, reserved_value: 0.0, type: MappingUtilityFunction}

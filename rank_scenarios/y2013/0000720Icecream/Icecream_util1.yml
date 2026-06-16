@@ -1,0 +1,482 @@
+{default: null, mapping: {? !!python/tuple ['10', one, cup, Vanilla] : 0.29444444444444445, ? !!python/tuple ['10',
+      one, cup, caramel] : 0.8916666666666667, ? !!python/tuple ['10', one, cup, choco chips] : 0.5375,
+    ? !!python/tuple ['10', one, cup, chocolate] : 0.7388888888888889, ? !!python/tuple ['10', one, cup, cookie
+        and cream] : 0.5388888888888889, ? !!python/tuple ['10', one, cup, green tea] : 0.002777777777777778,
+    ? !!python/tuple ['10', one, cup, mint] : 0.09305555555555556, ? !!python/tuple ['10', one, cup, mocha] : 0.09444444444444444,
+    ? !!python/tuple ['10', one, cup, strawberry] : 0.4263888888888889, ? !!python/tuple ['10', one, sandwiched,
+      Vanilla] : 0.38472222222222224, ? !!python/tuple ['10', one, sandwiched, caramel] : 0.9402777777777778,
+    ? !!python/tuple ['10', one, sandwiched, choco chips] : 0.6555555555555556, ? !!python/tuple ['10', one, sandwiched,
+      chocolate] : 0.8291666666666667, ? !!python/tuple ['10', one, sandwiched, cookie and cream]
+    : 0.6569444444444444, ? !!python/tuple ['10', one, sandwiched, green tea] : 0.05138888888888889,
+    ? !!python/tuple ['10', one, sandwiched, mint] : 0.2111111111111111, ? !!python/tuple ['10', one, sandwiched,
+      mocha] : 0.2125, ? !!python/tuple ['10', one, sandwiched, strawberry] : 0.49583333333333335,
+    ? !!python/tuple ['10', one, standard, Vanilla] : 0.34305555555555556, ? !!python/tuple ['10', one, standard,
+      caramel] : 0.9125, ? !!python/tuple ['10', one, standard, choco chips] : 0.5930555555555556,
+    ? !!python/tuple ['10', one, standard, chocolate] : 0.7875, ? !!python/tuple ['10', one, standard, cookie and
+        cream] : 0.5944444444444444, ? !!python/tuple ['10', one, standard, green tea] : 0.02361111111111111,
+    ? !!python/tuple ['10', one, standard, mint] : 0.1486111111111111, ? !!python/tuple ['10', one, standard, mocha]
+    : 0.15, ? !!python/tuple ['10', one, standard, strawberry] : 0.46111111111111114, ? !!python/tuple ['10', one,
+      waffle, Vanilla] : 0.39861111111111114, ? !!python/tuple ['10', one, waffle, caramel] : 0.9541666666666667,
+    ? !!python/tuple ['10', one, waffle, choco chips] : 0.6833333333333333, ? !!python/tuple ['10', one, waffle,
+      chocolate] : 0.8430555555555556, ? !!python/tuple ['10', one, waffle, cookie and cream] : 0.6847222222222222,
+    ? !!python/tuple ['10', one, waffle, green tea] : 0.06527777777777778, ? !!python/tuple ['10', one, waffle,
+      mint] : 0.2388888888888889, ? !!python/tuple ['10', one, waffle, mocha] : 0.24027777777777778,
+    ? !!python/tuple ['10', one, waffle, strawberry] : 0.5097222222222222, ? !!python/tuple ['10', parfait, cup,
+      Vanilla] : 0.37083333333333335, ? !!python/tuple ['10', parfait, cup, caramel] : 0.9263888888888889,
+    ? !!python/tuple ['10', parfait, cup, choco chips] : 0.6277777777777778, ? !!python/tuple ['10', parfait, cup,
+      chocolate] : 0.8152777777777778, ? !!python/tuple ['10', parfait, cup, cookie and cream] : 0.6291666666666667,
+    ? !!python/tuple ['10', parfait, cup, green tea] : 0.0375, ? !!python/tuple ['10', parfait, cup, mint] : 0.18333333333333332,
+    ? !!python/tuple ['10', parfait, cup, mocha] : 0.18472222222222223, ? !!python/tuple ['10', parfait, cup, strawberry]
+    : 0.48194444444444445, ? !!python/tuple ['10', parfait, sandwiched, Vanilla] : 0.44722222222222224,
+    ? !!python/tuple ['10', parfait, sandwiched, caramel] : 0.9888888888888889, ? !!python/tuple ['10', parfait,
+      sandwiched, choco chips] : 0.7666666666666667, ? !!python/tuple ['10', parfait, sandwiched,
+      chocolate] : 0.8777777777777778, ? !!python/tuple ['10', parfait, sandwiched, cookie and cream]
+    : 0.7680555555555556, ? !!python/tuple ['10', parfait, sandwiched, green tea] : 0.12777777777777777,
+    ? !!python/tuple ['10', parfait, sandwiched, mint] : 0.32222222222222224, ? !!python/tuple ['10', parfait, sandwiched,
+      mocha] : 0.3236111111111111, ? !!python/tuple ['10', parfait, sandwiched, strawberry] : 0.5722222222222222,
+    ? !!python/tuple ['10', parfait, standard, Vanilla] : 0.40555555555555556, ? !!python/tuple ['10', parfait,
+      standard, caramel] : 0.9611111111111111, ? !!python/tuple ['10', parfait, standard, choco chips]
+    : 0.6972222222222222, ? !!python/tuple ['10', parfait, standard, chocolate] : 0.85, ? !!python/tuple ['10',
+      parfait, standard, cookie and cream] : 0.6986111111111111, ? !!python/tuple ['10', parfait,
+      standard, green tea] : 0.07222222222222222, ? !!python/tuple ['10', parfait, standard, mint]
+    : 0.25277777777777777, ? !!python/tuple ['10', parfait, standard, mocha] : 0.25416666666666665,
+    ? !!python/tuple ['10', parfait, standard, strawberry] : 0.5166666666666667, ? !!python/tuple ['10', parfait,
+      waffle, Vanilla] : 0.46805555555555556, ? !!python/tuple ['10', parfait, waffle, caramel] : 0.9958333333333333,
+    ? !!python/tuple ['10', parfait, waffle, choco chips] : 0.7944444444444444, ? !!python/tuple ['10', parfait,
+      waffle, chocolate] : 0.8847222222222222, ? !!python/tuple ['10', parfait, waffle, cookie and
+        cream] : 0.7958333333333333, ? !!python/tuple ['10', parfait, waffle, green tea] : 0.1625,
+    ? !!python/tuple ['10', parfait, waffle, mint] : 0.35, ? !!python/tuple ['10', parfait, waffle, mocha] : 0.35138888888888886,
+    ? !!python/tuple ['10', parfait, waffle, strawberry] : 0.6069444444444444, ? !!python/tuple ['10', three, cup,
+      Vanilla] : 0.33611111111111114, ? !!python/tuple ['10', three, cup, caramel] : 0.9055555555555556,
+    ? !!python/tuple ['10', three, cup, choco chips] : 0.5791666666666667, ? !!python/tuple ['10', three, cup, chocolate]
+    : 0.7805555555555556, ? !!python/tuple ['10', three, cup, cookie and cream] : 0.5805555555555556,
+    ? !!python/tuple ['10', three, cup, green tea] : 0.016666666666666666, ? !!python/tuple ['10', three, cup, mint]
+    : 0.13472222222222222, ? !!python/tuple ['10', three, cup, mocha] : 0.1361111111111111, ? !!python/tuple ['10',
+      three, cup, strawberry] : 0.45416666666666666, ? !!python/tuple ['10', three, sandwiched, Vanilla]
+    : 0.4125, ? !!python/tuple ['10', three, sandwiched, caramel] : 0.9680555555555556, ? !!python/tuple ['10',
+      three, sandwiched, choco chips] : 0.7111111111111111, ? !!python/tuple ['10', three, sandwiched,
+      chocolate] : 0.8569444444444444, ? !!python/tuple ['10', three, sandwiched, cookie and cream]
+    : 0.7125, ? !!python/tuple ['10', three, sandwiched, green tea] : 0.07916666666666666, ? !!python/tuple ['10',
+      three, sandwiched, mint] : 0.26666666666666666, ? !!python/tuple ['10', three, sandwiched,
+      mocha] : 0.26805555555555555, ? !!python/tuple ['10', three, sandwiched, strawberry] : 0.5236111111111111,
+    ? !!python/tuple ['10', three, standard, Vanilla] : 0.37777777777777777, ? !!python/tuple ['10', three, standard,
+      caramel] : 0.9333333333333333, ? !!python/tuple ['10', three, standard, choco chips] : 0.6416666666666667,
+    ? !!python/tuple ['10', three, standard, chocolate] : 0.8222222222222222, ? !!python/tuple ['10', three, standard,
+      cookie and cream] : 0.6430555555555556, ? !!python/tuple ['10', three, standard, green tea]
+    : 0.044444444444444446, ? !!python/tuple ['10', three, standard, mint] : 0.19722222222222222,
+    ? !!python/tuple ['10', three, standard, mocha] : 0.1986111111111111, ? !!python/tuple ['10', three, standard,
+      strawberry] : 0.4888888888888889, ? !!python/tuple ['10', three, waffle, Vanilla] : 0.43333333333333335,
+    ? !!python/tuple ['10', three, waffle, caramel] : 0.9819444444444444, ? !!python/tuple ['10', three, waffle,
+      choco chips] : 0.7458333333333333, ? !!python/tuple ['10', three, waffle, chocolate] : 0.8708333333333333,
+    ? !!python/tuple ['10', three, waffle, cookie and cream] : 0.7472222222222222, ? !!python/tuple ['10', three,
+      waffle, green tea] : 0.10694444444444444, ? !!python/tuple ['10', three, waffle, mint] : 0.3013888888888889,
+    ? !!python/tuple ['10', three, waffle, mocha] : 0.30277777777777776, ? !!python/tuple ['10', three, waffle,
+      strawberry] : 0.5513888888888889, ? !!python/tuple ['10', two, cup, Vanilla] : 0.31527777777777777,
+    ? !!python/tuple ['10', two, cup, caramel] : 0.8986111111111111, ? !!python/tuple ['10', two, cup, choco chips]
+    : 0.5583333333333333, ? !!python/tuple ['10', two, cup, chocolate] : 0.7597222222222222, ? !!python/tuple [
+      '10', two, cup, cookie and cream] : 0.5597222222222222, ? !!python/tuple ['10', two, cup, green
+        tea] : 0.009722222222222222, ? !!python/tuple ['10', two, cup, mint] : 0.11388888888888889,
+    ? !!python/tuple ['10', two, cup, mocha] : 0.11527777777777778, ? !!python/tuple ['10', two, cup, strawberry]
+    : 0.44027777777777777, ? !!python/tuple ['10', two, sandwiched, Vanilla] : 0.39166666666666666,
+    ? !!python/tuple ['10', two, sandwiched, caramel] : 0.9472222222222222, ? !!python/tuple ['10', two, sandwiched,
+      choco chips] : 0.6694444444444444, ? !!python/tuple ['10', two, sandwiched, chocolate] : 0.8361111111111111,
+    ? !!python/tuple ['10', two, sandwiched, cookie and cream] : 0.6708333333333333, ? !!python/tuple ['10', two,
+      sandwiched, green tea] : 0.058333333333333334, ? !!python/tuple ['10', two, sandwiched, mint]
+    : 0.225, ? !!python/tuple ['10', two, sandwiched, mocha] : 0.2263888888888889, ? !!python/tuple ['10', two,
+      sandwiched, strawberry] : 0.5027777777777778, ? !!python/tuple ['10', two, standard, Vanilla]
+    : 0.3638888888888889, ? !!python/tuple ['10', two, standard, caramel] : 0.9194444444444444, ? !!python/tuple [
+      '10', two, standard, choco chips] : 0.6138888888888889, ? !!python/tuple ['10', two, standard,
+      chocolate] : 0.8083333333333333, ? !!python/tuple ['10', two, standard, cookie and cream] : 0.6152777777777778,
+    ? !!python/tuple ['10', two, standard, green tea] : 0.030555555555555555, ? !!python/tuple ['10', two, standard,
+      mint] : 0.16944444444444445, ? !!python/tuple ['10', two, standard, mocha] : 0.17083333333333334,
+    ? !!python/tuple ['10', two, standard, strawberry] : 0.475, ? !!python/tuple ['10', two, waffle, Vanilla] : 0.41944444444444445,
+    ? !!python/tuple ['10', two, waffle, caramel] : 0.975, ? !!python/tuple ['10', two, waffle, choco chips] : 0.725,
+    ? !!python/tuple ['10', two, waffle, chocolate] : 0.8638888888888889, ? !!python/tuple ['10', two, waffle, cookie
+        and cream] : 0.7263888888888889, ? !!python/tuple ['10', two, waffle, green tea] : 0.08611111111111111,
+    ? !!python/tuple ['10', two, waffle, mint] : 0.28055555555555556, ? !!python/tuple ['10', two, waffle, mocha]
+    : 0.28194444444444444, ? !!python/tuple ['10', two, waffle, strawberry] : 0.5305555555555556,
+    ? !!python/tuple ['15', one, cup, Vanilla] : 0.29583333333333334, ? !!python/tuple ['15', one, cup, caramel]
+    : 0.8930555555555556, ? !!python/tuple ['15', one, cup, choco chips] : 0.5402777777777777, ? !!python/tuple [
+      '15', one, cup, chocolate] : 0.7402777777777778, ? !!python/tuple ['15', one, cup, cookie and
+        cream] : 0.5416666666666666, ? !!python/tuple ['15', one, cup, green tea] : 0.004166666666666667,
+    ? !!python/tuple ['15', one, cup, mint] : 0.09583333333333334, ? !!python/tuple ['15', one, cup, mocha] : 0.09722222222222222,
+    ? !!python/tuple ['15', one, cup, strawberry] : 0.42777777777777776, ? !!python/tuple ['15', one, sandwiched,
+      Vanilla] : 0.3861111111111111, ? !!python/tuple ['15', one, sandwiched, caramel] : 0.9416666666666667,
+    ? !!python/tuple ['15', one, sandwiched, choco chips] : 0.6583333333333333, ? !!python/tuple ['15', one, sandwiched,
+      chocolate] : 0.8305555555555556, ? !!python/tuple ['15', one, sandwiched, cookie and cream]
+    : 0.6597222222222222, ? !!python/tuple ['15', one, sandwiched, green tea] : 0.05277777777777778,
+    ? !!python/tuple ['15', one, sandwiched, mint] : 0.21388888888888888, ? !!python/tuple ['15', one, sandwiched,
+      mocha] : 0.2152777777777778, ? !!python/tuple ['15', one, sandwiched, strawberry] : 0.49722222222222223,
+    ? !!python/tuple ['15', one, standard, Vanilla] : 0.34444444444444444, ? !!python/tuple ['15', one, standard,
+      caramel] : 0.9138888888888889, ? !!python/tuple ['15', one, standard, choco chips] : 0.5958333333333333,
+    ? !!python/tuple ['15', one, standard, chocolate] : 0.7888888888888889, ? !!python/tuple ['15', one, standard,
+      cookie and cream] : 0.5972222222222222, ? !!python/tuple ['15', one, standard, green tea] : 0.025,
+    ? !!python/tuple ['15', one, standard, mint] : 0.15138888888888888, ? !!python/tuple ['15', one, standard, mocha]
+    : 0.1527777777777778, ? !!python/tuple ['15', one, standard, strawberry] : 0.4625, ? !!python/tuple ['15', one,
+      waffle, Vanilla] : 0.4, ? !!python/tuple ['15', one, waffle, caramel] : 0.9555555555555556,
+    ? !!python/tuple ['15', one, waffle, choco chips] : 0.6861111111111111, ? !!python/tuple ['15', one, waffle,
+      chocolate] : 0.8444444444444444, ? !!python/tuple ['15', one, waffle, cookie and cream] : 0.6875,
+    ? !!python/tuple ['15', one, waffle, green tea] : 0.06666666666666667, ? !!python/tuple ['15', one, waffle,
+      mint] : 0.24166666666666667, ? !!python/tuple ['15', one, waffle, mocha] : 0.24305555555555555,
+    ? !!python/tuple ['15', one, waffle, strawberry] : 0.5111111111111111, ? !!python/tuple ['15', parfait, cup,
+      Vanilla] : 0.37222222222222223, ? !!python/tuple ['15', parfait, cup, caramel] : 0.9277777777777778,
+    ? !!python/tuple ['15', parfait, cup, choco chips] : 0.6305555555555555, ? !!python/tuple ['15', parfait, cup,
+      chocolate] : 0.8166666666666667, ? !!python/tuple ['15', parfait, cup, cookie and cream] : 0.6319444444444444,
+    ? !!python/tuple ['15', parfait, cup, green tea] : 0.03888888888888889, ? !!python/tuple ['15', parfait, cup,
+      mint] : 0.18611111111111112, ? !!python/tuple ['15', parfait, cup, mocha] : 0.1875, ? !!python/tuple ['15',
+      parfait, cup, strawberry] : 0.48333333333333334, ? !!python/tuple ['15', parfait, sandwiched,
+      Vanilla] : 0.4486111111111111, ? !!python/tuple ['15', parfait, sandwiched, caramel] : 0.9902777777777778,
+    ? !!python/tuple ['15', parfait, sandwiched, choco chips] : 0.7694444444444445, ? !!python/tuple ['15', parfait,
+      sandwiched, chocolate] : 0.8791666666666667, ? !!python/tuple ['15', parfait, sandwiched, cookie
+        and cream] : 0.7708333333333334, ? !!python/tuple ['15', parfait, sandwiched, green tea]
+    : 0.12916666666666668, ? !!python/tuple ['15', parfait, sandwiched, mint] : 0.325, ? !!python/tuple ['15', parfait,
+      sandwiched, mocha] : 0.3263888888888889, ? !!python/tuple ['15', parfait, sandwiched, strawberry]
+    : 0.5736111111111111, ? !!python/tuple ['15', parfait, standard, Vanilla] : 0.40694444444444444,
+    ? !!python/tuple ['15', parfait, standard, caramel] : 0.9625, ? !!python/tuple ['15', parfait, standard, choco
+        chips] : 0.7, ? !!python/tuple ['15', parfait, standard, chocolate] : 0.8513888888888889,
+    ? !!python/tuple ['15', parfait, standard, cookie and cream] : 0.7013888888888888, ? !!python/tuple ['15', parfait,
+      standard, green tea] : 0.07361111111111111, ? !!python/tuple ['15', parfait, standard, mint]
+    : 0.25555555555555554, ? !!python/tuple ['15', parfait, standard, mocha] : 0.2569444444444444,
+    ? !!python/tuple ['15', parfait, standard, strawberry] : 0.5180555555555556, ? !!python/tuple ['15', parfait,
+      waffle, Vanilla] : 0.46944444444444444, ? !!python/tuple ['15', parfait, waffle, caramel] : 0.9972222222222222,
+    ? !!python/tuple ['15', parfait, waffle, choco chips] : 0.7972222222222223, ? !!python/tuple ['15', parfait,
+      waffle, chocolate] : 0.8861111111111111, ? !!python/tuple ['15', parfait, waffle, cookie and
+        cream] : 0.7986111111111112, ? !!python/tuple ['15', parfait, waffle, green tea] : 0.1638888888888889,
+    ? !!python/tuple ['15', parfait, waffle, mint] : 0.3527777777777778, ? !!python/tuple ['15', parfait, waffle,
+      mocha] : 0.3541666666666667, ? !!python/tuple ['15', parfait, waffle, strawberry] : 0.6083333333333333,
+    ? !!python/tuple ['15', three, cup, Vanilla] : 0.3375, ? !!python/tuple ['15', three, cup, caramel] : 0.9069444444444444,
+    ? !!python/tuple ['15', three, cup, choco chips] : 0.5819444444444445, ? !!python/tuple ['15', three, cup, chocolate]
+    : 0.7819444444444444, ? !!python/tuple ['15', three, cup, cookie and cream] : 0.5833333333333334,
+    ? !!python/tuple ['15', three, cup, green tea] : 0.018055555555555554, ? !!python/tuple ['15', three, cup, mint]
+    : 0.1375, ? !!python/tuple ['15', three, cup, mocha] : 0.1388888888888889, ? !!python/tuple ['15', three, cup,
+      strawberry] : 0.45555555555555555, ? !!python/tuple ['15', three, sandwiched, Vanilla] : 0.41388888888888886,
+    ? !!python/tuple ['15', three, sandwiched, caramel] : 0.9694444444444444, ? !!python/tuple ['15', three, sandwiched,
+      choco chips] : 0.7138888888888889, ? !!python/tuple ['15', three, sandwiched, chocolate] : 0.8583333333333333,
+    ? !!python/tuple ['15', three, sandwiched, cookie and cream] : 0.7152777777777778, ? !!python/tuple ['15', three,
+      sandwiched, green tea] : 0.08055555555555556, ? !!python/tuple ['15', three, sandwiched, mint]
+    : 0.26944444444444443, ? !!python/tuple ['15', three, sandwiched, mocha] : 0.2708333333333333,
+    ? !!python/tuple ['15', three, sandwiched, strawberry] : 0.525, ? !!python/tuple ['15', three, standard, Vanilla]
+    : 0.37916666666666665, ? !!python/tuple ['15', three, standard, caramel] : 0.9347222222222222,
+    ? !!python/tuple ['15', three, standard, choco chips] : 0.6444444444444445, ? !!python/tuple ['15', three, standard,
+      chocolate] : 0.8236111111111111, ? !!python/tuple ['15', three, standard, cookie and cream]
+    : 0.6458333333333334, ? !!python/tuple ['15', three, standard, green tea] : 0.04583333333333333,
+    ? !!python/tuple ['15', three, standard, mint] : 0.2, ? !!python/tuple ['15', three, standard, mocha] : 0.2013888888888889,
+    ? !!python/tuple ['15', three, standard, strawberry] : 0.49027777777777776, ? !!python/tuple ['15', three, waffle,
+      Vanilla] : 0.43472222222222223, ? !!python/tuple ['15', three, waffle, caramel] : 0.9833333333333333,
+    ? !!python/tuple ['15', three, waffle, choco chips] : 0.7486111111111111, ? !!python/tuple ['15', three, waffle,
+      chocolate] : 0.8722222222222222, ? !!python/tuple ['15', three, waffle, cookie and cream] : 0.75,
+    ? !!python/tuple ['15', three, waffle, green tea] : 0.10833333333333334, ? !!python/tuple ['15', three, waffle,
+      mint] : 0.30416666666666664, ? !!python/tuple ['15', three, waffle, mocha] : 0.3055555555555556,
+    ? !!python/tuple ['15', three, waffle, strawberry] : 0.5527777777777778, ? !!python/tuple ['15', two, cup, Vanilla]
+    : 0.31666666666666665, ? !!python/tuple ['15', two, cup, caramel] : 0.9, ? !!python/tuple ['15', two, cup, choco
+        chips] : 0.5611111111111111, ? !!python/tuple ['15', two, cup, chocolate] : 0.7611111111111111,
+    ? !!python/tuple ['15', two, cup, cookie and cream] : 0.5625, ? !!python/tuple ['15', two, cup, green tea] : 0.011111111111111112,
+    ? !!python/tuple ['15', two, cup, mint] : 0.11666666666666667, ? !!python/tuple ['15', two, cup, mocha] : 0.11805555555555555,
+    ? !!python/tuple ['15', two, cup, strawberry] : 0.44166666666666665, ? !!python/tuple ['15', two, sandwiched,
+      Vanilla] : 0.39305555555555555, ? !!python/tuple ['15', two, sandwiched, caramel] : 0.9486111111111111,
+    ? !!python/tuple ['15', two, sandwiched, choco chips] : 0.6722222222222223, ? !!python/tuple ['15', two, sandwiched,
+      chocolate] : 0.8375, ? !!python/tuple ['15', two, sandwiched, cookie and cream] : 0.6736111111111112,
+    ? !!python/tuple ['15', two, sandwiched, green tea] : 0.059722222222222225, ? !!python/tuple ['15', two, sandwiched,
+      mint] : 0.22777777777777777, ? !!python/tuple ['15', two, sandwiched, mocha] : 0.22916666666666666,
+    ? !!python/tuple ['15', two, sandwiched, strawberry] : 0.5041666666666667, ? !!python/tuple ['15', two, standard,
+      Vanilla] : 0.36527777777777776, ? !!python/tuple ['15', two, standard, caramel] : 0.9208333333333333,
+    ? !!python/tuple ['15', two, standard, choco chips] : 0.6166666666666667, ? !!python/tuple ['15', two, standard,
+      chocolate] : 0.8097222222222222, ? !!python/tuple ['15', two, standard, cookie and cream] : 0.6180555555555556,
+    ? !!python/tuple ['15', two, standard, green tea] : 0.03194444444444444, ? !!python/tuple ['15', two, standard,
+      mint] : 0.17222222222222222, ? !!python/tuple ['15', two, standard, mocha] : 0.1736111111111111,
+    ? !!python/tuple ['15', two, standard, strawberry] : 0.47638888888888886, ? !!python/tuple ['15', two, waffle,
+      Vanilla] : 0.42083333333333334, ? !!python/tuple ['15', two, waffle, caramel] : 0.9763888888888889,
+    ? !!python/tuple ['15', two, waffle, choco chips] : 0.7277777777777777, ? !!python/tuple ['15', two, waffle,
+      chocolate] : 0.8652777777777778, ? !!python/tuple ['15', two, waffle, cookie and cream] : 0.7291666666666666,
+    ? !!python/tuple ['15', two, waffle, green tea] : 0.0875, ? !!python/tuple ['15', two, waffle, mint] : 0.2833333333333333,
+    ? !!python/tuple ['15', two, waffle, mocha] : 0.2847222222222222, ? !!python/tuple ['15', two, waffle, strawberry]
+    : 0.5319444444444444, ? !!python/tuple ['20', one, cup, Vanilla] : 0.2972222222222222, ? !!python/tuple ['20',
+      one, cup, caramel] : 0.8944444444444445, ? !!python/tuple ['20', one, cup, choco chips] : 0.5430555555555555,
+    ? !!python/tuple ['20', one, cup, chocolate] : 0.7416666666666667, ? !!python/tuple ['20', one, cup, cookie
+        and cream] : 0.5444444444444444, ? !!python/tuple ['20', one, cup, green tea] : 0.005555555555555556,
+    ? !!python/tuple ['20', one, cup, mint] : 0.09861111111111111, ? !!python/tuple ['20', one, cup, mocha] : 0.1,
+    ? !!python/tuple ['20', one, cup, strawberry] : 0.42916666666666664, ? !!python/tuple ['20', one, sandwiched,
+      Vanilla] : 0.3875, ? !!python/tuple ['20', one, sandwiched, caramel] : 0.9430555555555555,
+    ? !!python/tuple ['20', one, sandwiched, choco chips] : 0.6611111111111111, ? !!python/tuple ['20', one, sandwiched,
+      chocolate] : 0.8319444444444445, ? !!python/tuple ['20', one, sandwiched, cookie and cream]
+    : 0.6625, ? !!python/tuple ['20', one, sandwiched, green tea] : 0.05416666666666667, ? !!python/tuple ['20',
+      one, sandwiched, mint] : 0.21666666666666667, ? !!python/tuple ['20', one, sandwiched, mocha]
+    : 0.21805555555555556, ? !!python/tuple ['20', one, sandwiched, strawberry] : 0.4986111111111111,
+    ? !!python/tuple ['20', one, standard, Vanilla] : 0.3458333333333333, ? !!python/tuple ['20', one, standard,
+      caramel] : 0.9152777777777777, ? !!python/tuple ['20', one, standard, choco chips] : 0.5986111111111111,
+    ? !!python/tuple ['20', one, standard, chocolate] : 0.7902777777777777, ? !!python/tuple ['20', one, standard,
+      cookie and cream] : 0.6, ? !!python/tuple ['20', one, standard, green tea] : 0.02638888888888889,
+    ? !!python/tuple ['20', one, standard, mint] : 0.15416666666666667, ? !!python/tuple ['20', one, standard, mocha]
+    : 0.15555555555555556, ? !!python/tuple ['20', one, standard, strawberry] : 0.4638888888888889,
+    ? !!python/tuple ['20', one, waffle, Vanilla] : 0.4013888888888889, ? !!python/tuple ['20', one, waffle, caramel]
+    : 0.9569444444444445, ? !!python/tuple ['20', one, waffle, choco chips] : 0.6888888888888889,
+    ? !!python/tuple ['20', one, waffle, chocolate] : 0.8458333333333333, ? !!python/tuple ['20', one, waffle, cookie
+        and cream] : 0.6902777777777778, ? !!python/tuple ['20', one, waffle, green tea] : 0.06805555555555555,
+    ? !!python/tuple ['20', one, waffle, mint] : 0.24444444444444444, ? !!python/tuple ['20', one, waffle, mocha]
+    : 0.24583333333333332, ? !!python/tuple ['20', one, waffle, strawberry] : 0.5125, ? !!python/tuple ['20', parfait,
+      cup, Vanilla] : 0.3736111111111111, ? !!python/tuple ['20', parfait, cup, caramel] : 0.9291666666666667,
+    ? !!python/tuple ['20', parfait, cup, choco chips] : 0.6333333333333333, ? !!python/tuple ['20', parfait, cup,
+      chocolate] : 0.8180555555555555, ? !!python/tuple ['20', parfait, cup, cookie and cream] : 0.6347222222222222,
+    ? !!python/tuple ['20', parfait, cup, green tea] : 0.04027777777777778, ? !!python/tuple ['20', parfait, cup,
+      mint] : 0.18888888888888888, ? !!python/tuple ['20', parfait, cup, mocha] : 0.19027777777777777,
+    ? !!python/tuple ['20', parfait, cup, strawberry] : 0.4847222222222222, ? !!python/tuple ['20', parfait, sandwiched,
+      Vanilla] : 0.45, ? !!python/tuple ['20', parfait, sandwiched, caramel] : 0.9916666666666667,
+    ? !!python/tuple ['20', parfait, sandwiched, choco chips] : 0.7722222222222223, ? !!python/tuple ['20', parfait,
+      sandwiched, chocolate] : 0.8805555555555555, ? !!python/tuple ['20', parfait, sandwiched, cookie
+        and cream] : 0.7736111111111111, ? !!python/tuple ['20', parfait, sandwiched, green tea]
+    : 0.13055555555555556, ? !!python/tuple ['20', parfait, sandwiched, mint] : 0.3277777777777778,
+    ? !!python/tuple ['20', parfait, sandwiched, mocha] : 0.32916666666666666, ? !!python/tuple ['20', parfait,
+      sandwiched, strawberry] : 0.575, ? !!python/tuple ['20', parfait, standard, Vanilla] : 0.4083333333333333,
+    ? !!python/tuple ['20', parfait, standard, caramel] : 0.9638888888888889, ? !!python/tuple ['20', parfait, standard,
+      choco chips] : 0.7027777777777777, ? !!python/tuple ['20', parfait, standard, chocolate] : 0.8527777777777777,
+    ? !!python/tuple ['20', parfait, standard, cookie and cream] : 0.7041666666666667, ? !!python/tuple ['20', parfait,
+      standard, green tea] : 0.075, ? !!python/tuple ['20', parfait, standard, mint] : 0.25833333333333336,
+    ? !!python/tuple ['20', parfait, standard, mocha] : 0.25972222222222224, ? !!python/tuple ['20', parfait, standard,
+      strawberry] : 0.5194444444444445, ? !!python/tuple ['20', parfait, waffle, Vanilla] : 0.4708333333333333,
+    ? !!python/tuple ['20', parfait, waffle, caramel] : 0.9986111111111111, ? !!python/tuple ['20', parfait, waffle,
+      choco chips] : 0.8, ? !!python/tuple ['20', parfait, waffle, chocolate] : 0.8875, ? !!python/tuple ['20',
+      parfait, waffle, cookie and cream] : 0.8013888888888889, ? !!python/tuple ['20', parfait, waffle,
+      green tea] : 0.16527777777777777, ? !!python/tuple ['20', parfait, waffle, mint] : 0.35555555555555557,
+    ? !!python/tuple ['20', parfait, waffle, mocha] : 0.35694444444444445, ? !!python/tuple ['20', parfait, waffle,
+      strawberry] : 0.6097222222222223, ? !!python/tuple ['20', three, cup, Vanilla] : 0.3388888888888889,
+    ? !!python/tuple ['20', three, cup, caramel] : 0.9083333333333333, ? !!python/tuple ['20', three, cup, choco
+        chips] : 0.5847222222222223, ? !!python/tuple ['20', three, cup, chocolate] : 0.7833333333333333,
+    ? !!python/tuple ['20', three, cup, cookie and cream] : 0.5861111111111111, ? !!python/tuple ['20', three, cup,
+      green tea] : 0.019444444444444445, ? !!python/tuple ['20', three, cup, mint] : 0.14027777777777778,
+    ? !!python/tuple ['20', three, cup, mocha] : 0.14166666666666666, ? !!python/tuple ['20', three, cup, strawberry]
+    : 0.45694444444444443, ? !!python/tuple ['20', three, sandwiched, Vanilla] : 0.4152777777777778,
+    ? !!python/tuple ['20', three, sandwiched, caramel] : 0.9708333333333333, ? !!python/tuple ['20', three, sandwiched,
+      choco chips] : 0.7166666666666667, ? !!python/tuple ['20', three, sandwiched, chocolate] : 0.8597222222222223,
+    ? !!python/tuple ['20', three, sandwiched, cookie and cream] : 0.7180555555555556, ? !!python/tuple ['20', three,
+      sandwiched, green tea] : 0.08194444444444444, ? !!python/tuple ['20', three, sandwiched, mint]
+    : 0.2722222222222222, ? !!python/tuple ['20', three, sandwiched, mocha] : 0.27361111111111114,
+    ? !!python/tuple ['20', three, sandwiched, strawberry] : 0.5263888888888889, ? !!python/tuple ['20', three,
+      standard, Vanilla] : 0.38055555555555554, ? !!python/tuple ['20', three, standard, caramel]
+    : 0.9361111111111111, ? !!python/tuple ['20', three, standard, choco chips] : 0.6472222222222223,
+    ? !!python/tuple ['20', three, standard, chocolate] : 0.825, ? !!python/tuple ['20', three, standard, cookie
+        and cream] : 0.6486111111111111, ? !!python/tuple ['20', three, standard, green tea] : 0.04722222222222222,
+    ? !!python/tuple ['20', three, standard, mint] : 0.20277777777777778, ? !!python/tuple ['20', three, standard,
+      mocha] : 0.20416666666666666, ? !!python/tuple ['20', three, standard, strawberry] : 0.49166666666666664,
+    ? !!python/tuple ['20', three, waffle, Vanilla] : 0.4361111111111111, ? !!python/tuple ['20', three, waffle,
+      caramel] : 0.9847222222222223, ? !!python/tuple ['20', three, waffle, choco chips] : 0.7513888888888889,
+    ? !!python/tuple ['20', three, waffle, chocolate] : 0.8736111111111111, ? !!python/tuple ['20', three, waffle,
+      cookie and cream] : 0.7527777777777778, ? !!python/tuple ['20', three, waffle, green tea] : 0.10972222222222222,
+    ? !!python/tuple ['20', three, waffle, mint] : 0.30694444444444446, ? !!python/tuple ['20', three, waffle, mocha]
+    : 0.30833333333333335, ? !!python/tuple ['20', three, waffle, strawberry] : 0.5541666666666667,
+    ? !!python/tuple ['20', two, cup, Vanilla] : 0.31805555555555554, ? !!python/tuple ['20', two, cup, caramel]
+    : 0.9013888888888889, ? !!python/tuple ['20', two, cup, choco chips] : 0.5638888888888889, ? !!python/tuple [
+      '20', two, cup, chocolate] : 0.7625, ? !!python/tuple ['20', two, cup, cookie and cream] : 0.5652777777777778,
+    ? !!python/tuple ['20', two, cup, green tea] : 0.0125, ? !!python/tuple ['20', two, cup, mint] : 0.11944444444444445,
+    ? !!python/tuple ['20', two, cup, mocha] : 0.12083333333333333, ? !!python/tuple ['20', two, cup, strawberry]
+    : 0.44305555555555554, ? !!python/tuple ['20', two, sandwiched, Vanilla] : 0.39444444444444443,
+    ? !!python/tuple ['20', two, sandwiched, caramel] : 0.95, ? !!python/tuple ['20', two, sandwiched, choco chips]
+    : 0.675, ? !!python/tuple ['20', two, sandwiched, chocolate] : 0.8388888888888889, ? !!python/tuple ['20', two,
+      sandwiched, cookie and cream] : 0.6763888888888889, ? !!python/tuple ['20', two, sandwiched,
+      green tea] : 0.06111111111111111, ? !!python/tuple ['20', two, sandwiched, mint] : 0.23055555555555557,
+    ? !!python/tuple ['20', two, sandwiched, mocha] : 0.23194444444444445, ? !!python/tuple ['20', two, sandwiched,
+      strawberry] : 0.5055555555555555, ? !!python/tuple ['20', two, standard, Vanilla] : 0.36666666666666664,
+    ? !!python/tuple ['20', two, standard, caramel] : 0.9222222222222223, ? !!python/tuple ['20', two, standard,
+      choco chips] : 0.6194444444444445, ? !!python/tuple ['20', two, standard, chocolate] : 0.8111111111111111,
+    ? !!python/tuple ['20', two, standard, cookie and cream] : 0.6208333333333333, ? !!python/tuple ['20', two,
+      standard, green tea] : 0.03333333333333333, ? !!python/tuple ['20', two, standard, mint] : 0.175,
+    ? !!python/tuple ['20', two, standard, mocha] : 0.1763888888888889, ? !!python/tuple ['20', two, standard, strawberry]
+    : 0.4777777777777778, ? !!python/tuple ['20', two, waffle, Vanilla] : 0.4222222222222222, ? !!python/tuple [
+      '20', two, waffle, caramel] : 0.9777777777777777, ? !!python/tuple ['20', two, waffle, choco
+        chips] : 0.7305555555555555, ? !!python/tuple ['20', two, waffle, chocolate] : 0.8666666666666667,
+    ? !!python/tuple ['20', two, waffle, cookie and cream] : 0.7319444444444444, ? !!python/tuple ['20', two, waffle,
+      green tea] : 0.08888888888888889, ? !!python/tuple ['20', two, waffle, mint] : 0.2861111111111111,
+    ? !!python/tuple ['20', two, waffle, mocha] : 0.2875, ? !!python/tuple ['20', two, waffle, strawberry] : 0.5333333333333333,
+    ? !!python/tuple ['25', one, cup, Vanilla] : 0.2986111111111111, ? !!python/tuple ['25', one, cup, caramel]
+    : 0.8958333333333334, ? !!python/tuple ['25', one, cup, choco chips] : 0.5458333333333333, ? !!python/tuple [
+      '25', one, cup, chocolate] : 0.7430555555555556, ? !!python/tuple ['25', one, cup, cookie and
+        cream] : 0.5472222222222223, ? !!python/tuple ['25', one, cup, green tea] : 0.006944444444444444,
+    ? !!python/tuple ['25', one, cup, mint] : 0.10138888888888889, ? !!python/tuple ['25', one, cup, mocha] : 0.10277777777777777,
+    ? !!python/tuple ['25', one, cup, strawberry] : 0.4305555555555556, ? !!python/tuple ['25', one, sandwiched,
+      Vanilla] : 0.3888888888888889, ? !!python/tuple ['25', one, sandwiched, caramel] : 0.9444444444444444,
+    ? !!python/tuple ['25', one, sandwiched, choco chips] : 0.6638888888888889, ? !!python/tuple ['25', one, sandwiched,
+      chocolate] : 0.8333333333333334, ? !!python/tuple ['25', one, sandwiched, cookie and cream]
+    : 0.6652777777777777, ? !!python/tuple ['25', one, sandwiched, green tea] : 0.05555555555555555,
+    ? !!python/tuple ['25', one, sandwiched, mint] : 0.21944444444444444, ? !!python/tuple ['25', one, sandwiched,
+      mocha] : 0.22083333333333333, ? !!python/tuple ['25', one, sandwiched, strawberry] : 0.5, ? !!python/tuple [
+      '25', one, standard, Vanilla] : 0.3472222222222222, ? !!python/tuple ['25', one, standard,
+      caramel] : 0.9166666666666666, ? !!python/tuple ['25', one, standard, choco chips] : 0.6013888888888889,
+    ? !!python/tuple ['25', one, standard, chocolate] : 0.7916666666666666, ? !!python/tuple ['25', one, standard,
+      cookie and cream] : 0.6027777777777777, ? !!python/tuple ['25', one, standard, green tea] : 0.027777777777777776,
+    ? !!python/tuple ['25', one, standard, mint] : 0.15694444444444444, ? !!python/tuple ['25', one, standard, mocha]
+    : 0.15833333333333333, ? !!python/tuple ['25', one, standard, strawberry] : 0.4652777777777778,
+    ? !!python/tuple ['25', one, waffle, Vanilla] : 0.4027777777777778, ? !!python/tuple ['25', one, waffle, caramel]
+    : 0.9583333333333334, ? !!python/tuple ['25', one, waffle, choco chips] : 0.6916666666666667,
+    ? !!python/tuple ['25', one, waffle, chocolate] : 0.8472222222222222, ? !!python/tuple ['25', one, waffle, cookie
+        and cream] : 0.6930555555555555, ? !!python/tuple ['25', one, waffle, green tea] : 0.06944444444444445,
+    ? !!python/tuple ['25', one, waffle, mint] : 0.24722222222222223, ? !!python/tuple ['25', one, waffle, mocha]
+    : 0.24861111111111112, ? !!python/tuple ['25', one, waffle, strawberry] : 0.5138888888888888,
+    ? !!python/tuple ['25', parfait, cup, Vanilla] : 0.375, ? !!python/tuple ['25', parfait, cup, caramel] : 0.9305555555555556,
+    ? !!python/tuple ['25', parfait, cup, choco chips] : 0.6361111111111111, ? !!python/tuple ['25', parfait, cup,
+      chocolate] : 0.8194444444444444, ? !!python/tuple ['25', parfait, cup, cookie and cream] : 0.6375,
+    ? !!python/tuple ['25', parfait, cup, green tea] : 0.041666666666666664, ? !!python/tuple ['25', parfait, cup,
+      mint] : 0.19166666666666668, ? !!python/tuple ['25', parfait, cup, mocha] : 0.19305555555555556,
+    ? !!python/tuple ['25', parfait, cup, strawberry] : 0.4861111111111111, ? !!python/tuple ['25', parfait, sandwiched,
+      Vanilla] : 0.4513888888888889, ? !!python/tuple ['25', parfait, sandwiched, caramel] : 0.9930555555555556,
+    ? !!python/tuple ['25', parfait, sandwiched, choco chips] : 0.775, ? !!python/tuple ['25', parfait, sandwiched,
+      chocolate] : 0.8819444444444444, ? !!python/tuple ['25', parfait, sandwiched, cookie and cream]
+    : 0.7763888888888889, ? !!python/tuple ['25', parfait, sandwiched, green tea] : 0.13194444444444445,
+    ? !!python/tuple ['25', parfait, sandwiched, mint] : 0.33055555555555555, ? !!python/tuple ['25', parfait, sandwiched,
+      mocha] : 0.33194444444444443, ? !!python/tuple ['25', parfait, sandwiched, strawberry] : 0.5763888888888888,
+    ? !!python/tuple ['25', parfait, standard, Vanilla] : 0.4097222222222222, ? !!python/tuple ['25', parfait, standard,
+      caramel] : 0.9652777777777778, ? !!python/tuple ['25', parfait, standard, choco chips] : 0.7055555555555556,
+    ? !!python/tuple ['25', parfait, standard, chocolate] : 0.8541666666666666, ? !!python/tuple ['25', parfait,
+      standard, cookie and cream] : 0.7069444444444445, ? !!python/tuple ['25', parfait, standard,
+      green tea] : 0.0763888888888889, ? !!python/tuple ['25', parfait, standard, mint] : 0.2611111111111111,
+    ? !!python/tuple ['25', parfait, standard, mocha] : 0.2625, ? !!python/tuple ['25', parfait, standard, strawberry]
+    : 0.5208333333333334, ? !!python/tuple ['25', parfait, waffle, Vanilla] : 0.4722222222222222,
+    ? !!python/tuple ['25', parfait, waffle, caramel] : 1.0, ? !!python/tuple ['25', parfait, waffle, choco chips]
+    : 0.8027777777777778, ? !!python/tuple ['25', parfait, waffle, chocolate] : 0.8888888888888888,
+    ? !!python/tuple ['25', parfait, waffle, cookie and cream] : 0.8041666666666667, ? !!python/tuple ['25', parfait,
+      waffle, green tea] : 0.16666666666666666, ? !!python/tuple ['25', parfait, waffle, mint] : 0.35833333333333334,
+    ? !!python/tuple ['25', parfait, waffle, mocha] : 0.3597222222222222, ? !!python/tuple ['25', parfait, waffle,
+      strawberry] : 0.6111111111111112, ? !!python/tuple ['25', three, cup, Vanilla] : 0.3402777777777778,
+    ? !!python/tuple ['25', three, cup, caramel] : 0.9097222222222222, ? !!python/tuple ['25', three, cup, choco
+        chips] : 0.5875, ? !!python/tuple ['25', three, cup, chocolate] : 0.7847222222222222, ? !!python/tuple [
+      '25', three, cup, cookie and cream] : 0.5888888888888889, ? !!python/tuple ['25', three, cup,
+      green tea] : 0.020833333333333332, ? !!python/tuple ['25', three, cup, mint] : 0.14305555555555555,
+    ? !!python/tuple ['25', three, cup, mocha] : 0.14444444444444443, ? !!python/tuple ['25', three, cup, strawberry]
+    : 0.4583333333333333, ? !!python/tuple ['25', three, sandwiched, Vanilla] : 0.4166666666666667,
+    ? !!python/tuple ['25', three, sandwiched, caramel] : 0.9722222222222222, ? !!python/tuple ['25', three, sandwiched,
+      choco chips] : 0.7194444444444444, ? !!python/tuple ['25', three, sandwiched, chocolate] : 0.8611111111111112,
+    ? !!python/tuple ['25', three, sandwiched, cookie and cream] : 0.7208333333333333, ? !!python/tuple ['25', three,
+      sandwiched, green tea] : 0.08333333333333333, ? !!python/tuple ['25', three, sandwiched, mint]
+    : 0.275, ? !!python/tuple ['25', three, sandwiched, mocha] : 0.2763888888888889, ? !!python/tuple ['25', three,
+      sandwiched, strawberry] : 0.5277777777777778, ? !!python/tuple ['25', three, standard, Vanilla]
+    : 0.3819444444444444, ? !!python/tuple ['25', three, standard, caramel] : 0.9375, ? !!python/tuple ['25', three,
+      standard, choco chips] : 0.65, ? !!python/tuple ['25', three, standard, chocolate] : 0.8263888888888888,
+    ? !!python/tuple ['25', three, standard, cookie and cream] : 0.6513888888888889, ? !!python/tuple ['25', three,
+      standard, green tea] : 0.04861111111111111, ? !!python/tuple ['25', three, standard, mint]
+    : 0.20555555555555555, ? !!python/tuple ['25', three, standard, mocha] : 0.20694444444444443,
+    ? !!python/tuple ['25', three, standard, strawberry] : 0.4930555555555556, ? !!python/tuple ['25', three, waffle,
+      Vanilla] : 0.4375, ? !!python/tuple ['25', three, waffle, caramel] : 0.9861111111111112, ? !!python/tuple [
+      '25', three, waffle, choco chips] : 0.7541666666666667, ? !!python/tuple ['25', three, waffle,
+      chocolate] : 0.875, ? !!python/tuple ['25', three, waffle, cookie and cream] : 0.7555555555555555,
+    ? !!python/tuple ['25', three, waffle, green tea] : 0.1111111111111111, ? !!python/tuple ['25', three, waffle,
+      mint] : 0.30972222222222223, ? !!python/tuple ['25', three, waffle, mocha] : 0.3111111111111111,
+    ? !!python/tuple ['25', three, waffle, strawberry] : 0.5555555555555556, ? !!python/tuple ['25', two, cup, Vanilla]
+    : 0.3194444444444444, ? !!python/tuple ['25', two, cup, caramel] : 0.9027777777777778, ? !!python/tuple ['25',
+      two, cup, choco chips] : 0.5666666666666667, ? !!python/tuple ['25', two, cup, chocolate] : 0.7638888888888888,
+    ? !!python/tuple ['25', two, cup, cookie and cream] : 0.5680555555555555, ? !!python/tuple ['25', two, cup,
+      green tea] : 0.013888888888888888, ? !!python/tuple ['25', two, cup, mint] : 0.12222222222222222,
+    ? !!python/tuple ['25', two, cup, mocha] : 0.12361111111111112, ? !!python/tuple ['25', two, cup, strawberry]
+    : 0.4444444444444444, ? !!python/tuple ['25', two, sandwiched, Vanilla] : 0.3958333333333333,
+    ? !!python/tuple ['25', two, sandwiched, caramel] : 0.9513888888888888, ? !!python/tuple ['25', two, sandwiched,
+      choco chips] : 0.6777777777777778, ? !!python/tuple ['25', two, sandwiched, chocolate] : 0.8402777777777778,
+    ? !!python/tuple ['25', two, sandwiched, cookie and cream] : 0.6791666666666667, ? !!python/tuple ['25', two,
+      sandwiched, green tea] : 0.0625, ? !!python/tuple ['25', two, sandwiched, mint] : 0.23333333333333334,
+    ? !!python/tuple ['25', two, sandwiched, mocha] : 0.23472222222222222, ? !!python/tuple ['25', two, sandwiched,
+      strawberry] : 0.5069444444444444, ? !!python/tuple ['25', two, standard, Vanilla] : 0.3680555555555556,
+    ? !!python/tuple ['25', two, standard, caramel] : 0.9236111111111112, ? !!python/tuple ['25', two, standard,
+      choco chips] : 0.6222222222222222, ? !!python/tuple ['25', two, standard, chocolate] : 0.8125,
+    ? !!python/tuple ['25', two, standard, cookie and cream] : 0.6236111111111111, ? !!python/tuple ['25', two,
+      standard, green tea] : 0.034722222222222224, ? !!python/tuple ['25', two, standard, mint] : 0.17777777777777778,
+    ? !!python/tuple ['25', two, standard, mocha] : 0.17916666666666667, ? !!python/tuple ['25', two, standard,
+      strawberry] : 0.4791666666666667, ? !!python/tuple ['25', two, waffle, Vanilla] : 0.4236111111111111,
+    ? !!python/tuple ['25', two, waffle, caramel] : 0.9791666666666666, ? !!python/tuple ['25', two, waffle, choco
+        chips] : 0.7333333333333333, ? !!python/tuple ['25', two, waffle, chocolate] : 0.8680555555555556,
+    ? !!python/tuple ['25', two, waffle, cookie and cream] : 0.7347222222222223, ? !!python/tuple ['25', two, waffle,
+      green tea] : 0.09027777777777778, ? !!python/tuple ['25', two, waffle, mint] : 0.28888888888888886,
+    ? !!python/tuple ['25', two, waffle, mocha] : 0.2902777777777778, ? !!python/tuple ['25', two, waffle, strawberry]
+    : 0.5347222222222222, ? !!python/tuple ['30', one, cup, Vanilla] : 0.2986111111111111, ? !!python/tuple ['30',
+      one, cup, caramel] : 0.8958333333333334, ? !!python/tuple ['30', one, cup, choco chips] : 0.5486111111111112,
+    ? !!python/tuple ['30', one, cup, chocolate] : 0.7430555555555556, ? !!python/tuple ['30', one, cup, cookie
+        and cream] : 0.5486111111111112, ? !!python/tuple ['30', one, cup, green tea] : 0.006944444444444444,
+    ? !!python/tuple ['30', one, cup, mint] : 0.10416666666666667, ? !!python/tuple ['30', one, cup, mocha] : 0.10416666666666667,
+    ? !!python/tuple ['30', one, cup, strawberry] : 0.4305555555555556, ? !!python/tuple ['30', one, sandwiched,
+      Vanilla] : 0.3888888888888889, ? !!python/tuple ['30', one, sandwiched, caramel] : 0.9444444444444444,
+    ? !!python/tuple ['30', one, sandwiched, choco chips] : 0.6666666666666666, ? !!python/tuple ['30', one, sandwiched,
+      chocolate] : 0.8333333333333334, ? !!python/tuple ['30', one, sandwiched, cookie and cream]
+    : 0.6666666666666666, ? !!python/tuple ['30', one, sandwiched, green tea] : 0.05555555555555555,
+    ? !!python/tuple ['30', one, sandwiched, mint] : 0.2222222222222222, ? !!python/tuple ['30', one, sandwiched,
+      mocha] : 0.2222222222222222, ? !!python/tuple ['30', one, sandwiched, strawberry] : 0.5, ? !!python/tuple [
+      '30', one, standard, Vanilla] : 0.3472222222222222, ? !!python/tuple ['30', one, standard,
+      caramel] : 0.9166666666666666, ? !!python/tuple ['30', one, standard, choco chips] : 0.6041666666666666,
+    ? !!python/tuple ['30', one, standard, chocolate] : 0.7916666666666666, ? !!python/tuple ['30', one, standard,
+      cookie and cream] : 0.6041666666666666, ? !!python/tuple ['30', one, standard, green tea] : 0.027777777777777776,
+    ? !!python/tuple ['30', one, standard, mint] : 0.1597222222222222, ? !!python/tuple ['30', one, standard, mocha]
+    : 0.1597222222222222, ? !!python/tuple ['30', one, standard, strawberry] : 0.4652777777777778,
+    ? !!python/tuple ['30', one, waffle, Vanilla] : 0.4027777777777778, ? !!python/tuple ['30', one, waffle, caramel]
+    : 0.9583333333333334, ? !!python/tuple ['30', one, waffle, choco chips] : 0.6944444444444444,
+    ? !!python/tuple ['30', one, waffle, chocolate] : 0.8472222222222222, ? !!python/tuple ['30', one, waffle, cookie
+        and cream] : 0.6944444444444444, ? !!python/tuple ['30', one, waffle, green tea] : 0.06944444444444445,
+    ? !!python/tuple ['30', one, waffle, mint] : 0.25, ? !!python/tuple ['30', one, waffle, mocha] : 0.25, ? !!python/tuple ['30',
+      one, waffle, strawberry] : 0.5138888888888888, ? !!python/tuple ['30', parfait, cup, Vanilla]
+    : 0.375, ? !!python/tuple ['30', parfait, cup, caramel] : 0.9305555555555556, ? !!python/tuple ['30', parfait,
+      cup, choco chips] : 0.6388888888888888, ? !!python/tuple ['30', parfait, cup, chocolate] : 0.8194444444444444,
+    ? !!python/tuple ['30', parfait, cup, cookie and cream] : 0.6388888888888888, ? !!python/tuple ['30', parfait,
+      cup, green tea] : 0.041666666666666664, ? !!python/tuple ['30', parfait, cup, mint] : 0.19444444444444445,
+    ? !!python/tuple ['30', parfait, cup, mocha] : 0.19444444444444445, ? !!python/tuple ['30', parfait, cup, strawberry]
+    : 0.4861111111111111, ? !!python/tuple ['30', parfait, sandwiched, Vanilla] : 0.4513888888888889,
+    ? !!python/tuple ['30', parfait, sandwiched, caramel] : 0.9930555555555556, ? !!python/tuple ['30', parfait,
+      sandwiched, choco chips] : 0.7777777777777778, ? !!python/tuple ['30', parfait, sandwiched,
+      chocolate] : 0.8819444444444444, ? !!python/tuple ['30', parfait, sandwiched, cookie and cream]
+    : 0.7777777777777778, ? !!python/tuple ['30', parfait, sandwiched, green tea] : 0.13194444444444445,
+    ? !!python/tuple ['30', parfait, sandwiched, mint] : 0.3333333333333333, ? !!python/tuple ['30', parfait, sandwiched,
+      mocha] : 0.3333333333333333, ? !!python/tuple ['30', parfait, sandwiched, strawberry] : 0.5763888888888888,
+    ? !!python/tuple ['30', parfait, standard, Vanilla] : 0.4097222222222222, ? !!python/tuple ['30', parfait, standard,
+      caramel] : 0.9652777777777778, ? !!python/tuple ['30', parfait, standard, choco chips] : 0.7083333333333334,
+    ? !!python/tuple ['30', parfait, standard, chocolate] : 0.8541666666666666, ? !!python/tuple ['30', parfait,
+      standard, cookie and cream] : 0.7083333333333334, ? !!python/tuple ['30', parfait, standard,
+      green tea] : 0.0763888888888889, ? !!python/tuple ['30', parfait, standard, mint] : 0.2638888888888889,
+    ? !!python/tuple ['30', parfait, standard, mocha] : 0.2638888888888889, ? !!python/tuple ['30', parfait, standard,
+      strawberry] : 0.5208333333333334, ? !!python/tuple ['30', parfait, waffle, Vanilla] : 0.4722222222222222,
+    ? !!python/tuple ['30', parfait, waffle, caramel] : 1.0, ? !!python/tuple ['30', parfait, waffle, choco chips]
+    : 0.8055555555555556, ? !!python/tuple ['30', parfait, waffle, chocolate] : 0.8888888888888888,
+    ? !!python/tuple ['30', parfait, waffle, cookie and cream] : 0.8055555555555556, ? !!python/tuple ['30', parfait,
+      waffle, green tea] : 0.16666666666666666, ? !!python/tuple ['30', parfait, waffle, mint] : 0.3611111111111111,
+    ? !!python/tuple ['30', parfait, waffle, mocha] : 0.3611111111111111, ? !!python/tuple ['30', parfait, waffle,
+      strawberry] : 0.6111111111111112, ? !!python/tuple ['30', three, cup, Vanilla] : 0.3402777777777778,
+    ? !!python/tuple ['30', three, cup, caramel] : 0.9097222222222222, ? !!python/tuple ['30', three, cup, choco
+        chips] : 0.5902777777777778, ? !!python/tuple ['30', three, cup, chocolate] : 0.7847222222222222,
+    ? !!python/tuple ['30', three, cup, cookie and cream] : 0.5902777777777778, ? !!python/tuple ['30', three, cup,
+      green tea] : 0.020833333333333332, ? !!python/tuple ['30', three, cup, mint] : 0.14583333333333334,
+    ? !!python/tuple ['30', three, cup, mocha] : 0.14583333333333334, ? !!python/tuple ['30', three, cup, strawberry]
+    : 0.4583333333333333, ? !!python/tuple ['30', three, sandwiched, Vanilla] : 0.4166666666666667,
+    ? !!python/tuple ['30', three, sandwiched, caramel] : 0.9722222222222222, ? !!python/tuple ['30', three, sandwiched,
+      choco chips] : 0.7222222222222222, ? !!python/tuple ['30', three, sandwiched, chocolate] : 0.8611111111111112,
+    ? !!python/tuple ['30', three, sandwiched, cookie and cream] : 0.7222222222222222, ? !!python/tuple ['30', three,
+      sandwiched, green tea] : 0.08333333333333333, ? !!python/tuple ['30', three, sandwiched, mint]
+    : 0.2777777777777778, ? !!python/tuple ['30', three, sandwiched, mocha] : 0.2777777777777778,
+    ? !!python/tuple ['30', three, sandwiched, strawberry] : 0.5277777777777778, ? !!python/tuple ['30', three,
+      standard, Vanilla] : 0.3819444444444444, ? !!python/tuple ['30', three, standard, caramel]
+    : 0.9375, ? !!python/tuple ['30', three, standard, choco chips] : 0.6527777777777778, ? !!python/tuple ['30',
+      three, standard, chocolate] : 0.8263888888888888, ? !!python/tuple ['30', three, standard,
+      cookie and cream] : 0.6527777777777778, ? !!python/tuple ['30', three, standard, green tea]
+    : 0.04861111111111111, ? !!python/tuple ['30', three, standard, mint] : 0.20833333333333334,
+    ? !!python/tuple ['30', three, standard, mocha] : 0.20833333333333334, ? !!python/tuple ['30', three, standard,
+      strawberry] : 0.4930555555555556, ? !!python/tuple ['30', three, waffle, Vanilla] : 0.4375,
+    ? !!python/tuple ['30', three, waffle, caramel] : 0.9861111111111112, ? !!python/tuple ['30', three, waffle,
+      choco chips] : 0.7569444444444444, ? !!python/tuple ['30', three, waffle, chocolate] : 0.875,
+    ? !!python/tuple ['30', three, waffle, cookie and cream] : 0.7569444444444444, ? !!python/tuple ['30', three,
+      waffle, green tea] : 0.1111111111111111, ? !!python/tuple ['30', three, waffle, mint] : 0.3125,
+    ? !!python/tuple ['30', three, waffle, mocha] : 0.3125, ? !!python/tuple ['30', three, waffle, strawberry] : 0.5555555555555556,
+    ? !!python/tuple ['30', two, cup, Vanilla] : 0.3194444444444444, ? !!python/tuple ['30', two, cup, caramel]
+    : 0.9027777777777778, ? !!python/tuple ['30', two, cup, choco chips] : 0.5694444444444444, ? !!python/tuple [
+      '30', two, cup, chocolate] : 0.7638888888888888, ? !!python/tuple ['30', two, cup, cookie and
+        cream] : 0.5694444444444444, ? !!python/tuple ['30', two, cup, green tea] : 0.013888888888888888,
+    ? !!python/tuple ['30', two, cup, mint] : 0.125, ? !!python/tuple ['30', two, cup, mocha] : 0.125, ? !!python/tuple ['30',
+      two, cup, strawberry] : 0.4444444444444444, ? !!python/tuple ['30', two, sandwiched, Vanilla]
+    : 0.3958333333333333, ? !!python/tuple ['30', two, sandwiched, caramel] : 0.9513888888888888,
+    ? !!python/tuple ['30', two, sandwiched, choco chips] : 0.6805555555555556, ? !!python/tuple ['30', two, sandwiched,
+      chocolate] : 0.8402777777777778, ? !!python/tuple ['30', two, sandwiched, cookie and cream]
+    : 0.6805555555555556, ? !!python/tuple ['30', two, sandwiched, green tea] : 0.0625, ? !!python/tuple ['30',
+      two, sandwiched, mint] : 0.2361111111111111, ? !!python/tuple ['30', two, sandwiched, mocha]
+    : 0.2361111111111111, ? !!python/tuple ['30', two, sandwiched, strawberry] : 0.5069444444444444,
+    ? !!python/tuple ['30', two, standard, Vanilla] : 0.3680555555555556, ? !!python/tuple ['30', two, standard,
+      caramel] : 0.9236111111111112, ? !!python/tuple ['30', two, standard, choco chips] : 0.625,
+    ? !!python/tuple ['30', two, standard, chocolate] : 0.8125, ? !!python/tuple ['30', two, standard, cookie and
+        cream] : 0.625, ? !!python/tuple ['30', two, standard, green tea] : 0.034722222222222224,
+    ? !!python/tuple ['30', two, standard, mint] : 0.18055555555555555, ? !!python/tuple ['30', two, standard, mocha]
+    : 0.18055555555555555, ? !!python/tuple ['30', two, standard, strawberry] : 0.4791666666666667,
+    ? !!python/tuple ['30', two, waffle, Vanilla] : 0.4236111111111111, ? !!python/tuple ['30', two, waffle, caramel]
+    : 0.9791666666666666, ? !!python/tuple ['30', two, waffle, choco chips] : 0.7361111111111112,
+    ? !!python/tuple ['30', two, waffle, chocolate] : 0.8680555555555556, ? !!python/tuple ['30', two, waffle, cookie
+        and cream] : 0.7361111111111112, ? !!python/tuple ['30', two, waffle, green tea] : 0.09027777777777778,
+    ? !!python/tuple ['30', two, waffle, mint] : 0.2916666666666667, ? !!python/tuple ['30', two, waffle, mocha]
+    : 0.2916666666666667, ? !!python/tuple ['30', two, waffle, strawberry] : 0.5347222222222222},
+  name: Icecream_util1, reserved_value: 0.0, type: MappingUtilityFunction}

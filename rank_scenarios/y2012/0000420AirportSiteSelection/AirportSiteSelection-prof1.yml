@@ -1,0 +1,280 @@
+{default: null, mapping: {? !!python/tuple [3.6bn, '10000', '0.02'] : 0.8714285714285714, ? !!python/tuple [3.6bn,
+      '10000', '0.04'] : 0.8261904761904761, ? !!python/tuple [3.6bn, '10000', '0.06'] : 0.7761904761904762,
+    ? !!python/tuple [3.6bn, '10000', '0.08'] : 0.7261904761904762, ? !!python/tuple [3.6bn, '10000', GreaterThanOrEqual0.1]
+    : 0.6761904761904762, ? !!python/tuple [3.6bn, '10000', LessThan0.02] : 0.9119047619047619, ? !!python/tuple [
+      3.6bn, '20000', '0.02'] : 0.9142857142857143, ? !!python/tuple [3.6bn, '20000', '0.04'] : 0.8738095238095238,
+    ? !!python/tuple [3.6bn, '20000', '0.06'] : 0.8285714285714286, ? !!python/tuple [3.6bn, '20000', '0.08'] : 0.7785714285714286,
+    ? !!python/tuple [3.6bn, '20000', GreaterThanOrEqual0.1] : 0.7285714285714285, ? !!python/tuple [3.6bn, '20000',
+      LessThan0.02] : 0.9523809523809523, ? !!python/tuple [3.6bn, '30000', '0.02'] : 0.9857142857142858,
+    ? !!python/tuple [3.6bn, '30000', '0.04'] : 0.9785714285714285, ? !!python/tuple [3.6bn, '30000', '0.06'] : 0.9547619047619048,
+    ? !!python/tuple [3.6bn, '30000', '0.08'] : 0.9357142857142857, ? !!python/tuple [3.6bn, '30000', GreaterThanOrEqual0.1]
+    : 0.8952380952380953, ? !!python/tuple [3.6bn, '30000', LessThan0.02] : 0.9952380952380953, ? !!python/tuple [
+      3.6bn, '40000', '0.02'] : 0.9166666666666666, ? !!python/tuple [3.6bn, '40000', '0.04'] : 0.8761904761904762,
+    ? !!python/tuple [3.6bn, '40000', '0.06'] : 0.830952380952381, ? !!python/tuple [3.6bn, '40000', '0.08'] : 0.780952380952381,
+    ? !!python/tuple [3.6bn, '40000', GreaterThanOrEqual0.1] : 0.7309523809523809, ? !!python/tuple [3.6bn, '40000',
+      LessThan0.02] : 0.9571428571428572, ? !!python/tuple [3.6bn, '50000', '0.02'] : 0.8785714285714286,
+    ? !!python/tuple [3.6bn, '50000', '0.04'] : 0.8333333333333334, ? !!python/tuple [3.6bn, '50000', '0.06'] : 0.7833333333333333,
+    ? !!python/tuple [3.6bn, '50000', '0.08'] : 0.7333333333333333, ? !!python/tuple [3.6bn, '50000', GreaterThanOrEqual0.1]
+    : 0.6785714285714286, ? !!python/tuple [3.6bn, '50000', LessThan0.02] : 0.919047619047619, ? !!python/tuple [
+      3.6bn, GreaterThan50000, '0.02'] : 0.8357142857142857, ? !!python/tuple [3.6bn, GreaterThan50000,
+      '0.04'] : 0.7857142857142857, ? !!python/tuple [3.6bn, GreaterThan50000, '0.06'] : 0.7357142857142858,
+    ? !!python/tuple [3.6bn, GreaterThan50000, '0.08'] : 0.680952380952381, ? !!python/tuple [3.6bn, GreaterThan50000,
+      GreaterThanOrEqual0.1] : 0.6261904761904762, ? !!python/tuple [3.6bn, GreaterThan50000, LessThan0.02]
+    : 0.8976190476190476, ? !!python/tuple [3.6bn, LessThan10000, '0.02'] : 0.8380952380952381, ? !!python/tuple [
+      3.6bn, LessThan10000, '0.04'] : 0.7880952380952381, ? !!python/tuple [3.6bn, LessThan10000,
+      '0.06'] : 0.7380952380952381, ? !!python/tuple [3.6bn, LessThan10000, '0.08'] : 0.6833333333333333,
+    ? !!python/tuple [3.6bn, LessThan10000, GreaterThanOrEqual0.1] : 0.6285714285714286, ? !!python/tuple [3.6bn,
+      LessThan10000, LessThan0.02] : 0.9, ? !!python/tuple [3.8bn, '10000', '0.02'] : 0.7904761904761904,
+    ? !!python/tuple [3.8bn, '10000', '0.04'] : 0.7404761904761905, ? !!python/tuple [3.8bn, '10000', '0.06'] : 0.6857142857142857,
+    ? !!python/tuple [3.8bn, '10000', '0.08'] : 0.6309523809523809, ? !!python/tuple [3.8bn, '10000', GreaterThanOrEqual0.1]
+    : 0.5857142857142857, ? !!python/tuple [3.8bn, '10000', LessThan0.02] : 0.8404761904761905, ? !!python/tuple [
+      3.8bn, '20000', '0.02'] : 0.8428571428571429, ? !!python/tuple [3.8bn, '20000', '0.04'] : 0.7928571428571428,
+    ? !!python/tuple [3.8bn, '20000', '0.06'] : 0.7428571428571429, ? !!python/tuple [3.8bn, '20000', '0.08'] : 0.6880952380952381,
+    ? !!python/tuple [3.8bn, '20000', GreaterThanOrEqual0.1] : 0.6333333333333333, ? !!python/tuple [3.8bn, '20000',
+      LessThan0.02] : 0.9023809523809524, ? !!python/tuple [3.8bn, '30000', '0.02'] : 0.9595238095238096,
+    ? !!python/tuple [3.8bn, '30000', '0.04'] : 0.9380952380952381, ? !!python/tuple [3.8bn, '30000', '0.06'] : 0.9047619047619048,
+    ? !!python/tuple [3.8bn, '30000', '0.08'] : 0.8666666666666667, ? !!python/tuple [3.8bn, '30000', GreaterThanOrEqual0.1]
+    : 0.8119047619047619, ? !!python/tuple [3.8bn, '30000', LessThan0.02] : 0.9809523809523809, ? !!python/tuple [
+      3.8bn, '40000', '0.02'] : 0.8452380952380952, ? !!python/tuple [3.8bn, '40000', '0.04'] : 0.7952380952380952,
+    ? !!python/tuple [3.8bn, '40000', '0.06'] : 0.7452380952380953, ? !!python/tuple [3.8bn, '40000', '0.08'] : 0.6904761904761905,
+    ? !!python/tuple [3.8bn, '40000', GreaterThanOrEqual0.1] : 0.6357142857142857, ? !!python/tuple [3.8bn, '40000',
+      LessThan0.02] : 0.9071428571428571, ? !!python/tuple [3.8bn, '50000', '0.02'] : 0.7976190476190477,
+    ? !!python/tuple [3.8bn, '50000', '0.04'] : 0.7476190476190476, ? !!python/tuple [3.8bn, '50000', '0.06'] : 0.6928571428571428,
+    ? !!python/tuple [3.8bn, '50000', '0.08'] : 0.638095238095238, ? !!python/tuple [3.8bn, '50000', GreaterThanOrEqual0.1]
+    : 0.5880952380952381, ? !!python/tuple [3.8bn, '50000', LessThan0.02] : 0.8476190476190476, ? !!python/tuple [
+      3.8bn, GreaterThan50000, '0.02'] : 0.75, ? !!python/tuple [3.8bn, GreaterThan50000, '0.04']
+    : 0.6952380952380952, ? !!python/tuple [3.8bn, GreaterThan50000, '0.06'] : 0.6404761904761904,
+    ? !!python/tuple [3.8bn, GreaterThan50000, '0.08'] : 0.5904761904761905, ? !!python/tuple [3.8bn, GreaterThan50000,
+      GreaterThanOrEqual0.1] : 0.5452380952380952, ? !!python/tuple [3.8bn, GreaterThan50000, LessThan0.02]
+    : 0.8142857142857143, ? !!python/tuple [3.8bn, LessThan10000, '0.02'] : 0.7523809523809524, ? !!python/tuple [
+      3.8bn, LessThan10000, '0.04'] : 0.6976190476190476, ? !!python/tuple [3.8bn, LessThan10000,
+      '0.06'] : 0.6428571428571429, ? !!python/tuple [3.8bn, LessThan10000, '0.08'] : 0.5928571428571429,
+    ? !!python/tuple [3.8bn, LessThan10000, GreaterThanOrEqual0.1] : 0.5476190476190477, ? !!python/tuple [3.8bn,
+      LessThan10000, LessThan0.02] : 0.8166666666666667, ? !!python/tuple [4.0bn, '10000', '0.02']
+    : 0.7, ? !!python/tuple [4.0bn, '10000', '0.04'] : 0.6452380952380953, ? !!python/tuple [4.0bn, '10000', '0.06']
+    : 0.5952380952380952, ? !!python/tuple [4.0bn, '10000', '0.08'] : 0.55, ? !!python/tuple [4.0bn, '10000', GreaterThanOrEqual0.1]
+    : 0.5047619047619047, ? !!python/tuple [4.0bn, '10000', LessThan0.02] : 0.7547619047619047, ? !!python/tuple [
+      4.0bn, '20000', '0.02'] : 0.7571428571428571, ? !!python/tuple [4.0bn, '20000', '0.04'] : 0.7023809523809523,
+    ? !!python/tuple [4.0bn, '20000', '0.06'] : 0.6476190476190476, ? !!python/tuple [4.0bn, '20000', '0.08'] : 0.5976190476190476,
+    ? !!python/tuple [4.0bn, '20000', GreaterThanOrEqual0.1] : 0.5523809523809524, ? !!python/tuple [4.0bn, '20000',
+      LessThan0.02] : 0.819047619047619, ? !!python/tuple [4.0bn, '30000', '0.02'] : 0.9071428571428571,
+    ? !!python/tuple [4.0bn, '30000', '0.04'] : 0.8666666666666667, ? !!python/tuple [4.0bn, '30000', '0.06'] : 0.8214285714285714,
+    ? !!python/tuple [4.0bn, '30000', '0.08'] : 0.7714285714285715, ? !!python/tuple [4.0bn, '30000', GreaterThanOrEqual0.1]
+    : 0.719047619047619, ? !!python/tuple [4.0bn, '30000', LessThan0.02] : 0.9380952380952381, ? !!python/tuple [
+      4.0bn, '40000', '0.02'] : 0.7595238095238095, ? !!python/tuple [4.0bn, '40000', '0.04'] : 0.7047619047619048,
+    ? !!python/tuple [4.0bn, '40000', '0.06'] : 0.65, ? !!python/tuple [4.0bn, '40000', '0.08'] : 0.6, ? !!python/tuple [4.0bn,
+      '40000', GreaterThanOrEqual0.1] : 0.5547619047619048, ? !!python/tuple [4.0bn, '40000', LessThan0.02]
+    : 0.8214285714285714, ? !!python/tuple [4.0bn, '50000', '0.02'] : 0.7071428571428572, ? !!python/tuple [4.0bn,
+      '50000', '0.04'] : 0.6523809523809524, ? !!python/tuple [4.0bn, '50000', '0.06'] : 0.6023809523809524,
+    ? !!python/tuple [4.0bn, '50000', '0.08'] : 0.5571428571428572, ? !!python/tuple [4.0bn, '50000', GreaterThanOrEqual0.1]
+    : 0.5071428571428571, ? !!python/tuple [4.0bn, '50000', LessThan0.02] : 0.7619047619047619, ? !!python/tuple [
+      4.0bn, GreaterThan50000, '0.02'] : 0.6547619047619048, ? !!python/tuple [4.0bn, GreaterThan50000,
+      '0.04'] : 0.6047619047619047, ? !!python/tuple [4.0bn, GreaterThan50000, '0.06'] : 0.5595238095238095,
+    ? !!python/tuple [4.0bn, GreaterThan50000, '0.08'] : 0.5095238095238095, ? !!python/tuple [4.0bn, GreaterThan50000,
+      GreaterThanOrEqual0.1] : 0.4666666666666667, ? !!python/tuple [4.0bn, GreaterThan50000, LessThan0.02]
+    : 0.7214285714285714, ? !!python/tuple [4.0bn, LessThan10000, '0.02'] : 0.6571428571428571, ? !!python/tuple [
+      4.0bn, LessThan10000, '0.04'] : 0.6071428571428571, ? !!python/tuple [4.0bn, LessThan10000,
+      '0.06'] : 0.5619047619047619, ? !!python/tuple [4.0bn, LessThan10000, '0.08'] : 0.5119047619047619,
+    ? !!python/tuple [4.0bn, LessThan10000, GreaterThanOrEqual0.1] : 0.46904761904761905, ? !!python/tuple [4.0bn,
+      LessThan10000, LessThan0.02] : 0.7214285714285714, ? !!python/tuple [4.2bn, '10000', '0.02']
+    : 0.5761904761904761, ? !!python/tuple [4.2bn, '10000', '0.04'] : 0.5261904761904762, ? !!python/tuple [4.2bn,
+      '10000', '0.06'] : 0.47619047619047616, ? !!python/tuple [4.2bn, '10000', '0.08'] : 0.4261904761904762,
+    ? !!python/tuple [4.2bn, '10000', GreaterThanOrEqual0.1] : 0.3761904761904762, ? !!python/tuple [4.2bn, '10000',
+      LessThan0.02] : 0.6595238095238095, ? !!python/tuple [4.2bn, '20000', '0.02'] : 0.6619047619047619,
+    ? !!python/tuple [4.2bn, '20000', '0.04'] : 0.6095238095238096, ? !!python/tuple [4.2bn, '20000', '0.06'] : 0.530952380952381,
+    ? !!python/tuple [4.2bn, '20000', '0.08'] : 0.4857142857142857, ? !!python/tuple [4.2bn, '20000', GreaterThanOrEqual0.1]
+    : 0.44047619047619047, ? !!python/tuple [4.2bn, '20000', LessThan0.02] : 0.7095238095238096,
+    ? !!python/tuple [4.2bn, '30000', '0.02'] : 0.8, ? !!python/tuple [4.2bn, '30000', '0.04'] : 0.7642857142857142,
+    ? !!python/tuple [4.2bn, '30000', '0.06'] : 0.7119047619047619, ? !!python/tuple [4.2bn, '30000', '0.08'] : 0.6642857142857143,
+    ? !!python/tuple [4.2bn, '30000', GreaterThanOrEqual0.1] : 0.611904761904762, ? !!python/tuple [4.2bn, '30000',
+      LessThan0.02] : 0.85, ? !!python/tuple [4.2bn, '40000', '0.02'] : 0.6666666666666666, ? !!python/tuple [4.2bn,
+      '40000', '0.04'] : 0.6142857142857143, ? !!python/tuple [4.2bn, '40000', '0.06'] : 0.5333333333333333,
+    ? !!python/tuple [4.2bn, '40000', '0.08'] : 0.4880952380952381, ? !!python/tuple [4.2bn, '40000', GreaterThanOrEqual0.1]
+    : 0.44285714285714284, ? !!python/tuple [4.2bn, '40000', LessThan0.02] : 0.7142857142857143,
+    ? !!python/tuple [4.2bn, '50000', '0.02'] : 0.5785714285714286, ? !!python/tuple [4.2bn, '50000', '0.04'] : 0.5285714285714286,
+    ? !!python/tuple [4.2bn, '50000', '0.06'] : 0.4785714285714286, ? !!python/tuple [4.2bn, '50000', '0.08'] : 0.42857142857142855,
+    ? !!python/tuple [4.2bn, '50000', GreaterThanOrEqual0.1] : 0.37857142857142856, ? !!python/tuple [4.2bn, '50000',
+      LessThan0.02] : 0.669047619047619, ? !!python/tuple [4.2bn, GreaterThan50000, '0.02'] : 0.5357142857142857,
+    ? !!python/tuple [4.2bn, GreaterThan50000, '0.04'] : 0.48095238095238096, ? !!python/tuple [4.2bn, GreaterThan50000,
+      '0.06'] : 0.430952380952381, ? !!python/tuple [4.2bn, GreaterThan50000, '0.08'] : 0.38095238095238093,
+    ? !!python/tuple [4.2bn, GreaterThan50000, GreaterThanOrEqual0.1] : 0.3261904761904762, ? !!python/tuple [4.2bn,
+      GreaterThan50000, LessThan0.02] : 0.580952380952381, ? !!python/tuple [4.2bn, LessThan10000,
+      '0.02'] : 0.5380952380952381, ? !!python/tuple [4.2bn, LessThan10000, '0.04'] : 0.48333333333333334,
+    ? !!python/tuple [4.2bn, LessThan10000, '0.06'] : 0.43333333333333335, ? !!python/tuple [4.2bn, LessThan10000,
+      '0.08'] : 0.38333333333333336, ? !!python/tuple [4.2bn, LessThan10000, GreaterThanOrEqual0.1]
+    : 0.32857142857142857, ? !!python/tuple [4.2bn, LessThan10000, LessThan0.02] : 0.5833333333333334,
+    ? !!python/tuple [4.4bn, '10000', '0.02'] : 0.49047619047619045, ? !!python/tuple [4.4bn, '10000', '0.04'] : 0.4357142857142857,
+    ? !!python/tuple [4.4bn, '10000', '0.06'] : 0.38571428571428573, ? !!python/tuple [4.4bn, '10000', '0.08'] : 0.33095238095238094,
+    ? !!python/tuple [4.4bn, '10000', GreaterThanOrEqual0.1] : 0.2761904761904762, ? !!python/tuple [4.4bn, '10000',
+      LessThan0.02] : 0.5404761904761904, ? !!python/tuple [4.4bn, '20000', '0.02'] : 0.5642857142857143,
+    ? !!python/tuple [4.4bn, '20000', '0.04'] : 0.5142857142857142, ? !!python/tuple [4.4bn, '20000', '0.06'] : 0.4452380952380952,
+    ? !!python/tuple [4.4bn, '20000', '0.08'] : 0.4, ? !!python/tuple [4.4bn, '20000', GreaterThanOrEqual0.1] : 0.35714285714285715,
+    ? !!python/tuple [4.4bn, '20000', LessThan0.02] : 0.6166666666666667, ? !!python/tuple [4.4bn, '30000', '0.02']
+    : 0.7166666666666667, ? !!python/tuple [4.4bn, '30000', '0.04'] : 0.6714285714285714, ? !!python/tuple [4.4bn,
+      '30000', '0.06'] : 0.6190476190476191, ? !!python/tuple [4.4bn, '30000', '0.08'] : 0.5666666666666667,
+    ? !!python/tuple [4.4bn, '30000', GreaterThanOrEqual0.1] : 0.5166666666666667, ? !!python/tuple [4.4bn, '30000',
+      LessThan0.02] : 0.7666666666666667, ? !!python/tuple [4.4bn, '40000', '0.02'] : 0.569047619047619,
+    ? !!python/tuple [4.4bn, '40000', '0.04'] : 0.5190476190476191, ? !!python/tuple [4.4bn, '40000', '0.06'] : 0.44761904761904764,
+    ? !!python/tuple [4.4bn, '40000', '0.08'] : 0.4023809523809524, ? !!python/tuple [4.4bn, '40000', GreaterThanOrEqual0.1]
+    : 0.3595238095238095, ? !!python/tuple [4.4bn, '40000', LessThan0.02] : 0.6214285714285714, ? !!python/tuple [
+      4.4bn, '50000', '0.02'] : 0.4928571428571429, ? !!python/tuple [4.4bn, '50000', '0.04'] : 0.4380952380952381,
+    ? !!python/tuple [4.4bn, '50000', '0.06'] : 0.3880952380952381, ? !!python/tuple [4.4bn, '50000', '0.08'] : 0.3333333333333333,
+    ? !!python/tuple [4.4bn, '50000', GreaterThanOrEqual0.1] : 0.2785714285714286, ? !!python/tuple [4.4bn, '50000',
+      LessThan0.02] : 0.5428571428571428, ? !!python/tuple [4.4bn, GreaterThan50000, '0.02'] : 0.45,
+    ? !!python/tuple [4.4bn, GreaterThan50000, '0.04'] : 0.3904761904761905, ? !!python/tuple [4.4bn, GreaterThan50000,
+      '0.06'] : 0.3357142857142857, ? !!python/tuple [4.4bn, GreaterThan50000, '0.08'] : 0.28095238095238095,
+    ? !!python/tuple [4.4bn, GreaterThan50000, GreaterThanOrEqual0.1] : 0.22857142857142856, ? !!python/tuple [
+      4.4bn, GreaterThan50000, LessThan0.02] : 0.49523809523809526, ? !!python/tuple [4.4bn, LessThan10000,
+      '0.02'] : 0.4523809523809524, ? !!python/tuple [4.4bn, LessThan10000, '0.04'] : 0.39285714285714285,
+    ? !!python/tuple [4.4bn, LessThan10000, '0.06'] : 0.3380952380952381, ? !!python/tuple [4.4bn, LessThan10000,
+      '0.08'] : 0.2833333333333333, ? !!python/tuple [4.4bn, LessThan10000, GreaterThanOrEqual0.1]
+    : 0.23095238095238096, ? !!python/tuple [4.4bn, LessThan10000, LessThan0.02] : 0.4976190476190476,
+    ? !!python/tuple [4.6bn, '10000', '0.02'] : 0.40476190476190477, ? !!python/tuple [4.6bn, '10000', '0.04'] : 0.3404761904761905,
+    ? !!python/tuple [4.6bn, '10000', '0.06'] : 0.2857142857142857, ? !!python/tuple [4.6bn, '10000', '0.08'] : 0.23333333333333334,
+    ? !!python/tuple [4.6bn, '10000', GreaterThanOrEqual0.1] : 0.19047619047619047, ? !!python/tuple [4.6bn, '10000',
+      LessThan0.02] : 0.45476190476190476, ? !!python/tuple [4.6bn, '20000', '0.02'] : 0.45714285714285713,
+    ? !!python/tuple [4.6bn, '20000', '0.04'] : 0.3952380952380952, ? !!python/tuple [4.6bn, '20000', '0.06'] : 0.34285714285714286,
+    ? !!python/tuple [4.6bn, '20000', '0.08'] : 0.28809523809523807, ? !!python/tuple [4.6bn, '20000', GreaterThanOrEqual0.1]
+    : 0.2357142857142857, ? !!python/tuple [4.6bn, '20000', LessThan0.02] : 0.5, ? !!python/tuple [4.6bn, '30000',
+      '0.02'] : 0.6214285714285714, ? !!python/tuple [4.6bn, '30000', '0.04'] : 0.5714285714285714,
+    ? !!python/tuple [4.6bn, '30000', '0.06'] : 0.5214285714285715, ? !!python/tuple [4.6bn, '30000', '0.08'] : 0.4714285714285714,
+    ? !!python/tuple [4.6bn, '30000', GreaterThanOrEqual0.1] : 0.42142857142857143, ? !!python/tuple [4.6bn, '30000',
+      LessThan0.02] : 0.6714285714285714, ? !!python/tuple [4.6bn, '40000', '0.02'] : 0.4595238095238095,
+    ? !!python/tuple [4.6bn, '40000', '0.04'] : 0.3976190476190476, ? !!python/tuple [4.6bn, '40000', '0.06'] : 0.34523809523809523,
+    ? !!python/tuple [4.6bn, '40000', '0.08'] : 0.2904761904761905, ? !!python/tuple [4.6bn, '40000', GreaterThanOrEqual0.1]
+    : 0.23809523809523808, ? !!python/tuple [4.6bn, '40000', LessThan0.02] : 0.5023809523809524,
+    ? !!python/tuple [4.6bn, '50000', '0.02'] : 0.40714285714285714, ? !!python/tuple [4.6bn, '50000', '0.04'] : 0.3476190476190476,
+    ? !!python/tuple [4.6bn, '50000', '0.06'] : 0.29285714285714287, ? !!python/tuple [4.6bn, '50000', '0.08'] : 0.24047619047619048,
+    ? !!python/tuple [4.6bn, '50000', GreaterThanOrEqual0.1] : 0.19285714285714287, ? !!python/tuple [4.6bn, '50000',
+      LessThan0.02] : 0.46190476190476193, ? !!python/tuple [4.6bn, GreaterThan50000, '0.02'] : 0.3619047619047619,
+    ? !!python/tuple [4.6bn, GreaterThan50000, '0.04'] : 0.29523809523809524, ? !!python/tuple [4.6bn, GreaterThan50000,
+      '0.06'] : 0.24285714285714285, ? !!python/tuple [4.6bn, GreaterThan50000, '0.08'] : 0.19523809523809524,
+    ? !!python/tuple [4.6bn, GreaterThan50000, GreaterThanOrEqual0.1] : 0.16904761904761906, ? !!python/tuple [
+      4.6bn, GreaterThan50000, LessThan0.02] : 0.4095238095238095, ? !!python/tuple [4.6bn, LessThan10000,
+      '0.02'] : 0.36428571428571427, ? !!python/tuple [4.6bn, LessThan10000, '0.04'] : 0.2976190476190476,
+    ? !!python/tuple [4.6bn, LessThan10000, '0.06'] : 0.24523809523809523, ? !!python/tuple [4.6bn, LessThan10000,
+      '0.08'] : 0.1976190476190476, ? !!python/tuple [4.6bn, LessThan10000, GreaterThanOrEqual0.1]
+    : 0.17142857142857143, ? !!python/tuple [4.6bn, LessThan10000, LessThan0.02] : 0.4119047619047619,
+    ? !!python/tuple [4.8bn, '10000', '0.02'] : 0.3, ? !!python/tuple [4.8bn, '10000', '0.04'] : 0.24761904761904763,
+    ? !!python/tuple [4.8bn, '10000', '0.06'] : 0.2, ? !!python/tuple [4.8bn, '10000', '0.08'] : 0.14523809523809525,
+    ? !!python/tuple [4.8bn, '10000', GreaterThanOrEqual0.1] : 0.09523809523809523, ? !!python/tuple [4.8bn, '10000',
+      LessThan0.02] : 0.35, ? !!python/tuple [4.8bn, '20000', '0.02'] : 0.36666666666666664, ? !!python/tuple [
+      4.8bn, '20000', '0.04'] : 0.30238095238095236, ? !!python/tuple [4.8bn, '20000', '0.06'] : 0.25,
+    ? !!python/tuple [4.8bn, '20000', '0.08'] : 0.20238095238095238, ? !!python/tuple [4.8bn, '20000', GreaterThanOrEqual0.1]
+    : 0.1738095238095238, ? !!python/tuple [4.8bn, '20000', LessThan0.02] : 0.4142857142857143, ? !!python/tuple [
+      4.8bn, '30000', '0.02'] : 0.5214285714285715, ? !!python/tuple [4.8bn, '30000', '0.04'] : 0.4714285714285714,
+    ? !!python/tuple [4.8bn, '30000', '0.06'] : 0.4166666666666667, ? !!python/tuple [4.8bn, '30000', '0.08'] : 0.36904761904761907,
+    ? !!python/tuple [4.8bn, '30000', GreaterThanOrEqual0.1] : 0.32142857142857145, ? !!python/tuple [4.8bn, '30000',
+      LessThan0.02] : 0.5714285714285714, ? !!python/tuple [4.8bn, '40000', '0.02'] : 0.37142857142857144,
+    ? !!python/tuple [4.8bn, '40000', '0.04'] : 0.3047619047619048, ? !!python/tuple [4.8bn, '40000', '0.06'] : 0.2523809523809524,
+    ? !!python/tuple [4.8bn, '40000', '0.08'] : 0.20476190476190476, ? !!python/tuple [4.8bn, '40000', GreaterThanOrEqual0.1]
+    : 0.1761904761904762, ? !!python/tuple [4.8bn, '40000', LessThan0.02] : 0.41904761904761906,
+    ? !!python/tuple [4.8bn, '50000', '0.02'] : 0.30714285714285716, ? !!python/tuple [4.8bn, '50000', '0.04'] : 0.25476190476190474,
+    ? !!python/tuple [4.8bn, '50000', '0.06'] : 0.20714285714285716, ? !!python/tuple [4.8bn, '50000', '0.08'] : 0.14761904761904762,
+    ? !!python/tuple [4.8bn, '50000', GreaterThanOrEqual0.1] : 0.09761904761904762, ? !!python/tuple [4.8bn, '50000',
+      LessThan0.02] : 0.3523809523809524, ? !!python/tuple [4.8bn, GreaterThan50000, '0.02'] : 0.2571428571428571,
+    ? !!python/tuple [4.8bn, GreaterThan50000, '0.04'] : 0.18095238095238095, ? !!python/tuple [4.8bn, GreaterThan50000,
+      '0.06'] : 0.1357142857142857, ? !!python/tuple [4.8bn, GreaterThan50000, '0.08'] : 0.1, ? !!python/tuple [
+      4.8bn, GreaterThan50000, GreaterThanOrEqual0.1] : 0.06190476190476191, ? !!python/tuple [4.8bn,
+      GreaterThan50000, LessThan0.02] : 0.30952380952380953, ? !!python/tuple [4.8bn, LessThan10000,
+      '0.02'] : 0.25952380952380955, ? !!python/tuple [4.8bn, LessThan10000, '0.04'] : 0.18333333333333332,
+    ? !!python/tuple [4.8bn, LessThan10000, '0.06'] : 0.1380952380952381, ? !!python/tuple [4.8bn, LessThan10000,
+      '0.08'] : 0.10238095238095238, ? !!python/tuple [4.8bn, LessThan10000, GreaterThanOrEqual0.1]
+    : 0.06428571428571428, ? !!python/tuple [4.8bn, LessThan10000, LessThan0.02] : 0.3119047619047619,
+    ? !!python/tuple [5.0bn, '10000', '0.02'] : 0.20952380952380953, ? !!python/tuple [5.0bn, '10000', '0.04'] : 0.15,
+    ? !!python/tuple [5.0bn, '10000', '0.06'] : 0.10476190476190476, ? !!python/tuple [5.0bn, '10000', '0.08'] : 0.06666666666666667,
+    ? !!python/tuple [5.0bn, '10000', GreaterThanOrEqual0.1] : 0.0380952380952381, ? !!python/tuple [5.0bn, '10000',
+      LessThan0.02] : 0.2619047619047619, ? !!python/tuple [5.0bn, '20000', '0.02'] : 0.2642857142857143,
+    ? !!python/tuple [5.0bn, '20000', '0.04'] : 0.18571428571428572, ? !!python/tuple [5.0bn, '20000', '0.06'] : 0.14047619047619048,
+    ? !!python/tuple [5.0bn, '20000', '0.08'] : 0.10714285714285714, ? !!python/tuple [5.0bn, '20000', GreaterThanOrEqual0.1]
+    : 0.06904761904761905, ? !!python/tuple [5.0bn, '20000', LessThan0.02] : 0.3142857142857143,
+    ? !!python/tuple [5.0bn, '30000', '0.02'] : 0.42142857142857143, ? !!python/tuple [5.0bn, '30000', '0.04'] : 0.3547619047619048,
+    ? !!python/tuple [5.0bn, '30000', '0.06'] : 0.31666666666666665, ? !!python/tuple [5.0bn, '30000', '0.08'] : 0.26666666666666666,
+    ? !!python/tuple [5.0bn, '30000', GreaterThanOrEqual0.1] : 0.2119047619047619, ? !!python/tuple [5.0bn, '30000',
+      LessThan0.02] : 0.4642857142857143, ? !!python/tuple [5.0bn, '40000', '0.02'] : 0.26904761904761904,
+    ? !!python/tuple [5.0bn, '40000', '0.04'] : 0.1880952380952381, ? !!python/tuple [5.0bn, '40000', '0.06'] : 0.14285714285714285,
+    ? !!python/tuple [5.0bn, '40000', '0.08'] : 0.10952380952380952, ? !!python/tuple [5.0bn, '40000', GreaterThanOrEqual0.1]
+    : 0.07142857142857142, ? !!python/tuple [5.0bn, '40000', LessThan0.02] : 0.319047619047619, ? !!python/tuple [
+      5.0bn, '50000', '0.02'] : 0.21428571428571427, ? !!python/tuple [5.0bn, '50000', '0.04'] : 0.1523809523809524,
+    ? !!python/tuple [5.0bn, '50000', '0.06'] : 0.11190476190476191, ? !!python/tuple [5.0bn, '50000', '0.08'] : 0.07380952380952381,
+    ? !!python/tuple [5.0bn, '50000', GreaterThanOrEqual0.1] : 0.04047619047619048, ? !!python/tuple [5.0bn, '50000',
+      LessThan0.02] : 0.2714285714285714, ? !!python/tuple [5.0bn, GreaterThan50000, '0.02'] : 0.15476190476190477,
+    ? !!python/tuple [5.0bn, GreaterThan50000, '0.04'] : 0.11428571428571428, ? !!python/tuple [5.0bn, GreaterThan50000,
+      '0.06'] : 0.0761904761904762, ? !!python/tuple [5.0bn, GreaterThan50000, '0.08'] : 0.04285714285714286,
+    ? !!python/tuple [5.0bn, GreaterThan50000, GreaterThanOrEqual0.1] : 0.01904761904761905, ? !!python/tuple [
+      5.0bn, GreaterThan50000, LessThan0.02] : 0.21666666666666667, ? !!python/tuple [5.0bn, LessThan10000,
+      '0.02'] : 0.15714285714285714, ? !!python/tuple [5.0bn, LessThan10000, '0.04'] : 0.11666666666666667,
+    ? !!python/tuple [5.0bn, LessThan10000, '0.06'] : 0.07857142857142857, ? !!python/tuple [5.0bn, LessThan10000,
+      '0.08'] : 0.04523809523809524, ? !!python/tuple [5.0bn, LessThan10000, GreaterThanOrEqual0.1]
+    : 0.02142857142857143, ? !!python/tuple [5.0bn, LessThan10000, LessThan0.02] : 0.21904761904761905,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, '10000', '0.02'] : 0.11904761904761904, ? !!python/tuple [GreaterThanOrEqual5.2bn,
+      '10000', '0.04'] : 0.08095238095238096, ? !!python/tuple [GreaterThanOrEqual5.2bn, '10000',
+      '0.06'] : 0.047619047619047616, ? !!python/tuple [GreaterThanOrEqual5.2bn, '10000', '0.08']
+    : 0.023809523809523808, ? !!python/tuple [GreaterThanOrEqual5.2bn, '10000', GreaterThanOrEqual0.1]
+    : 0.009523809523809525, ? !!python/tuple [GreaterThanOrEqual5.2bn, '10000', LessThan0.02] : 0.1595238095238095,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, '20000', '0.02'] : 0.1619047619047619, ? !!python/tuple [GreaterThanOrEqual5.2bn,
+      '20000', '0.04'] : 0.12142857142857143, ? !!python/tuple [GreaterThanOrEqual5.2bn, '20000',
+      '0.06'] : 0.08333333333333333, ? !!python/tuple [GreaterThanOrEqual5.2bn, '20000', '0.08']
+    : 0.05, ? !!python/tuple [GreaterThanOrEqual5.2bn, '20000', GreaterThanOrEqual0.1] : 0.02619047619047619,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, '20000', LessThan0.02] : 0.22142857142857142, ? !!python/tuple [
+      GreaterThanOrEqual5.2bn, '30000', '0.02'] : 0.32142857142857145, ? !!python/tuple [GreaterThanOrEqual5.2bn,
+      '30000', '0.04'] : 0.2714285714285714, ? !!python/tuple [GreaterThanOrEqual5.2bn, '30000',
+      '0.06'] : 0.22380952380952382, ? !!python/tuple [GreaterThanOrEqual5.2bn, '30000', '0.08']
+    : 0.1761904761904762, ? !!python/tuple [GreaterThanOrEqual5.2bn, '30000', GreaterThanOrEqual0.1]
+    : 0.13095238095238096, ? !!python/tuple [GreaterThanOrEqual5.2bn, '30000', LessThan0.02] : 0.37142857142857144,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, '40000', '0.02'] : 0.16428571428571428, ? !!python/tuple [GreaterThanOrEqual5.2bn,
+      '40000', '0.04'] : 0.12380952380952381, ? !!python/tuple [GreaterThanOrEqual5.2bn, '40000',
+      '0.06'] : 0.08571428571428572, ? !!python/tuple [GreaterThanOrEqual5.2bn, '40000', '0.08']
+    : 0.05238095238095238, ? !!python/tuple [GreaterThanOrEqual5.2bn, '40000', GreaterThanOrEqual0.1]
+    : 0.02857142857142857, ? !!python/tuple [GreaterThanOrEqual5.2bn, '40000', LessThan0.02] : 0.22380952380952382,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, '50000', '0.02'] : 0.1261904761904762, ? !!python/tuple [GreaterThanOrEqual5.2bn,
+      '50000', '0.04'] : 0.0880952380952381, ? !!python/tuple [GreaterThanOrEqual5.2bn, '50000',
+      '0.06'] : 0.05476190476190476, ? !!python/tuple [GreaterThanOrEqual5.2bn, '50000', '0.08']
+    : 0.030952380952380953, ? !!python/tuple [GreaterThanOrEqual5.2bn, '50000', GreaterThanOrEqual0.1]
+    : 0.011904761904761904, ? !!python/tuple [GreaterThanOrEqual5.2bn, '50000', LessThan0.02] : 0.16666666666666666,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, GreaterThan50000, '0.02'] : 0.09047619047619047, ? !!python/tuple [
+      GreaterThanOrEqual5.2bn, GreaterThan50000, '0.04'] : 0.05714285714285714, ? !!python/tuple [
+      GreaterThanOrEqual5.2bn, GreaterThan50000, '0.06'] : 0.03333333333333333, ? !!python/tuple [
+      GreaterThanOrEqual5.2bn, GreaterThan50000, '0.08'] : 0.014285714285714285, ? !!python/tuple [
+      GreaterThanOrEqual5.2bn, GreaterThan50000, GreaterThanOrEqual0.1] : 0.004761904761904762,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, GreaterThan50000, LessThan0.02] : 0.12857142857142856,
+    ? !!python/tuple [GreaterThanOrEqual5.2bn, LessThan10000, '0.02'] : 0.09047619047619047, ? !!python/tuple [
+      GreaterThanOrEqual5.2bn, LessThan10000, '0.04'] : 0.05714285714285714, ? !!python/tuple [GreaterThanOrEqual5.2bn,
+      LessThan10000, '0.06'] : 0.03333333333333333, ? !!python/tuple [GreaterThanOrEqual5.2bn, LessThan10000,
+      '0.08'] : 0.014285714285714285, ? !!python/tuple [GreaterThanOrEqual5.2bn, LessThan10000, GreaterThanOrEqual0.1]
+    : 0.004761904761904762, ? !!python/tuple [GreaterThanOrEqual5.2bn, LessThan10000, LessThan0.02]
+    : 0.13095238095238096, ? !!python/tuple [LessThanOrEqual3.4bn, '10000', '0.02'] : 0.9428571428571428,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '10000', '0.04'] : 0.9214285714285714, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '10000', '0.06'] : 0.8809523809523809, ? !!python/tuple [LessThanOrEqual3.4bn, '10000', '0.08']
+    : 0.8523809523809524, ? !!python/tuple [LessThanOrEqual3.4bn, '10000', GreaterThanOrEqual0.1]
+    : 0.8023809523809524, ? !!python/tuple [LessThanOrEqual3.4bn, '10000', LessThan0.02] : 0.969047619047619,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '20000', '0.02'] : 0.9714285714285714, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '20000', '0.04'] : 0.9452380952380952, ? !!python/tuple [LessThanOrEqual3.4bn, '20000', '0.06']
+    : 0.9238095238095239, ? !!python/tuple [LessThanOrEqual3.4bn, '20000', '0.08'] : 0.8833333333333333,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '20000', GreaterThanOrEqual0.1] : 0.8547619047619047,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '20000', LessThan0.02] : 0.9880952380952381, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '30000', '0.02'] : 0.9976190476190476, ? !!python/tuple [LessThanOrEqual3.4bn, '30000', '0.04']
+    : 0.9952380952380953, ? !!python/tuple [LessThanOrEqual3.4bn, '30000', '0.06'] : 0.9904761904761905,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '30000', '0.08'] : 0.9809523809523809, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '30000', GreaterThanOrEqual0.1] : 0.9619047619047619, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '30000', LessThan0.02] : 1.0, ? !!python/tuple [LessThanOrEqual3.4bn, '40000', '0.02'] : 0.9738095238095238,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '40000', '0.04'] : 0.9476190476190476, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '40000', '0.06'] : 0.9261904761904762, ? !!python/tuple [LessThanOrEqual3.4bn, '40000', '0.08']
+    : 0.8857142857142857, ? !!python/tuple [LessThanOrEqual3.4bn, '40000', GreaterThanOrEqual0.1]
+    : 0.8571428571428571, ? !!python/tuple [LessThanOrEqual3.4bn, '40000', LessThan0.02] : 0.9904761904761905,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '50000', '0.02'] : 0.95, ? !!python/tuple [LessThanOrEqual3.4bn, '50000',
+      '0.04'] : 0.9285714285714286, ? !!python/tuple [LessThanOrEqual3.4bn, '50000', '0.06'] : 0.888095238095238,
+    ? !!python/tuple [LessThanOrEqual3.4bn, '50000', '0.08'] : 0.8595238095238096, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '50000', GreaterThanOrEqual0.1] : 0.8047619047619048, ? !!python/tuple [LessThanOrEqual3.4bn,
+      '50000', LessThan0.02] : 0.9761904761904762, ? !!python/tuple [LessThanOrEqual3.4bn, GreaterThan50000,
+      '0.02'] : 0.930952380952381, ? !!python/tuple [LessThanOrEqual3.4bn, GreaterThan50000, '0.04']
+    : 0.8904761904761904, ? !!python/tuple [LessThanOrEqual3.4bn, GreaterThan50000, '0.06'] : 0.861904761904762,
+    ? !!python/tuple [LessThanOrEqual3.4bn, GreaterThan50000, '0.08'] : 0.8071428571428572, ? !!python/tuple [LessThanOrEqual3.4bn,
+      GreaterThan50000, GreaterThanOrEqual0.1] : 0.7690476190476191, ? !!python/tuple [LessThanOrEqual3.4bn,
+      GreaterThan50000, LessThan0.02] : 0.9642857142857143, ? !!python/tuple [LessThanOrEqual3.4bn,
+      LessThan10000, '0.02'] : 0.9333333333333333, ? !!python/tuple [LessThanOrEqual3.4bn, LessThan10000,
+      '0.04'] : 0.8928571428571429, ? !!python/tuple [LessThanOrEqual3.4bn, LessThan10000, '0.06']
+    : 0.8642857142857143, ? !!python/tuple [LessThanOrEqual3.4bn, LessThan10000, '0.08'] : 0.8095238095238095,
+    ? !!python/tuple [LessThanOrEqual3.4bn, LessThan10000, GreaterThanOrEqual0.1] : 0.7714285714285715,
+    ? !!python/tuple [LessThanOrEqual3.4bn, LessThan10000, LessThan0.02] : 0.9642857142857143}, name: AirportSiteSelection-prof1,
+  reserved_value: 0.0, type: MappingUtilityFunction}

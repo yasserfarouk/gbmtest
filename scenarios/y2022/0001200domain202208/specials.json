@@ -1,0 +1,222 @@
+{
+  "size": 1200,
+  "opposition": 0.47224953863338465,
+  "nash": {
+    "bid": {
+      "issueA": "valueC",
+      "issueB": "valueE",
+      "issueC": "valueE",
+      "issueD": "valueB"
+    },
+    "utility": [
+      0.7120396861,
+      0.6257026792
+    ]
+  },
+  "kalai": {
+    "bid": {
+      "issueA": "valueC",
+      "issueB": "valueE",
+      "issueC": "valueE",
+      "issueD": "valueB"
+    },
+    "utility": [
+      0.7120396861,
+      0.6257026792
+    ]
+  },
+  "pareto_front": [
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueE",
+        "issueC": "valueL",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.0709884383,
+        1.0
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueA",
+        "issueB": "valueE",
+        "issueC": "valueL",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.10233133999999999,
+        0.9687912619000001
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueD",
+        "issueB": "valueE",
+        "issueC": "valueL",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.186678647,
+        0.9024316782999999
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueE",
+        "issueC": "valueL",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.39335375409999995,
+        0.84454
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueA",
+        "issueB": "valueE",
+        "issueC": "valueL",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.4246966558,
+        0.8133312619
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueD",
+        "issueB": "valueE",
+        "issueC": "valueL",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.5090439628,
+        0.7469716783
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueD",
+        "issueB": "valueE",
+        "issueC": "valueT",
+        "issueD": "valueA"
+      },
+      "utility": [
+        0.523037078,
+        0.6566525087999999
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueE",
+        "issueC": "valueE",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.7120396861,
+        0.6257026792
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueC",
+        "issueB": "valueE",
+        "issueC": "valueT",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.7297121850999999,
+        0.5987608305
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueA",
+        "issueB": "valueE",
+        "issueC": "valueE",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.7433825878,
+        0.5944939411000001
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueA",
+        "issueB": "valueE",
+        "issueC": "valueT",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.7610550867999999,
+        0.5675520924
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueD",
+        "issueB": "valueE",
+        "issueC": "valueE",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.8277298948,
+        0.5281343574999999
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueD",
+        "issueB": "valueE",
+        "issueC": "valueT",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.8454023937999999,
+        0.5011925088
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueE",
+        "issueC": "valueE",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.9750496861,
+        0.3929926792
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueE",
+        "issueC": "valueT",
+        "issueD": "valueB"
+      },
+      "utility": [
+        0.9927221851,
+        0.3660508305
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueC",
+        "issueC": "valueT",
+        "issueD": "valueB"
+      },
+      "utility": [
+        1.0,
+        0.0331508305
+      ]
+    }
+  ]
+}

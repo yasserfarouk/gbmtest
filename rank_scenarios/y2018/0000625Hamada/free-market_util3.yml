@@ -1,0 +1,414 @@
+{reserved_value: 1.0, name: free-market_util3, mapping: {? !!python/tuple ['0 kW,', '0 kW,', '0 kW,',
+      '0 kW,'] : 32.0, ? !!python/tuple ['0 kW,', '0 kW,', '0 kW,', '25 kW,'] : 39.0, ? !!python/tuple ['0 kW,',
+      '0 kW,', '0 kW,', '50 kW,'] : 63.0, ? !!python/tuple ['0 kW,', '0 kW,', '0 kW,', '75 kW,']
+    : 109.0, ? !!python/tuple ['0 kW,', '0 kW,', '0 kW,', '100 kW,'] : 99.0, ? !!python/tuple ['0 kW,', '0 kW,',
+      '25 kW,', '0 kW,'] : 87.0, ? !!python/tuple ['0 kW,', '0 kW,', '25 kW,', '25 kW,'] : 101.0,
+    ? !!python/tuple ['0 kW,', '0 kW,', '25 kW,', '50 kW,'] : 134.0, ? !!python/tuple ['0 kW,', '0 kW,', '25 kW,',
+      '75 kW,'] : 193.0, ? !!python/tuple ['0 kW,', '0 kW,', '25 kW,', '100 kW,'] : 183.0, ? !!python/tuple ['0
+        kW,', '0 kW,', '50 kW,', '0 kW,'] : 147.0, ? !!python/tuple ['0 kW,', '0 kW,', '50 kW,',
+      '25 kW,'] : 162.0, ? !!python/tuple ['0 kW,', '0 kW,', '50 kW,', '50 kW,'] : 192.0, ? !!python/tuple ['0 kW,',
+      '0 kW,', '50 kW,', '75 kW,'] : 246.0, ? !!python/tuple ['0 kW,', '0 kW,', '50 kW,', '100 kW,']
+    : 237.0, ? !!python/tuple ['0 kW,', '0 kW,', '75 kW,', '0 kW,'] : 174.0, ? !!python/tuple ['0 kW,', '0 kW,',
+      '75 kW,', '25 kW,'] : 187.0, ? !!python/tuple ['0 kW,', '0 kW,', '75 kW,', '50 kW,'] : 218.0,
+    ? !!python/tuple ['0 kW,', '0 kW,', '75 kW,', '75 kW,'] : 274.0, ? !!python/tuple ['0 kW,', '0 kW,', '75 kW,',
+      '100 kW,'] : 265.0, ? !!python/tuple ['0 kW,', '0 kW,', '100 kW,', '0 kW,'] : 160.0, ? !!python/tuple ['0
+        kW,', '0 kW,', '100 kW,', '25 kW,'] : 171.0, ? !!python/tuple ['0 kW,', '0 kW,', '100 kW,',
+      '50 kW,'] : 202.0, ? !!python/tuple ['0 kW,', '0 kW,', '100 kW,', '75 kW,'] : 256.0, ? !!python/tuple ['0
+        kW,', '0 kW,', '100 kW,', '100 kW,'] : 248.0, ? !!python/tuple ['0 kW,', '25 kW,', '0 kW,',
+      '0 kW,'] : 92.0, ? !!python/tuple ['0 kW,', '25 kW,', '0 kW,', '25 kW,'] : 105.0, ? !!python/tuple ['0 kW,',
+      '25 kW,', '0 kW,', '50 kW,'] : 141.0, ? !!python/tuple ['0 kW,', '25 kW,', '0 kW,', '75 kW,']
+    : 197.0, ? !!python/tuple ['0 kW,', '25 kW,', '0 kW,', '100 kW,'] : 185.0, ? !!python/tuple ['0 kW,', '25 kW,',
+      '25 kW,', '0 kW,'] : 176.0, ? !!python/tuple ['0 kW,', '25 kW,', '25 kW,', '25 kW,'] : 189.0,
+    ? !!python/tuple ['0 kW,', '25 kW,', '25 kW,', '50 kW,'] : 219.0, ? !!python/tuple ['0 kW,', '25 kW,', '25 kW,',
+      '75 kW,'] : 276.0, ? !!python/tuple ['0 kW,', '25 kW,', '25 kW,', '100 kW,'] : 266.0, ? !!python/tuple ['0
+        kW,', '25 kW,', '50 kW,', '0 kW,'] : 231.0, ? !!python/tuple ['0 kW,', '25 kW,', '50 kW,',
+      '25 kW,'] : 243.0, ? !!python/tuple ['0 kW,', '25 kW,', '50 kW,', '50 kW,'] : 275.0, ? !!python/tuple ['0
+        kW,', '25 kW,', '50 kW,', '75 kW,'] : 329.0, ? !!python/tuple ['0 kW,', '25 kW,', '50 kW,',
+      '100 kW,'] : 320.0, ? !!python/tuple ['0 kW,', '25 kW,', '75 kW,', '0 kW,'] : 257.0, ? !!python/tuple ['0
+        kW,', '25 kW,', '75 kW,', '25 kW,'] : 272.0, ? !!python/tuple ['0 kW,', '25 kW,', '75 kW,',
+      '50 kW,'] : 302.0, ? !!python/tuple ['0 kW,', '25 kW,', '75 kW,', '75 kW,'] : 364.0, ? !!python/tuple ['0
+        kW,', '25 kW,', '75 kW,', '100 kW,'] : 353.0, ? !!python/tuple ['0 kW,', '25 kW,', '100 kW,',
+      '0 kW,'] : 240.0, ? !!python/tuple ['0 kW,', '25 kW,', '100 kW,', '25 kW,'] : 251.0, ? !!python/tuple ['0
+        kW,', '25 kW,', '100 kW,', '50 kW,'] : 285.0, ? !!python/tuple ['0 kW,', '25 kW,', '100 kW,',
+      '75 kW,'] : 340.0, ? !!python/tuple ['0 kW,', '25 kW,', '100 kW,', '100 kW,'] : 331.0, ? !!python/tuple [
+      '0 kW,', '50 kW,', '0 kW,', '0 kW,'] : 262.0, ? !!python/tuple ['0 kW,', '50 kW,', '0 kW,',
+      '25 kW,'] : 277.0, ? !!python/tuple ['0 kW,', '50 kW,', '0 kW,', '50 kW,'] : 307.0, ? !!python/tuple ['0 kW,',
+      '50 kW,', '0 kW,', '75 kW,'] : 371.0, ? !!python/tuple ['0 kW,', '50 kW,', '0 kW,', '100 kW,']
+    : 356.0, ? !!python/tuple ['0 kW,', '50 kW,', '25 kW,', '0 kW,'] : 344.0, ? !!python/tuple ['0 kW,', '50 kW,',
+      '25 kW,', '25 kW,'] : 358.0, ? !!python/tuple ['0 kW,', '50 kW,', '25 kW,', '50 kW,'] : 399.0,
+    ? !!python/tuple ['0 kW,', '50 kW,', '25 kW,', '75 kW,'] : 479.0, ? !!python/tuple ['0 kW,', '50 kW,', '25 kW,',
+      '100 kW,'] : 466.0, ? !!python/tuple ['0 kW,', '50 kW,', '50 kW,', '0 kW,'] : 414.0, ? !!python/tuple ['0
+        kW,', '50 kW,', '50 kW,', '25 kW,'] : 433.0, ? !!python/tuple ['0 kW,', '50 kW,', '50 kW,',
+      '50 kW,'] : 478.0, ? !!python/tuple ['0 kW,', '50 kW,', '50 kW,', '75 kW,'] : 545.0, ? !!python/tuple ['0
+        kW,', '50 kW,', '50 kW,', '100 kW,'] : 535.0, ? !!python/tuple ['0 kW,', '50 kW,', '75 kW,',
+      '0 kW,'] : 454.0, ? !!python/tuple ['0 kW,', '50 kW,', '75 kW,', '25 kW,'] : 471.0, ? !!python/tuple ['0 kW,',
+      '50 kW,', '75 kW,', '50 kW,'] : 512.0, ? !!python/tuple ['0 kW,', '50 kW,', '75 kW,', '75 kW,']
+    : 577.0, ? !!python/tuple ['0 kW,', '50 kW,', '75 kW,', '100 kW,'] : 567.0, ? !!python/tuple ['0 kW,', '50 kW,',
+      '100 kW,', '0 kW,'] : 431.0, ? !!python/tuple ['0 kW,', '50 kW,', '100 kW,', '25 kW,'] : 449.0,
+    ? !!python/tuple ['0 kW,', '50 kW,', '100 kW,', '50 kW,'] : 493.0, ? !!python/tuple ['0 kW,', '50 kW,', '100
+        kW,', '75 kW,'] : 558.0, ? !!python/tuple ['0 kW,', '50 kW,', '100 kW,', '100 kW,'] : 549.0,
+    ? !!python/tuple ['0 kW,', '75 kW,', '0 kW,', '0 kW,'] : 368.0, ? !!python/tuple ['0 kW,', '75 kW,', '0 kW,',
+      '25 kW,'] : 383.0, ? !!python/tuple ['0 kW,', '75 kW,', '0 kW,', '50 kW,'] : 429.0, ? !!python/tuple ['0 kW,',
+      '75 kW,', '0 kW,', '75 kW,'] : 503.0, ? !!python/tuple ['0 kW,', '75 kW,', '0 kW,', '100 kW,']
+    : 491.0, ? !!python/tuple ['0 kW,', '75 kW,', '25 kW,', '0 kW,'] : 477.0, ? !!python/tuple ['0 kW,', '75 kW,',
+      '25 kW,', '25 kW,'] : 494.0, ? !!python/tuple ['0 kW,', '75 kW,', '25 kW,', '50 kW,'] : 532.0,
+    ? !!python/tuple ['0 kW,', '75 kW,', '25 kW,', '75 kW,'] : 589.0, ? !!python/tuple ['0 kW,', '75 kW,', '25 kW,',
+      '100 kW,'] : 582.0, ? !!python/tuple ['0 kW,', '75 kW,', '50 kW,', '0 kW,'] : 544.0, ? !!python/tuple ['0
+        kW,', '75 kW,', '50 kW,', '25 kW,'] : 559.0, ? !!python/tuple ['0 kW,', '75 kW,', '50 kW,',
+      '50 kW,'] : 588.0, ? !!python/tuple ['0 kW,', '75 kW,', '50 kW,', '75 kW,'] : 613.0, ? !!python/tuple ['0
+        kW,', '75 kW,', '50 kW,', '100 kW,'] : 611.0, ? !!python/tuple ['0 kW,', '75 kW,', '75 kW,',
+      '0 kW,'] : 575.0, ? !!python/tuple ['0 kW,', '75 kW,', '75 kW,', '25 kW,'] : 586.0, ? !!python/tuple ['0 kW,',
+      '75 kW,', '75 kW,', '50 kW,'] : 605.0, ? !!python/tuple ['0 kW,', '75 kW,', '75 kW,', '75 kW,']
+    : 621.0, ? !!python/tuple ['0 kW,', '75 kW,', '75 kW,', '100 kW,'] : 619.0, ? !!python/tuple ['0 kW,', '75 kW,',
+      '100 kW,', '0 kW,'] : 557.0, ? !!python/tuple ['0 kW,', '75 kW,', '100 kW,', '25 kW,'] : 571.0,
+    ? !!python/tuple ['0 kW,', '75 kW,', '100 kW,', '50 kW,'] : 596.0, ? !!python/tuple ['0 kW,', '75 kW,', '100
+        kW,', '75 kW,'] : 617.0, ? !!python/tuple ['0 kW,', '75 kW,', '100 kW,', '100 kW,'] : 615.0,
+    ? !!python/tuple ['0 kW,', '100 kW,', '0 kW,', '0 kW,'] : 398.0, ? !!python/tuple ['0 kW,', '100 kW,', '0 kW,',
+      '25 kW,'] : 419.0, ? !!python/tuple ['0 kW,', '100 kW,', '0 kW,', '50 kW,'] : 465.0, ? !!python/tuple ['0
+        kW,', '100 kW,', '0 kW,', '75 kW,'] : 536.0, ? !!python/tuple ['0 kW,', '100 kW,', '0 kW,',
+      '100 kW,'] : 524.0, ? !!python/tuple ['0 kW,', '100 kW,', '25 kW,', '0 kW,'] : 508.0, ? !!python/tuple ['0
+        kW,', '100 kW,', '25 kW,', '25 kW,'] : 525.0, ? !!python/tuple ['0 kW,', '100 kW,', '25 kW,',
+      '50 kW,'] : 563.0, ? !!python/tuple ['0 kW,', '100 kW,', '25 kW,', '75 kW,'] : 604.0, ? !!python/tuple ['0
+        kW,', '100 kW,', '25 kW,', '100 kW,'] : 599.0, ? !!python/tuple ['0 kW,', '100 kW,', '50
+        kW,', '0 kW,'] : 574.0, ? !!python/tuple ['0 kW,', '100 kW,', '50 kW,', '25 kW,'] : 584.0,
+    ? !!python/tuple ['0 kW,', '100 kW,', '50 kW,', '50 kW,'] : 603.0, ? !!python/tuple ['0 kW,', '100 kW,', '50
+        kW,', '75 kW,'] : 620.0, ? !!python/tuple ['0 kW,', '100 kW,', '50 kW,', '100 kW,'] : 618.0,
+    ? !!python/tuple ['0 kW,', '100 kW,', '75 kW,', '0 kW,'] : 595.0, ? !!python/tuple ['0 kW,', '100 kW,', '75
+        kW,', '25 kW,'] : 600.0, ? !!python/tuple ['0 kW,', '100 kW,', '75 kW,', '50 kW,'] : 614.0,
+    ? !!python/tuple ['0 kW,', '100 kW,', '75 kW,', '75 kW,'] : 625.0, ? !!python/tuple ['0 kW,', '100 kW,', '75
+        kW,', '100 kW,'] : 624.0, ? !!python/tuple ['0 kW,', '100 kW,', '100 kW,', '0 kW,'] : 583.0,
+    ? !!python/tuple ['0 kW,', '100 kW,', '100 kW,', '25 kW,'] : 591.0, ? !!python/tuple ['0 kW,', '100 kW,', '100
+        kW,', '50 kW,'] : 609.0, ? !!python/tuple ['0 kW,', '100 kW,', '100 kW,', '75 kW,'] : 623.0,
+    ? !!python/tuple ['0 kW,', '100 kW,', '100 kW,', '100 kW,'] : 622.0, ? !!python/tuple ['25 kW,', '0 kW,', '0
+        kW,', '0 kW,'] : 12.0, ? !!python/tuple ['25 kW,', '0 kW,', '0 kW,', '25 kW,'] : 19.0, ? !!python/tuple [
+      '25 kW,', '0 kW,', '0 kW,', '50 kW,'] : 31.0, ? !!python/tuple ['25 kW,', '0 kW,', '0 kW,',
+      '75 kW,'] : 68.0, ? !!python/tuple ['25 kW,', '0 kW,', '0 kW,', '100 kW,'] : 58.0, ? !!python/tuple ['25 kW,',
+      '0 kW,', '25 kW,', '0 kW,'] : 47.0, ? !!python/tuple ['25 kW,', '0 kW,', '25 kW,', '25 kW,']
+    : 62.0, ? !!python/tuple ['25 kW,', '0 kW,', '25 kW,', '50 kW,'] : 83.0, ? !!python/tuple ['25 kW,', '0 kW,',
+      '25 kW,', '75 kW,'] : 144.0, ? !!python/tuple ['25 kW,', '0 kW,', '25 kW,', '100 kW,'] : 128.0,
+    ? !!python/tuple ['25 kW,', '0 kW,', '50 kW,', '0 kW,'] : 93.0, ? !!python/tuple ['25 kW,', '0 kW,', '50 kW,',
+      '25 kW,'] : 108.0, ? !!python/tuple ['25 kW,', '0 kW,', '50 kW,', '50 kW,'] : 143.0, ? !!python/tuple ['25
+        kW,', '0 kW,', '50 kW,', '75 kW,'] : 198.0, ? !!python/tuple ['25 kW,', '0 kW,', '50 kW,',
+      '100 kW,'] : 188.0, ? !!python/tuple ['25 kW,', '0 kW,', '75 kW,', '0 kW,'] : 120.0, ? !!python/tuple ['25
+        kW,', '0 kW,', '75 kW,', '25 kW,'] : 138.0, ? !!python/tuple ['25 kW,', '0 kW,', '75 kW,',
+      '50 kW,'] : 172.0, ? !!python/tuple ['25 kW,', '0 kW,', '75 kW,', '75 kW,'] : 226.0, ? !!python/tuple ['25
+        kW,', '0 kW,', '75 kW,', '100 kW,'] : 215.0, ? !!python/tuple ['25 kW,', '0 kW,', '100 kW,',
+      '0 kW,'] : 104.0, ? !!python/tuple ['25 kW,', '0 kW,', '100 kW,', '25 kW,'] : 115.0, ? !!python/tuple ['25
+        kW,', '0 kW,', '100 kW,', '50 kW,'] : 155.0, ? !!python/tuple ['25 kW,', '0 kW,', '100 kW,',
+      '75 kW,'] : 206.0, ? !!python/tuple ['25 kW,', '0 kW,', '100 kW,', '100 kW,'] : 199.0, ? !!python/tuple [
+      '25 kW,', '25 kW,', '0 kW,', '0 kW,'] : 50.0, ? !!python/tuple ['25 kW,', '25 kW,', '0 kW,',
+      '25 kW,'] : 65.0, ? !!python/tuple ['25 kW,', '25 kW,', '0 kW,', '50 kW,'] : 89.0, ? !!python/tuple ['25 kW,',
+      '25 kW,', '0 kW,', '75 kW,'] : 150.0, ? !!python/tuple ['25 kW,', '25 kW,', '0 kW,', '100 kW,']
+    : 136.0, ? !!python/tuple ['25 kW,', '25 kW,', '25 kW,', '0 kW,'] : 123.0, ? !!python/tuple ['25 kW,', '25 kW,',
+      '25 kW,', '25 kW,'] : 140.0, ? !!python/tuple ['25 kW,', '25 kW,', '25 kW,', '50 kW,'] : 173.0,
+    ? !!python/tuple ['25 kW,', '25 kW,', '25 kW,', '75 kW,'] : 228.0, ? !!python/tuple ['25 kW,', '25 kW,', '25
+        kW,', '100 kW,'] : 216.0, ? !!python/tuple ['25 kW,', '25 kW,', '50 kW,', '0 kW,'] : 181.0,
+    ? !!python/tuple ['25 kW,', '25 kW,', '50 kW,', '25 kW,'] : 196.0, ? !!python/tuple ['25 kW,', '25 kW,', '50
+        kW,', '50 kW,'] : 227.0, ? !!python/tuple ['25 kW,', '25 kW,', '50 kW,', '75 kW,'] : 280.0,
+    ? !!python/tuple ['25 kW,', '25 kW,', '50 kW,', '100 kW,'] : 273.0, ? !!python/tuple ['25 kW,', '25 kW,', '75
+        kW,', '0 kW,'] : 207.0, ? !!python/tuple ['25 kW,', '25 kW,', '75 kW,', '25 kW,'] : 223.0,
+    ? !!python/tuple ['25 kW,', '25 kW,', '75 kW,', '50 kW,'] : 253.0, ? !!python/tuple ['25 kW,', '25 kW,', '75
+        kW,', '75 kW,'] : 309.0, ? !!python/tuple ['25 kW,', '25 kW,', '75 kW,', '100 kW,'] : 297.0,
+    ? !!python/tuple ['25 kW,', '25 kW,', '100 kW,', '0 kW,'] : 194.0, ? !!python/tuple ['25 kW,', '25 kW,', '100
+        kW,', '25 kW,'] : 204.0, ? !!python/tuple ['25 kW,', '25 kW,', '100 kW,', '50 kW,'] : 238.0,
+    ? !!python/tuple ['25 kW,', '25 kW,', '100 kW,', '75 kW,'] : 291.0, ? !!python/tuple ['25 kW,', '25 kW,', '100
+        kW,', '100 kW,'] : 283.0, ? !!python/tuple ['25 kW,', '50 kW,', '0 kW,', '0 kW,'] : 212.0,
+    ? !!python/tuple ['25 kW,', '50 kW,', '0 kW,', '25 kW,'] : 229.0, ? !!python/tuple ['25 kW,', '50 kW,', '0 kW,',
+      '50 kW,'] : 259.0, ? !!python/tuple ['25 kW,', '50 kW,', '0 kW,', '75 kW,'] : 316.0, ? !!python/tuple ['25
+        kW,', '50 kW,', '0 kW,', '100 kW,'] : 304.0, ? !!python/tuple ['25 kW,', '50 kW,', '25 kW,',
+      '0 kW,'] : 292.0, ? !!python/tuple ['25 kW,', '50 kW,', '25 kW,', '25 kW,'] : 306.0, ? !!python/tuple ['25
+        kW,', '50 kW,', '25 kW,', '50 kW,'] : 338.0, ? !!python/tuple ['25 kW,', '50 kW,', '25 kW,',
+      '75 kW,'] : 411.0, ? !!python/tuple ['25 kW,', '50 kW,', '25 kW,', '100 kW,'] : 395.0, ? !!python/tuple [
+      '25 kW,', '50 kW,', '50 kW,', '0 kW,'] : 350.0, ? !!python/tuple ['25 kW,', '50 kW,', '50 kW,',
+      '25 kW,'] : 370.0, ? !!python/tuple ['25 kW,', '50 kW,', '50 kW,', '50 kW,'] : 409.0, ? !!python/tuple ['25
+        kW,', '50 kW,', '50 kW,', '75 kW,'] : 487.0, ? !!python/tuple ['25 kW,', '50 kW,', '50 kW,',
+      '100 kW,'] : 473.0, ? !!python/tuple ['25 kW,', '50 kW,', '75 kW,', '0 kW,'] : 385.0, ? !!python/tuple ['25
+        kW,', '50 kW,', '75 kW,', '25 kW,'] : 403.0, ? !!python/tuple ['25 kW,', '50 kW,', '75 kW,',
+      '50 kW,'] : 450.0, ? !!python/tuple ['25 kW,', '50 kW,', '75 kW,', '75 kW,'] : 522.0, ? !!python/tuple ['25
+        kW,', '50 kW,', '75 kW,', '100 kW,'] : 509.0, ? !!python/tuple ['25 kW,', '50 kW,', '100
+        kW,', '0 kW,'] : 366.0, ? !!python/tuple ['25 kW,', '50 kW,', '100 kW,', '25 kW,'] : 380.0,
+    ? !!python/tuple ['25 kW,', '50 kW,', '100 kW,', '50 kW,'] : 426.0, ? !!python/tuple ['25 kW,', '50 kW,', '100
+        kW,', '75 kW,'] : 501.0, ? !!python/tuple ['25 kW,', '50 kW,', '100 kW,', '100 kW,'] : 490.0,
+    ? !!python/tuple ['25 kW,', '75 kW,', '0 kW,', '0 kW,'] : 311.0, ? !!python/tuple ['25 kW,', '75 kW,', '0 kW,',
+      '25 kW,'] : 326.0, ? !!python/tuple ['25 kW,', '75 kW,', '0 kW,', '50 kW,'] : 363.0, ? !!python/tuple ['25
+        kW,', '75 kW,', '0 kW,', '75 kW,'] : 438.0, ? !!python/tuple ['25 kW,', '75 kW,', '0 kW,',
+      '100 kW,'] : 424.0, ? !!python/tuple ['25 kW,', '75 kW,', '25 kW,', '0 kW,'] : 406.0, ? !!python/tuple ['25
+        kW,', '75 kW,', '25 kW,', '25 kW,'] : 428.0, ? !!python/tuple ['25 kW,', '75 kW,', '25 kW,',
+      '50 kW,'] : 469.0, ? !!python/tuple ['25 kW,', '75 kW,', '25 kW,', '75 kW,'] : 540.0, ? !!python/tuple ['25
+        kW,', '75 kW,', '25 kW,', '100 kW,'] : 528.0, ? !!python/tuple ['25 kW,', '75 kW,', '50 kW,',
+      '0 kW,'] : 483.0, ? !!python/tuple ['25 kW,', '75 kW,', '50 kW,', '25 kW,'] : 502.0, ? !!python/tuple ['25
+        kW,', '75 kW,', '50 kW,', '50 kW,'] : 539.0, ? !!python/tuple ['25 kW,', '75 kW,', '50 kW,',
+      '75 kW,'] : 592.0, ? !!python/tuple ['25 kW,', '75 kW,', '50 kW,', '100 kW,'] : 587.0, ? !!python/tuple [
+      '25 kW,', '75 kW,', '75 kW,', '0 kW,'] : 518.0, ? !!python/tuple ['25 kW,', '75 kW,', '75 kW,',
+      '25 kW,'] : 537.0, ? !!python/tuple ['25 kW,', '75 kW,', '75 kW,', '50 kW,'] : 572.0, ? !!python/tuple ['25
+        kW,', '75 kW,', '75 kW,', '75 kW,'] : 607.0, ? !!python/tuple ['25 kW,', '75 kW,', '75 kW,',
+      '100 kW,'] : 602.0, ? !!python/tuple ['25 kW,', '75 kW,', '100 kW,', '0 kW,'] : 498.0, ? !!python/tuple [
+      '25 kW,', '75 kW,', '100 kW,', '25 kW,'] : 514.0, ? !!python/tuple ['25 kW,', '75 kW,', '100
+        kW,', '50 kW,'] : 554.0, ? !!python/tuple ['25 kW,', '75 kW,', '100 kW,', '75 kW,'] : 598.0,
+    ? !!python/tuple ['25 kW,', '75 kW,', '100 kW,', '100 kW,'] : 594.0, ? !!python/tuple ['25 kW,', '100 kW,',
+      '0 kW,', '0 kW,'] : 337.0, ? !!python/tuple ['25 kW,', '100 kW,', '0 kW,', '25 kW,'] : 355.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '0 kW,', '50 kW,'] : 394.0, ? !!python/tuple ['25 kW,', '100 kW,', '0
+        kW,', '75 kW,'] : 474.0, ? !!python/tuple ['25 kW,', '100 kW,', '0 kW,', '100 kW,'] : 461.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '25 kW,', '0 kW,'] : 444.0, ? !!python/tuple ['25 kW,', '100 kW,', '25
+        kW,', '25 kW,'] : 464.0, ? !!python/tuple ['25 kW,', '100 kW,', '25 kW,', '50 kW,'] : 505.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '25 kW,', '75 kW,'] : 570.0, ? !!python/tuple ['25 kW,', '100 kW,', '25
+        kW,', '100 kW,'] : 561.0, ? !!python/tuple ['25 kW,', '100 kW,', '50 kW,', '0 kW,'] : 516.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '50 kW,', '25 kW,'] : 533.0, ? !!python/tuple ['25 kW,', '100 kW,', '50
+        kW,', '50 kW,'] : 569.0, ? !!python/tuple ['25 kW,', '100 kW,', '50 kW,', '75 kW,'] : 606.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '50 kW,', '100 kW,'] : 601.0, ? !!python/tuple ['25 kW,', '100 kW,',
+      '75 kW,', '0 kW,'] : 551.0, ? !!python/tuple ['25 kW,', '100 kW,', '75 kW,', '25 kW,'] : 565.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '75 kW,', '50 kW,'] : 593.0, ? !!python/tuple ['25 kW,', '100 kW,', '75
+        kW,', '75 kW,'] : 616.0, ? !!python/tuple ['25 kW,', '100 kW,', '75 kW,', '100 kW,'] : 612.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '100 kW,', '0 kW,'] : 529.0, ? !!python/tuple ['25 kW,', '100 kW,', '100
+        kW,', '25 kW,'] : 546.0, ? !!python/tuple ['25 kW,', '100 kW,', '100 kW,', '50 kW,'] : 580.0,
+    ? !!python/tuple ['25 kW,', '100 kW,', '100 kW,', '75 kW,'] : 610.0, ? !!python/tuple ['25 kW,', '100 kW,',
+      '100 kW,', '100 kW,'] : 608.0, ? !!python/tuple ['50 kW,', '0 kW,', '0 kW,', '0 kW,'] : 5.0,
+    ? !!python/tuple ['50 kW,', '0 kW,', '0 kW,', '25 kW,'] : 7.0, ? !!python/tuple ['50 kW,', '0 kW,', '0 kW,',
+      '50 kW,'] : 11.0, ? !!python/tuple ['50 kW,', '0 kW,', '0 kW,', '75 kW,'] : 34.0, ? !!python/tuple ['50 kW,',
+      '0 kW,', '0 kW,', '100 kW,'] : 28.0, ? !!python/tuple ['50 kW,', '0 kW,', '25 kW,', '0 kW,']
+    : 24.0, ? !!python/tuple ['50 kW,', '0 kW,', '25 kW,', '25 kW,'] : 30.0, ? !!python/tuple ['50 kW,', '0 kW,',
+      '25 kW,', '50 kW,'] : 46.0, ? !!python/tuple ['50 kW,', '0 kW,', '25 kW,', '75 kW,'] : 91.0,
+    ? !!python/tuple ['50 kW,', '0 kW,', '25 kW,', '100 kW,'] : 82.0, ? !!python/tuple ['50 kW,', '0 kW,', '50 kW,',
+      '0 kW,'] : 52.0, ? !!python/tuple ['50 kW,', '0 kW,', '50 kW,', '25 kW,'] : 66.0, ? !!python/tuple ['50 kW,',
+      '0 kW,', '50 kW,', '50 kW,'] : 90.0, ? !!python/tuple ['50 kW,', '0 kW,', '50 kW,', '75 kW,']
+    : 152.0, ? !!python/tuple ['50 kW,', '0 kW,', '50 kW,', '100 kW,'] : 139.0, ? !!python/tuple ['50 kW,', '0 kW,',
+      '75 kW,', '0 kW,'] : 77.0, ? !!python/tuple ['50 kW,', '0 kW,', '75 kW,', '25 kW,'] : 86.0,
+    ? !!python/tuple ['50 kW,', '0 kW,', '75 kW,', '50 kW,'] : 116.0, ? !!python/tuple ['50 kW,', '0 kW,', '75 kW,',
+      '75 kW,'] : 177.0, ? !!python/tuple ['50 kW,', '0 kW,', '75 kW,', '100 kW,'] : 168.0, ? !!python/tuple ['50
+        kW,', '0 kW,', '100 kW,', '0 kW,'] : 64.0, ? !!python/tuple ['50 kW,', '0 kW,', '100 kW,',
+      '25 kW,'] : 75.0, ? !!python/tuple ['50 kW,', '0 kW,', '100 kW,', '50 kW,'] : 102.0, ? !!python/tuple ['50
+        kW,', '0 kW,', '100 kW,', '75 kW,'] : 163.0, ? !!python/tuple ['50 kW,', '0 kW,', '100 kW,',
+      '100 kW,'] : 153.0, ? !!python/tuple ['50 kW,', '25 kW,', '0 kW,', '0 kW,'] : 26.0, ? !!python/tuple ['50
+        kW,', '25 kW,', '0 kW,', '25 kW,'] : 33.0, ? !!python/tuple ['50 kW,', '25 kW,', '0 kW,',
+      '50 kW,'] : 49.0, ? !!python/tuple ['50 kW,', '25 kW,', '0 kW,', '75 kW,'] : 95.0, ? !!python/tuple ['50 kW,',
+      '25 kW,', '0 kW,', '100 kW,'] : 84.0, ? !!python/tuple ['50 kW,', '25 kW,', '25 kW,', '0 kW,']
+    : 78.0, ? !!python/tuple ['50 kW,', '25 kW,', '25 kW,', '25 kW,'] : 88.0, ? !!python/tuple ['50 kW,', '25 kW,',
+      '25 kW,', '50 kW,'] : 119.0, ? !!python/tuple ['50 kW,', '25 kW,', '25 kW,', '75 kW,'] : 179.0,
+    ? !!python/tuple ['50 kW,', '25 kW,', '25 kW,', '100 kW,'] : 170.0, ? !!python/tuple ['50 kW,', '25 kW,', '50
+        kW,', '0 kW,'] : 126.0, ? !!python/tuple ['50 kW,', '25 kW,', '50 kW,', '25 kW,'] : 148.0,
+    ? !!python/tuple ['50 kW,', '25 kW,', '50 kW,', '50 kW,'] : 178.0, ? !!python/tuple ['50 kW,', '25 kW,', '50
+        kW,', '75 kW,'] : 232.0, ? !!python/tuple ['50 kW,', '25 kW,', '50 kW,', '100 kW,'] : 225.0,
+    ? !!python/tuple ['50 kW,', '25 kW,', '75 kW,', '0 kW,'] : 164.0, ? !!python/tuple ['50 kW,', '25 kW,', '75
+        kW,', '25 kW,'] : 175.0, ? !!python/tuple ['50 kW,', '25 kW,', '75 kW,', '50 kW,'] : 205.0,
+    ? !!python/tuple ['50 kW,', '25 kW,', '75 kW,', '75 kW,'] : 260.0, ? !!python/tuple ['50 kW,', '25 kW,', '75
+        kW,', '100 kW,'] : 250.0, ? !!python/tuple ['50 kW,', '25 kW,', '100 kW,', '0 kW,'] : 145.0,
+    ? !!python/tuple ['50 kW,', '25 kW,', '100 kW,', '25 kW,'] : 161.0, ? !!python/tuple ['50 kW,', '25 kW,', '100
+        kW,', '50 kW,'] : 190.0, ? !!python/tuple ['50 kW,', '25 kW,', '100 kW,', '75 kW,'] : 244.0,
+    ? !!python/tuple ['50 kW,', '25 kW,', '100 kW,', '100 kW,'] : 234.0, ? !!python/tuple ['50 kW,', '50 kW,', '0
+        kW,', '0 kW,'] : 166.0, ? !!python/tuple ['50 kW,', '50 kW,', '0 kW,', '25 kW,'] : 180.0,
+    ? !!python/tuple ['50 kW,', '50 kW,', '0 kW,', '50 kW,'] : 210.0, ? !!python/tuple ['50 kW,', '50 kW,', '0 kW,',
+      '75 kW,'] : 264.0, ? !!python/tuple ['50 kW,', '50 kW,', '0 kW,', '100 kW,'] : 254.0, ? !!python/tuple ['50
+        kW,', '50 kW,', '25 kW,', '0 kW,'] : 245.0, ? !!python/tuple ['50 kW,', '50 kW,', '25 kW,',
+      '25 kW,'] : 258.0, ? !!python/tuple ['50 kW,', '50 kW,', '25 kW,', '50 kW,'] : 290.0, ? !!python/tuple ['50
+        kW,', '50 kW,', '25 kW,', '75 kW,'] : 347.0, ? !!python/tuple ['50 kW,', '50 kW,', '25 kW,',
+      '100 kW,'] : 336.0, ? !!python/tuple ['50 kW,', '50 kW,', '50 kW,', '0 kW,'] : 295.0, ? !!python/tuple ['50
+        kW,', '50 kW,', '50 kW,', '25 kW,'] : 313.0, ? !!python/tuple ['50 kW,', '50 kW,', '50 kW,',
+      '50 kW,'] : 346.0, ? !!python/tuple ['50 kW,', '50 kW,', '50 kW,', '75 kW,'] : 417.0, ? !!python/tuple ['50
+        kW,', '50 kW,', '50 kW,', '100 kW,'] : 404.0, ? !!python/tuple ['50 kW,', '50 kW,', '75 kW,',
+      '0 kW,'] : 327.0, ? !!python/tuple ['50 kW,', '50 kW,', '75 kW,', '25 kW,'] : 342.0, ? !!python/tuple ['50
+        kW,', '50 kW,', '75 kW,', '50 kW,'] : 381.0, ? !!python/tuple ['50 kW,', '50 kW,', '75 kW,',
+      '75 kW,'] : 458.0, ? !!python/tuple ['50 kW,', '50 kW,', '75 kW,', '100 kW,'] : 445.0, ? !!python/tuple [
+      '50 kW,', '50 kW,', '100 kW,', '0 kW,'] : 310.0, ? !!python/tuple ['50 kW,', '50 kW,', '100
+        kW,', '25 kW,'] : 325.0, ? !!python/tuple ['50 kW,', '50 kW,', '100 kW,', '50 kW,'] : 360.0,
+    ? !!python/tuple ['50 kW,', '50 kW,', '100 kW,', '75 kW,'] : 434.0, ? !!python/tuple ['50 kW,', '50 kW,', '100
+        kW,', '100 kW,'] : 421.0, ? !!python/tuple ['50 kW,', '75 kW,', '0 kW,', '0 kW,'] : 263.0,
+    ? !!python/tuple ['50 kW,', '75 kW,', '0 kW,', '25 kW,'] : 279.0, ? !!python/tuple ['50 kW,', '75 kW,', '0 kW,',
+      '50 kW,'] : 308.0, ? !!python/tuple ['50 kW,', '75 kW,', '0 kW,', '75 kW,'] : 372.0, ? !!python/tuple ['50
+        kW,', '75 kW,', '0 kW,', '100 kW,'] : 357.0, ? !!python/tuple ['50 kW,', '75 kW,', '25 kW,',
+      '0 kW,'] : 345.0, ? !!python/tuple ['50 kW,', '75 kW,', '25 kW,', '25 kW,'] : 361.0, ? !!python/tuple ['50
+        kW,', '75 kW,', '25 kW,', '50 kW,'] : 402.0, ? !!python/tuple ['50 kW,', '75 kW,', '25 kW,',
+      '75 kW,'] : 481.0, ? !!python/tuple ['50 kW,', '75 kW,', '25 kW,', '100 kW,'] : 467.0, ? !!python/tuple [
+      '50 kW,', '75 kW,', '50 kW,', '0 kW,'] : 415.0, ? !!python/tuple ['50 kW,', '75 kW,', '50 kW,',
+      '25 kW,'] : 436.0, ? !!python/tuple ['50 kW,', '75 kW,', '50 kW,', '50 kW,'] : 480.0, ? !!python/tuple ['50
+        kW,', '75 kW,', '50 kW,', '75 kW,'] : 547.0, ? !!python/tuple ['50 kW,', '75 kW,', '50 kW,',
+      '100 kW,'] : 538.0, ? !!python/tuple ['50 kW,', '75 kW,', '75 kW,', '0 kW,'] : 455.0, ? !!python/tuple ['50
+        kW,', '75 kW,', '75 kW,', '25 kW,'] : 476.0, ? !!python/tuple ['50 kW,', '75 kW,', '75 kW,',
+      '50 kW,'] : 515.0, ? !!python/tuple ['50 kW,', '75 kW,', '75 kW,', '75 kW,'] : 578.0, ? !!python/tuple ['50
+        kW,', '75 kW,', '75 kW,', '100 kW,'] : 568.0, ? !!python/tuple ['50 kW,', '75 kW,', '100
+        kW,', '0 kW,'] : 432.0, ? !!python/tuple ['50 kW,', '75 kW,', '100 kW,', '25 kW,'] : 451.0,
+    ? !!python/tuple ['50 kW,', '75 kW,', '100 kW,', '50 kW,'] : 495.0, ? !!python/tuple ['50 kW,', '75 kW,', '100
+        kW,', '75 kW,'] : 560.0, ? !!python/tuple ['50 kW,', '75 kW,', '100 kW,', '100 kW,'] : 550.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '0 kW,', '0 kW,'] : 289.0, ? !!python/tuple ['50 kW,', '100 kW,', '0
+        kW,', '25 kW,'] : 303.0, ? !!python/tuple ['50 kW,', '100 kW,', '0 kW,', '50 kW,'] : 335.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '0 kW,', '75 kW,'] : 405.0, ? !!python/tuple ['50 kW,', '100 kW,', '0
+        kW,', '100 kW,'] : 390.0, ? !!python/tuple ['50 kW,', '100 kW,', '25 kW,', '0 kW,'] : 379.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '25 kW,', '25 kW,'] : 392.0, ? !!python/tuple ['50 kW,', '100 kW,', '25
+        kW,', '50 kW,'] : 442.0, ? !!python/tuple ['50 kW,', '100 kW,', '25 kW,', '75 kW,'] : 513.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '25 kW,', '100 kW,'] : 504.0, ? !!python/tuple ['50 kW,', '100 kW,',
+      '50 kW,', '0 kW,'] : 452.0, ? !!python/tuple ['50 kW,', '100 kW,', '50 kW,', '25 kW,'] : 470.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '50 kW,', '50 kW,'] : 511.0, ? !!python/tuple ['50 kW,', '100 kW,', '50
+        kW,', '75 kW,'] : 576.0, ? !!python/tuple ['50 kW,', '100 kW,', '50 kW,', '100 kW,'] : 566.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '75 kW,', '0 kW,'] : 492.0, ? !!python/tuple ['50 kW,', '100 kW,', '75
+        kW,', '25 kW,'] : 507.0, ? !!python/tuple ['50 kW,', '100 kW,', '75 kW,', '50 kW,'] : 548.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '75 kW,', '75 kW,'] : 597.0, ? !!python/tuple ['50 kW,', '100 kW,', '75
+        kW,', '100 kW,'] : 590.0, ? !!python/tuple ['50 kW,', '100 kW,', '100 kW,', '0 kW,'] : 468.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '100 kW,', '25 kW,'] : 489.0, ? !!python/tuple ['50 kW,', '100 kW,',
+      '100 kW,', '50 kW,'] : 526.0, ? !!python/tuple ['50 kW,', '100 kW,', '100 kW,', '75 kW,'] : 585.0,
+    ? !!python/tuple ['50 kW,', '100 kW,', '100 kW,', '100 kW,'] : 579.0, ? !!python/tuple ['75 kW,', '0 kW,', '0
+        kW,', '0 kW,'] : 3.0, ? !!python/tuple ['75 kW,', '0 kW,', '0 kW,', '25 kW,'] : 4.0, ? !!python/tuple [
+      '75 kW,', '0 kW,', '0 kW,', '50 kW,'] : 8.0, ? !!python/tuple ['75 kW,', '0 kW,', '0 kW,',
+      '75 kW,'] : 23.0, ? !!python/tuple ['75 kW,', '0 kW,', '0 kW,', '100 kW,'] : 20.0, ? !!python/tuple ['75 kW,',
+      '0 kW,', '25 kW,', '0 kW,'] : 16.0, ? !!python/tuple ['75 kW,', '0 kW,', '25 kW,', '25 kW,']
+    : 21.0, ? !!python/tuple ['75 kW,', '0 kW,', '25 kW,', '50 kW,'] : 35.0, ? !!python/tuple ['75 kW,', '0 kW,',
+      '25 kW,', '75 kW,'] : 74.0, ? !!python/tuple ['75 kW,', '0 kW,', '25 kW,', '100 kW,'] : 67.0,
+    ? !!python/tuple ['75 kW,', '0 kW,', '50 kW,', '0 kW,'] : 40.0, ? !!python/tuple ['75 kW,', '0 kW,', '50 kW,',
+      '25 kW,'] : 45.0, ? !!python/tuple ['75 kW,', '0 kW,', '50 kW,', '50 kW,'] : 73.0, ? !!python/tuple ['75 kW,',
+      '0 kW,', '50 kW,', '75 kW,'] : 122.0, ? !!python/tuple ['75 kW,', '0 kW,', '50 kW,', '100 kW,']
+    : 111.0, ? !!python/tuple ['75 kW,', '0 kW,', '75 kW,', '0 kW,'] : 59.0, ? !!python/tuple ['75 kW,', '0 kW,',
+      '75 kW,', '25 kW,'] : 71.0, ? !!python/tuple ['75 kW,', '0 kW,', '75 kW,', '50 kW,'] : 96.0,
+    ? !!python/tuple ['75 kW,', '0 kW,', '75 kW,', '75 kW,'] : 156.0, ? !!python/tuple ['75 kW,', '0 kW,', '75 kW,',
+      '100 kW,'] : 146.0, ? !!python/tuple ['75 kW,', '0 kW,', '100 kW,', '0 kW,'] : 44.0, ? !!python/tuple ['75
+        kW,', '0 kW,', '100 kW,', '25 kW,'] : 55.0, ? !!python/tuple ['75 kW,', '0 kW,', '100 kW,',
+      '50 kW,'] : 81.0, ? !!python/tuple ['75 kW,', '0 kW,', '100 kW,', '75 kW,'] : 135.0, ? !!python/tuple ['75
+        kW,', '0 kW,', '100 kW,', '100 kW,'] : 125.0, ? !!python/tuple ['75 kW,', '25 kW,', '0 kW,',
+      '0 kW,'] : 18.0, ? !!python/tuple ['75 kW,', '25 kW,', '0 kW,', '25 kW,'] : 22.0, ? !!python/tuple ['75 kW,',
+      '25 kW,', '0 kW,', '50 kW,'] : 38.0, ? !!python/tuple ['75 kW,', '25 kW,', '0 kW,', '75 kW,']
+    : 76.0, ? !!python/tuple ['75 kW,', '25 kW,', '0 kW,', '100 kW,'] : 70.0, ? !!python/tuple ['75 kW,', '25 kW,',
+      '25 kW,', '0 kW,'] : 60.0, ? !!python/tuple ['75 kW,', '25 kW,', '25 kW,', '25 kW,'] : 72.0,
+    ? !!python/tuple ['75 kW,', '25 kW,', '25 kW,', '50 kW,'] : 97.0, ? !!python/tuple ['75 kW,', '25 kW,', '25
+        kW,', '75 kW,'] : 158.0, ? !!python/tuple ['75 kW,', '25 kW,', '25 kW,', '100 kW,'] : 149.0,
+    ? !!python/tuple ['75 kW,', '25 kW,', '50 kW,', '0 kW,'] : 107.0, ? !!python/tuple ['75 kW,', '25 kW,', '50
+        kW,', '25 kW,'] : 118.0, ? !!python/tuple ['75 kW,', '25 kW,', '50 kW,', '50 kW,'] : 157.0,
+    ? !!python/tuple ['75 kW,', '25 kW,', '50 kW,', '75 kW,'] : 209.0, ? !!python/tuple ['75 kW,', '25 kW,', '50
+        kW,', '100 kW,'] : 200.0, ? !!python/tuple ['75 kW,', '25 kW,', '75 kW,', '0 kW,'] : 137.0,
+    ? !!python/tuple ['75 kW,', '25 kW,', '75 kW,', '25 kW,'] : 154.0, ? !!python/tuple ['75 kW,', '25 kW,', '75
+        kW,', '50 kW,'] : 184.0, ? !!python/tuple ['75 kW,', '25 kW,', '75 kW,', '75 kW,'] : 239.0,
+    ? !!python/tuple ['75 kW,', '25 kW,', '75 kW,', '100 kW,'] : 230.0, ? !!python/tuple ['75 kW,', '25 kW,', '100
+        kW,', '0 kW,'] : 114.0, ? !!python/tuple ['75 kW,', '25 kW,', '100 kW,', '25 kW,'] : 129.0,
+    ? !!python/tuple ['75 kW,', '25 kW,', '100 kW,', '50 kW,'] : 167.0, ? !!python/tuple ['75 kW,', '25 kW,', '100
+        kW,', '75 kW,'] : 220.0, ? !!python/tuple ['75 kW,', '25 kW,', '100 kW,', '100 kW,'] : 211.0,
+    ? !!python/tuple ['75 kW,', '50 kW,', '0 kW,', '0 kW,'] : 142.0, ? !!python/tuple ['75 kW,', '50 kW,', '0 kW,',
+      '25 kW,'] : 159.0, ? !!python/tuple ['75 kW,', '50 kW,', '0 kW,', '50 kW,'] : 186.0, ? !!python/tuple ['75
+        kW,', '50 kW,', '0 kW,', '75 kW,'] : 242.0, ? !!python/tuple ['75 kW,', '50 kW,', '0 kW,',
+      '100 kW,'] : 233.0, ? !!python/tuple ['75 kW,', '50 kW,', '25 kW,', '0 kW,'] : 222.0, ? !!python/tuple ['75
+        kW,', '50 kW,', '25 kW,', '25 kW,'] : 236.0, ? !!python/tuple ['75 kW,', '50 kW,', '25 kW,',
+      '50 kW,'] : 269.0, ? !!python/tuple ['75 kW,', '50 kW,', '25 kW,', '75 kW,'] : 324.0, ? !!python/tuple ['75
+        kW,', '50 kW,', '25 kW,', '100 kW,'] : 315.0, ? !!python/tuple ['75 kW,', '50 kW,', '50 kW,',
+      '0 kW,'] : 278.0, ? !!python/tuple ['75 kW,', '50 kW,', '50 kW,', '25 kW,'] : 288.0, ? !!python/tuple ['75
+        kW,', '50 kW,', '50 kW,', '50 kW,'] : 323.0, ? !!python/tuple ['75 kW,', '50 kW,', '50 kW,',
+      '75 kW,'] : 387.0, ? !!python/tuple ['75 kW,', '50 kW,', '50 kW,', '100 kW,'] : 375.0, ? !!python/tuple [
+      '75 kW,', '50 kW,', '75 kW,', '0 kW,'] : 305.0, ? !!python/tuple ['75 kW,', '50 kW,', '75 kW,',
+      '25 kW,'] : 319.0, ? !!python/tuple ['75 kW,', '50 kW,', '75 kW,', '50 kW,'] : 354.0, ? !!python/tuple ['75
+        kW,', '50 kW,', '75 kW,', '75 kW,'] : 427.0, ? !!python/tuple ['75 kW,', '50 kW,', '75 kW,',
+      '100 kW,'] : 413.0, ? !!python/tuple ['75 kW,', '50 kW,', '100 kW,', '0 kW,'] : 287.0, ? !!python/tuple [
+      '75 kW,', '50 kW,', '100 kW,', '25 kW,'] : 299.0, ? !!python/tuple ['75 kW,', '50 kW,', '100
+        kW,', '50 kW,'] : 333.0, ? !!python/tuple ['75 kW,', '50 kW,', '100 kW,', '75 kW,'] : 400.0,
+    ? !!python/tuple ['75 kW,', '50 kW,', '100 kW,', '100 kW,'] : 388.0, ? !!python/tuple ['75 kW,', '75 kW,', '0
+        kW,', '0 kW,'] : 241.0, ? !!python/tuple ['75 kW,', '75 kW,', '0 kW,', '25 kW,'] : 252.0,
+    ? !!python/tuple ['75 kW,', '75 kW,', '0 kW,', '50 kW,'] : 286.0, ? !!python/tuple ['75 kW,', '75 kW,', '0 kW,',
+      '75 kW,'] : 341.0, ? !!python/tuple ['75 kW,', '75 kW,', '0 kW,', '100 kW,'] : 332.0, ? !!python/tuple ['75
+        kW,', '75 kW,', '25 kW,', '0 kW,'] : 321.0, ? !!python/tuple ['75 kW,', '75 kW,', '25 kW,',
+      '25 kW,'] : 334.0, ? !!python/tuple ['75 kW,', '75 kW,', '25 kW,', '50 kW,'] : 373.0, ? !!python/tuple ['75
+        kW,', '75 kW,', '25 kW,', '75 kW,'] : 448.0, ? !!python/tuple ['75 kW,', '75 kW,', '25 kW,',
+      '100 kW,'] : 437.0, ? !!python/tuple ['75 kW,', '75 kW,', '50 kW,', '0 kW,'] : 384.0, ? !!python/tuple ['75
+        kW,', '75 kW,', '50 kW,', '25 kW,'] : 401.0, ? !!python/tuple ['75 kW,', '75 kW,', '50 kW,',
+      '50 kW,'] : 447.0, ? !!python/tuple ['75 kW,', '75 kW,', '50 kW,', '75 kW,'] : 520.0, ? !!python/tuple ['75
+        kW,', '75 kW,', '50 kW,', '100 kW,'] : 506.0, ? !!python/tuple ['75 kW,', '75 kW,', '75 kW,',
+      '0 kW,'] : 425.0, ? !!python/tuple ['75 kW,', '75 kW,', '75 kW,', '25 kW,'] : 443.0, ? !!python/tuple ['75
+        kW,', '75 kW,', '75 kW,', '50 kW,'] : 488.0, ? !!python/tuple ['75 kW,', '75 kW,', '75 kW,',
+      '75 kW,'] : 555.0, ? !!python/tuple ['75 kW,', '75 kW,', '75 kW,', '100 kW,'] : 543.0, ? !!python/tuple [
+      '75 kW,', '75 kW,', '100 kW,', '0 kW,'] : 397.0, ? !!python/tuple ['75 kW,', '75 kW,', '100
+        kW,', '25 kW,'] : 418.0, ? !!python/tuple ['75 kW,', '75 kW,', '100 kW,', '50 kW,'] : 463.0,
+    ? !!python/tuple ['75 kW,', '75 kW,', '100 kW,', '75 kW,'] : 534.0, ? !!python/tuple ['75 kW,', '75 kW,', '100
+        kW,', '100 kW,'] : 523.0, ? !!python/tuple ['75 kW,', '100 kW,', '0 kW,', '0 kW,'] : 268.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '0 kW,', '25 kW,'] : 281.0, ? !!python/tuple ['75 kW,', '100 kW,', '0
+        kW,', '50 kW,'] : 314.0, ? !!python/tuple ['75 kW,', '100 kW,', '0 kW,', '75 kW,'] : 376.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '0 kW,', '100 kW,'] : 365.0, ? !!python/tuple ['75 kW,', '100 kW,', '25
+        kW,', '0 kW,'] : 349.0, ? !!python/tuple ['75 kW,', '100 kW,', '25 kW,', '25 kW,'] : 369.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '25 kW,', '50 kW,'] : 408.0, ? !!python/tuple ['75 kW,', '100 kW,', '25
+        kW,', '75 kW,'] : 486.0, ? !!python/tuple ['75 kW,', '100 kW,', '25 kW,', '100 kW,'] : 472.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '50 kW,', '0 kW,'] : 422.0, ? !!python/tuple ['75 kW,', '100 kW,', '50
+        kW,', '25 kW,'] : 441.0, ? !!python/tuple ['75 kW,', '100 kW,', '50 kW,', '50 kW,'] : 485.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '50 kW,', '75 kW,'] : 553.0, ? !!python/tuple ['75 kW,', '100 kW,', '50
+        kW,', '100 kW,'] : 541.0, ? !!python/tuple ['75 kW,', '100 kW,', '75 kW,', '0 kW,'] : 462.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '75 kW,', '25 kW,'] : 482.0, ? !!python/tuple ['75 kW,', '100 kW,', '75
+        kW,', '50 kW,'] : 521.0, ? !!python/tuple ['75 kW,', '100 kW,', '75 kW,', '75 kW,'] : 581.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '75 kW,', '100 kW,'] : 573.0, ? !!python/tuple ['75 kW,', '100 kW,',
+      '100 kW,', '0 kW,'] : 440.0, ? !!python/tuple ['75 kW,', '100 kW,', '100 kW,', '25 kW,'] : 456.0,
+    ? !!python/tuple ['75 kW,', '100 kW,', '100 kW,', '50 kW,'] : 500.0, ? !!python/tuple ['75 kW,', '100 kW,',
+      '100 kW,', '75 kW,'] : 564.0, ? !!python/tuple ['75 kW,', '100 kW,', '100 kW,', '100 kW,']
+    : 556.0, ? !!python/tuple ['100 kW,', '0 kW,', '0 kW,', '0 kW,'] : 0.0, ? !!python/tuple ['100 kW,', '0 kW,',
+      '0 kW,', '25 kW,'] : 2.0, ? !!python/tuple ['100 kW,', '0 kW,', '0 kW,', '50 kW,'] : 6.0, ? !!python/tuple [
+      '100 kW,', '0 kW,', '0 kW,', '75 kW,'] : 17.0, ? !!python/tuple ['100 kW,', '0 kW,', '0 kW,',
+      '100 kW,'] : 13.0, ? !!python/tuple ['100 kW,', '0 kW,', '25 kW,', '0 kW,'] : 9.0, ? !!python/tuple ['100
+        kW,', '0 kW,', '25 kW,', '25 kW,'] : 14.0, ? !!python/tuple ['100 kW,', '0 kW,', '25 kW,',
+      '50 kW,'] : 25.0, ? !!python/tuple ['100 kW,', '0 kW,', '25 kW,', '75 kW,'] : 57.0, ? !!python/tuple ['100
+        kW,', '0 kW,', '25 kW,', '100 kW,'] : 48.0, ? !!python/tuple ['100 kW,', '0 kW,', '50 kW,',
+      '0 kW,'] : 29.0, ? !!python/tuple ['100 kW,', '0 kW,', '50 kW,', '25 kW,'] : 37.0, ? !!python/tuple ['100
+        kW,', '0 kW,', '50 kW,', '50 kW,'] : 56.0, ? !!python/tuple ['100 kW,', '0 kW,', '50 kW,',
+      '75 kW,'] : 103.0, ? !!python/tuple ['100 kW,', '0 kW,', '50 kW,', '100 kW,'] : 94.0, ? !!python/tuple ['100
+        kW,', '0 kW,', '75 kW,', '0 kW,'] : 42.0, ? !!python/tuple ['100 kW,', '0 kW,', '75 kW,',
+      '25 kW,'] : 53.0, ? !!python/tuple ['100 kW,', '0 kW,', '75 kW,', '50 kW,'] : 79.0, ? !!python/tuple ['100
+        kW,', '0 kW,', '75 kW,', '75 kW,'] : 130.0, ? !!python/tuple ['100 kW,', '0 kW,', '75 kW,',
+      '100 kW,'] : 121.0, ? !!python/tuple ['100 kW,', '0 kW,', '100 kW,', '0 kW,'] : 36.0, ? !!python/tuple ['100
+        kW,', '0 kW,', '100 kW,', '25 kW,'] : 41.0, ? !!python/tuple ['100 kW,', '0 kW,', '100 kW,',
+      '50 kW,'] : 69.0, ? !!python/tuple ['100 kW,', '0 kW,', '100 kW,', '75 kW,'] : 112.0, ? !!python/tuple ['100
+        kW,', '0 kW,', '100 kW,', '100 kW,'] : 106.0, ? !!python/tuple ['100 kW,', '25 kW,', '0 kW,',
+      '0 kW,'] : 10.0, ? !!python/tuple ['100 kW,', '25 kW,', '0 kW,', '25 kW,'] : 15.0, ? !!python/tuple ['100
+        kW,', '25 kW,', '0 kW,', '50 kW,'] : 27.0, ? !!python/tuple ['100 kW,', '25 kW,', '0 kW,',
+      '75 kW,'] : 61.0, ? !!python/tuple ['100 kW,', '25 kW,', '0 kW,', '100 kW,'] : 51.0, ? !!python/tuple ['100
+        kW,', '25 kW,', '25 kW,', '0 kW,'] : 43.0, ? !!python/tuple ['100 kW,', '25 kW,', '25 kW,',
+      '25 kW,'] : 54.0, ? !!python/tuple ['100 kW,', '25 kW,', '25 kW,', '50 kW,'] : 80.0, ? !!python/tuple ['100
+        kW,', '25 kW,', '25 kW,', '75 kW,'] : 132.0, ? !!python/tuple ['100 kW,', '25 kW,', '25 kW,',
+      '100 kW,'] : 124.0, ? !!python/tuple ['100 kW,', '25 kW,', '50 kW,', '0 kW,'] : 85.0, ? !!python/tuple ['100
+        kW,', '25 kW,', '50 kW,', '25 kW,'] : 100.0, ? !!python/tuple ['100 kW,', '25 kW,', '50 kW,',
+      '50 kW,'] : 131.0, ? !!python/tuple ['100 kW,', '25 kW,', '50 kW,', '75 kW,'] : 191.0, ? !!python/tuple [
+      '100 kW,', '25 kW,', '50 kW,', '100 kW,'] : 182.0, ? !!python/tuple ['100 kW,', '25 kW,', '75
+        kW,', '0 kW,'] : 113.0, ? !!python/tuple ['100 kW,', '25 kW,', '75 kW,', '25 kW,'] : 127.0,
+    ? !!python/tuple ['100 kW,', '25 kW,', '75 kW,', '50 kW,'] : 165.0, ? !!python/tuple ['100 kW,', '25 kW,', '75
+        kW,', '75 kW,'] : 217.0, ? !!python/tuple ['100 kW,', '25 kW,', '75 kW,', '100 kW,'] : 208.0,
+    ? !!python/tuple ['100 kW,', '25 kW,', '100 kW,', '0 kW,'] : 98.0, ? !!python/tuple ['100 kW,', '25 kW,', '100
+        kW,', '25 kW,'] : 110.0, ? !!python/tuple ['100 kW,', '25 kW,', '100 kW,', '50 kW,'] : 151.0,
+    ? !!python/tuple ['100 kW,', '25 kW,', '100 kW,', '75 kW,'] : 201.0, ? !!python/tuple ['100 kW,', '25 kW,',
+      '100 kW,', '100 kW,'] : 195.0, ? !!python/tuple ['100 kW,', '50 kW,', '0 kW,', '0 kW,'] : 117.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '0 kW,', '25 kW,'] : 133.0, ? !!python/tuple ['100 kW,', '50 kW,', '0
+        kW,', '50 kW,'] : 169.0, ? !!python/tuple ['100 kW,', '50 kW,', '0 kW,', '75 kW,'] : 224.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '0 kW,', '100 kW,'] : 213.0, ? !!python/tuple ['100 kW,', '50 kW,', '25
+        kW,', '0 kW,'] : 203.0, ? !!python/tuple ['100 kW,', '50 kW,', '25 kW,', '25 kW,'] : 214.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '25 kW,', '50 kW,'] : 249.0, ? !!python/tuple ['100 kW,', '50 kW,', '25
+        kW,', '75 kW,'] : 301.0, ? !!python/tuple ['100 kW,', '50 kW,', '25 kW,', '100 kW,'] : 294.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '50 kW,', '0 kW,'] : 255.0, ? !!python/tuple ['100 kW,', '50 kW,', '50
+        kW,', '25 kW,'] : 271.0, ? !!python/tuple ['100 kW,', '50 kW,', '50 kW,', '50 kW,'] : 300.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '50 kW,', '75 kW,'] : 362.0, ? !!python/tuple ['100 kW,', '50 kW,', '50
+        kW,', '100 kW,'] : 351.0, ? !!python/tuple ['100 kW,', '50 kW,', '75 kW,', '0 kW,'] : 284.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '75 kW,', '25 kW,'] : 296.0, ? !!python/tuple ['100 kW,', '50 kW,', '75
+        kW,', '50 kW,'] : 330.0, ? !!python/tuple ['100 kW,', '50 kW,', '75 kW,', '75 kW,'] : 396.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '75 kW,', '100 kW,'] : 386.0, ? !!python/tuple ['100 kW,', '50 kW,',
+      '100 kW,', '0 kW,'] : 270.0, ? !!python/tuple ['100 kW,', '50 kW,', '100 kW,', '25 kW,'] : 282.0,
+    ? !!python/tuple ['100 kW,', '50 kW,', '100 kW,', '50 kW,'] : 317.0, ? !!python/tuple ['100 kW,', '50 kW,',
+      '100 kW,', '75 kW,'] : 377.0, ? !!python/tuple ['100 kW,', '50 kW,', '100 kW,', '100 kW,']
+    : 367.0, ? !!python/tuple ['100 kW,', '75 kW,', '0 kW,', '0 kW,'] : 221.0, ? !!python/tuple ['100 kW,', '75
+        kW,', '0 kW,', '25 kW,'] : 235.0, ? !!python/tuple ['100 kW,', '75 kW,', '0 kW,', '50 kW,']
+    : 267.0, ? !!python/tuple ['100 kW,', '75 kW,', '0 kW,', '75 kW,'] : 322.0, ? !!python/tuple ['100 kW,', '75
+        kW,', '0 kW,', '100 kW,'] : 312.0, ? !!python/tuple ['100 kW,', '75 kW,', '25 kW,', '0 kW,']
+    : 298.0, ? !!python/tuple ['100 kW,', '75 kW,', '25 kW,', '25 kW,'] : 318.0, ? !!python/tuple ['100 kW,', '75
+        kW,', '25 kW,', '50 kW,'] : 348.0, ? !!python/tuple ['100 kW,', '75 kW,', '25 kW,', '75 kW,']
+    : 423.0, ? !!python/tuple ['100 kW,', '75 kW,', '25 kW,', '100 kW,'] : 407.0, ? !!python/tuple ['100 kW,', '75
+        kW,', '50 kW,', '0 kW,'] : 359.0, ? !!python/tuple ['100 kW,', '75 kW,', '50 kW,', '25 kW,']
+    : 378.0, ? !!python/tuple ['100 kW,', '75 kW,', '50 kW,', '50 kW,'] : 420.0, ? !!python/tuple ['100 kW,', '75
+        kW,', '50 kW,', '75 kW,'] : 496.0, ? !!python/tuple ['100 kW,', '75 kW,', '50 kW,', '100
+        kW,'] : 484.0, ? !!python/tuple ['100 kW,', '75 kW,', '75 kW,', '0 kW,'] : 393.0, ? !!python/tuple ['100
+        kW,', '75 kW,', '75 kW,', '25 kW,'] : 416.0, ? !!python/tuple ['100 kW,', '75 kW,', '75 kW,',
+      '50 kW,'] : 460.0, ? !!python/tuple ['100 kW,', '75 kW,', '75 kW,', '75 kW,'] : 530.0, ? !!python/tuple [
+      '100 kW,', '75 kW,', '75 kW,', '100 kW,'] : 519.0, ? !!python/tuple ['100 kW,', '75 kW,', '100
+        kW,', '0 kW,'] : 374.0, ? !!python/tuple ['100 kW,', '75 kW,', '100 kW,', '25 kW,'] : 389.0,
+    ? !!python/tuple ['100 kW,', '75 kW,', '100 kW,', '50 kW,'] : 439.0, ? !!python/tuple ['100 kW,', '75 kW,',
+      '100 kW,', '75 kW,'] : 510.0, ? !!python/tuple ['100 kW,', '75 kW,', '100 kW,', '100 kW,']
+    : 499.0, ? !!python/tuple ['100 kW,', '100 kW,', '0 kW,', '0 kW,'] : 247.0, ? !!python/tuple ['100 kW,', '100
+        kW,', '0 kW,', '25 kW,'] : 261.0, ? !!python/tuple ['100 kW,', '100 kW,', '0 kW,', '50 kW,']
+    : 293.0, ? !!python/tuple ['100 kW,', '100 kW,', '0 kW,', '75 kW,'] : 352.0, ? !!python/tuple ['100 kW,', '100
+        kW,', '0 kW,', '100 kW,'] : 339.0, ? !!python/tuple ['100 kW,', '100 kW,', '25 kW,', '0 kW,']
+    : 328.0, ? !!python/tuple ['100 kW,', '100 kW,', '25 kW,', '25 kW,'] : 343.0, ? !!python/tuple ['100 kW,', '100
+        kW,', '25 kW,', '50 kW,'] : 382.0, ? !!python/tuple ['100 kW,', '100 kW,', '25 kW,', '75
+        kW,'] : 459.0, ? !!python/tuple ['100 kW,', '100 kW,', '25 kW,', '100 kW,'] : 446.0, ? !!python/tuple [
+      '100 kW,', '100 kW,', '50 kW,', '0 kW,'] : 391.0, ? !!python/tuple ['100 kW,', '100 kW,', '50
+        kW,', '25 kW,'] : 412.0, ? !!python/tuple ['100 kW,', '100 kW,', '50 kW,', '50 kW,'] : 457.0,
+    ? !!python/tuple ['100 kW,', '100 kW,', '50 kW,', '75 kW,'] : 527.0, ? !!python/tuple ['100 kW,', '100 kW,',
+      '50 kW,', '100 kW,'] : 517.0, ? !!python/tuple ['100 kW,', '100 kW,', '75 kW,', '0 kW,'] : 435.0,
+    ? !!python/tuple ['100 kW,', '100 kW,', '75 kW,', '25 kW,'] : 453.0, ? !!python/tuple ['100 kW,', '100 kW,',
+      '75 kW,', '50 kW,'] : 497.0, ? !!python/tuple ['100 kW,', '100 kW,', '75 kW,', '75 kW,'] : 562.0,
+    ? !!python/tuple ['100 kW,', '100 kW,', '75 kW,', '100 kW,'] : 552.0, ? !!python/tuple ['100 kW,', '100 kW,',
+      '100 kW,', '0 kW,'] : 410.0, ? !!python/tuple ['100 kW,', '100 kW,', '100 kW,', '25 kW,'] : 430.0,
+    ? !!python/tuple ['100 kW,', '100 kW,', '100 kW,', '50 kW,'] : 475.0, ? !!python/tuple ['100 kW,', '100 kW,',
+      '100 kW,', '75 kW,'] : 542.0, ? !!python/tuple ['100 kW,', '100 kW,', '100 kW,', '100 kW,']
+    : 531.0}, default: null, type: MappingUtilityFunction}

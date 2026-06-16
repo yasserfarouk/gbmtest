@@ -1,0 +1,1586 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.2874793477480066,
+          0.9311129499379396
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          -1.734723475976807e-18,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.33539257237267434,
+          0.9306992139015308
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.33539257237267434,
+          0.9306992139015308
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.33539257237267434,
+          0.9306992139015308
+        ]
+      ],
+      "opposition": 0.4016484366908347,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.33539257237267434,
+          0.9306992139015308
+        ],
+        [
+          0.2874793477480066,
+          0.9311129499379396
+        ],
+        [
+          -1.734723475976807e-18,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.734723475976807e-18,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.29566593559668036,
+      "max_welfare": 0.8620190308576748,
+      "modified_kalai_dist": 0.34235237063458746,
+      "nash_dist": 0.34235237063458746,
+      "pareto_dist": 0.1379809681423252
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.7909326119737223,
+      "max_welfare_optimality": 0.6808503460830304,
+      "modified_kalai_optimality": 0.757920317168993,
+      "nash_optimality": 0.757920317168993,
+      "pareto_optimality": 0.9024327217518768
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1388888888888889,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.734723475976807e-18,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          7.0,
+          31.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          1.0,
+          32.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          10.0,
+          30.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          10.0,
+          30.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          7.0,
+          31.0
+        ]
+      ],
+      "opposition": 0.3046071138814071,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          10.0,
+          30.0
+        ],
+        [
+          7.0,
+          31.0
+        ],
+        [
+          1.0,
+          32.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          36.0
+        ],
+        [
+          0.0,
+          32.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1388888888888889,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      36.0,
+      32.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 6.324555321285442,
+      "max_welfare": 29.999999999,
+      "modified_kalai_dist": 9.0553851391313,
+      "nash_dist": 6.324555321285442,
+      "pareto_dist": 3.0
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.86663702713683,
+      "max_welfare_optimality": 0.749999999975,
+      "modified_kalai_optimality": 0.8090532818155396,
+      "nash_optimality": 0.86663702713683,
+      "pareto_optimality": 0.9367403875426623
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      29.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000017347235e-09,
+      0.8620190318576748
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "opposition": 0.4016484366908347,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ],
+        [
+          0.7485812800804539,
+          0.6204661426010206
+        ],
+        [
+          0.33539257237267434,
+          0.9306992139015308
+        ],
+        [
+          0.2874793477480066,
+          0.9311129499379396
+        ],
+        [
+          -1.734723475976807e-18,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.734723475976807e-18,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7203315014788452,
+      "max_welfare": 0.499999999,
+      "modified_kalai_dist": 0.7203315014788452,
+      "nash_dist": 0.7203315014788452,
+      "pareto_dist": 0.5
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.490648710602021,
+      "max_welfare_optimality": 0.33677198024938204,
+      "modified_kalai_optimality": 0.490648710602021,
+      "nash_optimality": 0.490648710602021,
+      "pareto_optimality": 0.6464466094067263
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.734723475976807e-18,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "opposition": 0.3030723876500505,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          26.0,
+          29.0
+        ],
+        [
+          32.0,
+          21.0
+        ],
+        [
+          10.0,
+          31.0
+        ],
+        [
+          7.0,
+          32.0
+        ],
+        [
+          1.0,
+          33.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          36.0
+        ],
+        [
+          0.0,
+          33.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      36.0,
+      33.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 27.730849248625617,
+      "max_welfare": 17.999999999,
+      "modified_kalai_dist": 27.730849248625617,
+      "nash_dist": 27.730849248625617,
+      "pareto_dist": 16.0
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.4235236532050932,
+      "max_welfare_optimality": 0.32727272725454537,
+      "modified_kalai_optimality": 0.4235236532050932,
+      "nash_optimality": 0.4235236532050932,
+      "pareto_optimality": 0.6673877000295746
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      17.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000017347235e-09,
+      0.5
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "opposition": 0.4016484366908347,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "250000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "300000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ],
+        [
+          0.7485812800804539,
+          0.6204661426010206
+        ],
+        [
+          0.33539257237267434,
+          0.9306992139015308
+        ],
+        [
+          0.874290640040227,
+          0.3791201213625707
+        ],
+        [
+          0.2874793477480066,
+          0.9311129499379396
+        ],
+        [
+          1.0,
+          0.13777410012412084
+        ],
+        [
+          -1.734723475976807e-18,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.734723475976807e-18,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.9813800770869998,
+      "max_welfare": 0.10343400810219283,
+      "modified_kalai_dist": 0.9813800770869998,
+      "nash_dist": 0.9813800770869998,
+      "pareto_dist": 0.8761830887774322
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.30605949257040577,
+      "max_welfare_optimality": 0.06966735160674686,
+      "modified_kalai_optimality": 0.30605949257040577,
+      "nash_optimality": 0.30605949257040577,
+      "pareto_optimality": 0.3804449963645029
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9166666666666666,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.734723475976807e-18,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "opposition": 0.3030723876500505,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "250000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "300000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          26.0,
+          29.0
+        ],
+        [
+          32.0,
+          21.0
+        ],
+        [
+          35.0,
+          12.0
+        ],
+        [
+          10.0,
+          31.0
+        ],
+        [
+          36.0,
+          4.0
+        ],
+        [
+          7.0,
+          32.0
+        ],
+        [
+          1.0,
+          33.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          36.0
+        ],
+        [
+          0.0,
+          33.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9166666666666666,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      36.0,
+      33.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 36.06937759443598,
+      "max_welfare": 3.999999999,
+      "modified_kalai_dist": 36.06937759443598,
+      "nash_dist": 36.06937759443598,
+      "pareto_dist": 29.410882340011494
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.25018008498830757,
+      "max_welfare_optimality": 0.07272727270909085,
+      "modified_kalai_optimality": 0.25018008498830757,
+      "nash_optimality": 0.25018008498830757,
+      "pareto_optimality": 0.38859867379557567
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      3.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000017347235e-09,
+      0.10343400910219283
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "opposition": 0.4016484366908347,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "250000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "300000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ],
+        [
+          0.7485812800804539,
+          0.6204661426010206
+        ],
+        [
+          0.33539257237267434,
+          0.9306992139015308
+        ],
+        [
+          0.874290640040227,
+          0.3791201213625707
+        ],
+        [
+          0.2874793477480066,
+          0.9311129499379396
+        ],
+        [
+          1.0,
+          0.13777410012412084
+        ],
+        [
+          -1.734723475976807e-18,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.734723475976807e-18,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.0633389100309751,
+      "max_welfare": -1.9999999947958297e-09,
+      "modified_kalai_dist": 1.0633389100309751,
+      "nash_dist": 1.0633389100309751,
+      "pareto_dist": 0.9529513063062255
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.24810584601758534,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.24810584601758534,
+      "nash_optimality": 0.24810584601758534,
+      "pareto_optimality": 0.3261616691702892
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.734723475976807e-18,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "opposition": 0.3030723876500505,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "250000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Narita",
+          "2 sept."
+        ],
+        [
+          "300000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "3 sept."
+        ],
+        [
+          "150000yen",
+          "Kansai",
+          "2 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          26.0,
+          29.0
+        ],
+        [
+          32.0,
+          21.0
+        ],
+        [
+          35.0,
+          12.0
+        ],
+        [
+          10.0,
+          31.0
+        ],
+        [
+          36.0,
+          4.0
+        ],
+        [
+          7.0,
+          32.0
+        ],
+        [
+          1.0,
+          33.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          36.0
+        ],
+        [
+          1.0,
+          33.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      36.0,
+      33.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 37.536648759658874,
+      "max_welfare": 1.999999998,
+      "modified_kalai_dist": 37.536648759658874,
+      "nash_dist": 37.536648759658874,
+      "pareto_dist": 31.320919527976827
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.2084820488389244,
+      "max_welfare_optimality": 0.036363636327272686,
+      "modified_kalai_optimality": 0.2084820488389244,
+      "nash_optimality": 0.2084820488389244,
+      "pareto_optimality": 0.3395502562842416
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      0.999999999
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000017347235e-09,
+      -9.999999930611062e-10
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7485812800804539,
+          0.6204661426010206
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7485812800804539,
+          0.6204661426010206
+        ]
+      ],
+      "opposition": 0.4016484366908347,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6228719201206809,
+          0.8618121638394703
+        ],
+        [
+          0.7485812800804539,
+          0.6204661426010206
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -1.734723475976807e-18,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.2400777927573007,
+      "max_welfare": 1.0295573200750763,
+      "modified_kalai_dist": 0.41549269961934887,
+      "nash_dist": 0.2400777927573007,
+      "pareto_dist": 0.2400777927573007
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.830239364729014,
+      "max_welfare_optimality": 0.6934521163107649,
+      "modified_kalai_optimality": 0.7062022945656532,
+      "nash_optimality": 0.830239364729014,
+      "pareto_optimality": 0.830239364729014
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 0.1111111111111111,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -1.734723475976807e-18,
+      6.938893903907228e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "kalai_utils": [
+        [
+          31.0,
+          20.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          25.0,
+          28.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          25.0,
+          28.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          25.0,
+          28.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "nash_utils": [
+        [
+          31.0,
+          20.0
+        ]
+      ],
+      "opposition": 0.31186159279594605,
+      "pareto_outcomes": [
+        [
+          "150000yen",
+          "Narita",
+          "3 sept."
+        ],
+        [
+          "200000yen",
+          "Narita",
+          "3 sept."
+        ]
+      ],
+      "pareto_utils": [
+        [
+          25.0,
+          28.0
+        ],
+        [
+          31.0,
+          20.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          35.0
+        ],
+        [
+          0.0,
+          32.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1111111111111111,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      35.0,
+      32.0
+    ],
+    "ordinal_mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 10.295630140987,
+      "max_welfare": 37.0,
+      "modified_kalai_dist": 13.341664064126334,
+      "nash_dist": 10.295630140987,
+      "pareto_dist": 10.295630140987
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.782900809092359,
+      "max_welfare_optimality": 0.6981132075471699,
+      "modified_kalai_optimality": 0.7186705005891263,
+      "nash_optimality": 0.782900809092359,
+      "pareto_optimality": 0.782900809092359
+    },
+    "ordinal_reserved_values": [
+      22.0,
+      15.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      0.5811364126140364,
+      0.4484209074610398
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 36,
+  "n_ufuns": 2,
+  "name": "0000036FlightBooking",
+  "path": "/Users/yasser/code/projects/gbmtest/scenarios/y2020/0000036FlightBooking",
+  "year": 2020
+}

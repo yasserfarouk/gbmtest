@@ -1,0 +1,20 @@
+{default: null, mapping: {? !!python/tuple [Aircraft4, Jet, Old radio] : 0.6666666666666666, ? !!python/tuple [
+      Aircraft4, Jet, Regular computer] : 0.37037037037037035, ? !!python/tuple [Aircraft4, Jet,
+      Super computer] : 0.5185185185185185, ? !!python/tuple [Aircraft4, Rocket, Old radio] : 0.8518518518518519,
+    ? !!python/tuple [Aircraft4, Rocket, Regular computer] : 0.6296296296296297, ? !!python/tuple [Aircraft4, Rocket,
+      Super computer] : 0.7777777777777778, ? !!python/tuple [Aircraft4, Turbo, Old radio] : 0.4074074074074074,
+    ? !!python/tuple [Aircraft4, Turbo, Regular computer] : 0.18518518518518517, ? !!python/tuple [Aircraft4, Turbo,
+      Super computer] : 0.25925925925925924, ? !!python/tuple [Boing747, Jet, Old radio] : 0.9259259259259259,
+    ? !!python/tuple [Boing747, Jet, Regular computer] : 0.7037037037037037, ? !!python/tuple [Boing747, Jet, Super
+        computer] : 0.8148148148148148, ? !!python/tuple [Boing747, Rocket, Old radio] : 1.0, ? !!python/tuple [
+      Boing747, Rocket, Regular computer] : 0.8888888888888888, ? !!python/tuple [Boing747, Rocket,
+      Super computer] : 0.9629629629629629, ? !!python/tuple [Boing747, Turbo, Old radio] : 0.7407407407407407,
+    ? !!python/tuple [Boing747, Turbo, Regular computer] : 0.48148148148148145, ? !!python/tuple [Boing747, Turbo,
+      Super computer] : 0.5925925925925926, ? !!python/tuple [Piper, Jet, Old radio] : 0.3333333333333333,
+    ? !!python/tuple [Piper, Jet, Regular computer] : 0.1111111111111111, ? !!python/tuple [Piper, Jet, Super computer]
+    : 0.2222222222222222, ? !!python/tuple [Piper, Rocket, Old radio] : 0.5925925925925926, ? !!python/tuple [Piper,
+      Rocket, Regular computer] : 0.2962962962962963, ? !!python/tuple [Piper, Rocket, Super computer]
+    : 0.48148148148148145, ? !!python/tuple [Piper, Turbo, Old radio] : 0.14814814814814814, ? !!python/tuple [
+      Piper, Turbo, Regular computer] : 0.037037037037037035, ? !!python/tuple [Piper, Turbo, Super
+        computer] : 0.07407407407407407}, name: plane_buyer_utility, reserved_value: 0.0,
+  type: MappingUtilityFunction}

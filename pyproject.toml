@@ -1,0 +1,39 @@
+[project]
+name = "gbmtest"
+version = "0.1.0"
+description = "Testing TAU"
+readme = "README.md"
+requires-python = "~=3.11.0"
+dependencies = [
+ "negmas>=0.15.1",
+ "anl",
+ "anl-agents",
+ "numpy>=1.26.4",
+ "pandas>=1.5.2",
+ "typer>=0.12.5",
+ "nashpy>=0.0.41",
+ "jinja2>=3.1.4",
+ "scikit-learn>=1.4.1.post1",
+ # "jinja2",
+ # "ninja2",
+ "pyqt6>=6.9.0",
+ "pygambit==16.2.2",
+ "seaborn>=0.13.2",
+]
+[tool.uv.sources]
+negmas = { path = "../negmas", editable = true }
+anl = { path = "../anl", editable = true }
+anl-agents = { path = "../anl-agents", editable = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references=true
+
+[project.optional-dependencies]
+games = [
+  "pygambit>=16.2.0",
+  "nashpy",
+]

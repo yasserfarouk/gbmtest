@@ -1,0 +1,151 @@
+{
+  "LinearAdditiveUtilitySpace": {
+    "issueUtilities": {
+      "issueA": {
+        "DiscreteValueSetUtilities": {
+          "valueUtilities": {
+            "valueA": 0.0,
+            "valueB": 0.08801,
+            "valueC": 1.0,
+            "valueD": 0.00385
+          }
+        }
+      },
+      "issueB": {
+        "DiscreteValueSetUtilities": {
+          "valueUtilities": {
+            "valueA": 0.47135,
+            "valueB": 0.0,
+            "valueC": 0.03497,
+            "valueD": 1.0
+          }
+        }
+      },
+      "issueC": {
+        "DiscreteValueSetUtilities": {
+          "valueUtilities": {
+            "valueA": 0.24692,
+            "valueB": 0.13893,
+            "valueC": 0.0416,
+            "valueD": 0.51961,
+            "valueE": 0.28254,
+            "valueF": 0.27246,
+            "valueG": 0.06854,
+            "valueH": 0.0865,
+            "valueI": 0.03583,
+            "valueJ": 0.05828,
+            "valueK": 0.08214,
+            "valueL": 0.01668,
+            "valueM": 0.06163,
+            "valueN": 0.11626,
+            "valueO": 0.0,
+            "valueP": 0.06062,
+            "valueQ": 0.09729,
+            "valueR": 0.02698,
+            "valueS": 1.0,
+            "valueT": 0.03301,
+            "valueU": 0.35628,
+            "valueV": 0.08351,
+            "valueW": 0.26251,
+            "valueX": 0.15161,
+            "valueY": 0.10376,
+            "valueZ": 0.02769
+          }
+        }
+      },
+      "issueD": {
+        "DiscreteValueSetUtilities": {
+          "valueUtilities": {
+            "valueA": 0.0,
+            "valueB": 0.14636,
+            "valueC": 1.0
+          }
+        }
+      },
+      "issueE": {
+        "DiscreteValueSetUtilities": {
+          "valueUtilities": {
+            "valueA": 0.16306,
+            "valueB": 0.0,
+            "valueC": 1.0,
+            "valueD": 0.3326
+          }
+        }
+      }
+    },
+    "issueWeights": {
+      "issueA": 0.26035,
+      "issueB": 0.30891,
+      "issueC": 0.2089,
+      "issueD": 0.14527,
+      "issueE": 0.07657
+    },
+    "domain": {
+      "name": "domain33",
+      "issuesValues": {
+        "issueA": {
+          "values": [
+            "valueA",
+            "valueB",
+            "valueC",
+            "valueD"
+          ]
+        },
+        "issueB": {
+          "values": [
+            "valueA",
+            "valueB",
+            "valueC",
+            "valueD"
+          ]
+        },
+        "issueC": {
+          "values": [
+            "valueA",
+            "valueB",
+            "valueC",
+            "valueD",
+            "valueE",
+            "valueF",
+            "valueG",
+            "valueH",
+            "valueI",
+            "valueJ",
+            "valueK",
+            "valueL",
+            "valueM",
+            "valueN",
+            "valueO",
+            "valueP",
+            "valueQ",
+            "valueR",
+            "valueS",
+            "valueT",
+            "valueU",
+            "valueV",
+            "valueW",
+            "valueX",
+            "valueY",
+            "valueZ"
+          ]
+        },
+        "issueD": {
+          "values": [
+            "valueA",
+            "valueB",
+            "valueC"
+          ]
+        },
+        "issueE": {
+          "values": [
+            "valueA",
+            "valueB",
+            "valueC",
+            "valueD"
+          ]
+        }
+      }
+    },
+    "name": "profileB"
+  }
+}

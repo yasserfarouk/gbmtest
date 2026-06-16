@@ -1,0 +1,2552 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ]
+      ],
+      "opposition": 0.2981509613154264,
+      "pareto_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ],
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ],
+        [
+          0.5881595881595881,
+          0.9189814814814815
+        ],
+        [
+          0.6138996138996139,
+          0.8726851851851852
+        ],
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ],
+        [
+          0.45302445302445304,
+          0.9421296296296297
+        ],
+        [
+          0.13770913770913773,
+          1.0000000000000002
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0408340855860843e-17,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.4753680263039656,
+      "max_welfare": 0.7800925915925926,
+      "modified_kalai_dist": 0.7686883880427601,
+      "nash_dist": 0.4753680263039656,
+      "pareto_dist": 0.2594669048581343
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.6638640450412009,
+      "max_welfare_optimality": 0.48996581296900776,
+      "modified_kalai_optimality": 0.45645522819560813,
+      "nash_optimality": 0.6638640450412009,
+      "pareto_optimality": 0.8165291920813285
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.10416666666666667,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      0.0,
+      1.0408340855860843e-17
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.44166666666666665,
+          0.9986111111111111
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ]
+      ],
+      "opposition": 0.09844959385829988,
+      "pareto_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ],
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ],
+        [
+          0.76875,
+          0.9729166666666667
+        ],
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ],
+        [
+          0.4888888888888889,
+          0.9930555555555556
+        ],
+        [
+          0.44166666666666665,
+          0.9986111111111111
+        ],
+        [
+          0.06597222222222222,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.001388888888888889,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.001388888888888889,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.450959331841233,
+      "max_welfare": 0.9024305545555557,
+      "modified_kalai_dist": 0.9321851025029283,
+      "nash_dist": 0.7372803387810407,
+      "pareto_dist": 0.11816834944147359
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.6809020796341168,
+      "max_welfare_optimality": 0.4830855013234201,
+      "modified_kalai_optimality": 0.3403876877539218,
+      "nash_optimality": 0.4783019083536507,
+      "pareto_optimality": 0.9163843125146401
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.7800925925925926
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.7800925925925926
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ]
+      ],
+      "opposition": 0.2981509613154264,
+      "pareto_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ],
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ],
+        [
+          0.9613899613899614,
+          0.6296296296296297
+        ],
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ],
+        [
+          0.8198198198198197,
+          0.7453703703703703
+        ],
+        [
+          0.8455598455598454,
+          0.6990740740740741
+        ],
+        [
+          0.5881595881595881,
+          0.9189814814814815
+        ],
+        [
+          0.6138996138996139,
+          0.8726851851851852
+        ],
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ],
+        [
+          0.45302445302445304,
+          0.9421296296296297
+        ],
+        [
+          0.13770913770913773,
+          1.0000000000000002
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0408340855860843e-17,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.6300053076997016,
+      "max_welfare": 0.5254629619629629,
+      "modified_kalai_dist": 0.8170107067696534,
+      "nash_dist": 0.8102335371245574,
+      "pareto_dist": 0.494114568095197
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5545189747420236,
+      "max_welfare_optimality": 0.3260553688419885,
+      "modified_kalai_optimality": 0.4222861889411642,
+      "nash_optimality": 0.42707837155446327,
+      "pareto_optimality": 0.6506082382168241
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5027777777777778,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      0.0,
+      1.0408340855860843e-17
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "opposition": 0.09844959385829988,
+      "pareto_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ],
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ],
+        [
+          0.9618055555555556,
+          0.8611111111111112
+        ],
+        [
+          0.9375,
+          0.8645833333333334
+        ],
+        [
+          0.9743055555555555,
+          0.7993055555555556
+        ],
+        [
+          0.99375,
+          0.7694444444444445
+        ],
+        [
+          0.76875,
+          0.9729166666666667
+        ],
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ],
+        [
+          0.9972222222222222,
+          0.6951388888888889
+        ],
+        [
+          0.4888888888888889,
+          0.9930555555555556
+        ],
+        [
+          0.44166666666666665,
+          0.9986111111111111
+        ],
+        [
+          0.06597222222222222,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.001388888888888889,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.001388888888888889,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.880008881367921,
+      "max_welfare": 0.5024305545555555,
+      "modified_kalai_dist": 1.0226991296431418,
+      "nash_dist": 1.0178767781521438,
+      "pareto_dist": 0.5031206867903455
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.37730747736943615,
+      "max_welfare_optimality": 0.2689591072713754,
+      "modified_kalai_optimality": 0.27634014336348456,
+      "nash_optimality": 0.27975242962390623,
+      "pareto_optimality": 0.6439928093019784
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.5254629629629629
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.5254629629629629
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6138996138996139,
+          0.8726851851851852
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ]
+      ],
+      "opposition": 0.2981509613154264,
+      "pareto_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ],
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ],
+        [
+          0.9613899613899614,
+          0.6296296296296297
+        ],
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ],
+        [
+          0.8198198198198197,
+          0.7453703703703703
+        ],
+        [
+          0.8455598455598454,
+          0.6990740740740741
+        ],
+        [
+          0.5881595881595881,
+          0.9189814814814815
+        ],
+        [
+          0.6138996138996139,
+          0.8726851851851852
+        ],
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ],
+        [
+          0.45302445302445304,
+          0.9421296296296297
+        ],
+        [
+          0.9742599742599742,
+          0.39814814814814814
+        ],
+        [
+          1.0,
+          0.3518518518518518
+        ],
+        [
+          0.13770913770913773,
+          1.0000000000000002
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0408340855860843e-17,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.8653994787586596,
+      "max_welfare": 0.2627314804814815,
+      "modified_kalai_dist": 0.9394127210625164,
+      "nash_dist": 0.946464547262742,
+      "pareto_dist": 0.7500191166113728
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.38807016013444817,
+      "max_welfare_optimality": 0.16302768411073898,
+      "modified_kalai_optimality": 0.335734894603788,
+      "nash_optimality": 0.33074850047785953,
+      "pareto_optimality": 0.4696563966245544
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      0.0,
+      1.0408340855860843e-17
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "opposition": 0.09844959385829988,
+      "pareto_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ],
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ],
+        [
+          0.9618055555555556,
+          0.8611111111111112
+        ],
+        [
+          0.9375,
+          0.8645833333333334
+        ],
+        [
+          0.9743055555555555,
+          0.7993055555555556
+        ],
+        [
+          0.99375,
+          0.7694444444444445
+        ],
+        [
+          0.76875,
+          0.9729166666666667
+        ],
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ],
+        [
+          0.9972222222222222,
+          0.6951388888888889
+        ],
+        [
+          0.4888888888888889,
+          0.9930555555555556
+        ],
+        [
+          0.44166666666666665,
+          0.9986111111111111
+        ],
+        [
+          0.9986111111111111,
+          0.2638888888888889
+        ],
+        [
+          1.0,
+          0.19652777777777777
+        ],
+        [
+          0.06597222222222222,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.001388888888888889,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.001388888888888889,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.249333349193582,
+      "max_welfare": 0.10208333233333333,
+      "modified_kalai_dist": 1.2423479138531393,
+      "nash_dist": 1.249333349193582,
+      "pareto_dist": 0.9016215887647642
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.11597422334355845,
+      "max_welfare_optimality": 0.0546468396133829,
+      "modified_kalai_optimality": 0.12091710340523643,
+      "nash_optimality": 0.11597422334355845,
+      "pareto_optimality": 0.3620143688852391
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.2627314814814815
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.2627314814814815
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "opposition": 0.2981509613154264,
+      "pareto_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ],
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ],
+        [
+          0.9613899613899614,
+          0.6296296296296297
+        ],
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ],
+        [
+          0.8198198198198197,
+          0.7453703703703703
+        ],
+        [
+          0.8455598455598454,
+          0.6990740740740741
+        ],
+        [
+          0.5881595881595881,
+          0.9189814814814815
+        ],
+        [
+          0.6138996138996139,
+          0.8726851851851852
+        ],
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ],
+        [
+          0.45302445302445304,
+          0.9421296296296297
+        ],
+        [
+          0.9742599742599742,
+          0.39814814814814814
+        ],
+        [
+          1.0,
+          0.3518518518518518
+        ],
+        [
+          0.13770913770913773,
+          1.0000000000000002
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0408340855860843e-17,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1115492298325358,
+      "max_welfare": -1.9999999895916593e-09,
+      "modified_kalai_dist": 1.1115492298325358,
+      "nash_dist": 1.1542602231055614,
+      "pareto_dist": 1.0094373724426955
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.21401600196272974,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.21401600196272974,
+      "nash_optimality": 0.1838147689881603,
+      "pareto_optimality": 0.28621998876263954
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      0.0,
+      1.0408340855860843e-17
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "opposition": 0.09844959385829988,
+      "pareto_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ],
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ],
+        [
+          0.9618055555555556,
+          0.8611111111111112
+        ],
+        [
+          0.9375,
+          0.8645833333333334
+        ],
+        [
+          0.9743055555555555,
+          0.7993055555555556
+        ],
+        [
+          0.99375,
+          0.7694444444444445
+        ],
+        [
+          0.76875,
+          0.9729166666666667
+        ],
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ],
+        [
+          0.9972222222222222,
+          0.6951388888888889
+        ],
+        [
+          0.4888888888888889,
+          0.9930555555555556
+        ],
+        [
+          0.44166666666666665,
+          0.9986111111111111
+        ],
+        [
+          0.9986111111111111,
+          0.2638888888888889
+        ],
+        [
+          1.0,
+          0.19652777777777777
+        ],
+        [
+          0.06597222222222222,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.001388888888888889,
+          1.0
+        ],
+        [
+          0.0006944444444444445,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.001388888888888889,
+      0.0006944444444444445
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3106234762332993,
+      "max_welfare": 0.0020833313333333335,
+      "modified_kalai_dist": 1.3106234762332993,
+      "nash_dist": 1.319827613906254,
+      "pareto_dist": 1.0013903347029167
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.07228293641452899,
+      "max_welfare_optimality": 0.0011152405650557418,
+      "modified_kalai_optimality": 0.07228293641452899,
+      "nash_optimality": 0.0657678420875677,
+      "pareto_optimality": 0.2911717837655361
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      -9.999999895916592e-10
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -9.999999895916592e-10
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ]
+      ],
+      "opposition": 0.2981509613154264,
+      "pareto_outcomes": [
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9356499356499356,
+          0.6759259259259259
+        ],
+        [
+          0.7425997425997425,
+          0.8495370370370369
+        ],
+        [
+          0.9613899613899614,
+          0.6296296296296297
+        ],
+        [
+          0.7683397683397682,
+          0.8032407407407406
+        ],
+        [
+          0.8198198198198197,
+          0.7453703703703703
+        ],
+        [
+          0.8455598455598454,
+          0.6990740740740741
+        ],
+        [
+          0.5881595881595881,
+          0.9189814814814815
+        ],
+        [
+          0.6138996138996139,
+          0.8726851851851852
+        ],
+        [
+          0.4272844272844273,
+          0.9884259259259259
+        ],
+        [
+          0.45302445302445304,
+          0.9421296296296297
+        ],
+        [
+          0.9742599742599742,
+          0.39814814814814814
+        ],
+        [
+          1.0,
+          0.3518518518518518
+        ],
+        [
+          0.13770913770913773,
+          1.0000000000000002
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0408340855860843e-17,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1115492284186708,
+      "max_welfare": -1.3010426069826056e-17,
+      "modified_kalai_dist": 1.1115492284186708,
+      "nash_dist": 1.1542602217093634,
+      "pareto_dist": 1.0094373713156228
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.21401600296248324,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.21401600296248324,
+      "nash_optimality": 0.18381476997542145,
+      "pareto_optimality": 0.28621998955960026
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      0.0,
+      1.0408340855860843e-17
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ]
+      ],
+      "opposition": 0.09844959385829988,
+      "pareto_outcomes": [
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Fish",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Biological",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Luxury alcoholic",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Gas"
+        ],
+        [
+          "Luxury meats",
+          "Luxury alcoholic",
+          "Beach",
+          "Cheap veggies",
+          "Normal"
+        ],
+        [
+          "Vegetarian",
+          "Bio-beer",
+          "Woods",
+          "Superveggies",
+          "Gas"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9118055555555555,
+          0.95625
+        ],
+        [
+          0.9333333333333333,
+          0.9222222222222223
+        ],
+        [
+          0.9618055555555556,
+          0.8611111111111112
+        ],
+        [
+          0.9375,
+          0.8645833333333334
+        ],
+        [
+          0.9743055555555555,
+          0.7993055555555556
+        ],
+        [
+          0.99375,
+          0.7694444444444445
+        ],
+        [
+          0.76875,
+          0.9729166666666667
+        ],
+        [
+          0.7333333333333333,
+          0.9895833333333334
+        ],
+        [
+          0.9972222222222222,
+          0.6951388888888889
+        ],
+        [
+          0.4888888888888889,
+          0.9930555555555556
+        ],
+        [
+          0.44166666666666665,
+          0.9986111111111111
+        ],
+        [
+          0.9986111111111111,
+          0.2638888888888889
+        ],
+        [
+          1.0,
+          0.19652777777777777
+        ],
+        [
+          0.06597222222222222,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.001388888888888889,
+          1.0
+        ],
+        [
+          0.0006944444444444445,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.001388888888888889,
+      0.0006944444444444445
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3111173640387617,
+      "max_welfare": 0.001388888888888889,
+      "modified_kalai_dist": 1.3111173640387617,
+      "nash_dist": 1.3203067357789287,
+      "pareto_dist": 1.0014353606877493
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.07193334085719849,
+      "max_welfare_optimality": 0.0007434944237918462,
+      "modified_kalai_optimality": 0.07193334085719849,
+      "nash_optimality": 0.06542869850828825,
+      "pareto_optimality": 0.2911399123889039
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      -1.3010426069826056e-17
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      0.0,
+      -1.3010426069826056e-17
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 1440,
+  "n_ufuns": 2,
+  "name": "0001440Barbecue",
+  "path": "/data/yasser/aaai2023code/scenarios/y2012/0001440Barbecue",
+  "year": 2012
+}

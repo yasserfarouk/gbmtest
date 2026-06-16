@@ -1,0 +1,137 @@
+{reserved_value: 0.0, name: Musical_Instuments_util3, mapping: {? !!python/tuple [Ibanez, Casio,
+      Laney] : 221.0, ? !!python/tuple [Ibanez, Casio, Blackstar] : 90.0, ? !!python/tuple [Ibanez, Casio, Ashton]
+    : 142.0, ? !!python/tuple [Ibanez, Casio, Line 6] : 172.0, ? !!python/tuple [Ibanez, Casio, Fender] : 142.0,
+    ? !!python/tuple [Ibanez, Casio, Yamaha] : 46.0, ? !!python/tuple [Ibanez, Yamaha, Laney] : 245.0, ? !!python/tuple [Ibanez,
+      Yamaha, Blackstar] : 188.0, ? !!python/tuple [Ibanez, Yamaha, Ashton] : 225.0, ? !!python/tuple [Ibanez, Yamaha,
+      Line 6] : 233.0, ? !!python/tuple [Ibanez, Yamaha, Fender] : 225.0, ? !!python/tuple [Ibanez, Yamaha, Yamaha]
+    : 147.0, ? !!python/tuple [Ibanez, Nord, Laney] : 216.0, ? !!python/tuple [Ibanez, Nord, Blackstar] : 82.0,
+    ? !!python/tuple [Ibanez, Nord, Ashton] : 134.0, ? !!python/tuple [Ibanez, Nord, Line 6] : 163.0, ? !!python/tuple [Ibanez,
+      Nord, Fender] : 134.0, ? !!python/tuple [Ibanez, Nord, Yamaha] : 41.0, ? !!python/tuple [Ibanez, Bluthner,
+      Laney] : 231.0, ? !!python/tuple [Ibanez, Bluthner, Blackstar] : 116.0, ? !!python/tuple [Ibanez, Bluthner,
+      Ashton] : 168.0, ? !!python/tuple [Ibanez, Bluthner, Line 6] : 191.0, ? !!python/tuple [Ibanez, Bluthner,
+      Fender] : 168.0, ? !!python/tuple [Ibanez, Bluthner, Yamaha] : 71.0, ? !!python/tuple [Ibanez, Baldwin, Laney]
+    : 244.0, ? !!python/tuple [Ibanez, Baldwin, Blackstar] : 178.0, ? !!python/tuple [Ibanez, Baldwin, Ashton] : 213.0,
+    ? !!python/tuple [Ibanez, Baldwin, Line 6] : 229.0, ? !!python/tuple [Ibanez, Baldwin, Fender] : 213.0, ? !!python/tuple [
+      Ibanez, Baldwin, Yamaha] : 128.0, ? !!python/tuple [Ibanez, Ritmuller, Laney] : 241.0, ? !!python/tuple [
+      Ibanez, Ritmuller, Blackstar] : 161.0, ? !!python/tuple [Ibanez, Ritmuller, Ashton] : 202.0,
+    ? !!python/tuple [Ibanez, Ritmuller, Line 6] : 220.0, ? !!python/tuple [Ibanez, Ritmuller, Fender] : 202.0,
+    ? !!python/tuple [Ibanez, Ritmuller, Yamaha] : 109.0, ? !!python/tuple [Ibanez, Seiler, Laney] : 234.0, ? !!python/tuple [
+      Ibanez, Seiler, Blackstar] : 125.0, ? !!python/tuple [Ibanez, Seiler, Ashton] : 176.0, ? !!python/tuple [
+      Ibanez, Seiler, Line 6] : 197.0, ? !!python/tuple [Ibanez, Seiler, Fender] : 176.0, ? !!python/tuple [Ibanez,
+      Seiler, Yamaha] : 76.0, ? !!python/tuple [Epiphone, Casio, Laney] : 201.0, ? !!python/tuple [Epiphone, Casio,
+      Blackstar] : 63.0, ? !!python/tuple [Epiphone, Casio, Ashton] : 108.0, ? !!python/tuple [Epiphone, Casio,
+      Line 6] : 140.0, ? !!python/tuple [Epiphone, Casio, Fender] : 108.0, ? !!python/tuple [Epiphone, Casio, Yamaha]
+    : 25.0, ? !!python/tuple [Epiphone, Yamaha, Laney] : 242.0, ? !!python/tuple [Epiphone, Yamaha, Blackstar] : 164.0,
+    ? !!python/tuple [Epiphone, Yamaha, Ashton] : 204.0, ? !!python/tuple [Epiphone, Yamaha, Line 6] : 223.0, ? !!python/tuple [
+      Epiphone, Yamaha, Fender] : 204.0, ? !!python/tuple [Epiphone, Yamaha, Yamaha] : 112.0, ? !!python/tuple [
+      Epiphone, Nord, Laney] : 192.0, ? !!python/tuple [Epiphone, Nord, Blackstar] : 53.0, ? !!python/tuple [Epiphone,
+      Nord, Ashton] : 100.0, ? !!python/tuple [Epiphone, Nord, Line 6] : 131.0, ? !!python/tuple [Epiphone, Nord,
+      Fender] : 100.0, ? !!python/tuple [Epiphone, Nord, Yamaha] : 19.0, ? !!python/tuple [Epiphone, Bluthner, Laney]
+    : 217.0, ? !!python/tuple [Epiphone, Bluthner, Blackstar] : 84.0, ? !!python/tuple [Epiphone, Bluthner, Ashton]
+    : 136.0, ? !!python/tuple [Epiphone, Bluthner, Line 6] : 165.0, ? !!python/tuple [Epiphone, Bluthner, Fender]
+    : 136.0, ? !!python/tuple [Epiphone, Bluthner, Yamaha] : 42.0, ? !!python/tuple [Epiphone, Baldwin, Laney] : 239.0,
+    ? !!python/tuple [Epiphone, Baldwin, Blackstar] : 148.0, ? !!python/tuple [Epiphone, Baldwin, Ashton] : 189.0,
+    ? !!python/tuple [Epiphone, Baldwin, Line 6] : 212.0, ? !!python/tuple [Epiphone, Baldwin, Fender] : 189.0,
+    ? !!python/tuple [Epiphone, Baldwin, Yamaha] : 96.0, ? !!python/tuple [Epiphone, Ritmuller, Laney] : 236.0,
+    ? !!python/tuple [Epiphone, Ritmuller, Blackstar] : 129.0, ? !!python/tuple [Epiphone, Ritmuller, Ashton] : 179.0,
+    ? !!python/tuple [Epiphone, Ritmuller, Line 6] : 200.0, ? !!python/tuple [Epiphone, Ritmuller, Fender] : 179.0,
+    ? !!python/tuple [Epiphone, Ritmuller, Yamaha] : 78.0, ? !!python/tuple [Epiphone, Seiler, Laney] : 224.0, ? !!python/tuple [
+      Epiphone, Seiler, Blackstar] : 94.0, ? !!python/tuple [Epiphone, Seiler, Ashton] : 146.0, ? !!python/tuple [
+      Epiphone, Seiler, Line 6] : 174.0, ? !!python/tuple [Epiphone, Seiler, Fender] : 146.0, ? !!python/tuple [
+      Epiphone, Seiler, Yamaha] : 48.0, ? !!python/tuple [Gibson, Casio, Laney] : 206.0, ? !!python/tuple [Gibson,
+      Casio, Blackstar] : 68.0, ? !!python/tuple [Gibson, Casio, Ashton] : 113.0, ? !!python/tuple [Gibson, Casio,
+      Line 6] : 149.0, ? !!python/tuple [Gibson, Casio, Fender] : 113.0, ? !!python/tuple [Gibson, Casio, Yamaha]
+    : 29.0, ? !!python/tuple [Gibson, Yamaha, Laney] : 243.0, ? !!python/tuple [Gibson, Yamaha, Blackstar] : 169.0,
+    ? !!python/tuple [Gibson, Yamaha, Ashton] : 209.0, ? !!python/tuple [Gibson, Yamaha, Line 6] : 226.0, ? !!python/tuple [Gibson,
+      Yamaha, Fender] : 209.0, ? !!python/tuple [Gibson, Yamaha, Yamaha] : 118.0, ? !!python/tuple [Gibson, Nord,
+      Laney] : 199.0, ? !!python/tuple [Gibson, Nord, Blackstar] : 60.0, ? !!python/tuple [Gibson, Nord, Ashton]
+    : 106.0, ? !!python/tuple [Gibson, Nord, Line 6] : 139.0, ? !!python/tuple [Gibson, Nord, Fender] : 106.0, ? !!python/tuple [
+      Gibson, Nord, Yamaha] : 23.0, ? !!python/tuple [Gibson, Bluthner, Laney] : 222.0, ? !!python/tuple [Gibson,
+      Bluthner, Blackstar] : 91.0, ? !!python/tuple [Gibson, Bluthner, Ashton] : 143.0, ? !!python/tuple [Gibson,
+      Bluthner, Line 6] : 173.0, ? !!python/tuple [Gibson, Bluthner, Fender] : 143.0, ? !!python/tuple [Gibson,
+      Bluthner, Yamaha] : 47.0, ? !!python/tuple [Gibson, Baldwin, Laney] : 240.0, ? !!python/tuple [Gibson, Baldwin,
+      Blackstar] : 154.0, ? !!python/tuple [Gibson, Baldwin, Ashton] : 194.0, ? !!python/tuple [Gibson, Baldwin,
+      Line 6] : 215.0, ? !!python/tuple [Gibson, Baldwin, Fender] : 194.0, ? !!python/tuple [Gibson, Baldwin, Yamaha]
+    : 103.0, ? !!python/tuple [Gibson, Ritmuller, Laney] : 237.0, ? !!python/tuple [Gibson, Ritmuller, Blackstar]
+    : 135.0, ? !!python/tuple [Gibson, Ritmuller, Ashton] : 182.0, ? !!python/tuple [Gibson, Ritmuller, Line 6]
+    : 205.0, ? !!python/tuple [Gibson, Ritmuller, Fender] : 182.0, ? !!python/tuple [Gibson, Ritmuller, Yamaha]
+    : 83.0, ? !!python/tuple [Gibson, Seiler, Laney] : 227.0, ? !!python/tuple [Gibson, Seiler, Blackstar] : 99.0,
+    ? !!python/tuple [Gibson, Seiler, Ashton] : 152.0, ? !!python/tuple [Gibson, Seiler, Line 6] : 180.0, ? !!python/tuple [Gibson,
+      Seiler, Fender] : 152.0, ? !!python/tuple [Gibson, Seiler, Yamaha] : 52.0, ? !!python/tuple [Gretsch, Casio,
+      Laney] : 185.0, ? !!python/tuple [Gretsch, Casio, Blackstar] : 45.0, ? !!python/tuple [Gretsch, Casio, Ashton]
+    : 88.0, ? !!python/tuple [Gretsch, Casio, Line 6] : 119.0, ? !!python/tuple [Gretsch, Casio, Fender] : 88.0,
+    ? !!python/tuple [Gretsch, Casio, Yamaha] : 16.0, ? !!python/tuple [Gretsch, Yamaha, Laney] : 238.0, ? !!python/tuple [Gretsch,
+      Yamaha, Blackstar] : 145.0, ? !!python/tuple [Gretsch, Yamaha, Ashton] : 186.0, ? !!python/tuple [Gretsch,
+      Yamaha, Line 6] : 210.0, ? !!python/tuple [Gretsch, Yamaha, Fender] : 186.0, ? !!python/tuple [Gretsch, Yamaha,
+      Yamaha] : 93.0, ? !!python/tuple [Gretsch, Nord, Laney] : 181.0, ? !!python/tuple [Gretsch, Nord, Blackstar]
+    : 39.0, ? !!python/tuple [Gretsch, Nord, Ashton] : 80.0, ? !!python/tuple [Gretsch, Nord, Line 6] : 110.0, ? !!python/tuple [
+      Gretsch, Nord, Fender] : 80.0, ? !!python/tuple [Gretsch, Nord, Yamaha] : 14.0, ? !!python/tuple [Gretsch,
+      Bluthner, Laney] : 207.0, ? !!python/tuple [Gretsch, Bluthner, Blackstar] : 69.0, ? !!python/tuple [Gretsch,
+      Bluthner, Ashton] : 114.0, ? !!python/tuple [Gretsch, Bluthner, Line 6] : 150.0, ? !!python/tuple [Gretsch,
+      Bluthner, Fender] : 114.0, ? !!python/tuple [Gretsch, Bluthner, Yamaha] : 30.0, ? !!python/tuple [Gretsch,
+      Baldwin, Laney] : 235.0, ? !!python/tuple [Gretsch, Baldwin, Blackstar] : 126.0, ? !!python/tuple [Gretsch,
+      Baldwin, Ashton] : 177.0, ? !!python/tuple [Gretsch, Baldwin, Line 6] : 198.0, ? !!python/tuple [Gretsch,
+      Baldwin, Fender] : 177.0, ? !!python/tuple [Gretsch, Baldwin, Yamaha] : 77.0, ? !!python/tuple [Gretsch, Ritmuller,
+      Laney] : 230.0, ? !!python/tuple [Gretsch, Ritmuller, Blackstar] : 107.0, ? !!python/tuple [Gretsch, Ritmuller,
+      Ashton] : 158.0, ? !!python/tuple [Gretsch, Ritmuller, Line 6] : 184.0, ? !!python/tuple [Gretsch, Ritmuller,
+      Fender] : 158.0, ? !!python/tuple [Gretsch, Ritmuller, Yamaha] : 62.0, ? !!python/tuple [Gretsch, Seiler,
+      Laney] : 211.0, ? !!python/tuple [Gretsch, Seiler, Blackstar] : 75.0, ? !!python/tuple [Gretsch, Seiler, Ashton]
+    : 122.0, ? !!python/tuple [Gretsch, Seiler, Line 6] : 155.0, ? !!python/tuple [Gretsch, Seiler, Fender] : 122.0,
+    ? !!python/tuple [Gretsch, Seiler, Yamaha] : 36.0, ? !!python/tuple [Yamaha, Casio, Laney] : 171.0, ? !!python/tuple [Yamaha,
+      Casio, Blackstar] : 34.0, ? !!python/tuple [Yamaha, Casio, Ashton] : 73.0, ? !!python/tuple [Yamaha, Casio,
+      Line 6] : 101.0, ? !!python/tuple [Yamaha, Casio, Fender] : 73.0, ? !!python/tuple [Yamaha, Casio, Yamaha]
+    : 11.0, ? !!python/tuple [Yamaha, Yamaha, Laney] : 232.0, ? !!python/tuple [Yamaha, Yamaha, Blackstar] : 121.0,
+    ? !!python/tuple [Yamaha, Yamaha, Ashton] : 175.0, ? !!python/tuple [Yamaha, Yamaha, Line 6] : 195.0, ? !!python/tuple [Yamaha,
+      Yamaha, Fender] : 175.0, ? !!python/tuple [Yamaha, Yamaha, Yamaha] : 74.0, ? !!python/tuple [Yamaha, Nord,
+      Laney] : 162.0, ? !!python/tuple [Yamaha, Nord, Blackstar] : 28.0, ? !!python/tuple [Yamaha, Nord, Ashton]
+    : 66.0, ? !!python/tuple [Yamaha, Nord, Line 6] : 92.0, ? !!python/tuple [Yamaha, Nord, Fender] : 66.0, ? !!python/tuple [
+      Yamaha, Nord, Yamaha] : 8.0, ? !!python/tuple [Yamaha, Bluthner, Laney] : 190.0, ? !!python/tuple [Yamaha,
+      Bluthner, Blackstar] : 50.0, ? !!python/tuple [Yamaha, Bluthner, Ashton] : 97.0, ? !!python/tuple [Yamaha,
+      Bluthner, Line 6] : 127.0, ? !!python/tuple [Yamaha, Bluthner, Fender] : 97.0, ? !!python/tuple [Yamaha, Bluthner,
+      Yamaha] : 18.0, ? !!python/tuple [Yamaha, Baldwin, Laney] : 228.0, ? !!python/tuple [Yamaha, Baldwin, Blackstar]
+    : 105.0, ? !!python/tuple [Yamaha, Baldwin, Ashton] : 156.0, ? !!python/tuple [Yamaha, Baldwin, Line 6] : 183.0,
+    ? !!python/tuple [Yamaha, Baldwin, Fender] : 156.0, ? !!python/tuple [Yamaha, Baldwin, Yamaha] : 59.0, ? !!python/tuple [Yamaha,
+      Ritmuller, Laney] : 219.0, ? !!python/tuple [Yamaha, Ritmuller, Blackstar] : 87.0, ? !!python/tuple [Yamaha,
+      Ritmuller, Ashton] : 141.0, ? !!python/tuple [Yamaha, Ritmuller, Line 6] : 170.0, ? !!python/tuple [Yamaha,
+      Ritmuller, Fender] : 141.0, ? !!python/tuple [Yamaha, Ritmuller, Yamaha] : 44.0, ? !!python/tuple [Yamaha,
+      Seiler, Laney] : 196.0, ? !!python/tuple [Yamaha, Seiler, Blackstar] : 57.0, ? !!python/tuple [Yamaha, Seiler,
+      Ashton] : 104.0, ? !!python/tuple [Yamaha, Seiler, Line 6] : 137.0, ? !!python/tuple [Yamaha, Seiler, Fender]
+    : 104.0, ? !!python/tuple [Yamaha, Seiler, Yamaha] : 22.0, ? !!python/tuple [Fender, Casio, Laney] : 124.0,
+    ? !!python/tuple [Fender, Casio, Blackstar] : 13.0, ? !!python/tuple [Fender, Casio, Ashton] : 37.0, ? !!python/tuple [Fender,
+      Casio, Line 6] : 58.0, ? !!python/tuple [Fender, Casio, Fender] : 37.0, ? !!python/tuple [Fender, Casio, Yamaha]
+    : 3.0, ? !!python/tuple [Fender, Yamaha, Laney] : 214.0, ? !!python/tuple [Fender, Yamaha, Blackstar] : 79.0,
+    ? !!python/tuple [Fender, Yamaha, Ashton] : 130.0, ? !!python/tuple [Fender, Yamaha, Line 6] : 159.0, ? !!python/tuple [Fender,
+      Yamaha, Fender] : 130.0, ? !!python/tuple [Fender, Yamaha, Yamaha] : 38.0, ? !!python/tuple [Fender, Nord,
+      Laney] : 115.0, ? !!python/tuple [Fender, Nord, Blackstar] : 10.0, ? !!python/tuple [Fender, Nord, Ashton]
+    : 32.0, ? !!python/tuple [Fender, Nord, Line 6] : 51.0, ? !!python/tuple [Fender, Nord, Fender] : 32.0, ? !!python/tuple [
+      Fender, Nord, Yamaha] : 1.0, ? !!python/tuple [Fender, Bluthner, Laney] : 153.0, ? !!python/tuple [Fender,
+      Bluthner, Blackstar] : 21.0, ? !!python/tuple [Fender, Bluthner, Ashton] : 55.0, ? !!python/tuple [Fender,
+      Bluthner, Line 6] : 81.0, ? !!python/tuple [Fender, Bluthner, Fender] : 55.0, ? !!python/tuple [Fender, Bluthner,
+      Yamaha] : 5.0, ? !!python/tuple [Fender, Baldwin, Laney] : 203.0, ? !!python/tuple [Fender, Baldwin, Blackstar]
+    : 65.0, ? !!python/tuple [Fender, Baldwin, Ashton] : 111.0, ? !!python/tuple [Fender, Baldwin, Line 6] : 144.0,
+    ? !!python/tuple [Fender, Baldwin, Fender] : 111.0, ? !!python/tuple [Fender, Baldwin, Yamaha] : 27.0, ? !!python/tuple [Fender,
+      Ritmuller, Laney] : 187.0, ? !!python/tuple [Fender, Ritmuller, Blackstar] : 49.0, ? !!python/tuple [Fender,
+      Ritmuller, Ashton] : 95.0, ? !!python/tuple [Fender, Ritmuller, Line 6] : 123.0, ? !!python/tuple [Fender,
+      Ritmuller, Fender] : 95.0, ? !!python/tuple [Fender, Ritmuller, Yamaha] : 17.0, ? !!python/tuple [Fender,
+      Seiler, Laney] : 160.0, ? !!python/tuple [Fender, Seiler, Blackstar] : 26.0, ? !!python/tuple [Fender, Seiler,
+      Ashton] : 64.0, ? !!python/tuple [Fender, Seiler, Line 6] : 89.0, ? !!python/tuple [Fender, Seiler, Fender]
+    : 64.0, ? !!python/tuple [Fender, Seiler, Yamaha] : 7.0, ? !!python/tuple [Hohner, Casio, Laney] : 133.0, ? !!python/tuple [
+      Hohner, Casio, Blackstar] : 15.0, ? !!python/tuple [Hohner, Casio, Ashton] : 40.0, ? !!python/tuple [Hohner,
+      Casio, Line 6] : 67.0, ? !!python/tuple [Hohner, Casio, Fender] : 40.0, ? !!python/tuple [Hohner, Casio, Yamaha]
+    : 4.0, ? !!python/tuple [Hohner, Yamaha, Laney] : 218.0, ? !!python/tuple [Hohner, Yamaha, Blackstar] : 85.0,
+    ? !!python/tuple [Hohner, Yamaha, Ashton] : 138.0, ? !!python/tuple [Hohner, Yamaha, Line 6] : 166.0, ? !!python/tuple [Hohner,
+      Yamaha, Fender] : 138.0, ? !!python/tuple [Hohner, Yamaha, Yamaha] : 43.0, ? !!python/tuple [Hohner, Nord,
+      Laney] : 120.0, ? !!python/tuple [Hohner, Nord, Blackstar] : 12.0, ? !!python/tuple [Hohner, Nord, Ashton]
+    : 35.0, ? !!python/tuple [Hohner, Nord, Line 6] : 56.0, ? !!python/tuple [Hohner, Nord, Fender] : 35.0, ? !!python/tuple [
+      Hohner, Nord, Yamaha] : 2.0, ? !!python/tuple [Hohner, Bluthner, Laney] : 157.0, ? !!python/tuple [Hohner,
+      Bluthner, Blackstar] : 24.0, ? !!python/tuple [Hohner, Bluthner, Ashton] : 61.0, ? !!python/tuple [Hohner,
+      Bluthner, Line 6] : 86.0, ? !!python/tuple [Hohner, Bluthner, Fender] : 61.0, ? !!python/tuple [Hohner, Bluthner,
+      Yamaha] : 6.0, ? !!python/tuple [Hohner, Baldwin, Laney] : 208.0, ? !!python/tuple [Hohner, Baldwin, Blackstar]
+    : 72.0, ? !!python/tuple [Hohner, Baldwin, Ashton] : 117.0, ? !!python/tuple [Hohner, Baldwin, Line 6] : 151.0,
+    ? !!python/tuple [Hohner, Baldwin, Fender] : 117.0, ? !!python/tuple [Hohner, Baldwin, Yamaha] : 33.0, ? !!python/tuple [Hohner,
+      Ritmuller, Laney] : 193.0, ? !!python/tuple [Hohner, Ritmuller, Blackstar] : 54.0, ? !!python/tuple [Hohner,
+      Ritmuller, Ashton] : 102.0, ? !!python/tuple [Hohner, Ritmuller, Line 6] : 132.0, ? !!python/tuple [Hohner,
+      Ritmuller, Fender] : 102.0, ? !!python/tuple [Hohner, Ritmuller, Yamaha] : 20.0, ? !!python/tuple [Hohner,
+      Seiler, Laney] : 167.0, ? !!python/tuple [Hohner, Seiler, Blackstar] : 31.0, ? !!python/tuple [Hohner, Seiler,
+      Ashton] : 70.0, ? !!python/tuple [Hohner, Seiler, Line 6] : 98.0, ? !!python/tuple [Hohner, Seiler, Fender]
+    : 70.0, ? !!python/tuple [Hohner, Seiler, Yamaha] : 9.0}, default: null, type: MappingUtilityFunction}

@@ -1,0 +1,5086 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.27218375037812187,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.27218375037812187,
+          1.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.4026871161006068,
+          0.9636806960475159
+        ]
+      ],
+      "opposition": 0.440547324200371,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ],
+        [
+          0.5347390168744435,
+          0.870130103695713
+        ],
+        [
+          0.48739910012379006,
+          0.908249659595129
+        ],
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ],
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ],
+        [
+          0.579298751730971,
+          0.8147237392143458
+        ],
+        [
+          0.5122952004200358,
+          0.8710148116894565
+        ],
+        [
+          0.4893543019718237,
+          0.8892181069967107
+        ],
+        [
+          0.5568549352765633,
+          0.8156084472080893
+        ],
+        [
+          0.42235075066088856,
+          0.9455091794718213
+        ],
+        [
+          0.4026871161006068,
+          0.9636806960475159
+        ],
+        [
+          0.3374354332393644,
+          0.9818403480237581
+        ],
+        [
+          0.27218375037812187,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.3627364213321732,
+      "max_welfare": 0.7602215244727718,
+      "modified_kalai_dist": 0.6000632141251415,
+      "nash_dist": 0.4511679824297826,
+      "pareto_dist": 0.3627364213321732
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.7435066166926797,
+      "max_welfare_optimality": 0.5405592131179742,
+      "modified_kalai_optimality": 0.5756912321515172,
+      "nash_optimality": 0.6809760601696476,
+      "pareto_optimality": 0.7435066166926797
+    },
+    "fraction_rational": 0.1,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      6.938893903907228e-18,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          393.0,
+          3520.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          1677.0,
+          3488.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          2439.0,
+          3275.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          2439.0,
+          3275.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "nash_utils": [
+        [
+          1677.0,
+          3488.0
+        ]
+      ],
+      "opposition": 0.25523840970803996,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          2439.0,
+          3275.0
+        ],
+        [
+          2303.0,
+          3320.0
+        ],
+        [
+          2144.0,
+          3408.0
+        ],
+        [
+          2152.0,
+          3335.0
+        ],
+        [
+          2000.0,
+          3436.0
+        ],
+        [
+          1842.0,
+          3445.0
+        ],
+        [
+          1677.0,
+          3488.0
+        ],
+        [
+          1687.0,
+          3469.0
+        ],
+        [
+          1530.0,
+          3500.0
+        ],
+        [
+          1226.0,
+          3512.0
+        ],
+        [
+          1089.0,
+          3517.0
+        ],
+        [
+          700.0,
+          3519.0
+        ],
+        [
+          393.0,
+          3520.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          3520.0
+        ],
+        [
+          0.0,
+          3520.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      3520.0,
+      3520.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 526.8472264336067,
+      "max_welfare": 3168.999999999,
+      "modified_kalai_dist": 2440.346901570528,
+      "nash_dist": 1706.2754760012674,
+      "pareto_dist": 526.8472264336067
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.8941505206134012,
+      "max_welfare_optimality": 0.5546027301363319,
+      "modified_kalai_optimality": 0.5097071103467372,
+      "nash_optimality": 0.6571902408076633,
+      "pareto_optimality": 0.8941505206134012
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      3168.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999930611062e-10,
+      0.7602215254727718
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.4026871161006068,
+          0.9636806960475159
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ]
+      ],
+      "opposition": 0.440547324200371,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ],
+        [
+          0.5347390168744435,
+          0.870130103695713
+        ],
+        [
+          0.48739910012379006,
+          0.908249659595129
+        ],
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ],
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ],
+        [
+          0.579298751730971,
+          0.8147237392143458
+        ],
+        [
+          0.6435221211477802,
+          0.7411458581572841
+        ],
+        [
+          0.5122952004200358,
+          0.8710148116894565
+        ],
+        [
+          0.6238584865874984,
+          0.7593173747329787
+        ],
+        [
+          0.4893543019718237,
+          0.8892181069967107
+        ],
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ],
+        [
+          0.5568549352765633,
+          0.8156084472080893
+        ],
+        [
+          0.668418221444026,
+          0.7039110102516117
+        ],
+        [
+          0.42235075066088856,
+          0.9455091794718213
+        ],
+        [
+          0.4026871161006068,
+          0.9636806960475159
+        ],
+        [
+          0.7326415908608351,
+          0.63033312919455
+        ],
+        [
+          0.6014146701330908,
+          0.7602020827267224
+        ],
+        [
+          0.7129779563005534,
+          0.6485046457702447
+        ],
+        [
+          0.7772013257173627,
+          0.574926764713183
+        ],
+        [
+          0.6459744049896182,
+          0.7047957182453554
+        ],
+        [
+          0.7575376911570809,
+          0.5930982812888778
+        ],
+        [
+          0.8217610605738901,
+          0.5195204002318161
+        ],
+        [
+          0.6905341398461458,
+          0.6493893537639884
+        ],
+        [
+          0.8020974260136084,
+          0.5376919168075107
+        ],
+        [
+          0.7350938747026732,
+          0.5939829892826214
+        ],
+        [
+          0.3374354332393644,
+          0.9818403480237581
+        ],
+        [
+          0.7796536095592006,
+          0.5385766248012543
+        ],
+        [
+          0.27218375037812187,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.6329387696833647,
+      "max_welfare": 0.49999999900000003,
+      "modified_kalai_dist": 0.7127101805428926,
+      "nash_dist": 0.6329387696833647,
+      "pareto_dist": 0.5692837557091079
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5524447038810225,
+      "max_welfare_optimality": 0.3555274315678868,
+      "modified_kalai_optimality": 0.4960377983174321,
+      "nash_optimality": 0.5524447038810225,
+      "pareto_optimality": 0.5974555959187439
+    },
+    "fraction_rational": 0.5,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      6.938893903907228e-18,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          1687.0,
+          3469.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          2439.0,
+          3275.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          2840.0,
+          2912.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "nash_utils": [
+        [
+          2439.0,
+          3275.0
+        ]
+      ],
+      "opposition": 0.255019660257339,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          2710.0,
+          3082.0
+        ],
+        [
+          2947.0,
+          2829.0
+        ],
+        [
+          2840.0,
+          2912.0
+        ],
+        [
+          2586.0,
+          3146.0
+        ],
+        [
+          2439.0,
+          3275.0
+        ],
+        [
+          3057.0,
+          2627.0
+        ],
+        [
+          3141.0,
+          2532.0
+        ],
+        [
+          2716.0,
+          2930.0
+        ],
+        [
+          2303.0,
+          3320.0
+        ],
+        [
+          2446.0,
+          3164.0
+        ],
+        [
+          2951.0,
+          2645.0
+        ],
+        [
+          2144.0,
+          3408.0
+        ],
+        [
+          3227.0,
+          2314.0
+        ],
+        [
+          3291.0,
+          2215.0
+        ],
+        [
+          2152.0,
+          3335.0
+        ],
+        [
+          3145.0,
+          2332.0
+        ],
+        [
+          2000.0,
+          3436.0
+        ],
+        [
+          3353.0,
+          1994.0
+        ],
+        [
+          3295.0,
+          2012.0
+        ],
+        [
+          3394.0,
+          1895.0
+        ],
+        [
+          1842.0,
+          3445.0
+        ],
+        [
+          1677.0,
+          3488.0
+        ],
+        [
+          1687.0,
+          3469.0
+        ],
+        [
+          1530.0,
+          3500.0
+        ],
+        [
+          1226.0,
+          3512.0
+        ],
+        [
+          1089.0,
+          3517.0
+        ],
+        [
+          700.0,
+          3519.0
+        ],
+        [
+          393.0,
+          3520.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          3520.0
+        ],
+        [
+          0.0,
+          3520.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      3520.0,
+      3520.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 2400.682611259425,
+      "max_welfare": 1760.999999999,
+      "modified_kalai_dist": 3063.82522347566,
+      "nash_dist": 2870.377849692419,
+      "pareto_dist": 1803.1261741766116
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.5176761083200012,
+      "max_welfare_optimality": 0.30404005524844613,
+      "modified_kalai_optimality": 0.3844433669476721,
+      "nash_optimality": 0.4233091002690209,
+      "pareto_optimality": 0.6377318561645761
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      1760.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999930611062e-10,
+      0.5
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.579298751730971,
+          0.8147237392143458
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "opposition": 0.440547324200371,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ],
+        [
+          0.5347390168744435,
+          0.870130103695713
+        ],
+        [
+          0.48739910012379006,
+          0.908249659595129
+        ],
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ],
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ],
+        [
+          0.579298751730971,
+          0.8147237392143458
+        ],
+        [
+          0.6435221211477802,
+          0.7411458581572841
+        ],
+        [
+          0.5122952004200358,
+          0.8710148116894565
+        ],
+        [
+          0.6238584865874984,
+          0.7593173747329787
+        ],
+        [
+          0.4893543019718237,
+          0.8892181069967107
+        ],
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ],
+        [
+          0.5568549352765633,
+          0.8156084472080893
+        ],
+        [
+          0.668418221444026,
+          0.7039110102516117
+        ],
+        [
+          0.42235075066088856,
+          0.9455091794718213
+        ],
+        [
+          0.4026871161006068,
+          0.9636806960475159
+        ],
+        [
+          0.7326415908608351,
+          0.63033312919455
+        ],
+        [
+          0.6014146701330908,
+          0.7602020827267224
+        ],
+        [
+          0.7129779563005534,
+          0.6485046457702447
+        ],
+        [
+          0.7772013257173627,
+          0.574926764713183
+        ],
+        [
+          0.6459744049896182,
+          0.7047957182453554
+        ],
+        [
+          0.7575376911570809,
+          0.5930982812888778
+        ],
+        [
+          0.8217610605738901,
+          0.5195204002318161
+        ],
+        [
+          0.6905341398461458,
+          0.6493893537639884
+        ],
+        [
+          0.8020974260136084,
+          0.5376919168075107
+        ],
+        [
+          0.8663207954304175,
+          0.46411403575044907
+        ],
+        [
+          0.7350938747026732,
+          0.5939829892826214
+        ],
+        [
+          0.8466571608701359,
+          0.48228555232614373
+        ],
+        [
+          0.9108805302869452,
+          0.40870767126908203
+        ],
+        [
+          0.3374354332393644,
+          0.9818403480237581
+        ],
+        [
+          0.7796536095592006,
+          0.5385766248012543
+        ],
+        [
+          0.8912168957266633,
+          0.42687918784477674
+        ],
+        [
+          0.9554402651434726,
+          0.35330130678771504
+        ],
+        [
+          0.8242133444157282,
+          0.4831702603198874
+        ],
+        [
+          0.9357766305831908,
+          0.3714728233634097
+        ],
+        [
+          1.0,
+          0.29789494230634805
+        ],
+        [
+          0.8687730792722557,
+          0.42776389583852037
+        ],
+        [
+          0.9803363654397184,
+          0.3160664588820427
+        ],
+        [
+          0.9133328141287832,
+          0.3723575313571534
+        ],
+        [
+          0.27218375037812187,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.8161795772388566,
+      "max_welfare": 0.23977847352722806,
+      "modified_kalai_dist": 0.81996211652651,
+      "nash_dist": 0.8259096750134242,
+      "pareto_dist": 0.7953240463015717
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.42287388626843503,
+      "max_welfare_optimality": 0.1704956500177992,
+      "modified_kalai_optimality": 0.4201992270880308,
+      "nash_optimality": 0.41599366815043015,
+      "pareto_optimality": 0.43762097361943497
+    },
+    "fraction_rational": 0.9,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      6.938893903907228e-18,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          2840.0,
+          2912.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "nash_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "opposition": 0.255019660257339,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          2710.0,
+          3082.0
+        ],
+        [
+          2947.0,
+          2829.0
+        ],
+        [
+          2840.0,
+          2912.0
+        ],
+        [
+          2586.0,
+          3146.0
+        ],
+        [
+          2439.0,
+          3275.0
+        ],
+        [
+          3057.0,
+          2627.0
+        ],
+        [
+          3141.0,
+          2532.0
+        ],
+        [
+          2716.0,
+          2930.0
+        ],
+        [
+          2303.0,
+          3320.0
+        ],
+        [
+          2446.0,
+          3164.0
+        ],
+        [
+          2951.0,
+          2645.0
+        ],
+        [
+          2144.0,
+          3408.0
+        ],
+        [
+          3227.0,
+          2314.0
+        ],
+        [
+          3291.0,
+          2215.0
+        ],
+        [
+          2152.0,
+          3335.0
+        ],
+        [
+          3145.0,
+          2332.0
+        ],
+        [
+          2000.0,
+          3436.0
+        ],
+        [
+          3353.0,
+          1994.0
+        ],
+        [
+          3295.0,
+          2012.0
+        ],
+        [
+          3394.0,
+          1895.0
+        ],
+        [
+          1842.0,
+          3445.0
+        ],
+        [
+          1677.0,
+          3488.0
+        ],
+        [
+          1687.0,
+          3469.0
+        ],
+        [
+          3436.0,
+          1674.0
+        ],
+        [
+          3398.0,
+          1692.0
+        ],
+        [
+          3460.0,
+          1575.0
+        ],
+        [
+          1530.0,
+          3500.0
+        ],
+        [
+          3485.0,
+          1354.0
+        ],
+        [
+          3464.0,
+          1372.0
+        ],
+        [
+          3497.0,
+          1255.0
+        ],
+        [
+          1226.0,
+          3512.0
+        ],
+        [
+          1089.0,
+          3517.0
+        ],
+        [
+          3499.0,
+          1055.0
+        ],
+        [
+          3510.0,
+          1037.0
+        ],
+        [
+          3514.0,
+          941.0
+        ],
+        [
+          3518.0,
+          739.0
+        ],
+        [
+          700.0,
+          3519.0
+        ],
+        [
+          3520.0,
+          653.0
+        ],
+        [
+          393.0,
+          3520.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          3520.0
+        ],
+        [
+          0.0,
+          3520.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      3520.0,
+      3520.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 3845.982449258631,
+      "max_welfare": 352.999999999,
+      "modified_kalai_dist": 3822.763529176985,
+      "nash_dist": 3845.982449258631,
+      "pareto_dist": 3192.160396972681
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.22729926331817873,
+      "max_welfare_optimality": 0.06094613259651238,
+      "modified_kalai_optimality": 0.23196420313232236,
+      "nash_optimality": 0.22729926331817873,
+      "pareto_optimality": 0.3586594003249297
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      352.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999930611062e-10,
+      0.23977847452722806
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ]
+      ],
+      "opposition": 0.440547324200371,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ],
+        [
+          0.5347390168744435,
+          0.870130103695713
+        ],
+        [
+          0.48739910012379006,
+          0.908249659595129
+        ],
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ],
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ],
+        [
+          0.579298751730971,
+          0.8147237392143458
+        ],
+        [
+          0.6435221211477802,
+          0.7411458581572841
+        ],
+        [
+          0.5122952004200358,
+          0.8710148116894565
+        ],
+        [
+          0.6238584865874984,
+          0.7593173747329787
+        ],
+        [
+          0.4893543019718237,
+          0.8892181069967107
+        ],
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ],
+        [
+          0.5568549352765633,
+          0.8156084472080893
+        ],
+        [
+          0.668418221444026,
+          0.7039110102516117
+        ],
+        [
+          0.42235075066088856,
+          0.9455091794718213
+        ],
+        [
+          0.4026871161006068,
+          0.9636806960475159
+        ],
+        [
+          0.7326415908608351,
+          0.63033312919455
+        ],
+        [
+          0.6014146701330908,
+          0.7602020827267224
+        ],
+        [
+          0.7129779563005534,
+          0.6485046457702447
+        ],
+        [
+          0.7772013257173627,
+          0.574926764713183
+        ],
+        [
+          0.6459744049896182,
+          0.7047957182453554
+        ],
+        [
+          0.7575376911570809,
+          0.5930982812888778
+        ],
+        [
+          0.8217610605738901,
+          0.5195204002318161
+        ],
+        [
+          0.6905341398461458,
+          0.6493893537639884
+        ],
+        [
+          0.8020974260136084,
+          0.5376919168075107
+        ],
+        [
+          0.8663207954304175,
+          0.46411403575044907
+        ],
+        [
+          0.7350938747026732,
+          0.5939829892826214
+        ],
+        [
+          0.8466571608701359,
+          0.48228555232614373
+        ],
+        [
+          0.9108805302869452,
+          0.40870767126908203
+        ],
+        [
+          0.3374354332393644,
+          0.9818403480237581
+        ],
+        [
+          0.7796536095592006,
+          0.5385766248012543
+        ],
+        [
+          0.8912168957266633,
+          0.42687918784477674
+        ],
+        [
+          0.9554402651434726,
+          0.35330130678771504
+        ],
+        [
+          0.8242133444157282,
+          0.4831702603198874
+        ],
+        [
+          0.9357766305831908,
+          0.3714728233634097
+        ],
+        [
+          1.0,
+          0.29789494230634805
+        ],
+        [
+          0.8687730792722557,
+          0.42776389583852037
+        ],
+        [
+          0.9803363654397184,
+          0.3160664588820427
+        ],
+        [
+          0.9133328141287832,
+          0.3723575313571534
+        ],
+        [
+          0.27218375037812187,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.9714398059050693,
+      "max_welfare": -1.9999999930611062e-09,
+      "modified_kalai_dist": 0.9714398059050693,
+      "nash_dist": 0.996619980922175,
+      "pareto_dist": 0.9450813715446209
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.313088325729982,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.313088325729982,
+      "nash_optimality": 0.29528325322392246,
+      "pareto_optimality": 0.3317265534077156
+    },
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      6.938893903907228e-18,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          2840.0,
+          2912.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          2840.0,
+          2912.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "nash_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "opposition": 0.255019660257339,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          2710.0,
+          3082.0
+        ],
+        [
+          2947.0,
+          2829.0
+        ],
+        [
+          2840.0,
+          2912.0
+        ],
+        [
+          2586.0,
+          3146.0
+        ],
+        [
+          2439.0,
+          3275.0
+        ],
+        [
+          3057.0,
+          2627.0
+        ],
+        [
+          3141.0,
+          2532.0
+        ],
+        [
+          2716.0,
+          2930.0
+        ],
+        [
+          2303.0,
+          3320.0
+        ],
+        [
+          2446.0,
+          3164.0
+        ],
+        [
+          2951.0,
+          2645.0
+        ],
+        [
+          2144.0,
+          3408.0
+        ],
+        [
+          3227.0,
+          2314.0
+        ],
+        [
+          3291.0,
+          2215.0
+        ],
+        [
+          2152.0,
+          3335.0
+        ],
+        [
+          3145.0,
+          2332.0
+        ],
+        [
+          2000.0,
+          3436.0
+        ],
+        [
+          3353.0,
+          1994.0
+        ],
+        [
+          3295.0,
+          2012.0
+        ],
+        [
+          3394.0,
+          1895.0
+        ],
+        [
+          1842.0,
+          3445.0
+        ],
+        [
+          1677.0,
+          3488.0
+        ],
+        [
+          1687.0,
+          3469.0
+        ],
+        [
+          3436.0,
+          1674.0
+        ],
+        [
+          3398.0,
+          1692.0
+        ],
+        [
+          3460.0,
+          1575.0
+        ],
+        [
+          1530.0,
+          3500.0
+        ],
+        [
+          3485.0,
+          1354.0
+        ],
+        [
+          3464.0,
+          1372.0
+        ],
+        [
+          3497.0,
+          1255.0
+        ],
+        [
+          1226.0,
+          3512.0
+        ],
+        [
+          1089.0,
+          3517.0
+        ],
+        [
+          3499.0,
+          1055.0
+        ],
+        [
+          3510.0,
+          1037.0
+        ],
+        [
+          3514.0,
+          941.0
+        ],
+        [
+          3518.0,
+          739.0
+        ],
+        [
+          700.0,
+          3519.0
+        ],
+        [
+          3520.0,
+          653.0
+        ],
+        [
+          393.0,
+          3520.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          3520.0
+        ],
+        [
+          1.0,
+          3520.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      3520.0,
+      3520.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 4066.1827307699173,
+      "max_welfare": 1.999999998,
+      "modified_kalai_dist": 4066.1827307699173,
+      "nash_dist": 4102.589669953793,
+      "pareto_dist": 3540.7661600291854
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.18294248864136342,
+      "max_welfare_optimality": 0.000345303867058,
+      "modified_kalai_optimality": 0.18294248864136342,
+      "nash_optimality": 0.17562688944296467,
+      "pareto_optimality": 0.28851953329000024
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      0.999999999
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -9.999999930611062e-10,
+      -1e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ]
+      ],
+      "opposition": 0.440547324200371,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5544026514347252,
+          0.8519585871200183
+        ],
+        [
+          0.5347390168744435,
+          0.870130103695713
+        ],
+        [
+          0.48739910012379006,
+          0.908249659595129
+        ],
+        [
+          0.5989623862912528,
+          0.7965522226386512
+        ],
+        [
+          0.4677354655635083,
+          0.9264211761708236
+        ],
+        [
+          0.579298751730971,
+          0.8147237392143458
+        ],
+        [
+          0.6435221211477802,
+          0.7411458581572841
+        ],
+        [
+          0.5122952004200358,
+          0.8710148116894565
+        ],
+        [
+          0.6238584865874984,
+          0.7593173747329787
+        ],
+        [
+          0.4893543019718237,
+          0.8892181069967107
+        ],
+        [
+          0.6880818560043077,
+          0.6857394936759171
+        ],
+        [
+          0.5568549352765633,
+          0.8156084472080893
+        ],
+        [
+          0.668418221444026,
+          0.7039110102516117
+        ],
+        [
+          0.42235075066088856,
+          0.9455091794718213
+        ],
+        [
+          0.4026871161006068,
+          0.9636806960475159
+        ],
+        [
+          0.7326415908608351,
+          0.63033312919455
+        ],
+        [
+          0.6014146701330908,
+          0.7602020827267224
+        ],
+        [
+          0.7129779563005534,
+          0.6485046457702447
+        ],
+        [
+          0.7772013257173627,
+          0.574926764713183
+        ],
+        [
+          0.6459744049896182,
+          0.7047957182453554
+        ],
+        [
+          0.7575376911570809,
+          0.5930982812888778
+        ],
+        [
+          0.8217610605738901,
+          0.5195204002318161
+        ],
+        [
+          0.6905341398461458,
+          0.6493893537639884
+        ],
+        [
+          0.8020974260136084,
+          0.5376919168075107
+        ],
+        [
+          0.8663207954304175,
+          0.46411403575044907
+        ],
+        [
+          0.7350938747026732,
+          0.5939829892826214
+        ],
+        [
+          0.8466571608701359,
+          0.48228555232614373
+        ],
+        [
+          0.9108805302869452,
+          0.40870767126908203
+        ],
+        [
+          0.3374354332393644,
+          0.9818403480237581
+        ],
+        [
+          0.7796536095592006,
+          0.5385766248012543
+        ],
+        [
+          0.8912168957266633,
+          0.42687918784477674
+        ],
+        [
+          0.9554402651434726,
+          0.35330130678771504
+        ],
+        [
+          0.8242133444157282,
+          0.4831702603198874
+        ],
+        [
+          0.9357766305831908,
+          0.3714728233634097
+        ],
+        [
+          1.0,
+          0.29789494230634805
+        ],
+        [
+          0.8687730792722557,
+          0.42776389583852037
+        ],
+        [
+          0.9803363654397184,
+          0.3160664588820427
+        ],
+        [
+          0.9133328141287832,
+          0.3723575313571534
+        ],
+        [
+          0.27218375037812187,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.4724206914441524,
+      "max_welfare": -0.7069968716648789,
+      "modified_kalai_dist": 1.4724206914441524,
+      "nash_dist": 1.4891573545086014,
+      "pareto_dist": 1.4479328630984236
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0,
+      "nash_optimality": 0,
+      "pareto_optimality": 0
+    },
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      6.938893903907228e-18,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          2840.0,
+          2912.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          2840.0,
+          2912.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ]
+      ],
+      "nash_utils": [
+        [
+          2710.0,
+          3082.0
+        ]
+      ],
+      "opposition": 0.255019660257339,
+      "pareto_outcomes": [
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "6"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "7"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "5"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "8"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "4"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "9"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "3"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "2"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "1hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "as training",
+          "10"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "1"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "3hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "moderate",
+          "10"
+        ],
+        [
+          "dummy",
+          "tennis",
+          "1hour",
+          "~1km",
+          "as training",
+          "0"
+        ],
+        [
+          "dummy",
+          "swimming",
+          "3hour",
+          "0km",
+          "light",
+          "10"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          2710.0,
+          3082.0
+        ],
+        [
+          2947.0,
+          2829.0
+        ],
+        [
+          2840.0,
+          2912.0
+        ],
+        [
+          2586.0,
+          3146.0
+        ],
+        [
+          2439.0,
+          3275.0
+        ],
+        [
+          3057.0,
+          2627.0
+        ],
+        [
+          3141.0,
+          2532.0
+        ],
+        [
+          2716.0,
+          2930.0
+        ],
+        [
+          2303.0,
+          3320.0
+        ],
+        [
+          2446.0,
+          3164.0
+        ],
+        [
+          2951.0,
+          2645.0
+        ],
+        [
+          2144.0,
+          3408.0
+        ],
+        [
+          3227.0,
+          2314.0
+        ],
+        [
+          3291.0,
+          2215.0
+        ],
+        [
+          2152.0,
+          3335.0
+        ],
+        [
+          3145.0,
+          2332.0
+        ],
+        [
+          2000.0,
+          3436.0
+        ],
+        [
+          3353.0,
+          1994.0
+        ],
+        [
+          3295.0,
+          2012.0
+        ],
+        [
+          3394.0,
+          1895.0
+        ],
+        [
+          1842.0,
+          3445.0
+        ],
+        [
+          1677.0,
+          3488.0
+        ],
+        [
+          1687.0,
+          3469.0
+        ],
+        [
+          3436.0,
+          1674.0
+        ],
+        [
+          3398.0,
+          1692.0
+        ],
+        [
+          3460.0,
+          1575.0
+        ],
+        [
+          1530.0,
+          3500.0
+        ],
+        [
+          3485.0,
+          1354.0
+        ],
+        [
+          3464.0,
+          1372.0
+        ],
+        [
+          3497.0,
+          1255.0
+        ],
+        [
+          1226.0,
+          3512.0
+        ],
+        [
+          1089.0,
+          3517.0
+        ],
+        [
+          3499.0,
+          1055.0
+        ],
+        [
+          3510.0,
+          1037.0
+        ],
+        [
+          3514.0,
+          941.0
+        ],
+        [
+          3518.0,
+          739.0
+        ],
+        [
+          700.0,
+          3519.0
+        ],
+        [
+          3520.0,
+          653.0
+        ],
+        [
+          393.0,
+          3520.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          3520.0
+        ],
+        [
+          1.0,
+          3520.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      3520.0,
+      3520.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 4067.5968335123875,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 4067.5968335123875,
+      "nash_dist": 4104.000974658754,
+      "pareto_dist": 3541.8708333308823
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.18265833926981034,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.18265833926981034,
+      "nash_optimality": 0.17534330230821105,
+      "pareto_optimality": 0.2882975605754149
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      0.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.3918269853760324,
+      -0.31516988628884646
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 3520,
+  "n_ufuns": 2,
+  "name": "0003520Fitness",
+  "path": "/Users/yasser/code/projects/gbmtest/extra_scenarios/y2020/0003520Fitness",
+  "year": 2020
+}

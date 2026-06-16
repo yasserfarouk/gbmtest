@@ -1,0 +1,2561 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.47450682293292024,
+          1.0,
+          0.5238851081050577
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.47450682293292024,
+          1.0,
+          0.5238851081050577
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ],
+        [
+          0.5991813232239331,
+          0.7878728097367085,
+          0.6632085389514062
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ]
+      ],
+      "opposition": 0.4891509734551699,
+      "pareto_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ],
+        [
+          0.5991813232239331,
+          0.7878728097367085,
+          0.6632085389514062
+        ],
+        [
+          0.7122896147130472,
+          0.7130173308917825,
+          0.5955595127093636
+        ],
+        [
+          0.47450682293292024,
+          1.0,
+          0.5238851081050577
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -4.0332320816460765e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          3.469446951953614e-18,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7669863063296197,
+      "max_welfare": 0.702248992882476,
+      "modified_kalai_dist": 0.8960306426833207,
+      "nash_dist": 0.8960306426833207,
+      "pareto_dist": 0.7669863063296197
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5571802495758373,
+      "max_welfare_optimality": 0.3288473447775303,
+      "modified_kalai_optimality": 0.4826764672446314,
+      "nash_optimality": 0.4826764672446314,
+      "pareto_optimality": 0.5571802495758373
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      -4.0332320816460765e-17,
+      6.938893903907228e-18,
+      3.469446951953614e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7844705882352941,
+          1.0,
+          0.6491764705882352
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.908,
+          0.952,
+          0.8298823529411765
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ]
+      ],
+      "opposition": 0.12899741152414956,
+      "pareto_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ],
+        [
+          0.908,
+          0.952,
+          0.8298823529411765
+        ],
+        [
+          0.96,
+          0.9129411764705883,
+          0.7543529411764706
+        ],
+        [
+          0.7844705882352941,
+          1.0,
+          0.6491764705882352
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00047058823529411766,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00047058823529411766,
+      0.00023529411764705883,
+      0.00023529411764705883
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.0227835017897962,
+      "max_welfare": 0.900470587235294,
+      "modified_kalai_dist": 1.230860818596577,
+      "nash_dist": 1.2187362002051516,
+      "pareto_dist": 1.0227835017897962
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.40931035915658165,
+      "max_welfare_optimality": 0.33249348355777586,
+      "modified_kalai_optimality": 0.2891391642583675,
+      "nash_optimality": 0.2961415127225946,
+      "pareto_optimality": 0.40931035915658165
+    },
+    "ordinal_reserved_values": [
+      -1.0000000403323209e-09,
+      0.7022489938824761,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000403323209e-09,
+      0.7022489938824761,
+      0.0
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ]
+      ],
+      "opposition": 0.4891509734551699,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ],
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ],
+        [
+          0.6663137464575554,
+          0.5881848657449027,
+          0.8316042694757033
+        ],
+        [
+          0.7794220379466694,
+          0.5133293868999768,
+          0.7639552432336607
+        ],
+        [
+          0.5991813232239331,
+          0.7878728097367085,
+          0.6632085389514062
+        ],
+        [
+          0.7122896147130472,
+          0.7130173308917825,
+          0.5955595127093636
+        ],
+        [
+          0.47450682293292024,
+          1.0,
+          0.5238851081050577
+        ],
+        [
+          0.44573578440422496,
+          0.5370870389280866,
+          0.9729403895031832
+        ],
+        [
+          0.44573578440422496,
+          0.4248038206606978,
+          1.0000000000000002
+        ],
+        [
+          0.8868917085108858,
+          0.5189335894742861,
+          0.4396872428429093
+        ],
+        [
+          0.5588440758933391,
+          0.3499483418157719,
+          0.9323509737579576
+        ],
+        [
+          0.8868917085108858,
+          0.40665037120689723,
+          0.46674685333972626
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -4.0332320816460765e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          3.469446951953614e-18,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.03751927681826,
+      "max_welfare": 0.34092214811547256,
+      "modified_kalai_dist": 1.104780248575802,
+      "nash_dist": 1.03751927681826,
+      "pareto_dist": 0.9664346568598018
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.4009879662395518,
+      "max_welfare_optimality": 0.1570110021556581,
+      "modified_kalai_optimality": 0.3621548260893791,
+      "nash_optimality": 0.4009879662395518,
+      "pareto_optimality": 0.4420286907078099
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      -4.0332320816460765e-17,
+      6.938893903907228e-18,
+      3.469446951953614e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7844705882352941,
+          1.0,
+          0.6491764705882352
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ]
+      ],
+      "opposition": 0.1288107971145556,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ],
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ],
+        [
+          0.948,
+          0.7974117647058824,
+          0.96
+        ],
+        [
+          0.908,
+          0.952,
+          0.8298823529411765
+        ],
+        [
+          0.96,
+          0.9129411764705883,
+          0.7543529411764706
+        ],
+        [
+          0.984,
+          0.7096470588235294,
+          0.9190588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.7392941176470588,
+          0.996
+        ],
+        [
+          0.7844705882352941,
+          1.0,
+          0.6491764705882352
+        ],
+        [
+          0.8736470588235294,
+          0.5176470588235295,
+          0.9910588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.6087058823529412,
+          1.0
+        ],
+        [
+          0.996,
+          0.7192941176470589,
+          0.5070588235294118
+        ],
+        [
+          0.996,
+          0.5915294117647059,
+          0.5607058823529412
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00047058823529411766,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00047058823529411766,
+      0.00023529411764705883,
+      0.00023529411764705883
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.1340573581320292,
+      "max_welfare": 0.5004705872352941,
+      "modified_kalai_dist": 1.3935334598154299,
+      "nash_dist": 1.3110751029939098,
+      "pareto_dist": 1.1340573581320292
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.34504620733653757,
+      "max_welfare_optimality": 0.17956943822287885,
+      "modified_kalai_optimality": 0.19519059757884472,
+      "nash_optimality": 0.2428128921213436,
+      "pareto_optimality": 0.34504620733653757
+    },
+    "ordinal_reserved_values": [
+      -1.0000000403323209e-09,
+      0.3409221491154726,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000403323209e-09,
+      0.3409221491154726,
+      0.0
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ],
+        [
+          0.5991813232239331,
+          0.7878728097367085,
+          0.6632085389514062
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "opposition": 0.4891509734551699,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ],
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ],
+        [
+          0.6663137464575554,
+          0.5881848657449027,
+          0.8316042694757033
+        ],
+        [
+          0.7794220379466694,
+          0.5133293868999768,
+          0.7639552432336607
+        ],
+        [
+          0.5991813232239331,
+          0.7878728097367085,
+          0.6632085389514062
+        ],
+        [
+          0.7122896147130472,
+          0.7130173308917825,
+          0.5955595127093636
+        ],
+        [
+          0.47450682293292024,
+          1.0,
+          0.5238851081050577
+        ],
+        [
+          0.44573578440422496,
+          0.5370870389280866,
+          0.9729403895031832
+        ],
+        [
+          0.44573578440422496,
+          0.4248038206606978,
+          1.0000000000000002
+        ],
+        [
+          0.8868917085108858,
+          0.5189335894742861,
+          0.4396872428429093
+        ],
+        [
+          0.5588440758933391,
+          0.3499483418157719,
+          0.9323509737579576
+        ],
+        [
+          0.8868917085108858,
+          0.40665037120689723,
+          0.46674685333972626
+        ],
+        [
+          1.0,
+          0.33179489236197135,
+          0.3990978270976837
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -4.0332320816460765e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          3.469446951953614e-18,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1199736554328528,
+      "max_welfare": 0.11298232619393228,
+      "modified_kalai_dist": 1.1985014112660959,
+      "nash_dist": 1.1985014112660959,
+      "pareto_dist": 1.0443516886451987
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.3533829085505533,
+      "max_welfare_optimality": 0.052033780614271885,
+      "modified_kalai_optimality": 0.30804488758137316,
+      "nash_optimality": 0.30804488758137316,
+      "pareto_optimality": 0.3970432714320543
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      -4.0332320816460765e-17,
+      6.938893903907228e-18,
+      3.469446951953614e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.908,
+          0.952,
+          0.8298823529411765
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "opposition": 0.1288107971145556,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ],
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ],
+        [
+          0.948,
+          0.7974117647058824,
+          0.96
+        ],
+        [
+          0.908,
+          0.952,
+          0.8298823529411765
+        ],
+        [
+          0.96,
+          0.9129411764705883,
+          0.7543529411764706
+        ],
+        [
+          0.984,
+          0.7096470588235294,
+          0.9190588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.7392941176470588,
+          0.996
+        ],
+        [
+          0.7844705882352941,
+          1.0,
+          0.6491764705882352
+        ],
+        [
+          0.8736470588235294,
+          0.5176470588235295,
+          0.9910588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.6087058823529412,
+          1.0
+        ],
+        [
+          0.996,
+          0.7192941176470589,
+          0.5070588235294118
+        ],
+        [
+          0.996,
+          0.5915294117647059,
+          0.5607058823529412
+        ],
+        [
+          1.0,
+          0.4832941176470588,
+          0.44141176470588234
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00047058823529411766,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00047058823529411766,
+      0.00023529411764705883,
+      0.00023529411764705883
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.496067630408544,
+      "max_welfare": 0.10047058723529412,
+      "modified_kalai_dist": 1.555712501067631,
+      "nash_dist": 1.555712501067631,
+      "pareto_dist": 1.1579368608112257
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.1359738891592832,
+      "max_welfare_optimality": 0.036048965449556825,
+      "modified_kalai_optimality": 0.10152710040475654,
+      "nash_optimality": 0.10152710040475654,
+      "pareto_optimality": 0.3312550434818111
+    },
+    "ordinal_reserved_values": [
+      -1.0000000403323209e-09,
+      0.11298232719393232,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000403323209e-09,
+      0.11298232719393232,
+      0.0
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "opposition": 0.4891509734551699,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ],
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ],
+        [
+          0.6663137464575554,
+          0.5881848657449027,
+          0.8316042694757033
+        ],
+        [
+          0.7794220379466694,
+          0.5133293868999768,
+          0.7639552432336607
+        ],
+        [
+          0.5991813232239331,
+          0.7878728097367085,
+          0.6632085389514062
+        ],
+        [
+          0.7122896147130472,
+          0.7130173308917825,
+          0.5955595127093636
+        ],
+        [
+          0.47450682293292024,
+          1.0,
+          0.5238851081050577
+        ],
+        [
+          0.44573578440422496,
+          0.5370870389280866,
+          0.9729403895031832
+        ],
+        [
+          0.44573578440422496,
+          0.4248038206606978,
+          1.0000000000000002
+        ],
+        [
+          0.8868917085108858,
+          0.5189335894742861,
+          0.4396872428429093
+        ],
+        [
+          0.5588440758933391,
+          0.3499483418157719,
+          0.9323509737579576
+        ],
+        [
+          0.8868917085108858,
+          0.40665037120689723,
+          0.46674685333972626
+        ],
+        [
+          1.0,
+          0.33179489236197135,
+          0.3990978270976837
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -4.0332320816460765e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          3.469446951953614e-18,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.2577446706160873,
+      "max_welfare": -2.000000033393427e-09,
+      "modified_kalai_dist": 1.2577446706160873,
+      "nash_dist": 1.2577446706160873,
+      "pareto_dist": 1.0815701802091648
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.27384077584798483,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.27384077584798483,
+      "nash_optimality": 0.27384077584798483,
+      "pareto_optimality": 0.37555516530876665
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      -4.0332320816460765e-17,
+      6.938893903907228e-18,
+      3.469446951953614e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "opposition": 0.1288107971145556,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ],
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ],
+        [
+          0.948,
+          0.7974117647058824,
+          0.96
+        ],
+        [
+          0.908,
+          0.952,
+          0.8298823529411765
+        ],
+        [
+          0.96,
+          0.9129411764705883,
+          0.7543529411764706
+        ],
+        [
+          0.984,
+          0.7096470588235294,
+          0.9190588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.7392941176470588,
+          0.996
+        ],
+        [
+          0.7844705882352941,
+          1.0,
+          0.6491764705882352
+        ],
+        [
+          0.8736470588235294,
+          0.5176470588235295,
+          0.9910588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.6087058823529412,
+          1.0
+        ],
+        [
+          0.996,
+          0.7192941176470589,
+          0.5070588235294118
+        ],
+        [
+          0.996,
+          0.5915294117647059,
+          0.5607058823529412
+        ],
+        [
+          1.0,
+          0.4832941176470588,
+          0.44141176470588234
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00047058823529411766,
+          1.0
+        ],
+        [
+          0.00047058823529411766,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00047058823529411766,
+      0.00047058823529411766,
+      0.00023529411764705883
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.609028593304204,
+      "max_welfare": 0.0009411744705882353,
+      "modified_kalai_dist": 1.609028593304204,
+      "nash_dist": 1.609028593304204,
+      "pareto_dist": 1.194580241976988
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.07066246815013566,
+      "max_welfare_optimality": 0.00033769451245257986,
+      "modified_kalai_optimality": 0.07066246815013566,
+      "nash_optimality": 0.07066246815013566,
+      "pareto_optimality": 0.3100382067196622
+    },
+    "ordinal_reserved_values": [
+      -1.0000000403323209e-09,
+      -9.999999930611062e-10,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000403323209e-09,
+      -9.999999930611062e-10,
+      0.0
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ]
+      ],
+      "opposition": 0.4891509734551699,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.6663137464575554,
+          0.7004680840122914,
+          0.8045446589788863
+        ],
+        [
+          0.5991813232239331,
+          0.9001560280040972,
+          0.6361489284545891
+        ],
+        [
+          0.6663137464575554,
+          0.5881848657449027,
+          0.8316042694757033
+        ],
+        [
+          0.7794220379466694,
+          0.5133293868999768,
+          0.7639552432336607
+        ],
+        [
+          0.5991813232239331,
+          0.7878728097367085,
+          0.6632085389514062
+        ],
+        [
+          0.7122896147130472,
+          0.7130173308917825,
+          0.5955595127093636
+        ],
+        [
+          0.47450682293292024,
+          1.0,
+          0.5238851081050577
+        ],
+        [
+          0.44573578440422496,
+          0.5370870389280866,
+          0.9729403895031832
+        ],
+        [
+          0.44573578440422496,
+          0.4248038206606978,
+          1.0000000000000002
+        ],
+        [
+          0.8868917085108858,
+          0.5189335894742861,
+          0.4396872428429093
+        ],
+        [
+          0.5588440758933391,
+          0.3499483418157719,
+          0.9323509737579576
+        ],
+        [
+          0.8868917085108858,
+          0.40665037120689723,
+          0.46674685333972626
+        ],
+        [
+          1.0,
+          0.33179489236197135,
+          0.3990978270976837
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -4.0332320816460765e-17,
+          1.0
+        ],
+        [
+          6.938893903907228e-18,
+          1.0
+        ],
+        [
+          3.469446951953614e-18,
+          1.0000000000000002
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.774804917573231,
+      "max_welfare": -0.8863100384344473,
+      "modified_kalai_dist": 1.774804917573231,
+      "nash_dist": 1.774804917573231,
+      "pareto_dist": 1.5849558868019178
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0,
+      "nash_optimality": 0,
+      "pareto_optimality": 0.08492529210123079
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0000000000000002
+    ],
+    "mins": [
+      -4.0332320816460765e-17,
+      6.938893903907228e-18,
+      3.469446951953614e-18
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ]
+      ],
+      "opposition": 0.1288107971145556,
+      "pareto_outcomes": [
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "Mitsubishi i-MiEV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Chevrolet Spark EV",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Fiat 500e",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ],
+        [
+          "Nissan Leaf",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Partly Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Sunny"
+        ],
+        [
+          "BMW i3",
+          "100KW/KG",
+          "17",
+          "Windy"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.948,
+          0.8978823529411765,
+          0.9411764705882353
+        ],
+        [
+          0.908,
+          0.992,
+          0.808235294117647
+        ],
+        [
+          0.948,
+          0.7974117647058824,
+          0.96
+        ],
+        [
+          0.908,
+          0.952,
+          0.8298823529411765
+        ],
+        [
+          0.96,
+          0.9129411764705883,
+          0.7543529411764706
+        ],
+        [
+          0.984,
+          0.7096470588235294,
+          0.9190588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.7392941176470588,
+          0.996
+        ],
+        [
+          0.7844705882352941,
+          1.0,
+          0.6491764705882352
+        ],
+        [
+          0.8736470588235294,
+          0.5176470588235295,
+          0.9910588235294118
+        ],
+        [
+          0.7432941176470588,
+          0.6087058823529412,
+          1.0
+        ],
+        [
+          0.996,
+          0.7192941176470589,
+          0.5070588235294118
+        ],
+        [
+          0.996,
+          0.5915294117647059,
+          0.5607058823529412
+        ],
+        [
+          1.0,
+          0.4832941176470588,
+          0.44141176470588234
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.00047058823529411766,
+          1.0
+        ],
+        [
+          0.00047058823529411766,
+          1.0
+        ],
+        [
+          0.00023529411764705883,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.00047058823529411766,
+      0.00047058823529411766,
+      0.00023529411764705883
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.6095682242490097,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 1.6095682242490097,
+      "nash_dist": 1.6095682242490097,
+      "pareto_dist": 1.1951642356483942
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.07035078985402421,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.07035078985402421,
+      "nash_optimality": 0.07035078985402421,
+      "pareto_optimality": 0.30970090554337537
+    },
+    "ordinal_reserved_values": [
+      -0.2975544499671521,
+      -0.46674413840761475,
+      -0.12201145005968053
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -0.2975544499671521,
+      -0.46674413840761475,
+      -0.12201145005968053
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 4250,
+  "n_ufuns": 3,
+  "name": "0004250YXAgent",
+  "path": "/data/yasser/aaai2023code/scenarios/y2016/0004250YXAgent",
+  "year": 2016
+}

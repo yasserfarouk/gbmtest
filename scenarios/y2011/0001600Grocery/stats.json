@@ -1,0 +1,2079 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.38888888888888884,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ]
+      ],
+      "opposition": 0.21264065787782935,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ],
+        [
+          0.8722222222222222,
+          0.7999999999999999
+        ],
+        [
+          0.6555555555555556,
+          0.9166666666666667
+        ],
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ],
+        [
+          0.38888888888888884,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.48444954206033586,
+      "max_welfare": 0.7111111101111112,
+      "modified_kalai_dist": 0.8400654011371105,
+      "nash_dist": 0.6441809815418699,
+      "pareto_dist": 0.48444954206033586
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.657442443666419,
+      "max_welfare_optimality": 0.4169381101628665,
+      "modified_kalai_optimality": 0.405984058215752,
+      "nash_optimality": 0.5444952596403376,
+      "pareto_optimality": 0.657442443666419
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1025,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5475,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "opposition": 0.015934435979977426,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.988125,
+          0.989375
+        ],
+        [
+          0.995625,
+          0.961875
+        ],
+        [
+          0.99875,
+          0.928125
+        ],
+        [
+          0.92125,
+          0.995625
+        ],
+        [
+          0.87,
+          0.999375
+        ],
+        [
+          0.5475,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.000625,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.100625,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.000625,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.5558306013020063,
+      "max_welfare": 0.901249999,
+      "modified_kalai_dist": 0.9914801130002558,
+      "nash_dist": 0.9914801130002558,
+      "pareto_dist": 0.5558306013020063
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.6068455710723092,
+      "max_welfare_optimality": 0.4557522118836915,
+      "modified_kalai_optimality": 0.2986985662418028,
+      "nash_optimality": 0.2986985662418028,
+      "pareto_optimality": 0.6068455710723092
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.7111111111111111
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.7111111111111111
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "opposition": 0.21264065787782935,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ],
+        [
+          0.8722222222222222,
+          0.7999999999999999
+        ],
+        [
+          0.6555555555555556,
+          0.9166666666666667
+        ],
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ],
+        [
+          1.0,
+          0.47222222222222227
+        ],
+        [
+          0.38888888888888884,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.8648128327827235,
+      "max_welfare": 0.3388888878888889,
+      "modified_kalai_dist": 0.9861384981060791,
+      "nash_dist": 0.9861384981060791,
+      "pareto_dist": 0.7670087808581987
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.38848498148218846,
+      "max_welfare_optimality": 0.19869706781758956,
+      "modified_kalai_optimality": 0.30269478080007417,
+      "nash_optimality": 0.30269478080007417,
+      "pareto_optimality": 0.45764288982554113
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5025,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5475,
+          1.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "opposition": 0.015934435979977426,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.988125,
+          0.989375
+        ],
+        [
+          0.995625,
+          0.961875
+        ],
+        [
+          0.99875,
+          0.928125
+        ],
+        [
+          0.92125,
+          0.995625
+        ],
+        [
+          0.87,
+          0.999375
+        ],
+        [
+          1.0,
+          0.675
+        ],
+        [
+          0.5475,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.000625,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.000625,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 0.7403618342574122,
+      "max_welfare": 0.501562499,
+      "modified_kalai_dist": 1.1016929896215415,
+      "nash_dist": 1.1016929896215415,
+      "pareto_dist": 0.7403618342574122
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.47632150251263994,
+      "max_welfare_optimality": 0.25363463919089757,
+      "modified_kalai_optimality": 0.2207419361695837,
+      "nash_optimality": 0.2207419361695837,
+      "pareto_optimality": 0.47632150251263994
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.3388888888888889
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.3388888888888889
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "opposition": 0.21264065787782935,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ],
+        [
+          0.8722222222222222,
+          0.7999999999999999
+        ],
+        [
+          0.6555555555555556,
+          0.9166666666666667
+        ],
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ],
+        [
+          1.0,
+          0.47222222222222227
+        ],
+        [
+          0.38888888888888884,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.1242006769871078,
+      "max_welfare": 0.11666666566666667,
+      "modified_kalai_dist": 1.1242006769871078,
+      "nash_dist": 1.1242006769871078,
+      "pareto_dist": 0.9651488726910424
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.20507007788790865,
+      "max_welfare_optimality": 0.06840390820846898,
+      "modified_kalai_optimality": 0.20507007788790865,
+      "nash_optimality": 0.20507007788790865,
+      "pareto_optimality": 0.3175366872656121
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9025,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.92125,
+          0.995625
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "opposition": 0.015934435979977426,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.988125,
+          0.989375
+        ],
+        [
+          0.995625,
+          0.961875
+        ],
+        [
+          0.99875,
+          0.928125
+        ],
+        [
+          0.92125,
+          0.995625
+        ],
+        [
+          0.87,
+          0.999375
+        ],
+        [
+          1.0,
+          0.675
+        ],
+        [
+          0.5475,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.000625,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.000625,
+      0.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.283750799463237,
+      "max_welfare": 0.10156249900000001,
+      "modified_kalai_dist": 1.3283363442220686,
+      "nash_dist": 1.3283363442220686,
+      "pareto_dist": 1.0523239261867041
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.09196738850619024,
+      "max_welfare_optimality": 0.051359038685208525,
+      "modified_kalai_optimality": 0.06043079381883831,
+      "nash_optimality": 0.06043079381883831,
+      "pareto_optimality": 0.25566204653405844
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      0.11666666666666667
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      0.11666666666666667
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "opposition": 0.21264065787782935,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ],
+        [
+          0.8722222222222222,
+          0.7999999999999999
+        ],
+        [
+          0.6555555555555556,
+          0.9166666666666667
+        ],
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ],
+        [
+          1.0,
+          0.47222222222222227
+        ],
+        [
+          0.38888888888888884,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.2067838099282482,
+      "max_welfare": -2e-09,
+      "modified_kalai_dist": 1.2067838099282482,
+      "nash_dist": 1.2067838099282482,
+      "pareto_dist": 1.072955996618227
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.14667498457359807,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.14667498457359807,
+      "nash_optimality": 0.14667498457359807,
+      "pareto_optimality": 0.24130553887648143
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "opposition": 0.015934435979977426,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.988125,
+          0.989375
+        ],
+        [
+          0.995625,
+          0.961875
+        ],
+        [
+          0.99875,
+          0.928125
+        ],
+        [
+          0.92125,
+          0.995625
+        ],
+        [
+          0.87,
+          0.999375
+        ],
+        [
+          1.0,
+          0.675
+        ],
+        [
+          0.5475,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.000625,
+          1.0
+        ],
+        [
+          0.000625,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.000625,
+      0.000625
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.3974200572671411,
+      "max_welfare": 0.001249998,
+      "modified_kalai_dist": 1.3974200572671411,
+      "nash_dist": 1.3974200572671411,
+      "pareto_dist": 1.139220197917198
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.01125683686335055,
+      "max_welfare_optimality": 0.000632110240202266,
+      "modified_kalai_optimality": 0.01125683686335055,
+      "nash_optimality": 0.01125683686335055,
+      "pareto_optimality": 0.19394588896867393
+    },
+    "ordinal_reserved_values": [
+      -1e-09,
+      -1e-09
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1e-09,
+      -1e-09
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ]
+      ],
+      "opposition": 0.21264065787782935,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.9555555555555555,
+          0.75
+        ],
+        [
+          0.8222222222222222,
+          0.8833333333333333
+        ],
+        [
+          0.8722222222222222,
+          0.7999999999999999
+        ],
+        [
+          0.6555555555555556,
+          0.9166666666666667
+        ],
+        [
+          0.5888888888888889,
+          0.9722222222222222
+        ],
+        [
+          1.0,
+          0.47222222222222227
+        ],
+        [
+          0.38888888888888884,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.2067838085149416,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 1.2067838085149416,
+      "nash_dist": 1.2067838085149416,
+      "pareto_dist": 1.072955995323776
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.14667498557295677,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.14667498557295677,
+      "nash_optimality": 0.14667498557295677,
+      "pareto_optimality": 0.24130553979179648
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "is_rational": true,
+    "maxs": [
+      1.0,
+      1.0
+    ],
+    "mins": [
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.988125,
+          0.989375
+        ]
+      ],
+      "opposition": 0.015934435979977426,
+      "pareto_outcomes": [
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Sandwichspread",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Leek"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ],
+        [
+          "Baguette",
+          "Pears",
+          "Popcorn",
+          "Peanut butter",
+          "Spinach"
+        ],
+        [
+          "Baguette",
+          "Apples",
+          "Doughnuts",
+          "Jam",
+          "Potatoes"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.988125,
+          0.989375
+        ],
+        [
+          0.995625,
+          0.961875
+        ],
+        [
+          0.99875,
+          0.928125
+        ],
+        [
+          0.92125,
+          0.995625
+        ],
+        [
+          0.87,
+          0.999375
+        ],
+        [
+          1.0,
+          0.675
+        ],
+        [
+          0.5475,
+          1.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          0.000625,
+          1.0
+        ],
+        [
+          0.000625,
+          1.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_ordinal_maxs": [
+      1.0,
+      1.0
+    ],
+    "ordinal_ordinal_mins": [
+      0.000625,
+      0.000625
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 1.397420055852928,
+      "max_welfare": 0.00125,
+      "modified_kalai_dist": 1.397420055852928,
+      "nash_dist": 1.397420055852928,
+      "pareto_dist": 1.13922019655991
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.011256837863975688,
+      "max_welfare_optimality": 0.0006321112515802474,
+      "modified_kalai_optimality": 0.011256837863975688,
+      "nash_optimality": 0.011256837863975688,
+      "pareto_optimality": 0.19394588992902173
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      0.0
+    ],
+    "perm": [
+      0,
+      1
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      0.0,
+      0.0
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 1600,
+  "n_ufuns": 2,
+  "name": "0001600Grocery",
+  "path": "/data/yasser/aaai2023code/scenarios/y2011/0001600Grocery",
+  "year": 2011
+}

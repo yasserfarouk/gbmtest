@@ -1,0 +1,1217 @@
+{default: null, mapping: {? !!python/tuple [Meat, Cheap Restaurant, Asian food, '18:00', HOT] : 0.5116666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Asian food, '18:00', not spicy at all] : 0.6433333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Asian food, '18:00', pretty spicy] : 0.6441666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Asian food, '18:00', somewhat spicy] : 0.8141666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Asian food, '18:00', very spicy] : 0.5691666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Asian food, '19:00', HOT] : 0.2633333333333333, ? !!python/tuple [
+      Meat, Cheap Restaurant, Asian food, '19:00', not spicy at all] : 0.4091666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Asian food, '19:00', pretty spicy] : 0.41, ? !!python/tuple [Meat,
+      Cheap Restaurant, Asian food, '19:00', somewhat spicy] : 0.6075, ? !!python/tuple [Meat, Cheap
+        Restaurant, Asian food, '19:00', very spicy] : 0.3283333333333333, ? !!python/tuple [Meat,
+      Cheap Restaurant, Asian food, '20:00', HOT] : 0.18, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '20:00', not spicy at all] : 0.2775, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '20:00', pretty spicy] : 0.2783333333333333, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '20:00', somewhat spicy] : 0.4866666666666667, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '20:00', very spicy] : 0.22166666666666668, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '21:00', HOT] : 0.045, ? !!python/tuple [Meat, Cheap Restaurant, Asian food, '21:00',
+      not spicy at all] : 0.10583333333333333, ? !!python/tuple [Meat, Cheap Restaurant, Asian food,
+      '21:00', pretty spicy] : 0.10666666666666667, ? !!python/tuple [Meat, Cheap Restaurant, Asian
+        food, '21:00', somewhat spicy] : 0.24583333333333332, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '21:00', very spicy] : 0.06916666666666667, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '22:00', HOT] : 0.04583333333333333, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '22:00', not spicy at all] : 0.1075, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '22:00', pretty spicy] : 0.10833333333333334, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '22:00', somewhat spicy] : 0.24666666666666667, ? !!python/tuple [Meat, Cheap Restaurant,
+      Asian food, '22:00', very spicy] : 0.07, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food,
+      '18:00', HOT] : 0.605, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '18:00', not spicy
+        at all] : 0.7366666666666667, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '18:00',
+      pretty spicy] : 0.7366666666666667, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '18:00',
+      somewhat spicy] : 0.8725, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '18:00', very
+        spicy] : 0.6716666666666666, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '19:00',
+      HOT] : 0.3616666666666667, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '19:00', not
+        spicy at all] : 0.5041666666666667, ? !!python/tuple [Meat, Cheap Restaurant, Dutch food,
+      '19:00', pretty spicy] : 0.5041666666666667, ? !!python/tuple [Meat, Cheap Restaurant, Dutch
+        food, '19:00', somewhat spicy] : 0.7075, ? !!python/tuple [Meat, Cheap Restaurant, Dutch
+        food, '19:00', very spicy] : 0.43166666666666664, ? !!python/tuple [Meat, Cheap Restaurant,
+      Dutch food, '20:00', HOT] : 0.24416666666666667, ? !!python/tuple [Meat, Cheap Restaurant,
+      Dutch food, '20:00', not spicy at all] : 0.37583333333333335, ? !!python/tuple [Meat, Cheap
+        Restaurant, Dutch food, '20:00', pretty spicy] : 0.37583333333333335, ? !!python/tuple [
+      Meat, Cheap Restaurant, Dutch food, '20:00', somewhat spicy] : 0.5725, ? !!python/tuple [Meat,
+      Cheap Restaurant, Dutch food, '20:00', very spicy] : 0.30916666666666665, ? !!python/tuple [
+      Meat, Cheap Restaurant, Dutch food, '21:00', HOT] : 0.08333333333333333, ? !!python/tuple [
+      Meat, Cheap Restaurant, Dutch food, '21:00', not spicy at all] : 0.16833333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '21:00', pretty spicy] : 0.16916666666666666,
+    ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '21:00', somewhat spicy] : 0.3383333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Dutch food, '21:00', very spicy] : 0.1225, ? !!python/tuple [Meat,
+      Cheap Restaurant, Dutch food, '22:00', HOT] : 0.08333333333333333, ? !!python/tuple [Meat,
+      Cheap Restaurant, Dutch food, '22:00', not spicy at all] : 0.17, ? !!python/tuple [Meat, Cheap
+        Restaurant, Dutch food, '22:00', pretty spicy] : 0.17, ? !!python/tuple [Meat, Cheap Restaurant,
+      Dutch food, '22:00', somewhat spicy] : 0.3383333333333333, ? !!python/tuple [Meat, Cheap Restaurant,
+      Dutch food, '22:00', very spicy] : 0.1225, ? !!python/tuple [Meat, Cheap Restaurant, French
+        food, '18:00', HOT] : 0.4625, ? !!python/tuple [Meat, Cheap Restaurant, French food, '18:00',
+      not spicy at all] : 0.5933333333333334, ? !!python/tuple [Meat, Cheap Restaurant, French food,
+      '18:00', pretty spicy] : 0.5933333333333334, ? !!python/tuple [Meat, Cheap Restaurant, French
+        food, '18:00', somewhat spicy] : 0.7825, ? !!python/tuple [Meat, Cheap Restaurant, French
+        food, '18:00', very spicy] : 0.525, ? !!python/tuple [Meat, Cheap Restaurant, French food,
+      '19:00', HOT] : 0.2225, ? !!python/tuple [Meat, Cheap Restaurant, French food, '19:00', not
+        spicy at all] : 0.3541666666666667, ? !!python/tuple [Meat, Cheap Restaurant, French food,
+      '19:00', pretty spicy] : 0.3541666666666667, ? !!python/tuple [Meat, Cheap Restaurant, French
+        food, '19:00', somewhat spicy] : 0.5566666666666666, ? !!python/tuple [Meat, Cheap Restaurant,
+      French food, '19:00', very spicy] : 0.2816666666666667, ? !!python/tuple [Meat, Cheap Restaurant,
+      French food, '20:00', HOT] : 0.14583333333333334, ? !!python/tuple [Meat, Cheap Restaurant,
+      French food, '20:00', not spicy at all] : 0.23583333333333334, ? !!python/tuple [Meat, Cheap
+        Restaurant, French food, '20:00', pretty spicy] : 0.23583333333333334, ? !!python/tuple [
+      Meat, Cheap Restaurant, French food, '20:00', somewhat spicy] : 0.44166666666666665,
+    ? !!python/tuple [Meat, Cheap Restaurant, French food, '20:00', very spicy] : 0.1875, ? !!python/tuple [Meat,
+      Cheap Restaurant, French food, '21:00', HOT] : 0.035833333333333335, ? !!python/tuple [Meat,
+      Cheap Restaurant, French food, '21:00', not spicy at all] : 0.08, ? !!python/tuple [Meat, Cheap
+        Restaurant, French food, '21:00', pretty spicy] : 0.08083333333333333, ? !!python/tuple [
+      Meat, Cheap Restaurant, French food, '21:00', somewhat spicy] : 0.215, ? !!python/tuple [Meat,
+      Cheap Restaurant, French food, '21:00', very spicy] : 0.050833333333333335,
+    ? !!python/tuple [Meat, Cheap Restaurant, French food, '22:00', HOT] : 0.035833333333333335,
+    ? !!python/tuple [Meat, Cheap Restaurant, French food, '22:00', not spicy at all] : 0.08166666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, French food, '22:00', pretty spicy] : 0.08166666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, French food, '22:00', somewhat spicy] : 0.215, ? !!python/tuple [
+      Meat, Cheap Restaurant, French food, '22:00', very spicy] : 0.050833333333333335,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '18:00', HOT] : 0.5116666666666667, ? !!python/tuple [
+      Meat, Cheap Restaurant, Greek food, '18:00', not spicy at all] : 0.645, ? !!python/tuple [
+      Meat, Cheap Restaurant, Greek food, '18:00', pretty spicy] : 0.645, ? !!python/tuple [Meat,
+      Cheap Restaurant, Greek food, '18:00', somewhat spicy] : 0.8141666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '18:00', very spicy] : 0.5691666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '19:00', HOT] : 0.2633333333333333, ? !!python/tuple [
+      Meat, Cheap Restaurant, Greek food, '19:00', not spicy at all] : 0.41083333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '19:00', pretty spicy] : 0.41083333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '19:00', somewhat spicy] : 0.6075, ? !!python/tuple [
+      Meat, Cheap Restaurant, Greek food, '19:00', very spicy] : 0.3283333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '20:00', HOT] : 0.18, ? !!python/tuple [Meat, Cheap Restaurant,
+      Greek food, '20:00', not spicy at all] : 0.2791666666666667, ? !!python/tuple [Meat, Cheap
+        Restaurant, Greek food, '20:00', pretty spicy] : 0.2791666666666667, ? !!python/tuple [Meat,
+      Cheap Restaurant, Greek food, '20:00', somewhat spicy] : 0.4866666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '20:00', very spicy] : 0.22166666666666668,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '21:00', HOT] : 0.04666666666666667, ? !!python/tuple [
+      Meat, Cheap Restaurant, Greek food, '21:00', not spicy at all] : 0.10916666666666666,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '21:00', pretty spicy] : 0.11, ? !!python/tuple [Meat,
+      Cheap Restaurant, Greek food, '21:00', somewhat spicy] : 0.2475, ? !!python/tuple [Meat, Cheap
+        Restaurant, Greek food, '21:00', very spicy] : 0.07083333333333333, ? !!python/tuple [Meat,
+      Cheap Restaurant, Greek food, '22:00', HOT] : 0.04666666666666667, ? !!python/tuple [Meat,
+      Cheap Restaurant, Greek food, '22:00', not spicy at all] : 0.11083333333333334,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '22:00', pretty spicy] : 0.11083333333333334,
+    ? !!python/tuple [Meat, Cheap Restaurant, Greek food, '22:00', somewhat spicy] : 0.2475, ? !!python/tuple [
+      Meat, Cheap Restaurant, Greek food, '22:00', very spicy] : 0.07083333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '18:00', HOT] : 0.5533333333333333, ? !!python/tuple [
+      Meat, Cheap Restaurant, Italian food, '18:00', not spicy at all] : 0.69, ? !!python/tuple [
+      Meat, Cheap Restaurant, Italian food, '18:00', pretty spicy] : 0.69, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '18:00', somewhat spicy] : 0.8425, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '18:00', very spicy] : 0.6216666666666667, ? !!python/tuple [
+      Meat, Cheap Restaurant, Italian food, '19:00', HOT] : 0.31, ? !!python/tuple [Meat, Cheap Restaurant,
+      Italian food, '19:00', not spicy at all] : 0.45666666666666667, ? !!python/tuple [Meat, Cheap
+        Restaurant, Italian food, '19:00', pretty spicy] : 0.45666666666666667, ? !!python/tuple [
+      Meat, Cheap Restaurant, Italian food, '19:00', somewhat spicy] : 0.6591666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '19:00', very spicy] : 0.38, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '20:00', HOT] : 0.21333333333333335, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '20:00', not spicy at all] : 0.325, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '20:00', pretty spicy] : 0.325, ? !!python/tuple [Meat, Cheap
+        Restaurant, Italian food, '20:00', somewhat spicy] : 0.5308333333333334, ? !!python/tuple [
+      Meat, Cheap Restaurant, Italian food, '20:00', very spicy] : 0.26166666666666666,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '21:00', HOT] : 0.06416666666666666,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '21:00', not spicy at all] : 0.13833333333333334,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '21:00', pretty spicy] : 0.13916666666666666,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '21:00', somewhat spicy] : 0.29333333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '21:00', very spicy] : 0.0925, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '22:00', HOT] : 0.06416666666666666, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '22:00', not spicy at all] : 0.14, ? !!python/tuple [Meat,
+      Cheap Restaurant, Italian food, '22:00', pretty spicy] : 0.14, ? !!python/tuple [Meat, Cheap
+        Restaurant, Italian food, '22:00', somewhat spicy] : 0.29333333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Italian food, '22:00', very spicy] : 0.0925, ? !!python/tuple [Meat,
+      Cheap Restaurant, Turkish food, '18:00', HOT] : 0.4166666666666667, ? !!python/tuple [Meat,
+      Cheap Restaurant, Turkish food, '18:00', not spicy at all] : 0.5483333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '18:00', pretty spicy] : 0.5483333333333333,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '18:00', somewhat spicy] : 0.7516666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '18:00', very spicy] : 0.4775, ? !!python/tuple [Meat,
+      Cheap Restaurant, Turkish food, '19:00', HOT] : 0.19, ? !!python/tuple [Meat, Cheap Restaurant,
+      Turkish food, '19:00', not spicy at all] : 0.305, ? !!python/tuple [Meat, Cheap Restaurant,
+      Turkish food, '19:00', pretty spicy] : 0.305, ? !!python/tuple [Meat, Cheap Restaurant, Turkish
+        food, '19:00', somewhat spicy] : 0.5141666666666667, ? !!python/tuple [Meat, Cheap Restaurant,
+      Turkish food, '19:00', very spicy] : 0.23666666666666666, ? !!python/tuple [Meat, Cheap Restaurant,
+      Turkish food, '20:00', HOT] : 0.115, ? !!python/tuple [Meat, Cheap Restaurant, Turkish food,
+      '20:00', not spicy at all] : 0.20416666666666666, ? !!python/tuple [Meat, Cheap Restaurant,
+      Turkish food, '20:00', pretty spicy] : 0.20416666666666666, ? !!python/tuple [Meat, Cheap Restaurant,
+      Turkish food, '20:00', somewhat spicy] : 0.39416666666666667, ? !!python/tuple [Meat, Cheap
+        Restaurant, Turkish food, '20:00', very spicy] : 0.15333333333333332, ? !!python/tuple [
+      Meat, Cheap Restaurant, Turkish food, '21:00', HOT] : 0.025, ? !!python/tuple [Meat, Cheap
+        Restaurant, Turkish food, '21:00', not spicy at all] : 0.060833333333333336,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '21:00', pretty spicy] : 0.06166666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '21:00', somewhat spicy] : 0.18166666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '21:00', very spicy] : 0.03916666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '22:00', HOT] : 0.025, ? !!python/tuple [Meat, Cheap
+        Restaurant, Turkish food, '22:00', not spicy at all] : 0.0625, ? !!python/tuple [Meat, Cheap
+        Restaurant, Turkish food, '22:00', pretty spicy] : 0.0625, ? !!python/tuple [Meat, Cheap
+        Restaurant, Turkish food, '22:00', somewhat spicy] : 0.18166666666666667,
+    ? !!python/tuple [Meat, Cheap Restaurant, Turkish food, '22:00', very spicy] : 0.03916666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '18:00', HOT] : 0.2966666666666667, ? !!python/tuple [
+      Meat, Fancy Restaurant, Asian food, '18:00', not spicy at all] : 0.4375, ? !!python/tuple [
+      Meat, Fancy Restaurant, Asian food, '18:00', pretty spicy] : 0.43833333333333335,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '18:00', somewhat spicy] : 0.6383333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '18:00', very spicy] : 0.36583333333333334,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '19:00', HOT] : 0.1175, ? !!python/tuple [Meat, Fancy
+        Restaurant, Asian food, '19:00', not spicy at all] : 0.2075, ? !!python/tuple [Meat, Fancy
+        Restaurant, Asian food, '19:00', pretty spicy] : 0.20833333333333334, ? !!python/tuple [
+      Meat, Fancy Restaurant, Asian food, '19:00', somewhat spicy] : 0.4025, ? !!python/tuple [Meat,
+      Fancy Restaurant, Asian food, '19:00', very spicy] : 0.15833333333333333, ? !!python/tuple [
+      Meat, Fancy Restaurant, Asian food, '20:00', HOT] : 0.05583333333333333, ? !!python/tuple [
+      Meat, Fancy Restaurant, Asian food, '20:00', not spicy at all] : 0.12416666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '20:00', pretty spicy] : 0.125, ? !!python/tuple [Meat,
+      Fancy Restaurant, Asian food, '20:00', somewhat spicy] : 0.2733333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '20:00', very spicy] : 0.085, ? !!python/tuple [Meat,
+      Fancy Restaurant, Asian food, '21:00', HOT] : 0.006666666666666667, ? !!python/tuple [Meat,
+      Fancy Restaurant, Asian food, '21:00', not spicy at all] : 0.028333333333333332,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '21:00', pretty spicy] : 0.029166666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '21:00', somewhat spicy] : 0.09916666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '21:00', very spicy] : 0.016666666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, Asian food, '22:00', HOT] : 0.0075, ? !!python/tuple [Meat, Fancy
+        Restaurant, Asian food, '22:00', not spicy at all] : 0.03, ? !!python/tuple [Meat, Fancy
+        Restaurant, Asian food, '22:00', pretty spicy] : 0.030833333333333334, ? !!python/tuple [
+      Meat, Fancy Restaurant, Asian food, '22:00', somewhat spicy] : 0.1, ? !!python/tuple [Meat,
+      Fancy Restaurant, Asian food, '22:00', very spicy] : 0.0175, ? !!python/tuple [Meat, Fancy
+        Restaurant, Dutch food, '18:00', HOT] : 0.4, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '18:00', not spicy at all] : 0.53, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '18:00', pretty spicy] : 0.53, ? !!python/tuple [Meat, Fancy Restaurant, Dutch food,
+      '18:00', somewhat spicy] : 0.7333333333333333, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '18:00', very spicy] : 0.4658333333333333, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '19:00', HOT] : 0.18416666666666667, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '19:00', not spicy at all] : 0.29, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '19:00', pretty spicy] : 0.29, ? !!python/tuple [Meat, Fancy Restaurant, Dutch food,
+      '19:00', somewhat spicy] : 0.5008333333333334, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '19:00', very spicy] : 0.22833333333333333, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '20:00', HOT] : 0.0975, ? !!python/tuple [Meat, Fancy Restaurant, Dutch food, '20:00',
+      not spicy at all] : 0.18916666666666668, ? !!python/tuple [Meat, Fancy Restaurant, Dutch food,
+      '20:00', pretty spicy] : 0.18916666666666668, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '20:00', somewhat spicy] : 0.36916666666666664, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '20:00', very spicy] : 0.14666666666666667, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '21:00', HOT] : 0.023333333333333334, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '21:00', not spicy at all] : 0.0525, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '21:00', pretty spicy] : 0.05333333333333334, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '21:00', somewhat spicy] : 0.165, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '21:00', very spicy] : 0.0375, ? !!python/tuple [Meat, Fancy Restaurant, Dutch food,
+      '22:00', HOT] : 0.023333333333333334, ? !!python/tuple [Meat, Fancy Restaurant, Dutch food,
+      '22:00', not spicy at all] : 0.05416666666666667, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '22:00', pretty spicy] : 0.05416666666666667, ? !!python/tuple [Meat, Fancy Restaurant,
+      Dutch food, '22:00', somewhat spicy] : 0.165, ? !!python/tuple [Meat, Fancy Restaurant, Dutch
+        food, '22:00', very spicy] : 0.0375, ? !!python/tuple [Meat, Fancy Restaurant, French food,
+      '18:00', HOT] : 0.25166666666666665, ? !!python/tuple [Meat, Fancy Restaurant, French food,
+      '18:00', not spicy at all] : 0.39, ? !!python/tuple [Meat, Fancy Restaurant, French food, '18:00',
+      pretty spicy] : 0.39, ? !!python/tuple [Meat, Fancy Restaurant, French food, '18:00', somewhat
+        spicy] : 0.5875, ? !!python/tuple [Meat, Fancy Restaurant, French food, '18:00', very spicy]
+    : 0.31583333333333335, ? !!python/tuple [Meat, Fancy Restaurant, French food, '19:00', HOT] : 0.08583333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '19:00', not spicy at all] : 0.17166666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '19:00', pretty spicy] : 0.17166666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '19:00', somewhat spicy] : 0.345, ? !!python/tuple [
+      Meat, Fancy Restaurant, French food, '19:00', very spicy] : 0.12666666666666668,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '20:00', HOT] : 0.043333333333333335,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '20:00', not spicy at all] : 0.09416666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '20:00', pretty spicy] : 0.09416666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '20:00', somewhat spicy] : 0.23333333333333334,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '20:00', very spicy] : 0.065, ? !!python/tuple [Meat,
+      Fancy Restaurant, French food, '21:00', HOT] : 0.0033333333333333335, ? !!python/tuple [Meat,
+      Fancy Restaurant, French food, '21:00', not spicy at all] : 0.02, ? !!python/tuple [Meat, Fancy
+        Restaurant, French food, '21:00', pretty spicy] : 0.020833333333333332, ? !!python/tuple [
+      Meat, Fancy Restaurant, French food, '21:00', somewhat spicy] : 0.07666666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '21:00', very spicy] : 0.01, ? !!python/tuple [Meat,
+      Fancy Restaurant, French food, '22:00', HOT] : 0.0033333333333333335, ? !!python/tuple [Meat,
+      Fancy Restaurant, French food, '22:00', not spicy at all] : 0.021666666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '22:00', pretty spicy] : 0.021666666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '22:00', somewhat spicy] : 0.07666666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, French food, '22:00', very spicy] : 0.01, ? !!python/tuple [Meat,
+      Fancy Restaurant, Greek food, '18:00', HOT] : 0.2966666666666667, ? !!python/tuple [Meat, Fancy
+        Restaurant, Greek food, '18:00', not spicy at all] : 0.43916666666666665,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '18:00', pretty spicy] : 0.43916666666666665,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '18:00', somewhat spicy] : 0.6383333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '18:00', very spicy] : 0.36583333333333334,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '19:00', HOT] : 0.1175, ? !!python/tuple [Meat, Fancy
+        Restaurant, Greek food, '19:00', not spicy at all] : 0.20916666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '19:00', pretty spicy] : 0.20916666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '19:00', somewhat spicy] : 0.4025, ? !!python/tuple [
+      Meat, Fancy Restaurant, Greek food, '19:00', very spicy] : 0.15833333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '20:00', HOT] : 0.05583333333333333, ? !!python/tuple [
+      Meat, Fancy Restaurant, Greek food, '20:00', not spicy at all] : 0.12583333333333332,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '20:00', pretty spicy] : 0.12583333333333332,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '20:00', somewhat spicy] : 0.2733333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '20:00', very spicy] : 0.085, ? !!python/tuple [Meat,
+      Fancy Restaurant, Greek food, '21:00', HOT] : 0.008333333333333333, ? !!python/tuple [Meat,
+      Fancy Restaurant, Greek food, '21:00', not spicy at all] : 0.03166666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '21:00', pretty spicy] : 0.0325, ? !!python/tuple [Meat,
+      Fancy Restaurant, Greek food, '21:00', somewhat spicy] : 0.10083333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '21:00', very spicy] : 0.018333333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '22:00', HOT] : 0.008333333333333333, ? !!python/tuple [
+      Meat, Fancy Restaurant, Greek food, '22:00', not spicy at all] : 0.03333333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '22:00', pretty spicy] : 0.03333333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '22:00', somewhat spicy] : 0.10083333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Greek food, '22:00', very spicy] : 0.018333333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '18:00', HOT] : 0.3416666666666667, ? !!python/tuple [
+      Meat, Fancy Restaurant, Italian food, '18:00', not spicy at all] : 0.48333333333333334,
+    ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '18:00', pretty spicy] : 0.48333333333333334,
+    ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '18:00', somewhat spicy] : 0.685, ? !!python/tuple [
+      Meat, Fancy Restaurant, Italian food, '18:00', very spicy] : 0.42, ? !!python/tuple [Meat,
+      Fancy Restaurant, Italian food, '19:00', HOT] : 0.1475, ? !!python/tuple [Meat, Fancy Restaurant,
+      Italian food, '19:00', not spicy at all] : 0.24, ? !!python/tuple [Meat, Fancy Restaurant,
+      Italian food, '19:00', pretty spicy] : 0.24, ? !!python/tuple [Meat, Fancy Restaurant, Italian
+        food, '19:00', somewhat spicy] : 0.4508333333333333, ? !!python/tuple [Meat, Fancy Restaurant,
+      Italian food, '19:00', very spicy] : 0.1925, ? !!python/tuple [Meat, Fancy Restaurant, Italian
+        food, '20:00', HOT] : 0.075, ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '20:00',
+      not spicy at all] : 0.155, ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '20:00',
+      pretty spicy] : 0.155, ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '20:00', somewhat
+        spicy] : 0.32, ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '20:00', very spicy]
+    : 0.11583333333333333, ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '21:00', HOT]
+    : 0.015, ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '21:00', not spicy at all] : 0.04083333333333333,
+    ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '21:00', pretty spicy] : 0.041666666666666664,
+    ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '21:00', somewhat spicy] : 0.135, ? !!python/tuple [
+      Meat, Fancy Restaurant, Italian food, '21:00', very spicy] : 0.02666666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Italian food, '22:00', HOT] : 0.015, ? !!python/tuple [Meat, Fancy
+        Restaurant, Italian food, '22:00', not spicy at all] : 0.0425, ? !!python/tuple [Meat, Fancy
+        Restaurant, Italian food, '22:00', pretty spicy] : 0.0425, ? !!python/tuple [Meat, Fancy
+        Restaurant, Italian food, '22:00', somewhat spicy] : 0.135, ? !!python/tuple [Meat, Fancy
+        Restaurant, Italian food, '22:00', very spicy] : 0.02666666666666667, ? !!python/tuple [
+      Meat, Fancy Restaurant, Turkish food, '18:00', HOT] : 0.2175, ? !!python/tuple [Meat, Fancy
+        Restaurant, Turkish food, '18:00', not spicy at all] : 0.335, ? !!python/tuple [Meat, Fancy
+        Restaurant, Turkish food, '18:00', pretty spicy] : 0.335, ? !!python/tuple [Meat, Fancy Restaurant,
+      Turkish food, '18:00', somewhat spicy] : 0.5441666666666667, ? !!python/tuple [Meat, Fancy
+        Restaurant, Turkish food, '18:00', very spicy] : 0.2675, ? !!python/tuple [Meat, Fancy Restaurant,
+      Turkish food, '19:00', HOT] : 0.06583333333333333, ? !!python/tuple [Meat, Fancy Restaurant,
+      Turkish food, '19:00', not spicy at all] : 0.14166666666666666, ? !!python/tuple [Meat, Fancy
+        Restaurant, Turkish food, '19:00', pretty spicy] : 0.14166666666666666, ? !!python/tuple [
+      Meat, Fancy Restaurant, Turkish food, '19:00', somewhat spicy] : 0.2991666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Turkish food, '19:00', very spicy] : 0.095, ? !!python/tuple [Meat,
+      Fancy Restaurant, Turkish food, '20:00', HOT] : 0.034166666666666665, ? !!python/tuple [Meat,
+      Fancy Restaurant, Turkish food, '20:00', not spicy at all] : 0.0725, ? !!python/tuple [Meat,
+      Fancy Restaurant, Turkish food, '20:00', pretty spicy] : 0.0725, ? !!python/tuple [Meat, Fancy
+        Restaurant, Turkish food, '20:00', somewhat spicy] : 0.20166666666666666,
+    ? !!python/tuple [Meat, Fancy Restaurant, Turkish food, '20:00', very spicy] : 0.0475, ? !!python/tuple [Meat,
+      Fancy Restaurant, Turkish food, '21:00', HOT] : 0.0016666666666666668, ? !!python/tuple [Meat,
+      Fancy Restaurant, Turkish food, '21:00', not spicy at all] : 0.011666666666666667,
+    ? !!python/tuple [Meat, Fancy Restaurant, Turkish food, '21:00', pretty spicy] : 0.0125, ? !!python/tuple [
+      Meat, Fancy Restaurant, Turkish food, '21:00', somewhat spicy] : 0.0575, ? !!python/tuple [
+      Meat, Fancy Restaurant, Turkish food, '21:00', very spicy] : 0.005, ? !!python/tuple [Meat,
+      Fancy Restaurant, Turkish food, '22:00', HOT] : 0.0016666666666666668, ? !!python/tuple [Meat,
+      Fancy Restaurant, Turkish food, '22:00', not spicy at all] : 0.013333333333333334,
+    ? !!python/tuple [Meat, Fancy Restaurant, Turkish food, '22:00', pretty spicy] : 0.013333333333333334,
+    ? !!python/tuple [Meat, Fancy Restaurant, Turkish food, '22:00', somewhat spicy] : 0.0575, ? !!python/tuple [
+      Meat, Fancy Restaurant, Turkish food, '22:00', very spicy] : 0.005, ? !!python/tuple [Meat,
+      Home(make it yourself), Asian food, '18:00', HOT] : 0.7958333333333333, ? !!python/tuple [
+      Meat, Home(make it yourself), Asian food, '18:00', not spicy at all] : 0.8841666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '18:00', pretty spicy] : 0.885, ? !!python/tuple [
+      Meat, Home(make it yourself), Asian food, '18:00', somewhat spicy] : 0.9591666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '18:00', very spicy] : 0.8383333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '19:00', HOT] : 0.5741666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '19:00', not spicy at all] : 0.7191666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '19:00', pretty spicy] : 0.72, ? !!python/tuple [
+      Meat, Home(make it yourself), Asian food, '19:00', somewhat spicy] : 0.86, ? !!python/tuple [
+      Meat, Home(make it yourself), Asian food, '19:00', very spicy] : 0.6508333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '20:00', HOT] : 0.46416666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '20:00', not spicy at all] : 0.595,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '20:00', pretty spicy] : 0.5958333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '20:00', somewhat spicy] : 0.7841666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '20:00', very spicy] : 0.5266666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '21:00', HOT] : 0.22416666666666665,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '21:00', not spicy at all] : 0.35583333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '21:00', pretty spicy] : 0.3566666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '21:00', somewhat spicy] : 0.5583333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '21:00', very spicy] : 0.2833333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '22:00', HOT] : 0.225, ? !!python/tuple [Meat, Home(make
+        it yourself), Asian food, '22:00', not spicy at all] : 0.3575, ? !!python/tuple [Meat, Home(make
+        it yourself), Asian food, '22:00', pretty spicy] : 0.35833333333333334, ? !!python/tuple [
+      Meat, Home(make it yourself), Asian food, '22:00', somewhat spicy] : 0.5591666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Asian food, '22:00', very spicy] : 0.2841666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '18:00', HOT] : 0.8558333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '18:00', not spicy at all] : 0.9291666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '18:00', pretty spicy] : 0.9291666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '18:00', somewhat spicy] : 0.9783333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '18:00', very spicy] : 0.8958333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '19:00', HOT] : 0.6741666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '19:00', not spicy at all] : 0.7941666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '19:00', pretty spicy] : 0.7941666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '19:00', somewhat spicy] : 0.9141666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '19:00', very spicy] : 0.7408333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '20:00', HOT] : 0.5541666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '20:00', not spicy at all] : 0.6925,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '20:00', pretty spicy] : 0.6925,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '20:00', somewhat spicy] : 0.8433333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '20:00', very spicy] : 0.6225, ? !!python/tuple [
+      Meat, Home(make it yourself), Dutch food, '21:00', HOT] : 0.31166666666666665,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '21:00', not spicy at all] : 0.4583333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '21:00', pretty spicy] : 0.45916666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '21:00', somewhat spicy] : 0.6608333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '21:00', very spicy] : 0.38166666666666665,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '22:00', HOT] : 0.31166666666666665,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '22:00', not spicy at all] : 0.46,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '22:00', pretty spicy] : 0.46, ? !!python/tuple [
+      Meat, Home(make it yourself), Dutch food, '22:00', somewhat spicy] : 0.6608333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Dutch food, '22:00', very spicy] : 0.38166666666666665,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '18:00', HOT] : 0.7625, ? !!python/tuple [Meat,
+      Home(make it yourself), French food, '18:00', not spicy at all] : 0.855, ? !!python/tuple [
+      Meat, Home(make it yourself), French food, '18:00', pretty spicy] : 0.855, ? !!python/tuple [
+      Meat, Home(make it yourself), French food, '18:00', somewhat spicy] : 0.9483333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '18:00', very spicy] : 0.8091666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '19:00', HOT] : 0.5316666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '19:00', not spicy at all] : 0.6708333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '19:00', pretty spicy] : 0.6708333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '19:00', somewhat spicy] : 0.8308333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '19:00', very spicy] : 0.5991666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '20:00', HOT] : 0.4191666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '20:00', not spicy at all] : 0.55,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '20:00', pretty spicy] : 0.55, ? !!python/tuple [
+      Meat, Home(make it yourself), French food, '20:00', somewhat spicy] : 0.7525,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '20:00', very spicy] : 0.4816666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '21:00', HOT] : 0.19166666666666668,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '21:00', not spicy at all] : 0.30666666666666664,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '21:00', pretty spicy] : 0.3075,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '21:00', somewhat spicy] : 0.5158333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '21:00', very spicy] : 0.23833333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '22:00', HOT] : 0.19166666666666668,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '22:00', not spicy at all] : 0.30833333333333335,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '22:00', pretty spicy] : 0.30833333333333335,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '22:00', somewhat spicy] : 0.5158333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), French food, '22:00', very spicy] : 0.23833333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '18:00', HOT] : 0.7958333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '18:00', not spicy at all] : 0.8858333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '18:00', pretty spicy] : 0.8858333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '18:00', somewhat spicy] : 0.9591666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '18:00', very spicy] : 0.8383333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '19:00', HOT] : 0.5741666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '19:00', not spicy at all] : 0.7208333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '19:00', pretty spicy] : 0.7208333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '19:00', somewhat spicy] : 0.86,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '19:00', very spicy] : 0.6508333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '20:00', HOT] : 0.46416666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '20:00', not spicy at all] : 0.5966666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '20:00', pretty spicy] : 0.5966666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '20:00', somewhat spicy] : 0.7841666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '20:00', very spicy] : 0.5266666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '21:00', HOT] : 0.22583333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '21:00', not spicy at all] : 0.3591666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '21:00', pretty spicy] : 0.36, ? !!python/tuple [
+      Meat, Home(make it yourself), Greek food, '21:00', somewhat spicy] : 0.56, ? !!python/tuple [
+      Meat, Home(make it yourself), Greek food, '21:00', very spicy] : 0.285, ? !!python/tuple [
+      Meat, Home(make it yourself), Greek food, '22:00', HOT] : 0.22583333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '22:00', not spicy at all] : 0.36083333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '22:00', pretty spicy] : 0.36083333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '22:00', somewhat spicy] : 0.56,
+    ? !!python/tuple [Meat, Home(make it yourself), Greek food, '22:00', very spicy] : 0.285, ? !!python/tuple [
+      Meat, Home(make it yourself), Italian food, '18:00', HOT] : 0.8275, ? !!python/tuple [Meat,
+      Home(make it yourself), Italian food, '18:00', not spicy at all] : 0.91, ? !!python/tuple [
+      Meat, Home(make it yourself), Italian food, '18:00', pretty spicy] : 0.91, ? !!python/tuple [
+      Meat, Home(make it yourself), Italian food, '18:00', somewhat spicy] : 0.97,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '18:00', very spicy] : 0.8666666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '19:00', HOT] : 0.6266666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '19:00', not spicy at all] : 0.7608333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '19:00', pretty spicy] : 0.7608333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '19:00', somewhat spicy] : 0.8908333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '19:00', very spicy] : 0.6966666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '20:00', HOT] : 0.5125, ? !!python/tuple [Meat,
+      Home(make it yourself), Italian food, '20:00', not spicy at all] : 0.6475, ? !!python/tuple [
+      Meat, Home(make it yourself), Italian food, '20:00', pretty spicy] : 0.6475,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '20:00', somewhat spicy] : 0.815,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '20:00', very spicy] : 0.57, ? !!python/tuple [
+      Meat, Home(make it yourself), Italian food, '21:00', HOT] : 0.265, ? !!python/tuple [Meat,
+      Home(make it yourself), Italian food, '21:00', not spicy at all] : 0.4125, ? !!python/tuple [
+      Meat, Home(make it yourself), Italian food, '21:00', pretty spicy] : 0.41333333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '21:00', somewhat spicy] : 0.6091666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '21:00', very spicy] : 0.33, ? !!python/tuple [
+      Meat, Home(make it yourself), Italian food, '22:00', HOT] : 0.265, ? !!python/tuple [Meat,
+      Home(make it yourself), Italian food, '22:00', not spicy at all] : 0.4141666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '22:00', pretty spicy] : 0.4141666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '22:00', somewhat spicy] : 0.6091666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Italian food, '22:00', very spicy] : 0.33, ? !!python/tuple [
+      Meat, Home(make it yourself), Turkish food, '18:00', HOT] : 0.7241666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '18:00', not spicy at all] : 0.8266666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '18:00', pretty spicy] : 0.8266666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '18:00', somewhat spicy] : 0.935,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '18:00', very spicy] : 0.7766666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '19:00', HOT] : 0.4875, ? !!python/tuple [Meat,
+      Home(make it yourself), Turkish food, '19:00', not spicy at all] : 0.6208333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '19:00', pretty spicy] : 0.6208333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '19:00', somewhat spicy] : 0.7983333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '19:00', very spicy] : 0.5508333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '20:00', HOT] : 0.3641666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '20:00', not spicy at all] : 0.5066666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '20:00', pretty spicy] : 0.5066666666666667,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '20:00', somewhat spicy] : 0.7083333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '20:00', very spicy] : 0.43583333333333335,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '21:00', HOT] : 0.15666666666666668,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '21:00', not spicy at all] : 0.25916666666666666,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '21:00', pretty spicy] : 0.26,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '21:00', somewhat spicy] : 0.4675,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '21:00', very spicy] : 0.20583333333333334,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '22:00', HOT] : 0.15666666666666668,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '22:00', not spicy at all] : 0.2608333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '22:00', pretty spicy] : 0.2608333333333333,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '22:00', somewhat spicy] : 0.4675,
+    ? !!python/tuple [Meat, Home(make it yourself), Turkish food, '22:00', very spicy] : 0.20583333333333334,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '18:00', HOT] : 0.6141666666666666, ? !!python/tuple [
+      Meat, Home(take away), Asian food, '18:00', not spicy at all] : 0.7491666666666666,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '18:00', pretty spicy] : 0.75, ? !!python/tuple [Meat,
+      Home(take away), Asian food, '18:00', somewhat spicy] : 0.8808333333333334,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '18:00', very spicy] : 0.6791666666666667,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '19:00', HOT] : 0.37083333333333335, ? !!python/tuple [
+      Meat, Home(take away), Asian food, '19:00', not spicy at all] : 0.5083333333333333,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '19:00', pretty spicy] : 0.5091666666666667,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '19:00', somewhat spicy] : 0.715, ? !!python/tuple [Meat,
+      Home(take away), Asian food, '19:00', very spicy] : 0.44333333333333336, ? !!python/tuple [
+      Meat, Home(take away), Asian food, '20:00', HOT] : 0.25333333333333335, ? !!python/tuple [
+      Meat, Home(take away), Asian food, '20:00', not spicy at all] : 0.39166666666666666,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '20:00', pretty spicy] : 0.3925, ? !!python/tuple [Meat,
+      Home(take away), Asian food, '20:00', somewhat spicy] : 0.5891666666666666,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '20:00', very spicy] : 0.3175, ? !!python/tuple [Meat,
+      Home(take away), Asian food, '21:00', HOT] : 0.0875, ? !!python/tuple [Meat, Home(take away),
+      Asian food, '21:00', not spicy at all] : 0.17333333333333334, ? !!python/tuple [Meat, Home(take
+        away), Asian food, '21:00', pretty spicy] : 0.17416666666666666, ? !!python/tuple [Meat,
+      Home(take away), Asian food, '21:00', somewhat spicy] : 0.3466666666666667,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '21:00', very spicy] : 0.12833333333333333,
+    ? !!python/tuple [Meat, Home(take away), Asian food, '22:00', HOT] : 0.08833333333333333, ? !!python/tuple [
+      Meat, Home(take away), Asian food, '22:00', not spicy at all] : 0.175, ? !!python/tuple [Meat,
+      Home(take away), Asian food, '22:00', pretty spicy] : 0.17583333333333334, ? !!python/tuple [
+      Meat, Home(take away), Asian food, '22:00', somewhat spicy] : 0.3475, ? !!python/tuple [Meat,
+      Home(take away), Asian food, '22:00', very spicy] : 0.12916666666666668, ? !!python/tuple [
+      Meat, Home(take away), Dutch food, '18:00', HOT] : 0.7108333333333333, ? !!python/tuple [Meat,
+      Home(take away), Dutch food, '18:00', not spicy at all] : 0.8125, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '18:00', pretty spicy] : 0.8125, ? !!python/tuple [Meat, Home(take away),
+      Dutch food, '18:00', somewhat spicy] : 0.9266666666666666, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '18:00', very spicy] : 0.7641666666666667, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '19:00', HOT] : 0.4716666666666667, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '19:00', not spicy at all] : 0.6041666666666666, ? !!python/tuple [Meat,
+      Home(take away), Dutch food, '19:00', pretty spicy] : 0.6041666666666666, ? !!python/tuple [
+      Meat, Home(take away), Dutch food, '19:00', somewhat spicy] : 0.7916666666666666,
+    ? !!python/tuple [Meat, Home(take away), Dutch food, '19:00', very spicy] : 0.5341666666666667,
+    ? !!python/tuple [Meat, Home(take away), Dutch food, '20:00', HOT] : 0.3425, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '20:00', not spicy at all] : 0.485, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '20:00', pretty spicy] : 0.485, ? !!python/tuple [Meat, Home(take away),
+      Dutch food, '20:00', somewhat spicy] : 0.6858333333333333, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '20:00', very spicy] : 0.42083333333333334, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '21:00', HOT] : 0.14916666666666667, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '21:00', not spicy at all] : 0.24166666666666667, ? !!python/tuple [Meat,
+      Home(take away), Dutch food, '21:00', pretty spicy] : 0.2425, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '21:00', somewhat spicy] : 0.4525, ? !!python/tuple [Meat, Home(take away),
+      Dutch food, '21:00', very spicy] : 0.19416666666666665, ? !!python/tuple [Meat, Home(take away),
+      Dutch food, '22:00', HOT] : 0.14916666666666667, ? !!python/tuple [Meat, Home(take away), Dutch
+        food, '22:00', not spicy at all] : 0.24333333333333335, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '22:00', pretty spicy] : 0.24333333333333335, ? !!python/tuple [Meat,
+      Home(take away), Dutch food, '22:00', somewhat spicy] : 0.4525, ? !!python/tuple [Meat, Home(take
+        away), Dutch food, '22:00', very spicy] : 0.19416666666666665, ? !!python/tuple [Meat, Home(take
+        away), French food, '18:00', HOT] : 0.5658333333333333, ? !!python/tuple [Meat, Home(take
+        away), French food, '18:00', not spicy at all] : 0.7066666666666667, ? !!python/tuple [Meat,
+      Home(take away), French food, '18:00', pretty spicy] : 0.7066666666666667, ? !!python/tuple [
+      Meat, Home(take away), French food, '18:00', somewhat spicy] : 0.8525, ? !!python/tuple [Meat,
+      Home(take away), French food, '18:00', very spicy] : 0.6333333333333333, ? !!python/tuple [
+      Meat, Home(take away), French food, '19:00', HOT] : 0.32083333333333336, ? !!python/tuple [
+      Meat, Home(take away), French food, '19:00', not spicy at all] : 0.46166666666666667,
+    ? !!python/tuple [Meat, Home(take away), French food, '19:00', pretty spicy] : 0.46166666666666667,
+    ? !!python/tuple [Meat, Home(take away), French food, '19:00', somewhat spicy] : 0.6675, ? !!python/tuple [
+      Meat, Home(take away), French food, '19:00', very spicy] : 0.395, ? !!python/tuple [Meat, Home(take
+        away), French food, '20:00', HOT] : 0.22, ? !!python/tuple [Meat, Home(take away), French
+        food, '20:00', not spicy at all] : 0.33666666666666667, ? !!python/tuple [Meat, Home(take
+        away), French food, '20:00', pretty spicy] : 0.33666666666666667, ? !!python/tuple [Meat,
+      Home(take away), French food, '20:00', somewhat spicy] : 0.545, ? !!python/tuple [Meat, Home(take
+        away), French food, '20:00', very spicy] : 0.27166666666666667, ? !!python/tuple [Meat, Home(take
+        away), French food, '21:00', HOT] : 0.0675, ? !!python/tuple [Meat, Home(take away), French
+        food, '21:00', not spicy at all] : 0.14333333333333334, ? !!python/tuple [Meat, Home(take
+        away), French food, '21:00', pretty spicy] : 0.14416666666666667, ? !!python/tuple [Meat,
+      Home(take away), French food, '21:00', somewhat spicy] : 0.30083333333333334,
+    ? !!python/tuple [Meat, Home(take away), French food, '21:00', very spicy] : 0.09666666666666666,
+    ? !!python/tuple [Meat, Home(take away), French food, '22:00', HOT] : 0.0675, ? !!python/tuple [Meat, Home(take
+        away), French food, '22:00', not spicy at all] : 0.145, ? !!python/tuple [Meat, Home(take
+        away), French food, '22:00', pretty spicy] : 0.145, ? !!python/tuple [Meat, Home(take away),
+      French food, '22:00', somewhat spicy] : 0.30083333333333334, ? !!python/tuple [Meat, Home(take
+        away), French food, '22:00', very spicy] : 0.09666666666666666, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '18:00', HOT] : 0.6141666666666666, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '18:00', not spicy at all] : 0.7508333333333334, ? !!python/tuple [Meat,
+      Home(take away), Greek food, '18:00', pretty spicy] : 0.7508333333333334, ? !!python/tuple [
+      Meat, Home(take away), Greek food, '18:00', somewhat spicy] : 0.8808333333333334,
+    ? !!python/tuple [Meat, Home(take away), Greek food, '18:00', very spicy] : 0.6791666666666667,
+    ? !!python/tuple [Meat, Home(take away), Greek food, '19:00', HOT] : 0.37083333333333335, ? !!python/tuple [
+      Meat, Home(take away), Greek food, '19:00', not spicy at all] : 0.51, ? !!python/tuple [Meat,
+      Home(take away), Greek food, '19:00', pretty spicy] : 0.51, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '19:00', somewhat spicy] : 0.715, ? !!python/tuple [Meat, Home(take away),
+      Greek food, '19:00', very spicy] : 0.44333333333333336, ? !!python/tuple [Meat, Home(take away),
+      Greek food, '20:00', HOT] : 0.25333333333333335, ? !!python/tuple [Meat, Home(take away), Greek
+        food, '20:00', not spicy at all] : 0.3933333333333333, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '20:00', pretty spicy] : 0.3933333333333333, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '20:00', somewhat spicy] : 0.5891666666666666, ? !!python/tuple [Meat,
+      Home(take away), Greek food, '20:00', very spicy] : 0.3175, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '21:00', HOT] : 0.08916666666666667, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '21:00', not spicy at all] : 0.17666666666666667, ? !!python/tuple [Meat,
+      Home(take away), Greek food, '21:00', pretty spicy] : 0.1775, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '21:00', somewhat spicy] : 0.34833333333333333, ? !!python/tuple [Meat,
+      Home(take away), Greek food, '21:00', very spicy] : 0.13, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '22:00', HOT] : 0.08916666666666667, ? !!python/tuple [Meat, Home(take
+        away), Greek food, '22:00', not spicy at all] : 0.17833333333333334, ? !!python/tuple [Meat,
+      Home(take away), Greek food, '22:00', pretty spicy] : 0.17833333333333334, ? !!python/tuple [
+      Meat, Home(take away), Greek food, '22:00', somewhat spicy] : 0.34833333333333333,
+    ? !!python/tuple [Meat, Home(take away), Greek food, '22:00', very spicy] : 0.13, ? !!python/tuple [Meat, Home(take
+        away), Italian food, '18:00', HOT] : 0.6641666666666667, ? !!python/tuple [Meat, Home(take
+        away), Italian food, '18:00', not spicy at all] : 0.7816666666666666, ? !!python/tuple [
+      Meat, Home(take away), Italian food, '18:00', pretty spicy] : 0.7816666666666666,
+    ? !!python/tuple [Meat, Home(take away), Italian food, '18:00', somewhat spicy] : 0.9075, ? !!python/tuple [
+      Meat, Home(take away), Italian food, '18:00', very spicy] : 0.7266666666666667,
+    ? !!python/tuple [Meat, Home(take away), Italian food, '19:00', HOT] : 0.425, ? !!python/tuple [Meat, Home(take
+        away), Italian food, '19:00', not spicy at all] : 0.5525, ? !!python/tuple [Meat, Home(take
+        away), Italian food, '19:00', pretty spicy] : 0.5525, ? !!python/tuple [Meat, Home(take away),
+      Italian food, '19:00', somewhat spicy] : 0.7583333333333333, ? !!python/tuple [Meat, Home(take
+        away), Italian food, '19:00', very spicy] : 0.48833333333333334, ? !!python/tuple [Meat,
+      Home(take away), Italian food, '20:00', HOT] : 0.2975, ? !!python/tuple [Meat, Home(take away),
+      Italian food, '20:00', not spicy at all] : 0.44083333333333335, ? !!python/tuple [Meat, Home(take
+        away), Italian food, '20:00', pretty spicy] : 0.44083333333333335, ? !!python/tuple [Meat,
+      Home(take away), Italian food, '20:00', somewhat spicy] : 0.6391666666666667,
+    ? !!python/tuple [Meat, Home(take away), Italian food, '20:00', very spicy] : 0.36666666666666664,
+    ? !!python/tuple [Meat, Home(take away), Italian food, '21:00', HOT] : 0.11916666666666667, ? !!python/tuple [
+      Meat, Home(take away), Italian food, '21:00', not spicy at all] : 0.21083333333333334,
+    ? !!python/tuple [Meat, Home(take away), Italian food, '21:00', pretty spicy] : 0.21166666666666667,
+    ? !!python/tuple [Meat, Home(take away), Italian food, '21:00', somewhat spicy] : 0.4041666666666667,
+    ? !!python/tuple [Meat, Home(take away), Italian food, '21:00', very spicy] : 0.16, ? !!python/tuple [Meat,
+      Home(take away), Italian food, '22:00', HOT] : 0.11916666666666667, ? !!python/tuple [Meat,
+      Home(take away), Italian food, '22:00', not spicy at all] : 0.2125, ? !!python/tuple [Meat,
+      Home(take away), Italian food, '22:00', pretty spicy] : 0.2125, ? !!python/tuple [Meat, Home(take
+        away), Italian food, '22:00', somewhat spicy] : 0.4041666666666667, ? !!python/tuple [Meat,
+      Home(take away), Italian food, '22:00', very spicy] : 0.16, ? !!python/tuple [Meat, Home(take
+        away), Turkish food, '18:00', HOT] : 0.5216666666666666, ? !!python/tuple [Meat, Home(take
+        away), Turkish food, '18:00', not spicy at all] : 0.6575, ? !!python/tuple [Meat, Home(take
+        away), Turkish food, '18:00', pretty spicy] : 0.6575, ? !!python/tuple [Meat, Home(take away),
+      Turkish food, '18:00', somewhat spicy] : 0.8241666666666667, ? !!python/tuple [Meat, Home(take
+        away), Turkish food, '18:00', very spicy] : 0.5791666666666667, ? !!python/tuple [Meat, Home(take
+        away), Turkish food, '19:00', HOT] : 0.27416666666666667, ? !!python/tuple [Meat, Home(take
+        away), Turkish food, '19:00', not spicy at all] : 0.41583333333333333, ? !!python/tuple [
+      Meat, Home(take away), Turkish food, '19:00', pretty spicy] : 0.41583333333333333,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '19:00', somewhat spicy] : 0.6166666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '19:00', very spicy] : 0.33916666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '20:00', HOT] : 0.18666666666666668, ? !!python/tuple [
+      Meat, Home(take away), Turkish food, '20:00', not spicy at all] : 0.2916666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '20:00', pretty spicy] : 0.2916666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '20:00', somewhat spicy] : 0.5016666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '20:00', very spicy] : 0.2325, ? !!python/tuple [Meat,
+      Home(take away), Turkish food, '21:00', HOT] : 0.049166666666666664, ? !!python/tuple [Meat,
+      Home(take away), Turkish food, '21:00', not spicy at all] : 0.1125, ? !!python/tuple [Meat,
+      Home(take away), Turkish food, '21:00', pretty spicy] : 0.11333333333333333,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '21:00', somewhat spicy] : 0.25583333333333336,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '21:00', very spicy] : 0.07416666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '22:00', HOT] : 0.049166666666666664,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '22:00', not spicy at all] : 0.11416666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '22:00', pretty spicy] : 0.11416666666666667,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '22:00', somewhat spicy] : 0.25583333333333336,
+    ? !!python/tuple [Meat, Home(take away), Turkish food, '22:00', very spicy] : 0.07416666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '18:00', HOT] : 0.82, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Asian food, '18:00', not spicy at all] : 0.8975, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Asian food, '18:00', pretty spicy] : 0.8983333333333333, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Asian food, '18:00', somewhat spicy] : 0.9658333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '18:00', very spicy] : 0.8575, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Asian food, '19:00', HOT] : 0.6108333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '19:00', not spicy at all] : 0.7425,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '19:00', pretty spicy] : 0.7433333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '19:00', somewhat spicy] : 0.8775,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '19:00', very spicy] : 0.6758333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '20:00', HOT] : 0.49833333333333335,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '20:00', not spicy at all] : 0.6241666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '20:00', pretty spicy] : 0.625, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Asian food, '20:00', somewhat spicy] : 0.8033333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '20:00', very spicy] : 0.5558333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '21:00', HOT] : 0.24916666666666668,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '21:00', not spicy at all] : 0.38333333333333336,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '21:00', pretty spicy] : 0.38416666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '21:00', somewhat spicy] : 0.585,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '21:00', very spicy] : 0.31333333333333335,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '22:00', HOT] : 0.25, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Asian food, '22:00', not spicy at all] : 0.385, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Asian food, '22:00', pretty spicy] : 0.3858333333333333, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Asian food, '22:00', somewhat spicy] : 0.5858333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Asian food, '22:00', very spicy] : 0.31416666666666665,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '18:00', HOT] : 0.8758333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '18:00', not spicy at all] : 0.9391666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '18:00', pretty spicy] : 0.9391666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '18:00', somewhat spicy] : 0.9825,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '18:00', very spicy] : 0.9133333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '19:00', HOT] : 0.7091666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '19:00', not spicy at all] : 0.8083333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '19:00', pretty spicy] : 0.8083333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '19:00', somewhat spicy] : 0.925,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '19:00', very spicy] : 0.7616666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '20:00', HOT] : 0.5833333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '20:00', not spicy at all] : 0.7225,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '20:00', pretty spicy] : 0.7225,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '20:00', somewhat spicy] : 0.8608333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '20:00', very spicy] : 0.6583333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '21:00', HOT] : 0.3408333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '21:00', not spicy at all] : 0.4791666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '21:00', pretty spicy] : 0.48, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Dutch food, '21:00', somewhat spicy] : 0.6841666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '21:00', very spicy] : 0.41833333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '22:00', HOT] : 0.3408333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '22:00', not spicy at all] : 0.48083333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '22:00', pretty spicy] : 0.48083333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '22:00', somewhat spicy] : 0.6841666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Dutch food, '22:00', very spicy] : 0.41833333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '18:00', HOT] : 0.7866666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '18:00', not spicy at all] : 0.8683333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '18:00', pretty spicy] : 0.8683333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '18:00', somewhat spicy] : 0.9533333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '18:00', very spicy] : 0.8283333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '19:00', HOT] : 0.5608333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '19:00', not spicy at all] : 0.6983333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '19:00', pretty spicy] : 0.6983333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '19:00', somewhat spicy] : 0.8483333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '19:00', very spicy] : 0.6275, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, French food, '20:00', HOT] : 0.44916666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '20:00', not spicy at all] : 0.5716666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '20:00', pretty spicy] : 0.5716666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '20:00', somewhat spicy] : 0.77,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '20:00', very spicy] : 0.5133333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '21:00', HOT] : 0.21666666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '21:00', not spicy at all] : 0.33166666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '21:00', pretty spicy] : 0.3325,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '21:00', somewhat spicy] : 0.5433333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '21:00', very spicy] : 0.26666666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '22:00', HOT] : 0.21666666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '22:00', not spicy at all] : 0.3333333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '22:00', pretty spicy] : 0.3333333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '22:00', somewhat spicy] : 0.5433333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, French food, '22:00', very spicy] : 0.26666666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '18:00', HOT] : 0.82, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Greek food, '18:00', not spicy at all] : 0.8991666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '18:00', pretty spicy] : 0.8991666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '18:00', somewhat spicy] : 0.9658333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '18:00', very spicy] : 0.8575, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Greek food, '19:00', HOT] : 0.6108333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '19:00', not spicy at all] : 0.7441666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '19:00', pretty spicy] : 0.7441666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '19:00', somewhat spicy] : 0.8775,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '19:00', very spicy] : 0.6758333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '20:00', HOT] : 0.49833333333333335,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '20:00', not spicy at all] : 0.6258333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '20:00', pretty spicy] : 0.6258333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '20:00', somewhat spicy] : 0.8033333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '20:00', very spicy] : 0.5558333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '21:00', HOT] : 0.25083333333333335,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '21:00', not spicy at all] : 0.38666666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '21:00', pretty spicy] : 0.3875,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '21:00', somewhat spicy] : 0.5866666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '21:00', very spicy] : 0.315, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Greek food, '22:00', HOT] : 0.25083333333333335,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '22:00', not spicy at all] : 0.3883333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '22:00', pretty spicy] : 0.3883333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '22:00', somewhat spicy] : 0.5866666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Greek food, '22:00', very spicy] : 0.315, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Italian food, '18:00', HOT] : 0.8466666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '18:00', not spicy at all] : 0.92,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '18:00', pretty spicy] : 0.92,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '18:00', somewhat spicy] : 0.9741666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '18:00', very spicy] : 0.8891666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '19:00', HOT] : 0.6616666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '19:00', not spicy at all] : 0.7758333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '19:00', pretty spicy] : 0.7758333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '19:00', somewhat spicy] : 0.905,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '19:00', very spicy] : 0.7233333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '20:00', HOT] : 0.5416666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '20:00', not spicy at all] : 0.6733333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '20:00', pretty spicy] : 0.6733333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '20:00', somewhat spicy] : 0.8333333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '20:00', very spicy] : 0.6058333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '21:00', HOT] : 0.295, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Italian food, '21:00', not spicy at all] : 0.43333333333333335,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '21:00', pretty spicy] : 0.43416666666666665,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '21:00', somewhat spicy] : 0.6366666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '21:00', very spicy] : 0.36333333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '22:00', HOT] : 0.295, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Italian food, '22:00', not spicy at all] : 0.435, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Italian food, '22:00', pretty spicy] : 0.435, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Italian food, '22:00', somewhat spicy] : 0.6366666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Italian food, '22:00', very spicy] : 0.36333333333333334,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '18:00', HOT] : 0.755, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Turkish food, '18:00', not spicy at all] : 0.84, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Turkish food, '18:00', pretty spicy] : 0.84, ? !!python/tuple [Vegetarian,
+      Cheap Restaurant, Turkish food, '18:00', somewhat spicy] : 0.9441666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '18:00', very spicy] : 0.7966666666666666,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '19:00', HOT] : 0.5183333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '19:00', not spicy at all] : 0.6525,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '19:00', pretty spicy] : 0.6525,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '19:00', somewhat spicy] : 0.8216666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '19:00', very spicy] : 0.575, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Turkish food, '20:00', HOT] : 0.39916666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '20:00', not spicy at all] : 0.5283333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '20:00', pretty spicy] : 0.5283333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '20:00', somewhat spicy] : 0.7325,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '20:00', very spicy] : 0.465, ? !!python/tuple [
+      Vegetarian, Cheap Restaurant, Turkish food, '21:00', HOT] : 0.18333333333333332,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '21:00', not spicy at all] : 0.2866666666666667,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '21:00', pretty spicy] : 0.2875,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '21:00', somewhat spicy] : 0.5,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '21:00', very spicy] : 0.2275,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '22:00', HOT] : 0.18333333333333332,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '22:00', not spicy at all] : 0.28833333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '22:00', pretty spicy] : 0.28833333333333333,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '22:00', somewhat spicy] : 0.5,
+    ? !!python/tuple [Vegetarian, Cheap Restaurant, Turkish food, '22:00', very spicy] : 0.2275,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '18:00', HOT] : 0.6408333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '18:00', not spicy at all] : 0.7658333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '18:00', pretty spicy] : 0.7666666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '18:00', somewhat spicy] : 0.8941666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '18:00', very spicy] : 0.7125, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Asian food, '19:00', HOT] : 0.4058333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '19:00', not spicy at all] : 0.5358333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '19:00', pretty spicy] : 0.5366666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '19:00', somewhat spicy] : 0.7383333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '19:00', very spicy] : 0.47333333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '20:00', HOT] : 0.2758333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '20:00', not spicy at all] : 0.4225,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '20:00', pretty spicy] : 0.42333333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '20:00', somewhat spicy] : 0.6183333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '20:00', very spicy] : 0.3441666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '21:00', HOT] : 0.1025, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Asian food, '21:00', not spicy at all] : 0.19583333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '21:00', pretty spicy] : 0.19666666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '21:00', somewhat spicy] : 0.3775,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '21:00', very spicy] : 0.15083333333333335,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '22:00', HOT] : 0.10333333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '22:00', not spicy at all] : 0.1975,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '22:00', pretty spicy] : 0.19833333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '22:00', somewhat spicy] : 0.37833333333333335,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Asian food, '22:00', very spicy] : 0.15166666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '18:00', HOT] : 0.735, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Dutch food, '18:00', not spicy at all] : 0.8325, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Dutch food, '18:00', pretty spicy] : 0.8325, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Dutch food, '18:00', somewhat spicy] : 0.9375, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Dutch food, '18:00', very spicy] : 0.7891666666666667, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Dutch food, '19:00', HOT] : 0.5025, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Dutch food, '19:00', not spicy at all] : 0.6325, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Dutch food, '19:00', pretty spicy] : 0.6325, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Dutch food, '19:00', somewhat spicy] : 0.8058333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '19:00', very spicy] : 0.565, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Dutch food, '20:00', HOT] : 0.37416666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '20:00', not spicy at all] : 0.5175,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '20:00', pretty spicy] : 0.5175,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '20:00', somewhat spicy] : 0.7158333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '20:00', very spicy] : 0.45, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Dutch food, '21:00', HOT] : 0.16666666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '21:00', not spicy at all] : 0.26916666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '21:00', pretty spicy] : 0.27, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Dutch food, '21:00', somewhat spicy] : 0.4766666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '21:00', very spicy] : 0.21916666666666668,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '22:00', HOT] : 0.16666666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '22:00', not spicy at all] : 0.2708333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '22:00', pretty spicy] : 0.2708333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '22:00', somewhat spicy] : 0.4766666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Dutch food, '22:00', very spicy] : 0.21916666666666668,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '18:00', HOT] : 0.59, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, French food, '18:00', not spicy at all] : 0.7283333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '18:00', pretty spicy] : 0.7283333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '18:00', somewhat spicy] : 0.8641666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '18:00', very spicy] : 0.665, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, French food, '19:00', HOT] : 0.3491666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '19:00', not spicy at all] : 0.49,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '19:00', pretty spicy] : 0.49, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, French food, '19:00', somewhat spicy] : 0.6908333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '19:00', very spicy] : 0.42583333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '20:00', HOT] : 0.23416666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '20:00', not spicy at all] : 0.36833333333333335,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '20:00', pretty spicy] : 0.36833333333333335,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '20:00', somewhat spicy] : 0.5675,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '20:00', very spicy] : 0.29833333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '21:00', HOT] : 0.07833333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '21:00', not spicy at all] : 0.16166666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '21:00', pretty spicy] : 0.1625,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '21:00', somewhat spicy] : 0.32666666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '21:00', very spicy] : 0.12083333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '22:00', HOT] : 0.07833333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '22:00', not spicy at all] : 0.16333333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '22:00', pretty spicy] : 0.16333333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '22:00', somewhat spicy] : 0.32666666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, French food, '22:00', very spicy] : 0.12083333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '18:00', HOT] : 0.6408333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '18:00', not spicy at all] : 0.7675,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '18:00', pretty spicy] : 0.7675,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '18:00', somewhat spicy] : 0.8941666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '18:00', very spicy] : 0.7125, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Greek food, '19:00', HOT] : 0.4058333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '19:00', not spicy at all] : 0.5375,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '19:00', pretty spicy] : 0.5375,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '19:00', somewhat spicy] : 0.7383333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '19:00', very spicy] : 0.47333333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '20:00', HOT] : 0.2758333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '20:00', not spicy at all] : 0.4241666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '20:00', pretty spicy] : 0.4241666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '20:00', somewhat spicy] : 0.6183333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '20:00', very spicy] : 0.3441666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '21:00', HOT] : 0.10416666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '21:00', not spicy at all] : 0.19916666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '21:00', pretty spicy] : 0.2, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Greek food, '21:00', somewhat spicy] : 0.37916666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '21:00', very spicy] : 0.1525, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Greek food, '22:00', HOT] : 0.10416666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '22:00', not spicy at all] : 0.20083333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '22:00', pretty spicy] : 0.20083333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '22:00', somewhat spicy] : 0.37916666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Greek food, '22:00', very spicy] : 0.1525, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Italian food, '18:00', HOT] : 0.6875, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Italian food, '18:00', not spicy at all] : 0.8, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Italian food, '18:00', pretty spicy] : 0.8, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Italian food, '18:00', somewhat spicy] : 0.9175, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Italian food, '18:00', very spicy] : 0.7566666666666667, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Italian food, '19:00', HOT] : 0.4533333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '19:00', not spicy at all] : 0.5783333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '19:00', pretty spicy] : 0.5783333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '19:00', somewhat spicy] : 0.7725,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '19:00', very spicy] : 0.5208333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '20:00', HOT] : 0.3233333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '20:00', not spicy at all] : 0.4691666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '20:00', pretty spicy] : 0.4691666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '20:00', somewhat spicy] : 0.6683333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '20:00', very spicy] : 0.4008333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '21:00', HOT] : 0.13666666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '21:00', not spicy at all] : 0.23,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '21:00', pretty spicy] : 0.23083333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '21:00', somewhat spicy] : 0.43083333333333335,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '21:00', very spicy] : 0.18583333333333332,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '22:00', HOT] : 0.13666666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '22:00', not spicy at all] : 0.23166666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '22:00', pretty spicy] : 0.23166666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '22:00', somewhat spicy] : 0.43083333333333335,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Italian food, '22:00', very spicy] : 0.18583333333333332,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '18:00', HOT] : 0.5458333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '18:00', not spicy at all] : 0.6808333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '18:00', pretty spicy] : 0.6808333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '18:00', somewhat spicy] : 0.8358333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '18:00', very spicy] : 0.615, ? !!python/tuple [
+      Vegetarian, Fancy Restaurant, Turkish food, '19:00', HOT] : 0.3016666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '19:00', not spicy at all] : 0.445,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '19:00', pretty spicy] : 0.445,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '19:00', somewhat spicy] : 0.6458333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '19:00', very spicy] : 0.37166666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '20:00', HOT] : 0.2025, ? !!python/tuple [Vegetarian,
+      Fancy Restaurant, Turkish food, '20:00', not spicy at all] : 0.31916666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '20:00', pretty spicy] : 0.31916666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '20:00', somewhat spicy] : 0.5241666666666667,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '20:00', very spicy] : 0.25416666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '21:00', HOT] : 0.059166666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '21:00', not spicy at all] : 0.13166666666666665,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '21:00', pretty spicy] : 0.1325,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '21:00', somewhat spicy] : 0.2808333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '21:00', very spicy] : 0.09083333333333334,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '22:00', HOT] : 0.059166666666666666,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '22:00', not spicy at all] : 0.13333333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '22:00', pretty spicy] : 0.13333333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '22:00', somewhat spicy] : 0.2808333333333333,
+    ? !!python/tuple [Vegetarian, Fancy Restaurant, Turkish food, '22:00', very spicy] : 0.09083333333333334,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '18:00', HOT] : 0.9608333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '18:00', not spicy at all]
+    : 0.9858333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '18:00',
+      pretty spicy] : 0.9866666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian
+        food, '18:00', somewhat spicy] : 0.9983333333333333, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Asian food, '18:00', very spicy] : 0.9733333333333334, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Asian food, '19:00', HOT] : 0.8625, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Asian food, '19:00', not spicy at all] : 0.9325, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Asian food, '19:00', pretty spicy] : 0.9333333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '19:00', somewhat spicy] : 0.9808333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '19:00', very spicy] : 0.9025,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '20:00', HOT] : 0.7883333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '20:00', not spicy at all]
+    : 0.87, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '20:00', pretty spicy]
+    : 0.8708333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '20:00',
+      somewhat spicy] : 0.955, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food,
+      '20:00', very spicy] : 0.83, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food,
+      '21:00', HOT] : 0.5625, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '21:00',
+      not spicy at all] : 0.7, ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food,
+      '21:00', pretty spicy] : 0.7008333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Asian food, '21:00', somewhat spicy] : 0.85, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Asian food, '21:00', very spicy] : 0.6291666666666667, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Asian food, '22:00', HOT] : 0.5633333333333334, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Asian food, '22:00', not spicy at all] : 0.7016666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '22:00', pretty spicy] : 0.7025,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '22:00', somewhat spicy] : 0.8508333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Asian food, '22:00', very spicy] : 0.63,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '18:00', HOT] : 0.9791666666666666,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '18:00', not spicy at all]
+    : 0.995, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '18:00', pretty spicy]
+    : 0.995, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '18:00', somewhat
+        spicy] : 1.0, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '18:00',
+      very spicy] : 0.9891666666666666, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch
+        food, '19:00', HOT] : 0.915, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch
+        food, '19:00', not spicy at all] : 0.9575, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Dutch food, '19:00', pretty spicy] : 0.9575, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Dutch food, '19:00', somewhat spicy] : 0.9925, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Dutch food, '19:00', very spicy] : 0.94, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Dutch food, '20:00', HOT] : 0.8475, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch
+        food, '20:00', not spicy at all] : 0.9216666666666666, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Dutch food, '20:00', pretty spicy] : 0.9216666666666666, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Dutch food, '20:00', somewhat spicy] : 0.975,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '20:00', very spicy] : 0.89,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '21:00', HOT] : 0.6633333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '21:00', not spicy at all]
+    : 0.7783333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '21:00',
+      pretty spicy] : 0.7791666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch
+        food, '21:00', somewhat spicy] : 0.9066666666666666, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Dutch food, '21:00', very spicy] : 0.7258333333333333, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Dutch food, '22:00', HOT] : 0.6633333333333333, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Dutch food, '22:00', not spicy at all] : 0.78,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '22:00', pretty spicy] : 0.78,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '22:00', somewhat spicy] : 0.9066666666666666,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Dutch food, '22:00', very spicy] : 0.7258333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '18:00', HOT] : 0.9491666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '18:00', not spicy at all]
+    : 0.9775, ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '18:00', pretty
+        spicy] : 0.9775, ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '18:00',
+      somewhat spicy] : 0.9966666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      French food, '18:00', very spicy] : 0.9625, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      French food, '19:00', HOT] : 0.8341666666666666, ? !!python/tuple [Vegetarian, Home(make it
+        yourself), French food, '19:00', not spicy at all] : 0.9125, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), French food, '19:00', pretty spicy] : 0.9125, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), French food, '19:00', somewhat spicy] : 0.9716666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '19:00', very spicy] : 0.8733333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '20:00', HOT] : 0.7558333333333334,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '20:00', not spicy at all]
+    : 0.8416666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '20:00',
+      pretty spicy] : 0.8416666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), French
+        food, '20:00', somewhat spicy] : 0.945, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      French food, '20:00', very spicy] : 0.7975, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      French food, '21:00', HOT] : 0.52, ? !!python/tuple [Vegetarian, Home(make it yourself), French
+        food, '21:00', not spicy at all] : 0.6541666666666667, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), French food, '21:00', pretty spicy] : 0.655, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), French food, '21:00', somewhat spicy] : 0.8233333333333334,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '21:00', very spicy] : 0.5766666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '22:00', HOT] : 0.52, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), French food, '22:00', not spicy at all]
+    : 0.6558333333333334, ? !!python/tuple [Vegetarian, Home(make it yourself), French food, '22:00',
+      pretty spicy] : 0.6558333333333334, ? !!python/tuple [Vegetarian, Home(make it yourself), French
+        food, '22:00', somewhat spicy] : 0.8233333333333334, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), French food, '22:00', very spicy] : 0.5766666666666667, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Greek food, '18:00', HOT] : 0.9608333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '18:00', not spicy at all]
+    : 0.9875, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '18:00', pretty spicy]
+    : 0.9875, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '18:00', somewhat
+        spicy] : 0.9983333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek
+        food, '18:00', very spicy] : 0.9733333333333334, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Greek food, '19:00', HOT] : 0.8625, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Greek food, '19:00', not spicy at all] : 0.9341666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '19:00', pretty spicy] : 0.9341666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '19:00', somewhat spicy] : 0.9808333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '19:00', very spicy] : 0.9025,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '20:00', HOT] : 0.7883333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '20:00', not spicy at all]
+    : 0.8716666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '20:00',
+      pretty spicy] : 0.8716666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek
+        food, '20:00', somewhat spicy] : 0.955, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Greek food, '20:00', very spicy] : 0.83, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Greek food, '21:00', HOT] : 0.5641666666666667, ? !!python/tuple [Vegetarian, Home(make it
+        yourself), Greek food, '21:00', not spicy at all] : 0.7033333333333334, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Greek food, '21:00', pretty spicy] : 0.7041666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '21:00', somewhat spicy] : 0.8516666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '21:00', very spicy] : 0.6308333333333334,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '22:00', HOT] : 0.5641666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '22:00', not spicy at all]
+    : 0.705, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '22:00', pretty spicy]
+    : 0.705, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek food, '22:00', somewhat
+        spicy] : 0.8516666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Greek
+        food, '22:00', very spicy] : 0.6308333333333334, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Italian food, '18:00', HOT] : 0.9708333333333333, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Italian food, '18:00', not spicy at all] : 0.9916666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '18:00', pretty spicy] : 0.9916666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '18:00', somewhat spicy]
+    : 0.9991666666666666, ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '18:00',
+      very spicy] : 0.9816666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Italian
+        food, '19:00', HOT] : 0.8916666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Italian food, '19:00', not spicy at all] : 0.9475, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Italian food, '19:00', pretty spicy] : 0.9475, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Italian food, '19:00', somewhat spicy] : 0.9883333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '19:00', very spicy] : 0.9225,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '20:00', HOT] : 0.8208333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '20:00', not spicy at all]
+    : 0.9008333333333334, ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '20:00',
+      pretty spicy] : 0.9008333333333334, ? !!python/tuple [Vegetarian, Home(make it yourself), Italian
+        food, '20:00', somewhat spicy] : 0.9666666666666667, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Italian food, '20:00', very spicy] : 0.8583333333333333, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Italian food, '21:00', HOT] : 0.6125, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Italian food, '21:00', not spicy at all]
+    : 0.7458333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '21:00',
+      pretty spicy] : 0.7466666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Italian
+        food, '21:00', somewhat spicy] : 0.8791666666666667, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Italian food, '21:00', very spicy] : 0.6775, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Italian food, '22:00', HOT] : 0.6125, ? !!python/tuple [Vegetarian,
+      Home(make it yourself), Italian food, '22:00', not spicy at all] : 0.7475, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Italian food, '22:00', pretty spicy] : 0.7475,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '22:00', somewhat spicy]
+    : 0.8791666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Italian food, '22:00',
+      very spicy] : 0.6775, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '18:00',
+      HOT] : 0.9358333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food,
+      '18:00', not spicy at all] : 0.9691666666666666, ? !!python/tuple [Vegetarian, Home(make it
+        yourself), Turkish food, '18:00', pretty spicy] : 0.9691666666666666, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Turkish food, '18:00', somewhat spicy] : 0.9958333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '18:00', very spicy] : 0.9508333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '19:00', HOT] : 0.8041666666666667,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '19:00', not spicy at all]
+    : 0.8883333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '19:00',
+      pretty spicy] : 0.8883333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish
+        food, '19:00', somewhat spicy] : 0.9616666666666667, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Turkish food, '19:00', very spicy] : 0.8441666666666666, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Turkish food, '20:00', HOT] : 0.71, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Turkish food, '20:00', not spicy at all]
+    : 0.8108333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '20:00',
+      pretty spicy] : 0.8108333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish
+        food, '20:00', somewhat spicy] : 0.9258333333333333, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Turkish food, '20:00', very spicy] : 0.7633333333333333, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Turkish food, '21:00', HOT] : 0.4708333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '21:00', not spicy at all]
+    : 0.6008333333333333, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '21:00',
+      pretty spicy] : 0.6016666666666667, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish
+        food, '21:00', somewhat spicy] : 0.7908333333333334, ? !!python/tuple [Vegetarian, Home(make
+        it yourself), Turkish food, '21:00', very spicy] : 0.5333333333333333, ? !!python/tuple [
+      Vegetarian, Home(make it yourself), Turkish food, '22:00', HOT] : 0.4708333333333333,
+    ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '22:00', not spicy at all]
+    : 0.6025, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '22:00', pretty
+        spicy] : 0.6025, ? !!python/tuple [Vegetarian, Home(make it yourself), Turkish food, '22:00',
+      somewhat spicy] : 0.7908333333333334, ? !!python/tuple [Vegetarian, Home(make it yourself),
+      Turkish food, '22:00', very spicy] : 0.5333333333333333, ? !!python/tuple [Vegetarian, Home(take
+        away), Asian food, '18:00', HOT] : 0.8825, ? !!python/tuple [Vegetarian, Home(take away),
+      Asian food, '18:00', not spicy at all] : 0.9416666666666667, ? !!python/tuple [Vegetarian,
+      Home(take away), Asian food, '18:00', pretty spicy] : 0.9425, ? !!python/tuple [Vegetarian,
+      Home(take away), Asian food, '18:00', somewhat spicy] : 0.9841666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '18:00', very spicy] : 0.9166666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '19:00', HOT] : 0.7175, ? !!python/tuple [Vegetarian,
+      Home(take away), Asian food, '19:00', not spicy at all] : 0.8166666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '19:00', pretty spicy] : 0.8175, ? !!python/tuple [
+      Vegetarian, Home(take away), Asian food, '19:00', somewhat spicy] : 0.9308333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '19:00', very spicy] : 0.7716666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '20:00', HOT] : 0.5916666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '20:00', not spicy at all] : 0.73,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '20:00', pretty spicy] : 0.7308333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '20:00', somewhat spicy] : 0.8658333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '20:00', very spicy] : 0.6666666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '21:00', HOT] : 0.35083333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '21:00', not spicy at all] : 0.49166666666666664,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '21:00', pretty spicy] : 0.4925, ? !!python/tuple [
+      Vegetarian, Home(take away), Asian food, '21:00', somewhat spicy] : 0.6941666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '21:00', very spicy] : 0.4275, ? !!python/tuple [
+      Vegetarian, Home(take away), Asian food, '22:00', HOT] : 0.3516666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '22:00', not spicy at all] : 0.49333333333333335,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '22:00', pretty spicy] : 0.49416666666666664,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '22:00', somewhat spicy] : 0.695,
+    ? !!python/tuple [Vegetarian, Home(take away), Asian food, '22:00', very spicy] : 0.42833333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '18:00', HOT] : 0.9275, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '18:00', not spicy at all] : 0.9641666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '18:00', pretty spicy] : 0.9641666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '18:00', somewhat spicy] : 0.9933333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '18:00', very spicy] : 0.95, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '19:00', HOT] : 0.7925, ? !!python/tuple [Vegetarian, Home(take
+        away), Dutch food, '19:00', not spicy at all] : 0.875, ? !!python/tuple [Vegetarian, Home(take
+        away), Dutch food, '19:00', pretty spicy] : 0.875, ? !!python/tuple [Vegetarian, Home(take
+        away), Dutch food, '19:00', somewhat spicy] : 0.9558333333333333, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '19:00', very spicy] : 0.835, ? !!python/tuple [Vegetarian, Home(take
+        away), Dutch food, '20:00', HOT] : 0.6883333333333334, ? !!python/tuple [Vegetarian, Home(take
+        away), Dutch food, '20:00', not spicy at all] : 0.8016666666666666, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '20:00', pretty spicy] : 0.8016666666666666, ? !!python/tuple [
+      Vegetarian, Home(take away), Dutch food, '20:00', somewhat spicy] : 0.9183333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '20:00', very spicy] : 0.7575, ? !!python/tuple [
+      Vegetarian, Home(take away), Dutch food, '21:00', HOT] : 0.455, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '21:00', not spicy at all] : 0.5808333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '21:00', pretty spicy] : 0.5816666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '21:00', somewhat spicy] : 0.7741666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '21:00', very spicy] : 0.5233333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '22:00', HOT] : 0.455, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '22:00', not spicy at all] : 0.5825, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '22:00', pretty spicy] : 0.5825, ? !!python/tuple [Vegetarian,
+      Home(take away), Dutch food, '22:00', somewhat spicy] : 0.7741666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Dutch food, '22:00', very spicy] : 0.5233333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '18:00', HOT] : 0.8533333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '18:00', not spicy at all] : 0.9241666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '18:00', pretty spicy] : 0.9241666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '18:00', somewhat spicy] : 0.9758333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '18:00', very spicy] : 0.8925, ? !!python/tuple [
+      Vegetarian, Home(take away), French food, '19:00', HOT] : 0.6691666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '19:00', not spicy at all] : 0.7858333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '19:00', pretty spicy] : 0.7858333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '19:00', somewhat spicy] : 0.9108333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '19:00', very spicy] : 0.7341666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '20:00', HOT] : 0.5466666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '20:00', not spicy at all] : 0.6825,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '20:00', pretty spicy] : 0.6825,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '20:00', somewhat spicy] : 0.8366666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '20:00', very spicy] : 0.6158333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '21:00', HOT] : 0.30333333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '21:00', not spicy at all] : 0.44666666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '21:00', pretty spicy] : 0.4475,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '21:00', somewhat spicy] : 0.6491666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '21:00', very spicy] : 0.37333333333333335,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '22:00', HOT] : 0.30333333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '22:00', not spicy at all] : 0.4483333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '22:00', pretty spicy] : 0.4483333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '22:00', somewhat spicy] : 0.6491666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), French food, '22:00', very spicy] : 0.37333333333333335,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '18:00', HOT] : 0.8825, ? !!python/tuple [Vegetarian,
+      Home(take away), Greek food, '18:00', not spicy at all] : 0.9433333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '18:00', pretty spicy] : 0.9433333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '18:00', somewhat spicy] : 0.9841666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '18:00', very spicy] : 0.9166666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '19:00', HOT] : 0.7175, ? !!python/tuple [Vegetarian,
+      Home(take away), Greek food, '19:00', not spicy at all] : 0.8183333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '19:00', pretty spicy] : 0.8183333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '19:00', somewhat spicy] : 0.9308333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '19:00', very spicy] : 0.7716666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '20:00', HOT] : 0.5916666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '20:00', not spicy at all] : 0.7316666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '20:00', pretty spicy] : 0.7316666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '20:00', somewhat spicy] : 0.8658333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '20:00', very spicy] : 0.6666666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '21:00', HOT] : 0.3525, ? !!python/tuple [Vegetarian,
+      Home(take away), Greek food, '21:00', not spicy at all] : 0.495, ? !!python/tuple [Vegetarian,
+      Home(take away), Greek food, '21:00', pretty spicy] : 0.49583333333333335, ? !!python/tuple [
+      Vegetarian, Home(take away), Greek food, '21:00', somewhat spicy] : 0.6958333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '21:00', very spicy] : 0.42916666666666664,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '22:00', HOT] : 0.3525, ? !!python/tuple [Vegetarian,
+      Home(take away), Greek food, '22:00', not spicy at all] : 0.49666666666666665,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '22:00', pretty spicy] : 0.49666666666666665,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '22:00', somewhat spicy] : 0.6958333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Greek food, '22:00', very spicy] : 0.42916666666666664,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '18:00', HOT] : 0.9083333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '18:00', not spicy at all] : 0.9525,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '18:00', pretty spicy] : 0.9525,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '18:00', somewhat spicy] : 0.99,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '18:00', very spicy] : 0.9366666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '19:00', HOT] : 0.7591666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '19:00', not spicy at all] : 0.8458333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '19:00', pretty spicy] : 0.8458333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '19:00', somewhat spicy] : 0.9458333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '19:00', very spicy] : 0.805, ? !!python/tuple [
+      Vegetarian, Home(take away), Italian food, '20:00', HOT] : 0.6416666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '20:00', not spicy at all] : 0.7691666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '20:00', pretty spicy] : 0.7691666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '20:00', somewhat spicy] : 0.895,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '20:00', very spicy] : 0.7133333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '21:00', HOT] : 0.4075, ? !!python/tuple [Vegetarian,
+      Home(take away), Italian food, '21:00', not spicy at all] : 0.5391666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '21:00', pretty spicy] : 0.54, ? !!python/tuple [
+      Vegetarian, Home(take away), Italian food, '21:00', somewhat spicy] : 0.74,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '21:00', very spicy] : 0.475, ? !!python/tuple [
+      Vegetarian, Home(take away), Italian food, '22:00', HOT] : 0.4075, ? !!python/tuple [Vegetarian,
+      Home(take away), Italian food, '22:00', not spicy at all] : 0.5408333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '22:00', pretty spicy] : 0.5408333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '22:00', somewhat spicy] : 0.74,
+    ? !!python/tuple [Vegetarian, Home(take away), Italian food, '22:00', very spicy] : 0.475, ? !!python/tuple [
+      Vegetarian, Home(take away), Turkish food, '18:00', HOT] : 0.825, ? !!python/tuple [Vegetarian,
+      Home(take away), Turkish food, '18:00', not spicy at all] : 0.9041666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '18:00', pretty spicy] : 0.9041666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '18:00', somewhat spicy] : 0.9675,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '18:00', very spicy] : 0.8633333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '19:00', HOT] : 0.6191666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '19:00', not spicy at all] : 0.7541666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '19:00', pretty spicy] : 0.7541666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '19:00', somewhat spicy] : 0.8866666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '19:00', very spicy] : 0.6866666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '20:00', HOT] : 0.505, ? !!python/tuple [Vegetarian,
+      Home(take away), Turkish food, '20:00', not spicy at all] : 0.635, ? !!python/tuple [Vegetarian,
+      Home(take away), Turkish food, '20:00', pretty spicy] : 0.635, ? !!python/tuple [Vegetarian,
+      Home(take away), Turkish food, '20:00', somewhat spicy] : 0.8066666666666666,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '20:00', very spicy] : 0.5666666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '21:00', HOT] : 0.2575, ? !!python/tuple [Vegetarian,
+      Home(take away), Turkish food, '21:00', not spicy at all] : 0.39666666666666667,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '21:00', pretty spicy] : 0.3975,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '21:00', somewhat spicy] : 0.5983333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '21:00', very spicy] : 0.3225, ? !!python/tuple [
+      Vegetarian, Home(take away), Turkish food, '22:00', HOT] : 0.2575, ? !!python/tuple [Vegetarian,
+      Home(take away), Turkish food, '22:00', not spicy at all] : 0.3983333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '22:00', pretty spicy] : 0.3983333333333333,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '22:00', somewhat spicy] : 0.5983333333333334,
+    ? !!python/tuple [Vegetarian, Home(take away), Turkish food, '22:00', very spicy] : 0.3225},
+  name: Dinner_util1, reserved_value: 0.0008333333333333334, type: MappingUtilityFunction}

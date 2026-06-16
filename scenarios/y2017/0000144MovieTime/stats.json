@@ -1,0 +1,3023 @@
+{
+  "(0,1.000,0.100)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ],
+        [
+          0.6350662276078566,
+          1.0,
+          0.4431273576135929
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7056284254729084,
+          0.8668458395949379,
+          0.7084037107216204
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "opposition": 0.35132948196499797,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ],
+        [
+          0.6539491362798595,
+          0.9329956669433386,
+          0.8198499431100228
+        ],
+        [
+          0.7056284254729084,
+          0.8668458395949379,
+          0.7084037107216204
+        ],
+        [
+          0.6350662276078566,
+          1.0,
+          0.4431273576135929
+        ],
+        [
+          0.7394843886742214,
+          0.9329956669433386,
+          0.3325863810219165
+        ],
+        [
+          0.7911636778672703,
+          0.8668458395949379,
+          0.22114014863351422
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -2.7755575615628914e-17,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.7863130769179766,
+      "max_welfare": 0.8658458385949378,
+      "modified_kalai_dist": 1.0005823809323435,
+      "nash_dist": 1.0895886240017882,
+      "pareto_dist": 0.7863130769179766
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5460219333740832,
+      "max_welfare_optimality": 0.3491423824154539,
+      "modified_kalai_optimality": 0.4223134930223148,
+      "nash_optimality": 0.3709257146266136,
+      "pareto_optimality": 0.5460219333740832
+    },
+    "f0": 1.0,
+    "f1": 0.1,
+    "fraction_rational": 0.1111111111111111,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -2.7755575615628914e-17,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          75.0,
+          95.0,
+          142.0
+        ],
+        [
+          95.0,
+          95.0,
+          65.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          75.0,
+          95.0,
+          142.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          99.0,
+          92.0,
+          134.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          99.0,
+          92.0,
+          134.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          75.0,
+          95.0,
+          142.0
+        ]
+      ],
+      "opposition": 0.21640687728449895,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          99.0,
+          92.0,
+          134.0
+        ],
+        [
+          110.0,
+          88.0,
+          114.0
+        ],
+        [
+          75.0,
+          95.0,
+          142.0
+        ],
+        [
+          95.0,
+          95.0,
+          65.0
+        ],
+        [
+          117.0,
+          92.0,
+          45.0
+        ],
+        [
+          127.0,
+          88.0,
+          22.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          144.0
+        ],
+        [
+          0.0,
+          95.0
+        ],
+        [
+          1.0,
+          144.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.1111111111111111,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      144.0,
+      95.0,
+      144.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 113.93475326338317,
+      "max_welfare": 89.99899999899999,
+      "modified_kalai_dist": 165.25515423488613,
+      "nash_dist": 159.39348167709997,
+      "pareto_dist": 113.93475326338317
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.49007550025838864,
+      "max_welfare_optimality": 0.27691999999692296,
+      "modified_kalai_optimality": 0.2603867613760882,
+      "nash_optimality": 0.2866211662531368,
+      "pareto_optimality": 0.49007550025838864
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      88.0,
+      0.999
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000277555757e-09,
+      0.8668458395949379,
+      -0.001
+    ]
+  },
+  "(0,1.000,0.500)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ],
+        [
+          0.6350662276078566,
+          1.0,
+          0.4431273576135929
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "opposition": 0.35132948196499797,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ],
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ],
+        [
+          0.6539491362798595,
+          0.9329956669433386,
+          0.8198499431100228
+        ],
+        [
+          0.7056284254729084,
+          0.8668458395949379,
+          0.7084037107216204
+        ],
+        [
+          0.9144647476056381,
+          0.732837173481615,
+          0.5610157419327186
+        ],
+        [
+          0.8100465865392732,
+          0.7998415065382765,
+          0.5978627341299441
+        ],
+        [
+          0.8153907989424657,
+          0.7775656469757174,
+          0.5045666297195937
+        ],
+        [
+          0.6350662276078566,
+          1.0,
+          0.4431273576135929
+        ],
+        [
+          0.8439025497405863,
+          0.865991333886677,
+          0.2957393888246911
+        ],
+        [
+          0.7394843886742214,
+          0.9329956669433386,
+          0.3325863810219165
+        ],
+        [
+          0.7911636778672703,
+          0.8668458395949379,
+          0.22114014863351422
+        ],
+        [
+          1.0,
+          0.732837173481615,
+          0.0737521798446124
+        ],
+        [
+          0.8955818389336351,
+          0.7998415065382765,
+          0.11059917204183786
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -2.7755575615628914e-17,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 0.8446932628008663,
+      "max_welfare": 0.6629219072978855,
+      "modified_kalai_dist": 1.1093302659707387,
+      "nash_dist": 1.132440648706619,
+      "pareto_dist": 0.8446932628008663
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.5123161173392565,
+      "max_welfare_optimality": 0.2673156395195888,
+      "modified_kalai_optimality": 0.3595278723215948,
+      "nash_optimality": 0.3461850866279591,
+      "pareto_optimality": 0.5123161173392565
+    },
+    "f0": 1.0,
+    "f1": 0.5,
+    "fraction_rational": 0.5,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -2.7755575615628914e-17,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          75.0,
+          96.0,
+          142.0
+        ],
+        [
+          95.0,
+          96.0,
+          65.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "opposition": 0.21597668805672207,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ],
+        [
+          99.0,
+          93.0,
+          134.0
+        ],
+        [
+          75.0,
+          96.0,
+          142.0
+        ],
+        [
+          110.0,
+          89.0,
+          114.0
+        ],
+        [
+          129.0,
+          81.0,
+          93.0
+        ],
+        [
+          141.0,
+          70.0,
+          85.0
+        ],
+        [
+          131.0,
+          75.0,
+          76.0
+        ],
+        [
+          134.0,
+          87.0,
+          38.0
+        ],
+        [
+          95.0,
+          96.0,
+          65.0
+        ],
+        [
+          117.0,
+          93.0,
+          45.0
+        ],
+        [
+          127.0,
+          89.0,
+          22.0
+        ],
+        [
+          139.0,
+          81.0,
+          9.0
+        ],
+        [
+          144.0,
+          70.0,
+          5.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          144.0
+        ],
+        [
+          0.0,
+          96.0
+        ],
+        [
+          1.0,
+          144.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.5,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      144.0,
+      96.0,
+      144.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 120.54927623668257,
+      "max_welfare": 57.998999999000006,
+      "modified_kalai_dist": 169.29933845469097,
+      "nash_dist": 169.29933845469097,
+      "pareto_dist": 120.54927623668257
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.46150078697715047,
+      "max_welfare_optimality": 0.17261607142559532,
+      "modified_kalai_optimality": 0.24373199600016948,
+      "nash_optimality": 0.24373199600016948,
+      "pareto_optimality": 0.46150078697715047
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      56.0,
+      0.999
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000277555757e-09,
+      0.6639219082978856,
+      -0.001
+    ]
+  },
+  "(0,1.000,0.900)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.6539491362798595,
+          0.9329956669433386,
+          0.8198499431100228
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "opposition": 0.35132948196499797,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ],
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ],
+        [
+          0.6539491362798595,
+          0.9329956669433386,
+          0.8198499431100228
+        ],
+        [
+          0.7056284254729084,
+          0.8668458395949379,
+          0.7084037107216204
+        ],
+        [
+          0.9144647476056381,
+          0.732837173481615,
+          0.5610157419327186
+        ],
+        [
+          0.8100465865392732,
+          0.7998415065382765,
+          0.5978627341299441
+        ],
+        [
+          0.8153907989424657,
+          0.7775656469757174,
+          0.5045666297195937
+        ],
+        [
+          0.6350662276078566,
+          1.0,
+          0.4431273576135929
+        ],
+        [
+          0.5780427260116153,
+          0.4694458785342417,
+          1.0
+        ],
+        [
+          0.8439025497405863,
+          0.865991333886677,
+          0.2957393888246911
+        ],
+        [
+          0.7394843886742214,
+          0.9329956669433386,
+          0.3325863810219165
+        ],
+        [
+          0.7868790481443451,
+          0.33543721242091873,
+          0.8526120312110981
+        ],
+        [
+          0.6824608870779801,
+          0.40244154547758026,
+          0.8894590234083235
+        ],
+        [
+          0.9714882492018794,
+          0.6444114865706554,
+          0.28257942073951503
+        ],
+        [
+          0.7911636778672703,
+          0.8668458395949379,
+          0.22114014863351422
+        ],
+        [
+          1.0,
+          0.732837173481615,
+          0.0737521798446124
+        ],
+        [
+          0.8955818389336351,
+          0.7998415065382765,
+          0.11059917204183786
+        ],
+        [
+          0.8385583373373938,
+          0.26928738507251815,
+          0.6674718144282449
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -2.7755575615628914e-17,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.2418681103767446,
+      "max_welfare": 0.2680737576454529,
+      "modified_kalai_dist": 1.2434195502213998,
+      "nash_dist": 1.3052687498831874,
+      "pareto_dist": 1.0161779731702467
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.28300711217597463,
+      "max_welfare_optimality": 0.1080976615413205,
+      "modified_kalai_optimality": 0.28211138796403135,
+      "nash_optimality": 0.2464027358901354,
+      "pareto_optimality": 0.41330937364558973
+    },
+    "f0": 1.0,
+    "f1": 0.9,
+    "fraction_rational": 0.9027777777777778,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -2.7755575615628914e-17,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "opposition": 0.21597668805672207,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ],
+        [
+          99.0,
+          93.0,
+          134.0
+        ],
+        [
+          110.0,
+          89.0,
+          114.0
+        ],
+        [
+          75.0,
+          96.0,
+          142.0
+        ],
+        [
+          129.0,
+          81.0,
+          93.0
+        ],
+        [
+          141.0,
+          70.0,
+          85.0
+        ],
+        [
+          131.0,
+          75.0,
+          76.0
+        ],
+        [
+          126.0,
+          17.0,
+          136.0
+        ],
+        [
+          105.0,
+          22.0,
+          139.0
+        ],
+        [
+          134.0,
+          87.0,
+          38.0
+        ],
+        [
+          95.0,
+          96.0,
+          65.0
+        ],
+        [
+          117.0,
+          93.0,
+          45.0
+        ],
+        [
+          81.0,
+          29.0,
+          144.0
+        ],
+        [
+          132.0,
+          15.0,
+          106.0
+        ],
+        [
+          127.0,
+          89.0,
+          22.0
+        ],
+        [
+          143.0,
+          54.0,
+          32.0
+        ],
+        [
+          139.0,
+          81.0,
+          9.0
+        ],
+        [
+          144.0,
+          70.0,
+          5.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          144.0
+        ],
+        [
+          0.0,
+          96.0
+        ],
+        [
+          1.0,
+          144.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 0.9027777777777778,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      144.0,
+      96.0,
+      144.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 183.12363583436192,
+      "max_welfare": 15.998999999,
+      "modified_kalai_dist": 183.12363583436192,
+      "nash_dist": 189.36275769337539,
+      "pareto_dist": 140.2003138412607
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.18197821786109047,
+      "max_welfare_optimality": 0.04761607142559521,
+      "modified_kalai_optimality": 0.18197821786109047,
+      "nash_optimality": 0.15410777088772198,
+      "pareto_optimality": 0.3737186897676139
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      14.0,
+      0.999
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000277555757e-09,
+      0.2690737586454529,
+      -0.001
+    ]
+  },
+  "(0,1.000,1.000)": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "opposition": 0.35132948196499797,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ],
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ],
+        [
+          0.6539491362798595,
+          0.9329956669433386,
+          0.8198499431100228
+        ],
+        [
+          0.7056284254729084,
+          0.8668458395949379,
+          0.7084037107216204
+        ],
+        [
+          0.9144647476056381,
+          0.732837173481615,
+          0.5610157419327186
+        ],
+        [
+          0.8100465865392732,
+          0.7998415065382765,
+          0.5978627341299441
+        ],
+        [
+          0.8153907989424657,
+          0.7775656469757174,
+          0.5045666297195937
+        ],
+        [
+          0.6350662276078566,
+          1.0,
+          0.4431273576135929
+        ],
+        [
+          0.5780427260116153,
+          0.4694458785342417,
+          1.0
+        ],
+        [
+          0.8439025497405863,
+          0.865991333886677,
+          0.2957393888246911
+        ],
+        [
+          0.7394843886742214,
+          0.9329956669433386,
+          0.3325863810219165
+        ],
+        [
+          0.7868790481443451,
+          0.33543721242091873,
+          0.8526120312110981
+        ],
+        [
+          0.6824608870779801,
+          0.40244154547758026,
+          0.8894590234083235
+        ],
+        [
+          0.9714882492018794,
+          0.6444114865706554,
+          0.28257942073951503
+        ],
+        [
+          0.7911636778672703,
+          0.8668458395949379,
+          0.22114014863351422
+        ],
+        [
+          1.0,
+          0.732837173481615,
+          0.0737521798446124
+        ],
+        [
+          0.8955818389336351,
+          0.7998415065382765,
+          0.11059917204183786
+        ],
+        [
+          0.9429764984037587,
+          0.2022830520158567,
+          0.6306248222310195
+        ],
+        [
+          0.8385583373373938,
+          0.26928738507251815,
+          0.6674718144282449
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -2.7755575615628914e-17,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 1.392739235585662,
+      "max_welfare": -0.0010000020000000278,
+      "modified_kalai_dist": 1.392739235585662,
+      "nash_dist": 1.392739235585662,
+      "pareto_dist": 1.105689988096994
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0.19590162742366435,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.19590162742366435,
+      "nash_optimality": 0.19590162742366435,
+      "pareto_optimality": 0.36162958773192644
+    },
+    "f0": 1.0,
+    "f1": 1.0,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -2.7755575615628914e-17,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "opposition": 0.21597668805672207,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ],
+        [
+          99.0,
+          93.0,
+          134.0
+        ],
+        [
+          75.0,
+          96.0,
+          142.0
+        ],
+        [
+          110.0,
+          89.0,
+          114.0
+        ],
+        [
+          129.0,
+          81.0,
+          93.0
+        ],
+        [
+          141.0,
+          70.0,
+          85.0
+        ],
+        [
+          131.0,
+          75.0,
+          76.0
+        ],
+        [
+          126.0,
+          17.0,
+          136.0
+        ],
+        [
+          105.0,
+          22.0,
+          139.0
+        ],
+        [
+          134.0,
+          87.0,
+          38.0
+        ],
+        [
+          95.0,
+          96.0,
+          65.0
+        ],
+        [
+          117.0,
+          93.0,
+          45.0
+        ],
+        [
+          81.0,
+          29.0,
+          144.0
+        ],
+        [
+          132.0,
+          15.0,
+          106.0
+        ],
+        [
+          142.0,
+          11.0,
+          99.0
+        ],
+        [
+          127.0,
+          89.0,
+          22.0
+        ],
+        [
+          139.0,
+          81.0,
+          9.0
+        ],
+        [
+          143.0,
+          54.0,
+          32.0
+        ],
+        [
+          144.0,
+          70.0,
+          5.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          144.0
+        ],
+        [
+          1.0,
+          96.0
+        ],
+        [
+          1.0,
+          144.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      144.0,
+      96.0,
+      144.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 189.09591746354548,
+      "max_welfare": 2.998999998,
+      "modified_kalai_dist": 189.09591746354548,
+      "nash_dist": 194.7440730841686,
+      "pareto_dist": 148.1793777871199
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.15368543526947887,
+      "max_welfare_optimality": 0.008925595232142869,
+      "modified_kalai_optimality": 0.15368543526947887,
+      "nash_optimality": 0.12840664326954343,
+      "pareto_optimality": 0.3368108243895742
+    },
+    "ordinal_reserved_values": [
+      0.999999999,
+      0.999999999,
+      0.999
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.0000000277555757e-09,
+      -1e-09,
+      -0.001
+    ]
+  },
+  "_base": {
+    "cardinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ]
+      ],
+      "opposition": 0.35132948196499797,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          0.5495309752134947,
+          1.0,
+          0.9303909197016991
+        ],
+        [
+          0.7583672973462244,
+          0.865991333886677,
+          0.7830029509127974
+        ],
+        [
+          0.6539491362798595,
+          0.9329956669433386,
+          0.8198499431100228
+        ],
+        [
+          0.7056284254729084,
+          0.8668458395949379,
+          0.7084037107216204
+        ],
+        [
+          0.9144647476056381,
+          0.732837173481615,
+          0.5610157419327186
+        ],
+        [
+          0.8100465865392732,
+          0.7998415065382765,
+          0.5978627341299441
+        ],
+        [
+          0.8153907989424657,
+          0.7775656469757174,
+          0.5045666297195937
+        ],
+        [
+          0.6350662276078566,
+          1.0,
+          0.4431273576135929
+        ],
+        [
+          0.5780427260116153,
+          0.4694458785342417,
+          1.0
+        ],
+        [
+          0.8439025497405863,
+          0.865991333886677,
+          0.2957393888246911
+        ],
+        [
+          0.7394843886742214,
+          0.9329956669433386,
+          0.3325863810219165
+        ],
+        [
+          0.7868790481443451,
+          0.33543721242091873,
+          0.8526120312110981
+        ],
+        [
+          0.6824608870779801,
+          0.40244154547758026,
+          0.8894590234083235
+        ],
+        [
+          0.9714882492018794,
+          0.6444114865706554,
+          0.28257942073951503
+        ],
+        [
+          0.7911636778672703,
+          0.8668458395949379,
+          0.22114014863351422
+        ],
+        [
+          1.0,
+          0.732837173481615,
+          0.0737521798446124
+        ],
+        [
+          0.8955818389336351,
+          0.7998415065382765,
+          0.11059917204183786
+        ],
+        [
+          0.9429764984037587,
+          0.2022830520158567,
+          0.6306248222310195
+        ],
+        [
+          0.8385583373373938,
+          0.26928738507251815,
+          0.6674718144282449
+        ]
+      ],
+      "utility_ranges": [
+        [
+          -2.7755575615628914e-17,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "cardinal_reserved_dists": {
+      "kalai_dist": 2.682532229799914,
+      "max_welfare": -1.9629838368977666,
+      "modified_kalai_dist": 2.682532229799914,
+      "nash_dist": 2.682532229799914,
+      "pareto_dist": 2.4685671965093676
+    },
+    "cardinal_reserved_optim": {
+      "kalai_optimality": 0,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0,
+      "nash_optimality": 0,
+      "pareto_optimality": 0
+    },
+    "f0": -1,
+    "f1": -1,
+    "fraction_rational": 1.0,
+    "has_rational": true,
+    "maxs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mins": [
+      -2.7755575615628914e-17,
+      0.0,
+      0.0
+    ],
+    "ordinal": {
+      "kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "kalai_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "max_relative_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "max_relative_welfare_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "max_welfare_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "max_welfare_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "modified_kalai_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ]
+      ],
+      "modified_kalai_utils": [
+        [
+          99.0,
+          93.0,
+          134.0
+        ]
+      ],
+      "nash_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ]
+      ],
+      "nash_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ]
+      ],
+      "opposition": 0.21597668805672207,
+      "pareto_outcomes": [
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Adventure",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Bus",
+          "Nachos"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "Documentary",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Bus",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Taxi",
+          "PopCorn"
+        ],
+        [
+          "FilmNoir",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ],
+        [
+          "Animation",
+          "Cinema",
+          "Car",
+          "PopCorn"
+        ]
+      ],
+      "pareto_utils": [
+        [
+          121.0,
+          87.0,
+          128.0
+        ],
+        [
+          99.0,
+          93.0,
+          134.0
+        ],
+        [
+          75.0,
+          96.0,
+          142.0
+        ],
+        [
+          110.0,
+          89.0,
+          114.0
+        ],
+        [
+          129.0,
+          81.0,
+          93.0
+        ],
+        [
+          141.0,
+          70.0,
+          85.0
+        ],
+        [
+          131.0,
+          75.0,
+          76.0
+        ],
+        [
+          126.0,
+          17.0,
+          136.0
+        ],
+        [
+          105.0,
+          22.0,
+          139.0
+        ],
+        [
+          134.0,
+          87.0,
+          38.0
+        ],
+        [
+          95.0,
+          96.0,
+          65.0
+        ],
+        [
+          117.0,
+          93.0,
+          45.0
+        ],
+        [
+          81.0,
+          29.0,
+          144.0
+        ],
+        [
+          132.0,
+          15.0,
+          106.0
+        ],
+        [
+          142.0,
+          11.0,
+          99.0
+        ],
+        [
+          127.0,
+          89.0,
+          22.0
+        ],
+        [
+          139.0,
+          81.0,
+          9.0
+        ],
+        [
+          143.0,
+          54.0,
+          32.0
+        ],
+        [
+          144.0,
+          70.0,
+          5.0
+        ]
+      ],
+      "utility_ranges": [
+        [
+          1.0,
+          144.0
+        ],
+        [
+          1.0,
+          96.0
+        ],
+        [
+          1.0,
+          144.0
+        ]
+      ]
+    },
+    "ordinal_fraction_rational": 1.0,
+    "ordinal_is_rational": true,
+    "ordinal_maxs": [
+      144.0,
+      96.0,
+      144.0
+    ],
+    "ordinal_mins": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ordinal_reserved_dists": {
+      "kalai_dist": 190.8035639080151,
+      "max_welfare": 0.0,
+      "modified_kalai_dist": 190.8035639080151,
+      "nash_dist": 196.45355685250394,
+      "pareto_dist": 149.8866238194723
+    },
+    "ordinal_reserved_optim": {
+      "kalai_optimality": 0.14604272104936067,
+      "max_welfare_optimality": 0,
+      "modified_kalai_optimality": 0.14604272104936067,
+      "nash_optimality": 0.12075570595308072,
+      "pareto_optimality": 0.3291699022473139
+    },
+    "ordinal_reserved_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "perm_index": 0,
+    "reserved_values": [
+      -1.426855568365684,
+      -0.35579823795090354,
+      -0.180330030581179
+    ]
+  },
+  "continuous": false,
+  "is_anac": true,
+  "n_outcomes": 144,
+  "n_ufuns": 3,
+  "name": "0000144MovieTime",
+  "path": "/Users/yasser/code/projects/gbmtest/scenarios/y2017/0000144MovieTime",
+  "year": 2017
+}

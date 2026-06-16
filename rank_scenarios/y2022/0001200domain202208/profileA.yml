@@ -1,0 +1,772 @@
+{default: null, mapping: {? !!python/tuple [valueA, valueA, valueA, valueA] : 0.1075, ? !!python/tuple [valueA,
+      valueA, valueA, valueB] : 0.61, ? !!python/tuple [valueA, valueA, valueA, valueC] : 0.09916666666666667,
+    ? !!python/tuple [valueA, valueA, valueB, valueA] : 0.235, ? !!python/tuple [valueA, valueA, valueB, valueB]
+    : 0.7375, ? !!python/tuple [valueA, valueA, valueB, valueC] : 0.225, ? !!python/tuple [valueA, valueA, valueC,
+      valueA] : 0.30666666666666664, ? !!python/tuple [valueA, valueA, valueC, valueB] : 0.7858333333333334,
+    ? !!python/tuple [valueA, valueA, valueC, valueC] : 0.30083333333333334, ? !!python/tuple [valueA, valueA, valueD,
+      valueA] : 0.19083333333333333, ? !!python/tuple [valueA, valueA, valueD, valueB] : 0.7, ? !!python/tuple [
+      valueA, valueA, valueD, valueC] : 0.1875, ? !!python/tuple [valueA, valueA, valueE, valueA]
+    : 0.6583333333333333, ? !!python/tuple [valueA, valueA, valueE, valueB] : 0.9558333333333333,
+    ? !!python/tuple [valueA, valueA, valueE, valueC] : 0.6533333333333333, ? !!python/tuple [valueA, valueA, valueF,
+      valueA] : 0.08666666666666667, ? !!python/tuple [valueA, valueA, valueF, valueB] : 0.5908333333333333,
+    ? !!python/tuple [valueA, valueA, valueF, valueC] : 0.07666666666666666, ? !!python/tuple [valueA, valueA, valueG,
+      valueA] : 0.10833333333333334, ? !!python/tuple [valueA, valueA, valueG, valueB] : 0.6108333333333333,
+    ? !!python/tuple [valueA, valueA, valueG, valueC] : 0.1, ? !!python/tuple [valueA, valueA, valueH, valueA] : 0.1175,
+    ? !!python/tuple [valueA, valueA, valueH, valueB] : 0.615, ? !!python/tuple [valueA, valueA, valueH, valueC]
+    : 0.105, ? !!python/tuple [valueA, valueA, valueI, valueA] : 0.35333333333333333, ? !!python/tuple [valueA,
+      valueA, valueI, valueB] : 0.8233333333333334, ? !!python/tuple [valueA, valueA, valueI, valueC]
+    : 0.3475, ? !!python/tuple [valueA, valueA, valueJ, valueA] : 0.08, ? !!python/tuple [valueA, valueA, valueJ,
+      valueB] : 0.5858333333333333, ? !!python/tuple [valueA, valueA, valueJ, valueC] : 0.07, ? !!python/tuple [
+      valueA, valueA, valueK, valueA] : 0.0875, ? !!python/tuple [valueA, valueA, valueK, valueB]
+    : 0.5916666666666667, ? !!python/tuple [valueA, valueA, valueK, valueC] : 0.0775, ? !!python/tuple [valueA,
+      valueA, valueL, valueA] : 0.165, ? !!python/tuple [valueA, valueA, valueL, valueB] : 0.6633333333333333,
+    ? !!python/tuple [valueA, valueA, valueL, valueC] : 0.15916666666666668, ? !!python/tuple [valueA, valueA, valueM,
+      valueA] : 0.06, ? !!python/tuple [valueA, valueA, valueM, valueB] : 0.5725, ? !!python/tuple [valueA, valueA,
+      valueM, valueC] : 0.05333333333333334, ? !!python/tuple [valueA, valueA, valueN, valueA] : 0.19833333333333333,
+    ? !!python/tuple [valueA, valueA, valueN, valueB] : 0.7091666666666666, ? !!python/tuple [valueA, valueA, valueN,
+      valueC] : 0.1925, ? !!python/tuple [valueA, valueA, valueO, valueA] : 0.07083333333333333,
+    ? !!python/tuple [valueA, valueA, valueO, valueB] : 0.5775, ? !!python/tuple [valueA, valueA, valueO, valueC]
+    : 0.060833333333333336, ? !!python/tuple [valueA, valueA, valueP, valueA] : 0.40166666666666667,
+    ? !!python/tuple [valueA, valueA, valueP, valueB] : 0.85, ? !!python/tuple [valueA, valueA, valueP, valueC]
+    : 0.39916666666666667, ? !!python/tuple [valueA, valueA, valueQ, valueA] : 0.1375, ? !!python/tuple [valueA,
+      valueA, valueQ, valueB] : 0.6316666666666667, ? !!python/tuple [valueA, valueA, valueQ, valueC]
+    : 0.1325, ? !!python/tuple [valueA, valueA, valueR, valueA] : 0.34, ? !!python/tuple [valueA, valueA, valueR,
+      valueB] : 0.815, ? !!python/tuple [valueA, valueA, valueR, valueC] : 0.335, ? !!python/tuple [valueA, valueA,
+      valueS, valueA] : 0.36833333333333335, ? !!python/tuple [valueA, valueA, valueS, valueB] : 0.8333333333333334,
+    ? !!python/tuple [valueA, valueA, valueS, valueC] : 0.3625, ? !!python/tuple [valueA, valueA, valueT, valueA]
+    : 0.6816666666666666, ? !!python/tuple [valueA, valueA, valueT, valueB] : 0.9625, ? !!python/tuple [valueA,
+      valueA, valueT, valueC] : 0.6758333333333333, ? !!python/tuple [valueA, valueB, valueA, valueA]
+    : 0.11666666666666667, ? !!python/tuple [valueA, valueB, valueA, valueB] : 0.6141666666666666,
+    ? !!python/tuple [valueA, valueB, valueA, valueC] : 0.10416666666666667, ? !!python/tuple [valueA, valueB, valueB,
+      valueA] : 0.2425, ? !!python/tuple [valueA, valueB, valueB, valueB] : 0.7425, ? !!python/tuple [valueA, valueB,
+      valueB, valueC] : 0.23166666666666666, ? !!python/tuple [valueA, valueB, valueC, valueA] : 0.31083333333333335,
+    ? !!python/tuple [valueA, valueB, valueC, valueB] : 0.7891666666666667, ? !!python/tuple [valueA, valueB, valueC,
+      valueC] : 0.30333333333333334, ? !!python/tuple [valueA, valueB, valueD, valueA] : 0.19333333333333333,
+    ? !!python/tuple [valueA, valueB, valueD, valueB] : 0.7033333333333334, ? !!python/tuple [valueA, valueB, valueD,
+      valueC] : 0.19, ? !!python/tuple [valueA, valueB, valueE, valueA] : 0.6616666666666666, ? !!python/tuple [
+      valueA, valueB, valueE, valueB] : 0.9566666666666667, ? !!python/tuple [valueA, valueB, valueE,
+      valueC] : 0.655, ? !!python/tuple [valueA, valueB, valueF, valueA] : 0.0925, ? !!python/tuple [valueA, valueB,
+      valueF, valueB] : 0.5966666666666667, ? !!python/tuple [valueA, valueB, valueF, valueC] : 0.0825,
+    ? !!python/tuple [valueA, valueB, valueG, valueA] : 0.11833333333333333, ? !!python/tuple [valueA, valueB, valueG,
+      valueB] : 0.6158333333333333, ? !!python/tuple [valueA, valueB, valueG, valueC] : 0.10583333333333333,
+    ? !!python/tuple [valueA, valueB, valueH, valueA] : 0.125, ? !!python/tuple [valueA, valueB, valueH, valueB]
+    : 0.6208333333333333, ? !!python/tuple [valueA, valueB, valueH, valueC] : 0.1125, ? !!python/tuple [valueA,
+      valueB, valueI, valueA] : 0.35833333333333334, ? !!python/tuple [valueA, valueB, valueI, valueB]
+    : 0.8266666666666667, ? !!python/tuple [valueA, valueB, valueI, valueC] : 0.3525, ? !!python/tuple [valueA,
+      valueB, valueJ, valueA] : 0.085, ? !!python/tuple [valueA, valueB, valueJ, valueB] : 0.5891666666666666,
+    ? !!python/tuple [valueA, valueB, valueJ, valueC] : 0.075, ? !!python/tuple [valueA, valueB, valueK, valueA]
+    : 0.09333333333333334, ? !!python/tuple [valueA, valueB, valueK, valueB] : 0.5983333333333334,
+    ? !!python/tuple [valueA, valueB, valueK, valueC] : 0.08333333333333333, ? !!python/tuple [valueA, valueB, valueL,
+      valueA] : 0.16916666666666666, ? !!python/tuple [valueA, valueB, valueL, valueB] : 0.6666666666666666,
+    ? !!python/tuple [valueA, valueB, valueL, valueC] : 0.16333333333333333, ? !!python/tuple [valueA, valueB, valueM,
+      valueA] : 0.06666666666666667, ? !!python/tuple [valueA, valueB, valueM, valueB] : 0.575, ? !!python/tuple [
+      valueA, valueB, valueM, valueC] : 0.056666666666666664, ? !!python/tuple [valueA, valueB, valueN,
+      valueA] : 0.2025, ? !!python/tuple [valueA, valueB, valueN, valueB] : 0.7141666666666666, ? !!python/tuple [
+      valueA, valueB, valueN, valueC] : 0.19583333333333333, ? !!python/tuple [valueA, valueB, valueO,
+      valueA] : 0.07833333333333334, ? !!python/tuple [valueA, valueB, valueO, valueB] : 0.5833333333333334,
+    ? !!python/tuple [valueA, valueB, valueO, valueC] : 0.06833333333333333, ? !!python/tuple [valueA, valueB, valueP,
+      valueA] : 0.4041666666666667, ? !!python/tuple [valueA, valueB, valueP, valueB] : 0.8516666666666667,
+    ? !!python/tuple [valueA, valueB, valueP, valueC] : 0.4008333333333333, ? !!python/tuple [valueA, valueB, valueQ,
+      valueA] : 0.14166666666666666, ? !!python/tuple [valueA, valueB, valueQ, valueB] : 0.635, ? !!python/tuple [
+      valueA, valueB, valueQ, valueC] : 0.13416666666666666, ? !!python/tuple [valueA, valueB, valueR,
+      valueA] : 0.3441666666666667, ? !!python/tuple [valueA, valueB, valueR, valueB] : 0.8175, ? !!python/tuple [
+      valueA, valueB, valueR, valueC] : 0.3383333333333333, ? !!python/tuple [valueA, valueB, valueS,
+      valueA] : 0.3725, ? !!python/tuple [valueA, valueB, valueS, valueB] : 0.835, ? !!python/tuple [valueA, valueB,
+      valueS, valueC] : 0.36583333333333334, ? !!python/tuple [valueA, valueB, valueT, valueA] : 0.6841666666666667,
+    ? !!python/tuple [valueA, valueB, valueT, valueB] : 0.9641666666666666, ? !!python/tuple [valueA, valueB, valueT,
+      valueC] : 0.6783333333333333, ? !!python/tuple [valueA, valueC, valueA, valueA] : 0.15333333333333332,
+    ? !!python/tuple [valueA, valueC, valueA, valueB] : 0.65, ? !!python/tuple [valueA, valueC, valueA, valueC]
+    : 0.14916666666666667, ? !!python/tuple [valueA, valueC, valueB, valueA] : 0.2916666666666667,
+    ? !!python/tuple [valueA, valueC, valueB, valueB] : 0.775, ? !!python/tuple [valueA, valueC, valueB, valueC]
+    : 0.28583333333333333, ? !!python/tuple [valueA, valueC, valueC, valueA] : 0.3375, ? !!python/tuple [valueA,
+      valueC, valueC, valueB] : 0.8141666666666667, ? !!python/tuple [valueA, valueC, valueC, valueC]
+    : 0.33416666666666667, ? !!python/tuple [valueA, valueC, valueD, valueA] : 0.24, ? !!python/tuple [valueA, valueC,
+      valueD, valueB] : 0.7416666666666667, ? !!python/tuple [valueA, valueC, valueD, valueC] : 0.23083333333333333,
+    ? !!python/tuple [valueA, valueC, valueE, valueA] : 0.6925, ? !!python/tuple [valueA, valueC, valueE, valueB]
+    : 0.9666666666666667, ? !!python/tuple [valueA, valueC, valueE, valueC] : 0.685, ? !!python/tuple [valueA, valueC,
+      valueF, valueA] : 0.1425, ? !!python/tuple [valueA, valueC, valueF, valueB] : 0.6358333333333334,
+    ? !!python/tuple [valueA, valueC, valueF, valueC] : 0.135, ? !!python/tuple [valueA, valueC, valueG, valueA]
+    : 0.15416666666666667, ? !!python/tuple [valueA, valueC, valueG, valueB] : 0.6508333333333334,
+    ? !!python/tuple [valueA, valueC, valueG, valueC] : 0.15, ? !!python/tuple [valueA, valueC, valueH, valueA]
+    : 0.1575, ? !!python/tuple [valueA, valueC, valueH, valueB] : 0.6541666666666667, ? !!python/tuple [valueA,
+      valueC, valueH, valueC] : 0.15166666666666667, ? !!python/tuple [valueA, valueC, valueI, valueA]
+    : 0.3908333333333333, ? !!python/tuple [valueA, valueC, valueI, valueB] : 0.8441666666666666,
+    ? !!python/tuple [valueA, valueC, valueI, valueC] : 0.3858333333333333, ? !!python/tuple [valueA, valueC, valueJ,
+      valueA] : 0.13666666666666666, ? !!python/tuple [valueA, valueC, valueJ, valueB] : 0.6308333333333334,
+    ? !!python/tuple [valueA, valueC, valueJ, valueC] : 0.13166666666666665, ? !!python/tuple [valueA, valueC, valueK,
+      valueA] : 0.14333333333333334, ? !!python/tuple [valueA, valueC, valueK, valueB] : 0.6375,
+    ? !!python/tuple [valueA, valueC, valueK, valueC] : 0.13583333333333333, ? !!python/tuple [valueA, valueC, valueL,
+      valueA] : 0.18833333333333332, ? !!python/tuple [valueA, valueC, valueL, valueB] : 0.6966666666666667,
+    ? !!python/tuple [valueA, valueC, valueL, valueC] : 0.185, ? !!python/tuple [valueA, valueC, valueM, valueA]
+    : 0.12416666666666666, ? !!python/tuple [valueA, valueC, valueM, valueB] : 0.62, ? !!python/tuple [valueA, valueC,
+      valueM, valueC] : 0.11166666666666666, ? !!python/tuple [valueA, valueC, valueN, valueA] : 0.25916666666666666,
+    ? !!python/tuple [valueA, valueC, valueN, valueB] : 0.7516666666666667, ? !!python/tuple [valueA, valueC, valueN,
+      valueC] : 0.2475, ? !!python/tuple [valueA, valueC, valueO, valueA] : 0.13333333333333333,
+    ? !!python/tuple [valueA, valueC, valueO, valueB] : 0.6275, ? !!python/tuple [valueA, valueC, valueO, valueC]
+    : 0.12583333333333332, ? !!python/tuple [valueA, valueC, valueP, valueA] : 0.415, ? !!python/tuple [valueA,
+      valueC, valueP, valueB] : 0.8566666666666667, ? !!python/tuple [valueA, valueC, valueP, valueC]
+    : 0.4125, ? !!python/tuple [valueA, valueC, valueQ, valueA] : 0.17166666666666666, ? !!python/tuple [valueA,
+      valueC, valueQ, valueB] : 0.67, ? !!python/tuple [valueA, valueC, valueQ, valueC] : 0.16583333333333333,
+    ? !!python/tuple [valueA, valueC, valueR, valueA] : 0.37916666666666665, ? !!python/tuple [valueA, valueC, valueR,
+      valueB] : 0.8383333333333334, ? !!python/tuple [valueA, valueC, valueR, valueC] : 0.37333333333333335,
+    ? !!python/tuple [valueA, valueC, valueS, valueA] : 0.3975, ? !!python/tuple [valueA, valueC, valueS, valueB]
+    : 0.8483333333333334, ? !!python/tuple [valueA, valueC, valueS, valueC] : 0.395, ? !!python/tuple [valueA, valueC,
+      valueT, valueA] : 0.7191666666666666, ? !!python/tuple [valueA, valueC, valueT, valueB] : 0.9741666666666666,
+    ? !!python/tuple [valueA, valueC, valueT, valueC] : 0.7125, ? !!python/tuple [valueA, valueD, valueA, valueA]
+    : 0.12666666666666668, ? !!python/tuple [valueA, valueD, valueA, valueB] : 0.6216666666666667,
+    ? !!python/tuple [valueA, valueD, valueA, valueC] : 0.11416666666666667, ? !!python/tuple [valueA, valueD, valueB,
+      valueA] : 0.2525, ? !!python/tuple [valueA, valueD, valueB, valueB] : 0.7466666666666667, ? !!python/tuple [
+      valueA, valueD, valueB, valueC] : 0.24083333333333334, ? !!python/tuple [valueA, valueD, valueC,
+      valueA] : 0.31666666666666665, ? !!python/tuple [valueA, valueD, valueC, valueB] : 0.7941666666666667,
+    ? !!python/tuple [valueA, valueD, valueC, valueC] : 0.30916666666666665, ? !!python/tuple [valueA, valueD, valueD,
+      valueA] : 0.19666666666666666, ? !!python/tuple [valueA, valueD, valueD, valueB] : 0.7083333333333334,
+    ? !!python/tuple [valueA, valueD, valueD, valueC] : 0.19166666666666668, ? !!python/tuple [valueA, valueD, valueE,
+      valueA] : 0.6658333333333334, ? !!python/tuple [valueA, valueD, valueE, valueB] : 0.9583333333333334,
+    ? !!python/tuple [valueA, valueD, valueE, valueC] : 0.6608333333333334, ? !!python/tuple [valueA, valueD, valueF,
+      valueA] : 0.0975, ? !!python/tuple [valueA, valueD, valueF, valueB] : 0.6033333333333334, ? !!python/tuple [
+      valueA, valueD, valueF, valueC] : 0.08916666666666667, ? !!python/tuple [valueA, valueD, valueG,
+      valueA] : 0.1275, ? !!python/tuple [valueA, valueD, valueG, valueB] : 0.6225, ? !!python/tuple [valueA, valueD,
+      valueG, valueC] : 0.115, ? !!python/tuple [valueA, valueD, valueH, valueA] : 0.13083333333333333,
+    ? !!python/tuple [valueA, valueD, valueH, valueB] : 0.6266666666666667, ? !!python/tuple [valueA, valueD, valueH,
+      valueC] : 0.12166666666666667, ? !!python/tuple [valueA, valueD, valueI, valueA] : 0.36333333333333334,
+    ? !!python/tuple [valueA, valueD, valueI, valueB] : 0.8291666666666667, ? !!python/tuple [valueA, valueD, valueI,
+      valueC] : 0.3566666666666667, ? !!python/tuple [valueA, valueD, valueJ, valueA] : 0.09416666666666666,
+    ? !!python/tuple [valueA, valueD, valueJ, valueB] : 0.6, ? !!python/tuple [valueA, valueD, valueJ, valueC] : 0.08416666666666667,
+    ? !!python/tuple [valueA, valueD, valueK, valueA] : 0.09833333333333333, ? !!python/tuple [valueA, valueD, valueK,
+      valueB] : 0.6041666666666666, ? !!python/tuple [valueA, valueD, valueK, valueC] : 0.09083333333333334,
+    ? !!python/tuple [valueA, valueD, valueL, valueA] : 0.1725, ? !!python/tuple [valueA, valueD, valueL, valueB]
+    : 0.6708333333333333, ? !!python/tuple [valueA, valueD, valueL, valueC] : 0.16833333333333333,
+    ? !!python/tuple [valueA, valueD, valueM, valueA] : 0.07416666666666667, ? !!python/tuple [valueA, valueD, valueM,
+      valueB] : 0.5825, ? !!python/tuple [valueA, valueD, valueM, valueC] : 0.06416666666666666,
+    ? !!python/tuple [valueA, valueD, valueN, valueA] : 0.2075, ? !!python/tuple [valueA, valueD, valueN, valueB]
+    : 0.7183333333333334, ? !!python/tuple [valueA, valueD, valueN, valueC] : 0.20083333333333334,
+    ? !!python/tuple [valueA, valueD, valueO, valueA] : 0.08583333333333333, ? !!python/tuple [valueA, valueD, valueO,
+      valueB] : 0.59, ? !!python/tuple [valueA, valueD, valueO, valueC] : 0.07583333333333334, ? !!python/tuple [
+      valueA, valueD, valueP, valueA] : 0.405, ? !!python/tuple [valueA, valueD, valueP, valueB]
+    : 0.8525, ? !!python/tuple [valueA, valueD, valueP, valueC] : 0.4025, ? !!python/tuple [valueA, valueD, valueQ,
+      valueA] : 0.1475, ? !!python/tuple [valueA, valueD, valueQ, valueB] : 0.6433333333333333, ? !!python/tuple [
+      valueA, valueD, valueQ, valueC] : 0.14083333333333334, ? !!python/tuple [valueA, valueD, valueR,
+      valueA] : 0.34833333333333333, ? !!python/tuple [valueA, valueD, valueR, valueB] : 0.8208333333333333,
+    ? !!python/tuple [valueA, valueD, valueR, valueC] : 0.3425, ? !!python/tuple [valueA, valueD, valueS, valueA]
+    : 0.37666666666666665, ? !!python/tuple [valueA, valueD, valueS, valueB] : 0.8375, ? !!python/tuple [valueA,
+      valueD, valueS, valueC] : 0.37083333333333335, ? !!python/tuple [valueA, valueD, valueT, valueA]
+    : 0.6908333333333333, ? !!python/tuple [valueA, valueD, valueT, valueB] : 0.9658333333333333,
+    ? !!python/tuple [valueA, valueD, valueT, valueC] : 0.6833333333333333, ? !!python/tuple [valueA, valueE, valueA,
+      valueA] : 0.145, ? !!python/tuple [valueA, valueE, valueA, valueB] : 0.6391666666666667, ? !!python/tuple [
+      valueA, valueE, valueA, valueC] : 0.13833333333333334, ? !!python/tuple [valueA, valueE, valueB,
+      valueA] : 0.2783333333333333, ? !!python/tuple [valueA, valueE, valueB, valueB] : 0.765, ? !!python/tuple [
+      valueA, valueE, valueB, valueC] : 0.2725, ? !!python/tuple [valueA, valueE, valueC, valueA]
+    : 0.33, ? !!python/tuple [valueA, valueE, valueC, valueB] : 0.805, ? !!python/tuple [valueA, valueE, valueC,
+      valueC] : 0.325, ? !!python/tuple [valueA, valueE, valueD, valueA] : 0.21916666666666668, ? !!python/tuple [
+      valueA, valueE, valueD, valueB] : 0.7266666666666667, ? !!python/tuple [valueA, valueE, valueD,
+      valueC] : 0.21, ? !!python/tuple [valueA, valueE, valueE, valueA] : 0.6791666666666667, ? !!python/tuple [
+      valueA, valueE, valueE, valueB] : 0.9608333333333333, ? !!python/tuple [valueA, valueE, valueE,
+      valueC] : 0.6741666666666667, ? !!python/tuple [valueA, valueE, valueF, valueA] : 0.12916666666666668,
+    ? !!python/tuple [valueA, valueE, valueF, valueB] : 0.625, ? !!python/tuple [valueA, valueE, valueF, valueC]
+    : 0.12, ? !!python/tuple [valueA, valueE, valueG, valueA] : 0.14583333333333334, ? !!python/tuple [valueA, valueE,
+      valueG, valueB] : 0.64, ? !!python/tuple [valueA, valueE, valueG, valueC] : 0.13916666666666666,
+    ? !!python/tuple [valueA, valueE, valueH, valueA] : 0.14833333333333334, ? !!python/tuple [valueA, valueE, valueH,
+      valueB] : 0.645, ? !!python/tuple [valueA, valueE, valueH, valueC] : 0.14416666666666667, ? !!python/tuple [
+      valueA, valueE, valueI, valueA] : 0.38083333333333336, ? !!python/tuple [valueA, valueE, valueI,
+      valueB] : 0.8391666666666666, ? !!python/tuple [valueA, valueE, valueI, valueC] : 0.375, ? !!python/tuple [
+      valueA, valueE, valueJ, valueA] : 0.1225, ? !!python/tuple [valueA, valueE, valueJ, valueB]
+    : 0.6183333333333333, ? !!python/tuple [valueA, valueE, valueJ, valueC] : 0.11, ? !!python/tuple [valueA, valueE,
+      valueK, valueA] : 0.13, ? !!python/tuple [valueA, valueE, valueK, valueB] : 0.6258333333333334,
+    ? !!python/tuple [valueA, valueE, valueK, valueC] : 0.12083333333333333, ? !!python/tuple [valueA, valueE, valueL,
+      valueA] : 0.18, ? !!python/tuple [valueA, valueE, valueL, valueB] : 0.6858333333333333, ? !!python/tuple [
+      valueA, valueE, valueL, valueC] : 0.17583333333333334, ? !!python/tuple [valueA, valueE, valueM,
+      valueA] : 0.1025, ? !!python/tuple [valueA, valueE, valueM, valueB] : 0.6075, ? !!python/tuple [valueA, valueE,
+      valueM, valueC] : 0.09583333333333334, ? !!python/tuple [valueA, valueE, valueN, valueA] : 0.23333333333333334,
+    ? !!python/tuple [valueA, valueE, valueN, valueB] : 0.7358333333333333, ? !!python/tuple [valueA, valueE, valueN,
+      valueC] : 0.22333333333333333, ? !!python/tuple [valueA, valueE, valueO, valueA] : 0.11333333333333333,
+    ? !!python/tuple [valueA, valueE, valueO, valueB] : 0.6125, ? !!python/tuple [valueA, valueE, valueO, valueC]
+    : 0.10333333333333333, ? !!python/tuple [valueA, valueE, valueP, valueA] : 0.4116666666666667,
+    ? !!python/tuple [valueA, valueE, valueP, valueB] : 0.8558333333333333, ? !!python/tuple [valueA, valueE, valueP,
+      valueC] : 0.4091666666666667, ? !!python/tuple [valueA, valueE, valueQ, valueA] : 0.16, ? !!python/tuple [
+      valueA, valueE, valueQ, valueB] : 0.6591666666666667, ? !!python/tuple [valueA, valueE, valueQ,
+      valueC] : 0.15583333333333332, ? !!python/tuple [valueA, valueE, valueR, valueA] : 0.36666666666666664,
+    ? !!python/tuple [valueA, valueE, valueR, valueB] : 0.8316666666666667, ? !!python/tuple [valueA, valueE, valueR,
+      valueC] : 0.36, ? !!python/tuple [valueA, valueE, valueS, valueA] : 0.3925, ? !!python/tuple [valueA, valueE,
+      valueS, valueB] : 0.8458333333333333, ? !!python/tuple [valueA, valueE, valueS, valueC] : 0.3883333333333333,
+    ? !!python/tuple [valueA, valueE, valueT, valueA] : 0.7058333333333333, ? !!python/tuple [valueA, valueE, valueT,
+      valueB] : 0.9708333333333333, ? !!python/tuple [valueA, valueE, valueT, valueC] : 0.7016666666666667,
+    ? !!python/tuple [valueB, valueA, valueA, valueA] : 0.45666666666666667, ? !!python/tuple [valueB, valueA, valueA,
+      valueB] : 0.8758333333333334, ? !!python/tuple [valueB, valueA, valueA, valueC] : 0.44916666666666666,
+    ? !!python/tuple [valueB, valueA, valueB, valueA] : 0.5883333333333334, ? !!python/tuple [valueB, valueA, valueB,
+      valueB] : 0.9408333333333333, ? !!python/tuple [valueB, valueA, valueB, valueC] : 0.5816666666666667,
+    ? !!python/tuple [valueB, valueA, valueC, valueA] : 0.6483333333333333, ? !!python/tuple [valueB, valueA, valueC,
+      valueB] : 0.9533333333333334, ? !!python/tuple [valueB, valueA, valueC, valueC] : 0.6441666666666667,
+    ? !!python/tuple [valueB, valueA, valueD, valueA] : 0.5475, ? !!python/tuple [valueB, valueA, valueD, valueB]
+    : 0.93, ? !!python/tuple [valueB, valueA, valueD, valueC] : 0.5416666666666666, ? !!python/tuple [valueB, valueA,
+      valueE, valueA] : 0.9083333333333333, ? !!python/tuple [valueB, valueA, valueE, valueB] : 0.9925,
+    ? !!python/tuple [valueB, valueA, valueE, valueC] : 0.9058333333333334, ? !!python/tuple [valueB, valueA, valueF,
+      valueA] : 0.4375, ? !!python/tuple [valueB, valueA, valueF, valueB] : 0.8666666666666667, ? !!python/tuple [
+      valueB, valueA, valueF, valueC] : 0.4275, ? !!python/tuple [valueB, valueA, valueG, valueA]
+    : 0.4575, ? !!python/tuple [valueB, valueA, valueG, valueB] : 0.8766666666666667, ? !!python/tuple [valueB,
+      valueA, valueG, valueC] : 0.45, ? !!python/tuple [valueB, valueA, valueH, valueA] : 0.4658333333333333,
+    ? !!python/tuple [valueB, valueA, valueH, valueB] : 0.88, ? !!python/tuple [valueB, valueA, valueH, valueC]
+    : 0.45416666666666666, ? !!python/tuple [valueB, valueA, valueI, valueA] : 0.6975, ? !!python/tuple [valueB,
+      valueA, valueI, valueB] : 0.9683333333333334, ? !!python/tuple [valueB, valueA, valueI, valueC]
+    : 0.6933333333333334, ? !!python/tuple [valueB, valueA, valueJ, valueA] : 0.43, ? !!python/tuple [valueB, valueA,
+      valueJ, valueB] : 0.8625, ? !!python/tuple [valueB, valueA, valueJ, valueC] : 0.4216666666666667,
+    ? !!python/tuple [valueB, valueA, valueK, valueA] : 0.43833333333333335, ? !!python/tuple [valueB, valueA, valueK,
+      valueB] : 0.8675, ? !!python/tuple [valueB, valueA, valueK, valueC] : 0.42833333333333334,
+    ? !!python/tuple [valueB, valueA, valueL, valueA] : 0.5175, ? !!python/tuple [valueB, valueA, valueL, valueB]
+    : 0.9125, ? !!python/tuple [valueB, valueA, valueL, valueC] : 0.5141666666666667, ? !!python/tuple [valueB,
+      valueA, valueM, valueA] : 0.4166666666666667, ? !!python/tuple [valueB, valueA, valueM, valueB]
+    : 0.8575, ? !!python/tuple [valueB, valueA, valueM, valueC] : 0.41333333333333333, ? !!python/tuple [valueB,
+      valueA, valueN, valueA] : 0.5608333333333333, ? !!python/tuple [valueB, valueA, valueN, valueB]
+    : 0.935, ? !!python/tuple [valueB, valueA, valueN, valueC] : 0.5516666666666666, ? !!python/tuple [valueB, valueA,
+      valueO, valueA] : 0.4225, ? !!python/tuple [valueB, valueA, valueO, valueB] : 0.86, ? !!python/tuple [valueB,
+      valueA, valueO, valueC] : 0.4175, ? !!python/tuple [valueB, valueA, valueP, valueA] : 0.7625,
+    ? !!python/tuple [valueB, valueA, valueP, valueB] : 0.98, ? !!python/tuple [valueB, valueA, valueP, valueC]
+    : 0.7591666666666667, ? !!python/tuple [valueB, valueA, valueQ, valueA] : 0.49166666666666664,
+    ? !!python/tuple [valueB, valueA, valueQ, valueB] : 0.8933333333333333, ? !!python/tuple [valueB, valueA, valueQ,
+      valueC] : 0.48333333333333334, ? !!python/tuple [valueB, valueA, valueR, valueA] : 0.6825,
+    ? !!python/tuple [valueB, valueA, valueR, valueB] : 0.9633333333333334, ? !!python/tuple [valueB, valueA, valueR,
+      valueC] : 0.6775, ? !!python/tuple [valueB, valueA, valueS, valueA] : 0.71, ? !!python/tuple [valueB, valueA,
+      valueS, valueB] : 0.9725, ? !!python/tuple [valueB, valueA, valueS, valueC] : 0.7041666666666667,
+    ? !!python/tuple [valueB, valueA, valueT, valueA] : 0.9225, ? !!python/tuple [valueB, valueA, valueT, valueB]
+    : 0.9958333333333333, ? !!python/tuple [valueB, valueA, valueT, valueC] : 0.9191666666666667,
+    ? !!python/tuple [valueB, valueB, valueA, valueA] : 0.465, ? !!python/tuple [valueB, valueB, valueA, valueB]
+    : 0.8791666666666667, ? !!python/tuple [valueB, valueB, valueA, valueC] : 0.4533333333333333,
+    ? !!python/tuple [valueB, valueB, valueB, valueA] : 0.5941666666666666, ? !!python/tuple [valueB, valueB, valueB,
+      valueB] : 0.9425, ? !!python/tuple [valueB, valueB, valueB, valueC] : 0.5866666666666667, ? !!python/tuple [
+      valueB, valueB, valueC, valueA] : 0.6525, ? !!python/tuple [valueB, valueB, valueC, valueB]
+    : 0.9541666666666667, ? !!python/tuple [valueB, valueB, valueC, valueC] : 0.6475, ? !!python/tuple [valueB,
+      valueB, valueD, valueA] : 0.5525, ? !!python/tuple [valueB, valueB, valueD, valueB] : 0.9316666666666666,
+    ? !!python/tuple [valueB, valueB, valueD, valueC] : 0.5466666666666666, ? !!python/tuple [valueB, valueB, valueE,
+      valueA] : 0.9108333333333334, ? !!python/tuple [valueB, valueB, valueE, valueB] : 0.9933333333333333,
+    ? !!python/tuple [valueB, valueB, valueE, valueC] : 0.9075, ? !!python/tuple [valueB, valueB, valueF, valueA]
+    : 0.4425, ? !!python/tuple [valueB, valueB, valueF, valueB] : 0.8691666666666666, ? !!python/tuple [valueB,
+      valueB, valueF, valueC] : 0.4325, ? !!python/tuple [valueB, valueB, valueG, valueA] : 0.4666666666666667,
+    ? !!python/tuple [valueB, valueB, valueG, valueB] : 0.8808333333333334, ? !!python/tuple [valueB, valueB, valueG,
+      valueC] : 0.455, ? !!python/tuple [valueB, valueB, valueH, valueA] : 0.4741666666666667, ? !!python/tuple [
+      valueB, valueB, valueH, valueB] : 0.8841666666666667, ? !!python/tuple [valueB, valueB, valueH,
+      valueC] : 0.4608333333333333, ? !!python/tuple [valueB, valueB, valueI, valueA] : 0.7008333333333333,
+    ? !!python/tuple [valueB, valueB, valueI, valueB] : 0.9691666666666666, ? !!python/tuple [valueB, valueB, valueI,
+      valueC] : 0.6958333333333333, ? !!python/tuple [valueB, valueB, valueJ, valueA] : 0.435, ? !!python/tuple [
+      valueB, valueB, valueJ, valueB] : 0.8641666666666666, ? !!python/tuple [valueB, valueB, valueJ,
+      valueC] : 0.425, ? !!python/tuple [valueB, valueB, valueK, valueA] : 0.44333333333333336, ? !!python/tuple [
+      valueB, valueB, valueK, valueB] : 0.87, ? !!python/tuple [valueB, valueB, valueK, valueC] : 0.43333333333333335,
+    ? !!python/tuple [valueB, valueB, valueL, valueA] : 0.52, ? !!python/tuple [valueB, valueB, valueL, valueB]
+    : 0.9141666666666667, ? !!python/tuple [valueB, valueB, valueL, valueC] : 0.5158333333333334,
+    ? !!python/tuple [valueB, valueB, valueM, valueA] : 0.42, ? !!python/tuple [valueB, valueB, valueM, valueB]
+    : 0.8591666666666666, ? !!python/tuple [valueB, valueB, valueM, valueC] : 0.41583333333333333,
+    ? !!python/tuple [valueB, valueB, valueN, valueA] : 0.565, ? !!python/tuple [valueB, valueB, valueN, valueB]
+    : 0.9366666666666666, ? !!python/tuple [valueB, valueB, valueN, valueC] : 0.5566666666666666,
+    ? !!python/tuple [valueB, valueB, valueO, valueA] : 0.42916666666666664, ? !!python/tuple [valueB, valueB, valueO,
+      valueB] : 0.8616666666666667, ? !!python/tuple [valueB, valueB, valueO, valueC] : 0.42083333333333334,
+    ? !!python/tuple [valueB, valueB, valueP, valueA] : 0.7675, ? !!python/tuple [valueB, valueB, valueP, valueB]
+    : 0.9808333333333333, ? !!python/tuple [valueB, valueB, valueP, valueC] : 0.7616666666666667,
+    ? !!python/tuple [valueB, valueB, valueQ, valueA] : 0.49666666666666665, ? !!python/tuple [valueB, valueB, valueQ,
+      valueB] : 0.8958333333333334, ? !!python/tuple [valueB, valueB, valueQ, valueC] : 0.4875, ? !!python/tuple [
+      valueB, valueB, valueR, valueA] : 0.6891666666666667, ? !!python/tuple [valueB, valueB, valueR,
+      valueB] : 0.965, ? !!python/tuple [valueB, valueB, valueR, valueC] : 0.6808333333333333, ? !!python/tuple [
+      valueB, valueB, valueS, valueA] : 0.715, ? !!python/tuple [valueB, valueB, valueS, valueB]
+    : 0.9733333333333334, ? !!python/tuple [valueB, valueB, valueS, valueC] : 0.7066666666666667,
+    ? !!python/tuple [valueB, valueB, valueT, valueA] : 0.9241666666666667, ? !!python/tuple [valueB, valueB, valueT,
+      valueB] : 0.9966666666666667, ? !!python/tuple [valueB, valueB, valueT, valueC] : 0.92, ? !!python/tuple [
+      valueB, valueC, valueA, valueA] : 0.5091666666666667, ? !!python/tuple [valueB, valueC, valueA,
+      valueB] : 0.9033333333333333, ? !!python/tuple [valueB, valueC, valueA, valueC] : 0.505, ? !!python/tuple [
+      valueB, valueC, valueB, valueA] : 0.6341666666666667, ? !!python/tuple [valueB, valueC, valueB,
+      valueB] : 0.9491666666666667, ? !!python/tuple [valueB, valueC, valueB, valueC] : 0.6291666666666667,
+    ? !!python/tuple [valueB, valueC, valueC, valueA] : 0.68, ? !!python/tuple [valueB, valueC, valueC, valueB]
+    : 0.9616666666666667, ? !!python/tuple [valueB, valueC, valueC, valueC] : 0.675, ? !!python/tuple [valueB, valueC,
+      valueD, valueA] : 0.5925, ? !!python/tuple [valueB, valueC, valueD, valueB] : 0.9416666666666667,
+    ? !!python/tuple [valueB, valueC, valueD, valueC] : 0.5841666666666666, ? !!python/tuple [valueB, valueC, valueE,
+      valueA] : 0.9275, ? !!python/tuple [valueB, valueC, valueE, valueB] : 0.9983333333333333, ? !!python/tuple [
+      valueB, valueC, valueE, valueC] : 0.925, ? !!python/tuple [valueB, valueC, valueF, valueA]
+    : 0.4975, ? !!python/tuple [valueB, valueC, valueF, valueB] : 0.8966666666666666, ? !!python/tuple [valueB,
+      valueC, valueF, valueC] : 0.48833333333333334, ? !!python/tuple [valueB, valueC, valueG, valueA]
+    : 0.51, ? !!python/tuple [valueB, valueC, valueG, valueB] : 0.9041666666666667, ? !!python/tuple [valueB, valueC,
+      valueG, valueC] : 0.5058333333333334, ? !!python/tuple [valueB, valueC, valueH, valueA] : 0.5125,
+    ? !!python/tuple [valueB, valueC, valueH, valueB] : 0.9066666666666666, ? !!python/tuple [valueB, valueC, valueH,
+      valueC] : 0.5075, ? !!python/tuple [valueB, valueC, valueI, valueA] : 0.735, ? !!python/tuple [valueB, valueC,
+      valueI, valueB] : 0.9775, ? !!python/tuple [valueB, valueC, valueI, valueC] : 0.7308333333333333,
+    ? !!python/tuple [valueB, valueC, valueJ, valueA] : 0.49, ? !!python/tuple [valueB, valueC, valueJ, valueB]
+    : 0.8925, ? !!python/tuple [valueB, valueC, valueJ, valueC] : 0.4825, ? !!python/tuple [valueB, valueC, valueK,
+      valueA] : 0.49833333333333335, ? !!python/tuple [valueB, valueC, valueK, valueB] : 0.8975,
+    ? !!python/tuple [valueB, valueC, valueK, valueC] : 0.4891666666666667, ? !!python/tuple [valueB, valueC, valueL,
+      valueA] : 0.5433333333333333, ? !!python/tuple [valueB, valueC, valueL, valueB] : 0.9283333333333333,
+    ? !!python/tuple [valueB, valueC, valueL, valueC] : 0.5375, ? !!python/tuple [valueB, valueC, valueM, valueA]
+    : 0.4725, ? !!python/tuple [valueB, valueC, valueM, valueB] : 0.8825, ? !!python/tuple [valueB, valueC, valueM,
+      valueC] : 0.45916666666666667, ? !!python/tuple [valueB, valueC, valueN, valueA] : 0.6058333333333333,
+    ? !!python/tuple [valueB, valueC, valueN, valueB] : 0.945, ? !!python/tuple [valueB, valueC, valueN, valueC]
+    : 0.5991666666666666, ? !!python/tuple [valueB, valueC, valueO, valueA] : 0.4841666666666667,
+    ? !!python/tuple [valueB, valueC, valueO, valueB] : 0.8908333333333334, ? !!python/tuple [valueB, valueC, valueO,
+      valueC] : 0.475, ? !!python/tuple [valueB, valueC, valueP, valueA] : 0.7958333333333333, ? !!python/tuple [
+      valueB, valueC, valueP, valueB] : 0.9858333333333333, ? !!python/tuple [valueB, valueC, valueP,
+      valueC] : 0.7908333333333334, ? !!python/tuple [valueB, valueC, valueQ, valueA] : 0.5216666666666666,
+    ? !!python/tuple [valueB, valueC, valueQ, valueB] : 0.915, ? !!python/tuple [valueB, valueC, valueQ, valueC]
+    : 0.5183333333333333, ? !!python/tuple [valueB, valueC, valueR, valueA] : 0.7225, ? !!python/tuple [valueB,
+      valueC, valueR, valueB] : 0.9758333333333333, ? !!python/tuple [valueB, valueC, valueR, valueC]
+    : 0.7158333333333333, ? !!python/tuple [valueB, valueC, valueS, valueA] : 0.7525, ? !!python/tuple [valueB,
+      valueC, valueS, valueB] : 0.9791666666666666, ? !!python/tuple [valueB, valueC, valueS, valueC]
+    : 0.745, ? !!python/tuple [valueB, valueC, valueT, valueA] : 0.9383333333333334, ? !!python/tuple [valueB, valueC,
+      valueT, valueB] : 1.0, ? !!python/tuple [valueB, valueC, valueT, valueC] : 0.9358333333333333,
+    ? !!python/tuple [valueB, valueD, valueA, valueA] : 0.47583333333333333, ? !!python/tuple [valueB, valueD, valueA,
+      valueB] : 0.885, ? !!python/tuple [valueB, valueD, valueA, valueC] : 0.4633333333333333, ? !!python/tuple [
+      valueB, valueD, valueB, valueA] : 0.6016666666666667, ? !!python/tuple [valueB, valueD, valueB,
+      valueB] : 0.9433333333333334, ? !!python/tuple [valueB, valueD, valueB, valueC] : 0.5933333333333334,
+    ? !!python/tuple [valueB, valueD, valueC, valueA] : 0.6575, ? !!python/tuple [valueB, valueD, valueC, valueB]
+    : 0.955, ? !!python/tuple [valueB, valueD, valueC, valueC] : 0.6491666666666667, ? !!python/tuple [valueB, valueD,
+      valueD, valueA] : 0.5583333333333333, ? !!python/tuple [valueB, valueD, valueD, valueB] : 0.9341666666666667,
+    ? !!python/tuple [valueB, valueD, valueD, valueC] : 0.5508333333333333, ? !!python/tuple [valueB, valueD, valueE,
+      valueA] : 0.9133333333333333, ? !!python/tuple [valueB, valueD, valueE, valueB] : 0.9941666666666666,
+    ? !!python/tuple [valueB, valueD, valueE, valueC] : 0.91, ? !!python/tuple [valueB, valueD, valueF, valueA]
+    : 0.4475, ? !!python/tuple [valueB, valueD, valueF, valueB] : 0.8725, ? !!python/tuple [valueB, valueD, valueF,
+      valueC] : 0.44, ? !!python/tuple [valueB, valueD, valueG, valueA] : 0.4766666666666667, ? !!python/tuple [
+      valueB, valueD, valueG, valueB] : 0.8858333333333334, ? !!python/tuple [valueB, valueD, valueG,
+      valueC] : 0.46416666666666667, ? !!python/tuple [valueB, valueD, valueH, valueA] : 0.48083333333333333,
+    ? !!python/tuple [valueB, valueD, valueH, valueB] : 0.8891666666666667, ? !!python/tuple [valueB, valueD, valueH,
+      valueC] : 0.47, ? !!python/tuple [valueB, valueD, valueI, valueA] : 0.705, ? !!python/tuple [valueB, valueD,
+      valueI, valueB] : 0.97, ? !!python/tuple [valueB, valueD, valueI, valueC] : 0.6991666666666667,
+    ? !!python/tuple [valueB, valueD, valueJ, valueA] : 0.44416666666666665, ? !!python/tuple [valueB, valueD, valueJ,
+      valueB] : 0.8708333333333333, ? !!python/tuple [valueB, valueD, valueJ, valueC] : 0.43416666666666665,
+    ? !!python/tuple [valueB, valueD, valueK, valueA] : 0.4483333333333333, ? !!python/tuple [valueB, valueD, valueK,
+      valueB] : 0.8733333333333333, ? !!python/tuple [valueB, valueD, valueK, valueC] : 0.44083333333333335,
+    ? !!python/tuple [valueB, valueD, valueL, valueA] : 0.5225, ? !!python/tuple [valueB, valueD, valueL, valueB]
+    : 0.9158333333333334, ? !!python/tuple [valueB, valueD, valueL, valueC] : 0.5191666666666667,
+    ? !!python/tuple [valueB, valueD, valueM, valueA] : 0.4241666666666667, ? !!python/tuple [valueB, valueD, valueM,
+      valueB] : 0.8608333333333333, ? !!python/tuple [valueB, valueD, valueM, valueC] : 0.4191666666666667,
+    ? !!python/tuple [valueB, valueD, valueN, valueA] : 0.5691666666666667, ? !!python/tuple [valueB, valueD, valueN,
+      valueB] : 0.9375, ? !!python/tuple [valueB, valueD, valueN, valueC] : 0.5641666666666667, ? !!python/tuple [
+      valueB, valueD, valueO, valueA] : 0.43666666666666665, ? !!python/tuple [valueB, valueD, valueO,
+      valueB] : 0.8658333333333333, ? !!python/tuple [valueB, valueD, valueO, valueC] : 0.4266666666666667,
+    ? !!python/tuple [valueB, valueD, valueP, valueA] : 0.7725, ? !!python/tuple [valueB, valueD, valueP, valueB]
+    : 0.9816666666666667, ? !!python/tuple [valueB, valueD, valueP, valueC] : 0.7658333333333334,
+    ? !!python/tuple [valueB, valueD, valueQ, valueA] : 0.5025, ? !!python/tuple [valueB, valueD, valueQ, valueB]
+    : 0.9008333333333334, ? !!python/tuple [valueB, valueD, valueQ, valueC] : 0.495, ? !!python/tuple [valueB, valueD,
+      valueR, valueA] : 0.6941666666666667, ? !!python/tuple [valueB, valueD, valueR, valueB] : 0.9675,
+    ? !!python/tuple [valueB, valueD, valueR, valueC] : 0.6866666666666666, ? !!python/tuple [valueB, valueD, valueS,
+      valueA] : 0.7208333333333333, ? !!python/tuple [valueB, valueD, valueS, valueB] : 0.975, ? !!python/tuple [
+      valueB, valueD, valueS, valueC] : 0.7133333333333334, ? !!python/tuple [valueB, valueD, valueT,
+      valueA] : 0.9266666666666666, ? !!python/tuple [valueB, valueD, valueT, valueB] : 0.9975, ? !!python/tuple [
+      valueB, valueD, valueT, valueC] : 0.9233333333333333, ? !!python/tuple [valueB, valueE, valueA,
+      valueA] : 0.5008333333333334, ? !!python/tuple [valueB, valueE, valueA, valueB] : 0.8991666666666667,
+    ? !!python/tuple [valueB, valueE, valueA, valueC] : 0.4925, ? !!python/tuple [valueB, valueE, valueB, valueA]
+    : 0.6241666666666666, ? !!python/tuple [valueB, valueE, valueB, valueB] : 0.9475, ? !!python/tuple [valueB,
+      valueE, valueB, valueC] : 0.6166666666666667, ? !!python/tuple [valueB, valueE, valueC, valueA]
+    : 0.6733333333333333, ? !!python/tuple [valueB, valueE, valueC, valueB] : 0.96, ? !!python/tuple [valueB, valueE,
+      valueC, valueC] : 0.6683333333333333, ? !!python/tuple [valueB, valueE, valueD, valueA] : 0.5766666666666667,
+    ? !!python/tuple [valueB, valueE, valueD, valueB] : 0.9391666666666667, ? !!python/tuple [valueB, valueE, valueD,
+      valueC] : 0.57, ? !!python/tuple [valueB, valueE, valueE, valueA] : 0.9208333333333333, ? !!python/tuple [
+      valueB, valueE, valueE, valueB] : 0.995, ? !!python/tuple [valueB, valueE, valueE, valueC]
+    : 0.9175, ? !!python/tuple [valueB, valueE, valueF, valueA] : 0.4791666666666667, ? !!python/tuple [valueB,
+      valueE, valueF, valueB] : 0.8875, ? !!python/tuple [valueB, valueE, valueF, valueC] : 0.4683333333333333,
+    ? !!python/tuple [valueB, valueE, valueG, valueA] : 0.5016666666666667, ? !!python/tuple [valueB, valueE, valueG,
+      valueB] : 0.9, ? !!python/tuple [valueB, valueE, valueG, valueC] : 0.49333333333333335, ? !!python/tuple [
+      valueB, valueE, valueH, valueA] : 0.5033333333333333, ? !!python/tuple [valueB, valueE, valueH,
+      valueB] : 0.9016666666666666, ? !!python/tuple [valueB, valueE, valueH, valueC] : 0.49916666666666665,
+    ? !!python/tuple [valueB, valueE, valueI, valueA] : 0.7241666666666666, ? !!python/tuple [valueB, valueE, valueI,
+      valueB] : 0.9766666666666667, ? !!python/tuple [valueB, valueE, valueI, valueC] : 0.7175, ? !!python/tuple [
+      valueB, valueE, valueJ, valueA] : 0.4716666666666667, ? !!python/tuple [valueB, valueE, valueJ,
+      valueB] : 0.8816666666666667, ? !!python/tuple [valueB, valueE, valueJ, valueC] : 0.4583333333333333,
+    ? !!python/tuple [valueB, valueE, valueK, valueA] : 0.48, ? !!python/tuple [valueB, valueE, valueK, valueB]
+    : 0.8883333333333333, ? !!python/tuple [valueB, valueE, valueK, valueC] : 0.4691666666666667,
+    ? !!python/tuple [valueB, valueE, valueL, valueA] : 0.5333333333333333, ? !!python/tuple [valueB, valueE, valueL,
+      valueB] : 0.9258333333333333, ? !!python/tuple [valueB, valueE, valueL, valueC] : 0.5291666666666667,
+    ? !!python/tuple [valueB, valueE, valueM, valueA] : 0.4508333333333333, ? !!python/tuple [valueB, valueE, valueM,
+      valueB] : 0.8741666666666666, ? !!python/tuple [valueB, valueE, valueM, valueC] : 0.445, ? !!python/tuple [
+      valueB, valueE, valueN, valueA] : 0.5875, ? !!python/tuple [valueB, valueE, valueN, valueB]
+    : 0.94, ? !!python/tuple [valueB, valueE, valueN, valueC] : 0.58, ? !!python/tuple [valueB, valueE, valueO,
+      valueA] : 0.46166666666666667, ? !!python/tuple [valueB, valueE, valueO, valueB] : 0.8775,
+    ? !!python/tuple [valueB, valueE, valueO, valueC] : 0.45166666666666666, ? !!python/tuple [valueB, valueE, valueP,
+      valueA] : 0.7841666666666667, ? !!python/tuple [valueB, valueE, valueP, valueB] : 0.9825, ? !!python/tuple [
+      valueB, valueE, valueP, valueC] : 0.7791666666666667, ? !!python/tuple [valueB, valueE, valueQ,
+      valueA] : 0.515, ? !!python/tuple [valueB, valueE, valueQ, valueB] : 0.9091666666666667, ? !!python/tuple [
+      valueB, valueE, valueQ, valueC] : 0.5116666666666667, ? !!python/tuple [valueB, valueE, valueR,
+      valueA] : 0.7075, ? !!python/tuple [valueB, valueE, valueR, valueB] : 0.9716666666666667, ? !!python/tuple [
+      valueB, valueE, valueR, valueC] : 0.7025, ? !!python/tuple [valueB, valueE, valueS, valueA]
+    : 0.7391666666666666, ? !!python/tuple [valueB, valueE, valueS, valueB] : 0.9783333333333334,
+    ? !!python/tuple [valueB, valueE, valueS, valueC] : 0.7316666666666667, ? !!python/tuple [valueB, valueE, valueT,
+      valueA] : 0.9325, ? !!python/tuple [valueB, valueE, valueT, valueB] : 0.9991666666666666, ? !!python/tuple [
+      valueB, valueE, valueT, valueC] : 0.9308333333333333, ? !!python/tuple [valueC, valueA, valueA,
+      valueA] : 0.0325, ? !!python/tuple [valueC, valueA, valueA, valueB] : 0.5491666666666667, ? !!python/tuple [
+      valueC, valueA, valueA, valueC] : 0.02666666666666667, ? !!python/tuple [valueC, valueA, valueB,
+      valueA] : 0.18166666666666667, ? !!python/tuple [valueC, valueA, valueB, valueB] : 0.6883333333333334,
+    ? !!python/tuple [valueC, valueA, valueB, valueC] : 0.1775, ? !!python/tuple [valueC, valueA, valueC, valueA]
+    : 0.23833333333333334, ? !!python/tuple [valueC, valueA, valueC, valueB] : 0.74, ? !!python/tuple [valueC, valueA,
+      valueC, valueC] : 0.22916666666666666, ? !!python/tuple [valueC, valueA, valueD, valueA] : 0.15833333333333333,
+    ? !!python/tuple [valueC, valueA, valueD, valueB] : 0.6558333333333334, ? !!python/tuple [valueC, valueA, valueD,
+      valueC] : 0.1525, ? !!python/tuple [valueC, valueA, valueE, valueA] : 0.605, ? !!python/tuple [valueC, valueA,
+      valueE, valueB] : 0.9441666666666667, ? !!python/tuple [valueC, valueA, valueE, valueC] : 0.5975,
+    ? !!python/tuple [valueC, valueA, valueF, valueA] : 0.018333333333333333, ? !!python/tuple [valueC, valueA,
+      valueF, valueB] : 0.5358333333333334, ? !!python/tuple [valueC, valueA, valueF, valueC] : 0.010833333333333334,
+    ? !!python/tuple [valueC, valueA, valueG, valueA] : 0.03333333333333333, ? !!python/tuple [valueC, valueA, valueG,
+      valueB] : 0.55, ? !!python/tuple [valueC, valueA, valueG, valueC] : 0.0275, ? !!python/tuple [valueC, valueA,
+      valueH, valueA] : 0.04, ? !!python/tuple [valueC, valueA, valueH, valueB] : 0.555, ? !!python/tuple [valueC,
+      valueA, valueH, valueC] : 0.030833333333333334, ? !!python/tuple [valueC, valueA, valueI, valueA]
+    : 0.31166666666666665, ? !!python/tuple [valueC, valueA, valueI, valueB] : 0.79, ? !!python/tuple [valueC, valueA,
+      valueI, valueC] : 0.30416666666666664, ? !!python/tuple [valueC, valueA, valueJ, valueA] : 0.013333333333333334,
+    ? !!python/tuple [valueC, valueA, valueJ, valueB] : 0.5325, ? !!python/tuple [valueC, valueA, valueJ, valueC]
+    : 0.006666666666666667, ? !!python/tuple [valueC, valueA, valueK, valueA] : 0.019166666666666665,
+    ? !!python/tuple [valueC, valueA, valueK, valueB] : 0.5366666666666666, ? !!python/tuple [valueC, valueA, valueK,
+      valueC] : 0.011666666666666667, ? !!python/tuple [valueC, valueA, valueL, valueA] : 0.10916666666666666,
+    ? !!python/tuple [valueC, valueA, valueL, valueB] : 0.6116666666666667, ? !!python/tuple [valueC, valueA, valueL,
+      valueC] : 0.10083333333333333, ? !!python/tuple [valueC, valueA, valueM, valueA] : 0.0025,
+    ? !!python/tuple [valueC, valueA, valueM, valueB] : 0.525, ? !!python/tuple [valueC, valueA, valueM, valueC]
+    : 0.0008333333333333334, ? !!python/tuple [valueC, valueA, valueN, valueA] : 0.1675, ? !!python/tuple [valueC,
+      valueA, valueN, valueB] : 0.665, ? !!python/tuple [valueC, valueA, valueN, valueC] : 0.16166666666666665,
+    ? !!python/tuple [valueC, valueA, valueO, valueA] : 0.0075, ? !!python/tuple [valueC, valueA, valueO, valueB]
+    : 0.53, ? !!python/tuple [valueC, valueA, valueO, valueC] : 0.0033333333333333335, ? !!python/tuple [valueC,
+      valueA, valueP, valueA] : 0.3675, ? !!python/tuple [valueC, valueA, valueP, valueB] : 0.8325,
+    ? !!python/tuple [valueC, valueA, valueP, valueC] : 0.3616666666666667, ? !!python/tuple [valueC, valueA, valueQ,
+      valueA] : 0.059166666666666666, ? !!python/tuple [valueC, valueA, valueQ, valueB] : 0.5716666666666667,
+    ? !!python/tuple [valueC, valueA, valueQ, valueC] : 0.0525, ? !!python/tuple [valueC, valueA, valueR, valueA]
+    : 0.29583333333333334, ? !!python/tuple [valueC, valueA, valueR, valueB] : 0.7766666666666666,
+    ? !!python/tuple [valueC, valueA, valueR, valueC] : 0.29, ? !!python/tuple [valueC, valueA, valueS, valueA]
+    : 0.32416666666666666, ? !!python/tuple [valueC, valueA, valueS, valueB] : 0.8, ? !!python/tuple [valueC, valueA,
+      valueS, valueC] : 0.32, ? !!python/tuple [valueC, valueA, valueT, valueA] : 0.6366666666666667,
+    ? !!python/tuple [valueC, valueA, valueT, valueB] : 0.95, ? !!python/tuple [valueC, valueA, valueT, valueC]
+    : 0.63, ? !!python/tuple [valueC, valueB, valueA, valueA] : 0.03916666666666667, ? !!python/tuple [valueC, valueB,
+      valueA, valueB] : 0.5541666666666667, ? !!python/tuple [valueC, valueB, valueA, valueC] : 0.03,
+    ? !!python/tuple [valueC, valueB, valueB, valueA] : 0.18416666666666667, ? !!python/tuple [valueC, valueB, valueB,
+      valueB] : 0.6916666666666667, ? !!python/tuple [valueC, valueB, valueB, valueC] : 0.17916666666666667,
+    ? !!python/tuple [valueC, valueB, valueC, valueA] : 0.24666666666666667, ? !!python/tuple [valueC, valueB, valueC,
+      valueB] : 0.7433333333333333, ? !!python/tuple [valueC, valueB, valueC, valueC] : 0.2325, ? !!python/tuple [
+      valueC, valueB, valueD, valueA] : 0.1625, ? !!python/tuple [valueC, valueB, valueD, valueB]
+    : 0.66, ? !!python/tuple [valueC, valueB, valueD, valueC] : 0.15666666666666668, ? !!python/tuple [valueC, valueB,
+      valueE, valueA] : 0.6091666666666666, ? !!python/tuple [valueC, valueB, valueE, valueB] : 0.9458333333333333,
+    ? !!python/tuple [valueC, valueB, valueE, valueC] : 0.6025, ? !!python/tuple [valueC, valueB, valueF, valueA]
+    : 0.021666666666666667, ? !!python/tuple [valueC, valueB, valueF, valueB] : 0.5391666666666667,
+    ? !!python/tuple [valueC, valueB, valueF, valueC] : 0.014166666666666666, ? !!python/tuple [valueC, valueB,
+      valueG, valueA] : 0.04083333333333333, ? !!python/tuple [valueC, valueB, valueG, valueB] : 0.5558333333333333,
+    ? !!python/tuple [valueC, valueB, valueG, valueC] : 0.03166666666666667, ? !!python/tuple [valueC, valueB, valueH,
+      valueA] : 0.04583333333333333, ? !!python/tuple [valueC, valueB, valueH, valueB] : 0.5616666666666666,
+    ? !!python/tuple [valueC, valueB, valueH, valueC] : 0.035833333333333335, ? !!python/tuple [valueC, valueB,
+      valueI, valueA] : 0.315, ? !!python/tuple [valueC, valueB, valueI, valueB] : 0.7925, ? !!python/tuple [valueC,
+      valueB, valueI, valueC] : 0.30833333333333335, ? !!python/tuple [valueC, valueB, valueJ, valueA]
+    : 0.016666666666666666, ? !!python/tuple [valueC, valueB, valueJ, valueB] : 0.5341666666666667,
+    ? !!python/tuple [valueC, valueB, valueJ, valueC] : 0.009166666666666667, ? !!python/tuple [valueC, valueB,
+      valueK, valueA] : 0.0225, ? !!python/tuple [valueC, valueB, valueK, valueB] : 0.54, ? !!python/tuple [valueC,
+      valueB, valueK, valueC] : 0.015, ? !!python/tuple [valueC, valueB, valueL, valueA] : 0.11916666666666667,
+    ? !!python/tuple [valueC, valueB, valueL, valueB] : 0.6175, ? !!python/tuple [valueC, valueB, valueL, valueC]
+    : 0.10666666666666667, ? !!python/tuple [valueC, valueB, valueM, valueA] : 0.005, ? !!python/tuple [valueC,
+      valueB, valueM, valueB] : 0.5275, ? !!python/tuple [valueC, valueB, valueM, valueC] : 0.0016666666666666668,
+    ? !!python/tuple [valueC, valueB, valueN, valueA] : 0.17083333333333334, ? !!python/tuple [valueC, valueB, valueN,
+      valueB] : 0.6691666666666667, ? !!python/tuple [valueC, valueB, valueN, valueC] : 0.16416666666666666,
+    ? !!python/tuple [valueC, valueB, valueO, valueA] : 0.0125, ? !!python/tuple [valueC, valueB, valueO, valueB]
+    : 0.5316666666666666, ? !!python/tuple [valueC, valueB, valueO, valueC] : 0.005833333333333334,
+    ? !!python/tuple [valueC, valueB, valueP, valueA] : 0.37166666666666665, ? !!python/tuple [valueC, valueB, valueP,
+      valueB] : 0.8341666666666666, ? !!python/tuple [valueC, valueB, valueP, valueC] : 0.365, ? !!python/tuple [
+      valueC, valueB, valueQ, valueA] : 0.065, ? !!python/tuple [valueC, valueB, valueQ, valueB]
+    : 0.5733333333333334, ? !!python/tuple [valueC, valueB, valueQ, valueC] : 0.055, ? !!python/tuple [valueC, valueB,
+      valueR, valueA] : 0.3, ? !!python/tuple [valueC, valueB, valueR, valueB] : 0.78, ? !!python/tuple [valueC,
+      valueB, valueR, valueC] : 0.295, ? !!python/tuple [valueC, valueB, valueS, valueA] : 0.32666666666666666,
+    ? !!python/tuple [valueC, valueB, valueS, valueB] : 0.8016666666666666, ? !!python/tuple [valueC, valueB, valueS,
+      valueC] : 0.3225, ? !!python/tuple [valueC, valueB, valueT, valueA] : 0.6408333333333334, ? !!python/tuple [
+      valueC, valueB, valueT, valueB] : 0.9508333333333333, ? !!python/tuple [valueC, valueB, valueT,
+      valueC] : 0.6325, ? !!python/tuple [valueC, valueC, valueA, valueA] : 0.09, ? !!python/tuple [valueC, valueC,
+      valueA, valueB] : 0.595, ? !!python/tuple [valueC, valueC, valueA, valueC] : 0.08083333333333333,
+    ? !!python/tuple [valueC, valueC, valueB, valueA] : 0.21583333333333332, ? !!python/tuple [valueC, valueC, valueB,
+      valueB] : 0.7258333333333333, ? !!python/tuple [valueC, valueC, valueB, valueC] : 0.20666666666666667,
+    ? !!python/tuple [valueC, valueC, valueC, valueA] : 0.2941666666666667, ? !!python/tuple [valueC, valueC, valueC,
+      valueB] : 0.7758333333333334, ? !!python/tuple [valueC, valueC, valueC, valueC] : 0.28833333333333333,
+    ? !!python/tuple [valueC, valueC, valueD, valueA] : 0.1825, ? !!python/tuple [valueC, valueC, valueD, valueB]
+    : 0.69, ? !!python/tuple [valueC, valueC, valueD, valueC] : 0.17833333333333334, ? !!python/tuple [valueC, valueC,
+      valueE, valueA] : 0.6466666666666666, ? !!python/tuple [valueC, valueC, valueE, valueB] : 0.9525,
+    ? !!python/tuple [valueC, valueC, valueE, valueC] : 0.6416666666666667, ? !!python/tuple [valueC, valueC, valueF,
+      valueA] : 0.06583333333333333, ? !!python/tuple [valueC, valueC, valueF, valueB] : 0.5741666666666667,
+    ? !!python/tuple [valueC, valueC, valueF, valueC] : 0.05583333333333333, ? !!python/tuple [valueC, valueC, valueG,
+      valueA] : 0.09166666666666666, ? !!python/tuple [valueC, valueC, valueG, valueB] : 0.5958333333333333,
+    ? !!python/tuple [valueC, valueC, valueG, valueC] : 0.08166666666666667, ? !!python/tuple [valueC, valueC, valueH,
+      valueA] : 0.09666666666666666, ? !!python/tuple [valueC, valueC, valueH, valueB] : 0.6008333333333333,
+    ? !!python/tuple [valueC, valueC, valueH, valueC] : 0.08833333333333333, ? !!python/tuple [valueC, valueC, valueI,
+      valueA] : 0.3416666666666667, ? !!python/tuple [valueC, valueC, valueI, valueB] : 0.8158333333333333,
+    ? !!python/tuple [valueC, valueC, valueI, valueC] : 0.3358333333333333, ? !!python/tuple [valueC, valueC, valueJ,
+      valueA] : 0.058333333333333334, ? !!python/tuple [valueC, valueC, valueJ, valueB] : 0.5708333333333333,
+    ? !!python/tuple [valueC, valueC, valueJ, valueC] : 0.051666666666666666, ? !!python/tuple [valueC, valueC,
+      valueK, valueA] : 0.0675, ? !!python/tuple [valueC, valueC, valueK, valueB] : 0.5758333333333333,
+    ? !!python/tuple [valueC, valueC, valueK, valueC] : 0.0575, ? !!python/tuple [valueC, valueC, valueL, valueA]
+    : 0.155, ? !!python/tuple [valueC, valueC, valueL, valueB] : 0.6516666666666666, ? !!python/tuple [valueC, valueC,
+      valueL, valueC] : 0.15083333333333335, ? !!python/tuple [valueC, valueC, valueM, valueA] : 0.045,
+    ? !!python/tuple [valueC, valueC, valueM, valueB] : 0.56, ? !!python/tuple [valueC, valueC, valueM, valueC]
+    : 0.035, ? !!python/tuple [valueC, valueC, valueN, valueA] : 0.18916666666666668, ? !!python/tuple [valueC,
+      valueC, valueN, valueB] : 0.6983333333333334, ? !!python/tuple [valueC, valueC, valueN, valueC]
+    : 0.18583333333333332, ? !!python/tuple [valueC, valueC, valueO, valueA] : 0.05416666666666667,
+    ? !!python/tuple [valueC, valueC, valueO, valueB] : 0.5683333333333334, ? !!python/tuple [valueC, valueC, valueO,
+      valueC] : 0.04666666666666667, ? !!python/tuple [valueC, valueC, valueP, valueA] : 0.39666666666666667,
+    ? !!python/tuple [valueC, valueC, valueP, valueB] : 0.8475, ? !!python/tuple [valueC, valueC, valueP, valueC]
+    : 0.39416666666666667, ? !!python/tuple [valueC, valueC, valueQ, valueA] : 0.12333333333333334,
+    ? !!python/tuple [valueC, valueC, valueQ, valueB] : 0.6191666666666666, ? !!python/tuple [valueC, valueC, valueQ,
+      valueC] : 0.11083333333333334, ? !!python/tuple [valueC, valueC, valueR, valueA] : 0.33166666666666667,
+    ? !!python/tuple [valueC, valueC, valueR, valueB] : 0.8075, ? !!python/tuple [valueC, valueC, valueR, valueC]
+    : 0.3275, ? !!python/tuple [valueC, valueC, valueS, valueA] : 0.355, ? !!python/tuple [valueC, valueC, valueS,
+      valueB] : 0.8241666666666667, ? !!python/tuple [valueC, valueC, valueS, valueC] : 0.3491666666666667,
+    ? !!python/tuple [valueC, valueC, valueT, valueA] : 0.6725, ? !!python/tuple [valueC, valueC, valueT, valueB]
+    : 0.9591666666666666, ? !!python/tuple [valueC, valueC, valueT, valueC] : 0.6675, ? !!python/tuple [valueC,
+      valueD, valueA, valueA] : 0.0475, ? !!python/tuple [valueC, valueD, valueA, valueB] : 0.5625,
+    ? !!python/tuple [valueC, valueD, valueA, valueC] : 0.0375, ? !!python/tuple [valueC, valueD, valueB, valueA]
+    : 0.18666666666666668, ? !!python/tuple [valueC, valueD, valueB, valueB] : 0.695, ? !!python/tuple [valueC,
+      valueD, valueB, valueC] : 0.18333333333333332, ? !!python/tuple [valueC, valueD, valueC, valueA]
+    : 0.25583333333333336, ? !!python/tuple [valueC, valueD, valueC, valueB] : 0.7483333333333333,
+    ? !!python/tuple [valueC, valueD, valueC, valueC] : 0.24333333333333335, ? !!python/tuple [valueC, valueD, valueD,
+      valueA] : 0.16666666666666666, ? !!python/tuple [valueC, valueD, valueD, valueB] : 0.6641666666666667,
+    ? !!python/tuple [valueC, valueD, valueD, valueC] : 0.16083333333333333, ? !!python/tuple [valueC, valueD, valueE,
+      valueA] : 0.6133333333333333, ? !!python/tuple [valueC, valueD, valueE, valueB] : 0.9466666666666667,
+    ? !!python/tuple [valueC, valueD, valueE, valueC] : 0.6083333333333333, ? !!python/tuple [valueC, valueD, valueF,
+      valueA] : 0.025, ? !!python/tuple [valueC, valueD, valueF, valueB] : 0.5425, ? !!python/tuple [valueC, valueD,
+      valueF, valueC] : 0.02, ? !!python/tuple [valueC, valueD, valueG, valueA] : 0.04833333333333333,
+    ? !!python/tuple [valueC, valueD, valueG, valueB] : 0.5633333333333334, ? !!python/tuple [valueC, valueD, valueG,
+      valueC] : 0.03833333333333333, ? !!python/tuple [valueC, valueD, valueH, valueA] : 0.050833333333333335,
+    ? !!python/tuple [valueC, valueD, valueH, valueB] : 0.5675, ? !!python/tuple [valueC, valueD, valueH, valueC]
+    : 0.043333333333333335, ? !!python/tuple [valueC, valueD, valueI, valueA] : 0.32083333333333336,
+    ? !!python/tuple [valueC, valueD, valueI, valueB] : 0.7975, ? !!python/tuple [valueC, valueD, valueI, valueC]
+    : 0.31416666666666665, ? !!python/tuple [valueC, valueD, valueJ, valueA] : 0.023333333333333334,
+    ? !!python/tuple [valueC, valueD, valueJ, valueB] : 0.5408333333333334, ? !!python/tuple [valueC, valueD, valueJ,
+      valueC] : 0.015833333333333335, ? !!python/tuple [valueC, valueD, valueK, valueA] : 0.025833333333333333,
+    ? !!python/tuple [valueC, valueD, valueK, valueB] : 0.545, ? !!python/tuple [valueC, valueD, valueK, valueC]
+    : 0.020833333333333332, ? !!python/tuple [valueC, valueD, valueL, valueA] : 0.12833333333333333,
+    ? !!python/tuple [valueC, valueD, valueL, valueB] : 0.6233333333333333, ? !!python/tuple [valueC, valueD, valueL,
+      valueC] : 0.11583333333333333, ? !!python/tuple [valueC, valueD, valueM, valueA] : 0.008333333333333333,
+    ? !!python/tuple [valueC, valueD, valueM, valueB] : 0.5308333333333334, ? !!python/tuple [valueC, valueD, valueM,
+      valueC] : 0.004166666666666667, ? !!python/tuple [valueC, valueD, valueN, valueA] : 0.17333333333333334,
+    ? !!python/tuple [valueC, valueD, valueN, valueB] : 0.6716666666666666, ? !!python/tuple [valueC, valueD, valueN,
+      valueC] : 0.17, ? !!python/tuple [valueC, valueD, valueO, valueA] : 0.0175, ? !!python/tuple [valueC, valueD,
+      valueO, valueB] : 0.535, ? !!python/tuple [valueC, valueD, valueO, valueC] : 0.01, ? !!python/tuple [valueC,
+      valueD, valueP, valueA] : 0.37583333333333335, ? !!python/tuple [valueC, valueD, valueP, valueB]
+    : 0.8366666666666667, ? !!python/tuple [valueC, valueD, valueP, valueC] : 0.37, ? !!python/tuple [valueC, valueD,
+      valueQ, valueA] : 0.07333333333333333, ? !!python/tuple [valueC, valueD, valueQ, valueB] : 0.5808333333333333,
+    ? !!python/tuple [valueC, valueD, valueQ, valueC] : 0.06333333333333334, ? !!python/tuple [valueC, valueD, valueR,
+      valueA] : 0.305, ? !!python/tuple [valueC, valueD, valueR, valueB] : 0.7833333333333333, ? !!python/tuple [
+      valueC, valueD, valueR, valueC] : 0.2975, ? !!python/tuple [valueC, valueD, valueS, valueA]
+    : 0.3308333333333333, ? !!python/tuple [valueC, valueD, valueS, valueB] : 0.8058333333333333,
+    ? !!python/tuple [valueC, valueD, valueS, valueC] : 0.3258333333333333, ? !!python/tuple [valueC, valueD, valueT,
+      valueA] : 0.6458333333333334, ? !!python/tuple [valueC, valueD, valueT, valueB] : 0.9516666666666667,
+    ? !!python/tuple [valueC, valueD, valueT, valueC] : 0.6383333333333333, ? !!python/tuple [valueC, valueE, valueA,
+      valueA] : 0.07166666666666667, ? !!python/tuple [valueC, valueE, valueA, valueB] : 0.5783333333333334,
+    ? !!python/tuple [valueC, valueE, valueA, valueC] : 0.06166666666666667, ? !!python/tuple [valueC, valueE, valueB,
+      valueA] : 0.2, ? !!python/tuple [valueC, valueE, valueB, valueB] : 0.7116666666666667, ? !!python/tuple [
+      valueC, valueE, valueB, valueC] : 0.195, ? !!python/tuple [valueC, valueE, valueC, valueA]
+    : 0.2808333333333333, ? !!python/tuple [valueC, valueE, valueC, valueB] : 0.7666666666666667,
+    ? !!python/tuple [valueC, valueE, valueC, valueC] : 0.2733333333333333, ? !!python/tuple [valueC, valueE, valueD,
+      valueA] : 0.175, ? !!python/tuple [valueC, valueE, valueD, valueB] : 0.6766666666666666, ? !!python/tuple [
+      valueC, valueE, valueD, valueC] : 0.17416666666666666, ? !!python/tuple [valueC, valueE, valueE,
+      valueA] : 0.6333333333333333, ? !!python/tuple [valueC, valueE, valueE, valueB] : 0.9483333333333334,
+    ? !!python/tuple [valueC, valueE, valueE, valueC] : 0.6283333333333333, ? !!python/tuple [valueC, valueE, valueF,
+      valueA] : 0.049166666666666664, ? !!python/tuple [valueC, valueE, valueF, valueB] : 0.5658333333333333,
+    ? !!python/tuple [valueC, valueE, valueF, valueC] : 0.041666666666666664, ? !!python/tuple [valueC, valueE,
+      valueG, valueA] : 0.0725, ? !!python/tuple [valueC, valueE, valueG, valueB] : 0.5791666666666667,
+    ? !!python/tuple [valueC, valueE, valueG, valueC] : 0.0625, ? !!python/tuple [valueC, valueE, valueH, valueA]
+    : 0.07916666666666666, ? !!python/tuple [valueC, valueE, valueH, valueB] : 0.585, ? !!python/tuple [valueC,
+      valueE, valueH, valueC] : 0.06916666666666667, ? !!python/tuple [valueC, valueE, valueI, valueA]
+    : 0.3325, ? !!python/tuple [valueC, valueE, valueI, valueB] : 0.8083333333333333, ? !!python/tuple [valueC,
+      valueE, valueI, valueC] : 0.3283333333333333, ? !!python/tuple [valueC, valueE, valueJ, valueA]
+    : 0.04416666666666667, ? !!python/tuple [valueC, valueE, valueJ, valueB] : 0.5591666666666667,
+    ? !!python/tuple [valueC, valueE, valueJ, valueC] : 0.034166666666666665, ? !!python/tuple [valueC, valueE,
+      valueK, valueA] : 0.05, ? !!python/tuple [valueC, valueE, valueK, valueB] : 0.5666666666666667,
+    ? !!python/tuple [valueC, valueE, valueK, valueC] : 0.0425, ? !!python/tuple [valueC, valueE, valueL, valueA]
+    : 0.14666666666666667, ? !!python/tuple [valueC, valueE, valueL, valueB] : 0.6425, ? !!python/tuple [valueC,
+      valueE, valueL, valueC] : 0.14, ? !!python/tuple [valueC, valueE, valueM, valueA] : 0.028333333333333332,
+    ? !!python/tuple [valueC, valueE, valueM, valueB] : 0.5458333333333333, ? !!python/tuple [valueC, valueE, valueM,
+      valueC] : 0.024166666666666666, ? !!python/tuple [valueC, valueE, valueN, valueA] : 0.18083333333333335,
+    ? !!python/tuple [valueC, valueE, valueN, valueB] : 0.6875, ? !!python/tuple [valueC, valueE, valueN, valueC]
+    : 0.17666666666666667, ? !!python/tuple [valueC, valueE, valueO, valueA] : 0.03666666666666667,
+    ? !!python/tuple [valueC, valueE, valueO, valueB] : 0.5533333333333333, ? !!python/tuple [valueC, valueE, valueO,
+      valueC] : 0.029166666666666667, ? !!python/tuple [valueC, valueE, valueP, valueA] : 0.39166666666666666,
+    ? !!python/tuple [valueC, valueE, valueP, valueB] : 0.845, ? !!python/tuple [valueC, valueE, valueP, valueC]
+    : 0.3875, ? !!python/tuple [valueC, valueE, valueQ, valueA] : 0.10166666666666667, ? !!python/tuple [valueC,
+      valueE, valueQ, valueB] : 0.6066666666666667, ? !!python/tuple [valueC, valueE, valueQ, valueC]
+    : 0.095, ? !!python/tuple [valueC, valueE, valueR, valueA] : 0.3233333333333333, ? !!python/tuple [valueC, valueE,
+      valueR, valueB] : 0.7991666666666667, ? !!python/tuple [valueC, valueE, valueR, valueC] : 0.31833333333333336,
+    ? !!python/tuple [valueC, valueE, valueS, valueA] : 0.345, ? !!python/tuple [valueC, valueE, valueS, valueB]
+    : 0.8183333333333334, ? !!python/tuple [valueC, valueE, valueS, valueC] : 0.33916666666666667,
+    ? !!python/tuple [valueC, valueE, valueT, valueA] : 0.6625, ? !!python/tuple [valueC, valueE, valueT, valueB]
+    : 0.9575, ? !!python/tuple [valueC, valueE, valueT, valueC] : 0.6566666666666666, ? !!python/tuple [valueD,
+      valueA, valueA, valueA] : 0.24833333333333332, ? !!python/tuple [valueD, valueA, valueA, valueB]
+    : 0.7441666666666666, ? !!python/tuple [valueD, valueA, valueA, valueC] : 0.23666666666666666,
+    ? !!python/tuple [valueD, valueA, valueB, valueA] : 0.38333333333333336, ? !!python/tuple [valueD, valueA, valueB,
+      valueB] : 0.8408333333333333, ? !!python/tuple [valueD, valueA, valueB, valueC] : 0.37833333333333335,
+    ? !!python/tuple [valueD, valueA, valueC, valueA] : 0.4075, ? !!python/tuple [valueD, valueA, valueC, valueB]
+    : 0.8533333333333334, ? !!python/tuple [valueD, valueA, valueC, valueC] : 0.4058333333333333,
+    ? !!python/tuple [valueD, valueA, valueD, valueA] : 0.3466666666666667, ? !!python/tuple [valueD, valueA, valueD,
+      valueB] : 0.8191666666666667, ? !!python/tuple [valueD, valueA, valueD, valueC] : 0.3408333333333333,
+    ? !!python/tuple [valueD, valueA, valueE, valueA] : 0.785, ? !!python/tuple [valueD, valueA, valueE, valueB]
+    : 0.9833333333333333, ? !!python/tuple [valueD, valueA, valueE, valueC] : 0.7808333333333334,
+    ? !!python/tuple [valueD, valueA, valueF, valueA] : 0.22166666666666668, ? !!python/tuple [valueD, valueA, valueF,
+      valueB] : 0.7291666666666666, ? !!python/tuple [valueD, valueA, valueF, valueC] : 0.2125, ? !!python/tuple [
+      valueD, valueA, valueG, valueA] : 0.24916666666666668, ? !!python/tuple [valueD, valueA, valueG,
+      valueB] : 0.7458333333333333, ? !!python/tuple [valueD, valueA, valueG, valueC] : 0.2375, ? !!python/tuple [
+      valueD, valueA, valueH, valueA] : 0.2575, ? !!python/tuple [valueD, valueA, valueH, valueB]
+    : 0.75, ? !!python/tuple [valueD, valueA, valueH, valueC] : 0.245, ? !!python/tuple [valueD, valueA, valueI,
+      valueA] : 0.4558333333333333, ? !!python/tuple [valueD, valueA, valueI, valueB] : 0.875, ? !!python/tuple [
+      valueD, valueA, valueI, valueC] : 0.44583333333333336, ? !!python/tuple [valueD, valueA, valueJ,
+      valueA] : 0.215, ? !!python/tuple [valueD, valueA, valueJ, valueB] : 0.725, ? !!python/tuple [valueD, valueA,
+      valueJ, valueC] : 0.20583333333333334, ? !!python/tuple [valueD, valueA, valueK, valueA] : 0.2225,
+    ? !!python/tuple [valueD, valueA, valueK, valueB] : 0.73, ? !!python/tuple [valueD, valueA, valueK, valueC]
+    : 0.21333333333333335, ? !!python/tuple [valueD, valueA, valueL, valueA] : 0.3125, ? !!python/tuple [valueD,
+      valueA, valueL, valueB] : 0.7916666666666666, ? !!python/tuple [valueD, valueA, valueL, valueC]
+    : 0.30583333333333335, ? !!python/tuple [valueD, valueA, valueM, valueA] : 0.19916666666666666,
+    ? !!python/tuple [valueD, valueA, valueM, valueB] : 0.7108333333333333, ? !!python/tuple [valueD, valueA, valueM,
+      valueC] : 0.19416666666666665, ? !!python/tuple [valueD, valueA, valueN, valueA] : 0.3575,
+    ? !!python/tuple [valueD, valueA, valueN, valueB] : 0.8258333333333333, ? !!python/tuple [valueD, valueA, valueN,
+      valueC] : 0.35083333333333333, ? !!python/tuple [valueD, valueA, valueO, valueA] : 0.20833333333333334,
+    ? !!python/tuple [valueD, valueA, valueO, valueB] : 0.72, ? !!python/tuple [valueD, valueA, valueO, valueC]
+    : 0.20166666666666666, ? !!python/tuple [valueD, valueA, valueP, valueA] : 0.5241666666666667,
+    ? !!python/tuple [valueD, valueA, valueP, valueB] : 0.9166666666666666, ? !!python/tuple [valueD, valueA, valueP,
+      valueC] : 0.5208333333333334, ? !!python/tuple [valueD, valueA, valueQ, valueA] : 0.2775, ? !!python/tuple [
+      valueD, valueA, valueQ, valueB] : 0.7641666666666667, ? !!python/tuple [valueD, valueA, valueQ,
+      valueC] : 0.2708333333333333, ? !!python/tuple [valueD, valueA, valueR, valueA] : 0.43583333333333335,
+    ? !!python/tuple [valueD, valueA, valueR, valueB] : 0.865, ? !!python/tuple [valueD, valueA, valueR, valueC]
+    : 0.42583333333333334, ? !!python/tuple [valueD, valueA, valueS, valueA] : 0.4816666666666667,
+    ? !!python/tuple [valueD, valueA, valueS, valueB] : 0.89, ? !!python/tuple [valueD, valueA, valueS, valueC]
+    : 0.4708333333333333, ? !!python/tuple [valueD, valueA, valueT, valueA] : 0.8066666666666666,
+    ? !!python/tuple [valueD, valueA, valueT, valueB] : 0.9875, ? !!python/tuple [valueD, valueA, valueT, valueC]
+    : 0.8025, ? !!python/tuple [valueD, valueB, valueA, valueA] : 0.25666666666666665, ? !!python/tuple [valueD,
+      valueB, valueA, valueB] : 0.7491666666666666, ? !!python/tuple [valueD, valueB, valueA, valueC]
+    : 0.24416666666666667, ? !!python/tuple [valueD, valueB, valueB, valueA] : 0.38666666666666666,
+    ? !!python/tuple [valueD, valueB, valueB, valueB] : 0.8425, ? !!python/tuple [valueD, valueB, valueB, valueC]
+    : 0.38166666666666665, ? !!python/tuple [valueD, valueB, valueC, valueA] : 0.41, ? !!python/tuple [valueD, valueB,
+      valueC, valueB] : 0.8541666666666666, ? !!python/tuple [valueD, valueB, valueC, valueC] : 0.4066666666666667,
+    ? !!python/tuple [valueD, valueB, valueD, valueA] : 0.3516666666666667, ? !!python/tuple [valueD, valueB, valueD,
+      valueB] : 0.8216666666666667, ? !!python/tuple [valueD, valueB, valueD, valueC] : 0.3458333333333333,
+    ? !!python/tuple [valueD, valueB, valueE, valueA] : 0.7883333333333333, ? !!python/tuple [valueD, valueB, valueE,
+      valueB] : 0.9841666666666666, ? !!python/tuple [valueD, valueB, valueE, valueC] : 0.7825, ? !!python/tuple [
+      valueD, valueB, valueF, valueA] : 0.22666666666666666, ? !!python/tuple [valueD, valueB, valueF,
+      valueB] : 0.7325, ? !!python/tuple [valueD, valueB, valueF, valueC] : 0.21666666666666667,
+    ? !!python/tuple [valueD, valueB, valueG, valueA] : 0.25833333333333336, ? !!python/tuple [valueD, valueB, valueG,
+      valueB] : 0.7508333333333334, ? !!python/tuple [valueD, valueB, valueG, valueC] : 0.24583333333333332,
+    ? !!python/tuple [valueD, valueB, valueH, valueA] : 0.26416666666666666, ? !!python/tuple [valueD, valueB, valueH,
+      valueB] : 0.755, ? !!python/tuple [valueD, valueB, valueH, valueC] : 0.25166666666666665, ? !!python/tuple [
+      valueD, valueB, valueI, valueA] : 0.4625, ? !!python/tuple [valueD, valueB, valueI, valueB]
+    : 0.8783333333333333, ? !!python/tuple [valueD, valueB, valueI, valueC] : 0.4525, ? !!python/tuple [valueD,
+      valueB, valueJ, valueA] : 0.22, ? !!python/tuple [valueD, valueB, valueJ, valueB] : 0.7275,
+    ? !!python/tuple [valueD, valueB, valueJ, valueC] : 0.21083333333333334, ? !!python/tuple [valueD, valueB, valueK,
+      valueA] : 0.2275, ? !!python/tuple [valueD, valueB, valueK, valueB] : 0.7333333333333333, ? !!python/tuple [
+      valueD, valueB, valueK, valueC] : 0.2175, ? !!python/tuple [valueD, valueB, valueL, valueA]
+    : 0.3175, ? !!python/tuple [valueD, valueB, valueL, valueB] : 0.795, ? !!python/tuple [valueD, valueB, valueL,
+      valueC] : 0.31, ? !!python/tuple [valueD, valueB, valueM, valueA] : 0.20416666666666666, ? !!python/tuple [
+      valueD, valueB, valueM, valueB] : 0.7166666666666667, ? !!python/tuple [valueD, valueB, valueM,
+      valueC] : 0.1975, ? !!python/tuple [valueD, valueB, valueN, valueA] : 0.36083333333333334,
+    ? !!python/tuple [valueD, valueB, valueN, valueB] : 0.8283333333333334, ? !!python/tuple [valueD, valueB, valueN,
+      valueC] : 0.3541666666666667, ? !!python/tuple [valueD, valueB, valueO, valueA] : 0.21416666666666667,
+    ? !!python/tuple [valueD, valueB, valueO, valueB] : 0.7233333333333334, ? !!python/tuple [valueD, valueB, valueO,
+      valueC] : 0.205, ? !!python/tuple [valueD, valueB, valueP, valueA] : 0.5266666666666666, ? !!python/tuple [
+      valueD, valueB, valueP, valueB] : 0.9183333333333333, ? !!python/tuple [valueD, valueB, valueP,
+      valueC] : 0.5233333333333333, ? !!python/tuple [valueD, valueB, valueQ, valueA] : 0.2825, ? !!python/tuple [
+      valueD, valueB, valueQ, valueB] : 0.7683333333333333, ? !!python/tuple [valueD, valueB, valueQ,
+      valueC] : 0.27416666666666667, ? !!python/tuple [valueD, valueB, valueR, valueA] : 0.44166666666666665,
+    ? !!python/tuple [valueD, valueB, valueR, valueB] : 0.8683333333333333, ? !!python/tuple [valueD, valueB, valueR,
+      valueC] : 0.43166666666666664, ? !!python/tuple [valueD, valueB, valueS, valueA] : 0.48583333333333334,
+    ? !!python/tuple [valueD, valueB, valueS, valueB] : 0.8916666666666667, ? !!python/tuple [valueD, valueB, valueS,
+      valueC] : 0.4775, ? !!python/tuple [valueD, valueB, valueT, valueA] : 0.81, ? !!python/tuple [valueD, valueB,
+      valueT, valueB] : 0.9883333333333333, ? !!python/tuple [valueD, valueB, valueT, valueC] : 0.8033333333333333,
+    ? !!python/tuple [valueD, valueC, valueA, valueA] : 0.29833333333333334, ? !!python/tuple [valueD, valueC, valueA,
+      valueB] : 0.7775, ? !!python/tuple [valueD, valueC, valueA, valueC] : 0.2925, ? !!python/tuple [valueD, valueC,
+      valueB, valueA] : 0.4033333333333333, ? !!python/tuple [valueD, valueC, valueB, valueB] : 0.8508333333333333,
+    ? !!python/tuple [valueD, valueC, valueB, valueC] : 0.4, ? !!python/tuple [valueD, valueC, valueC, valueA] : 0.43083333333333335,
+    ? !!python/tuple [valueD, valueC, valueC, valueB] : 0.8633333333333333, ? !!python/tuple [valueD, valueC, valueC,
+      valueC] : 0.42333333333333334, ? !!python/tuple [valueD, valueC, valueD, valueA] : 0.38416666666666666,
+    ? !!python/tuple [valueD, valueC, valueD, valueB] : 0.8416666666666667, ? !!python/tuple [valueD, valueC, valueD,
+      valueC] : 0.38, ? !!python/tuple [valueD, valueC, valueE, valueA] : 0.8133333333333334, ? !!python/tuple [
+      valueD, valueC, valueE, valueB] : 0.99, ? !!python/tuple [valueD, valueC, valueE, valueC] : 0.8108333333333333,
+    ? !!python/tuple [valueD, valueC, valueF, valueA] : 0.2833333333333333, ? !!python/tuple [valueD, valueC, valueF,
+      valueB] : 0.7691666666666667, ? !!python/tuple [valueD, valueC, valueF, valueC] : 0.275, ? !!python/tuple [
+      valueD, valueC, valueG, valueA] : 0.2991666666666667, ? !!python/tuple [valueD, valueC, valueG,
+      valueB] : 0.7783333333333333, ? !!python/tuple [valueD, valueC, valueG, valueC] : 0.29333333333333333,
+    ? !!python/tuple [valueD, valueC, valueH, valueA] : 0.3025, ? !!python/tuple [valueD, valueC, valueH, valueB]
+    : 0.7816666666666666, ? !!python/tuple [valueD, valueC, valueH, valueC] : 0.2966666666666667,
+    ? !!python/tuple [valueD, valueC, valueI, valueA] : 0.5083333333333333, ? !!python/tuple [valueD, valueC, valueI,
+      valueB] : 0.9025, ? !!python/tuple [valueD, valueC, valueI, valueC] : 0.5041666666666667, ? !!python/tuple [
+      valueD, valueC, valueJ, valueA] : 0.27666666666666667, ? !!python/tuple [valueD, valueC, valueJ,
+      valueB] : 0.7633333333333333, ? !!python/tuple [valueD, valueC, valueJ, valueC] : 0.27, ? !!python/tuple [
+      valueD, valueC, valueK, valueA] : 0.2841666666666667, ? !!python/tuple [valueD, valueC, valueK,
+      valueB] : 0.77, ? !!python/tuple [valueD, valueC, valueK, valueC] : 0.2758333333333333, ? !!python/tuple [
+      valueD, valueC, valueL, valueA] : 0.3433333333333333, ? !!python/tuple [valueD, valueC, valueL,
+      valueB] : 0.8166666666666667, ? !!python/tuple [valueD, valueC, valueL, valueC] : 0.33666666666666667,
+    ? !!python/tuple [valueD, valueC, valueM, valueA] : 0.2633333333333333, ? !!python/tuple [valueD, valueC, valueM,
+      valueB] : 0.7541666666666667, ? !!python/tuple [valueD, valueC, valueM, valueC] : 0.25083333333333335,
+    ? !!python/tuple [valueD, valueC, valueN, valueA] : 0.3933333333333333, ? !!python/tuple [valueD, valueC, valueN,
+      valueB] : 0.8466666666666667, ? !!python/tuple [valueD, valueC, valueN, valueC] : 0.38916666666666666,
+    ? !!python/tuple [valueD, valueC, valueO, valueA] : 0.27166666666666667, ? !!python/tuple [valueD, valueC, valueO,
+      valueB] : 0.7608333333333334, ? !!python/tuple [valueD, valueC, valueO, valueC] : 0.265, ? !!python/tuple [
+      valueD, valueC, valueP, valueA] : 0.5575, ? !!python/tuple [valueD, valueC, valueP, valueB]
+    : 0.9333333333333333, ? !!python/tuple [valueD, valueC, valueP, valueC] : 0.5483333333333333,
+    ? !!python/tuple [valueD, valueC, valueQ, valueA] : 0.31916666666666665, ? !!python/tuple [valueD, valueC, valueQ,
+      valueB] : 0.7966666666666666, ? !!python/tuple [valueD, valueC, valueQ, valueC] : 0.31333333333333335,
+    ? !!python/tuple [valueD, valueC, valueR, valueA] : 0.49583333333333335, ? !!python/tuple [valueD, valueC, valueR,
+      valueB] : 0.895, ? !!python/tuple [valueD, valueC, valueR, valueC] : 0.4866666666666667, ? !!python/tuple [
+      valueD, valueC, valueS, valueA] : 0.5166666666666667, ? !!python/tuple [valueD, valueC, valueS,
+      valueB] : 0.9116666666666666, ? !!python/tuple [valueD, valueC, valueS, valueC] : 0.5133333333333333,
+    ? !!python/tuple [valueD, valueC, valueT, valueA] : 0.8308333333333333, ? !!python/tuple [valueD, valueC, valueT,
+      valueB] : 0.9916666666666667, ? !!python/tuple [valueD, valueC, valueT, valueC] : 0.8275, ? !!python/tuple [
+      valueD, valueD, valueA, valueA] : 0.2658333333333333, ? !!python/tuple [valueD, valueD, valueA,
+      valueB] : 0.7558333333333334, ? !!python/tuple [valueD, valueD, valueA, valueC] : 0.25416666666666665,
+    ? !!python/tuple [valueD, valueD, valueB, valueA] : 0.39, ? !!python/tuple [valueD, valueD, valueB, valueB]
+    : 0.8433333333333334, ? !!python/tuple [valueD, valueD, valueB, valueC] : 0.385, ? !!python/tuple [valueD, valueD,
+      valueC, valueA] : 0.41083333333333333, ? !!python/tuple [valueD, valueD, valueC, valueB] : 0.855,
+    ? !!python/tuple [valueD, valueD, valueC, valueC] : 0.4083333333333333, ? !!python/tuple [valueD, valueD, valueD,
+      valueA] : 0.35583333333333333, ? !!python/tuple [valueD, valueD, valueD, valueB] : 0.825, ? !!python/tuple [
+      valueD, valueD, valueD, valueC] : 0.35, ? !!python/tuple [valueD, valueD, valueE, valueA] : 0.7933333333333333,
+    ? !!python/tuple [valueD, valueD, valueE, valueB] : 0.985, ? !!python/tuple [valueD, valueD, valueE, valueC]
+    : 0.7875, ? !!python/tuple [valueD, valueD, valueF, valueA] : 0.23416666666666666, ? !!python/tuple [valueD,
+      valueD, valueF, valueB] : 0.7366666666666667, ? !!python/tuple [valueD, valueD, valueF, valueC]
+    : 0.22416666666666665, ? !!python/tuple [valueD, valueD, valueG, valueA] : 0.26666666666666666,
+    ? !!python/tuple [valueD, valueD, valueG, valueB] : 0.7566666666666667, ? !!python/tuple [valueD, valueD, valueG,
+      valueC] : 0.255, ? !!python/tuple [valueD, valueD, valueH, valueA] : 0.26916666666666667, ? !!python/tuple [
+      valueD, valueD, valueH, valueB] : 0.76, ? !!python/tuple [valueD, valueD, valueH, valueC] : 0.26166666666666666,
+    ? !!python/tuple [valueD, valueD, valueI, valueA] : 0.47333333333333333, ? !!python/tuple [valueD, valueD, valueI,
+      valueB] : 0.8833333333333333, ? !!python/tuple [valueD, valueD, valueI, valueC] : 0.46, ? !!python/tuple [
+      valueD, valueD, valueJ, valueA] : 0.22833333333333333, ? !!python/tuple [valueD, valueD, valueJ,
+      valueB] : 0.7341666666666666, ? !!python/tuple [valueD, valueD, valueJ, valueC] : 0.21833333333333332,
+    ? !!python/tuple [valueD, valueD, valueK, valueA] : 0.23583333333333334, ? !!python/tuple [valueD, valueD, valueK,
+      valueB] : 0.7383333333333333, ? !!python/tuple [valueD, valueD, valueK, valueC] : 0.22583333333333333,
+    ? !!python/tuple [valueD, valueD, valueL, valueA] : 0.32166666666666666, ? !!python/tuple [valueD, valueD, valueL,
+      valueB] : 0.7983333333333333, ? !!python/tuple [valueD, valueD, valueL, valueC] : 0.31583333333333335,
+    ? !!python/tuple [valueD, valueD, valueM, valueA] : 0.20916666666666667, ? !!python/tuple [valueD, valueD, valueM,
+      valueB] : 0.7216666666666667, ? !!python/tuple [valueD, valueD, valueM, valueC] : 0.20333333333333334,
+    ? !!python/tuple [valueD, valueD, valueN, valueA] : 0.3641666666666667, ? !!python/tuple [valueD, valueD, valueN,
+      valueB] : 0.83, ? !!python/tuple [valueD, valueD, valueN, valueC] : 0.3591666666666667, ? !!python/tuple [
+      valueD, valueD, valueO, valueA] : 0.22083333333333333, ? !!python/tuple [valueD, valueD, valueO,
+      valueB] : 0.7283333333333334, ? !!python/tuple [valueD, valueD, valueO, valueC] : 0.21166666666666667,
+    ? !!python/tuple [valueD, valueD, valueP, valueA] : 0.5283333333333333, ? !!python/tuple [valueD, valueD, valueP,
+      valueB] : 0.9216666666666666, ? !!python/tuple [valueD, valueD, valueP, valueC] : 0.5258333333333334,
+    ? !!python/tuple [valueD, valueD, valueQ, valueA] : 0.2891666666666667, ? !!python/tuple [valueD, valueD, valueQ,
+      valueB] : 0.7733333333333333, ? !!python/tuple [valueD, valueD, valueQ, valueC] : 0.2816666666666667,
+    ? !!python/tuple [valueD, valueD, valueR, valueA] : 0.44666666666666666, ? !!python/tuple [valueD, valueD, valueR,
+      valueB] : 0.8716666666666667, ? !!python/tuple [valueD, valueD, valueR, valueC] : 0.43916666666666665,
+    ? !!python/tuple [valueD, valueD, valueS, valueA] : 0.49416666666666664, ? !!python/tuple [valueD, valueD, valueS,
+      valueB] : 0.8941666666666667, ? !!python/tuple [valueD, valueD, valueS, valueC] : 0.485, ? !!python/tuple [
+      valueD, valueD, valueT, valueA] : 0.8125, ? !!python/tuple [valueD, valueD, valueT, valueB]
+    : 0.9891666666666666, ? !!python/tuple [valueD, valueD, valueT, valueC] : 0.8091666666666667,
+    ? !!python/tuple [valueD, valueE, valueA, valueA] : 0.2866666666666667, ? !!python/tuple [valueD, valueE, valueA,
+      valueB] : 0.7708333333333334, ? !!python/tuple [valueD, valueE, valueA, valueC] : 0.2791666666666667,
+    ? !!python/tuple [valueD, valueE, valueB, valueA] : 0.3983333333333333, ? !!python/tuple [valueD, valueE, valueB,
+      valueB] : 0.8491666666666666, ? !!python/tuple [valueD, valueE, valueB, valueC] : 0.3958333333333333,
+    ? !!python/tuple [valueD, valueE, valueC, valueA] : 0.41833333333333333, ? !!python/tuple [valueD, valueE, valueC,
+      valueB] : 0.8583333333333333, ? !!python/tuple [valueD, valueE, valueC, valueC] : 0.4141666666666667,
+    ? !!python/tuple [valueD, valueE, valueD, valueA] : 0.37416666666666665, ? !!python/tuple [valueD, valueE, valueD,
+      valueB] : 0.8358333333333333, ? !!python/tuple [valueD, valueE, valueD, valueC] : 0.36916666666666664,
+    ? !!python/tuple [valueD, valueE, valueE, valueA] : 0.8041666666666667, ? !!python/tuple [valueD, valueE, valueE,
+      valueB] : 0.9866666666666667, ? !!python/tuple [valueD, valueE, valueE, valueC] : 0.8008333333333333,
+    ? !!python/tuple [valueD, valueE, valueF, valueA] : 0.2675, ? !!python/tuple [valueD, valueE, valueF, valueB]
+    : 0.7575, ? !!python/tuple [valueD, valueE, valueF, valueC] : 0.26, ? !!python/tuple [valueD, valueE, valueG,
+      valueA] : 0.2875, ? !!python/tuple [valueD, valueE, valueG, valueB] : 0.7716666666666666, ? !!python/tuple [
+      valueD, valueE, valueG, valueC] : 0.28, ? !!python/tuple [valueD, valueE, valueH, valueA] : 0.29083333333333333,
+    ? !!python/tuple [valueD, valueE, valueH, valueB] : 0.7741666666666667, ? !!python/tuple [valueD, valueE, valueH,
+      valueC] : 0.285, ? !!python/tuple [valueD, valueE, valueI, valueA] : 0.5, ? !!python/tuple [valueD, valueE,
+      valueI, valueB] : 0.8983333333333333, ? !!python/tuple [valueD, valueE, valueI, valueC] : 0.49083333333333334,
+    ? !!python/tuple [valueD, valueE, valueJ, valueA] : 0.2625, ? !!python/tuple [valueD, valueE, valueJ, valueB]
+    : 0.7533333333333333, ? !!python/tuple [valueD, valueE, valueJ, valueC] : 0.25, ? !!python/tuple [valueD, valueE,
+      valueK, valueA] : 0.2683333333333333, ? !!python/tuple [valueD, valueE, valueK, valueB] : 0.7583333333333333,
+    ? !!python/tuple [valueD, valueE, valueK, valueC] : 0.2608333333333333, ? !!python/tuple [valueD, valueE, valueL,
+      valueA] : 0.3333333333333333, ? !!python/tuple [valueD, valueE, valueL, valueB] : 0.8116666666666666,
+    ? !!python/tuple [valueD, valueE, valueL, valueC] : 0.32916666666666666, ? !!python/tuple [valueD, valueE, valueM,
+      valueA] : 0.23916666666666667, ? !!python/tuple [valueD, valueE, valueM, valueB] : 0.7408333333333333,
+    ? !!python/tuple [valueD, valueE, valueM, valueC] : 0.23, ? !!python/tuple [valueD, valueE, valueN, valueA]
+    : 0.3825, ? !!python/tuple [valueD, valueE, valueN, valueB] : 0.84, ? !!python/tuple [valueD, valueE, valueN,
+      valueC] : 0.3775, ? !!python/tuple [valueD, valueE, valueO, valueA] : 0.25333333333333335,
+    ? !!python/tuple [valueD, valueE, valueO, valueB] : 0.7475, ? !!python/tuple [valueD, valueE, valueO, valueC]
+    : 0.24166666666666667, ? !!python/tuple [valueD, valueE, valueP, valueA] : 0.5441666666666667,
+    ? !!python/tuple [valueD, valueE, valueP, valueB] : 0.9291666666666667, ? !!python/tuple [valueD, valueE, valueP,
+      valueC] : 0.5383333333333333, ? !!python/tuple [valueD, valueE, valueQ, valueA] : 0.3075, ? !!python/tuple [
+      valueD, valueE, valueQ, valueB] : 0.7866666666666666, ? !!python/tuple [valueD, valueE, valueQ,
+      valueC] : 0.3016666666666667, ? !!python/tuple [valueD, valueE, valueR, valueA] : 0.47833333333333333,
+    ? !!python/tuple [valueD, valueE, valueR, valueB] : 0.8866666666666667, ? !!python/tuple [valueD, valueE, valueR,
+      valueC] : 0.4675, ? !!python/tuple [valueD, valueE, valueS, valueA] : 0.5108333333333334, ? !!python/tuple [
+      valueD, valueE, valueS, valueB] : 0.905, ? !!python/tuple [valueD, valueE, valueS, valueC]
+    : 0.5066666666666667, ? !!python/tuple [valueD, valueE, valueT, valueA] : 0.8225, ? !!python/tuple [valueD,
+      valueE, valueT, valueB] : 0.9908333333333333, ? !!python/tuple [valueD, valueE, valueT, valueC]
+    : 0.82}, name: profileA, reserved_value: 0.0008333333333333334, type: MappingUtilityFunction}

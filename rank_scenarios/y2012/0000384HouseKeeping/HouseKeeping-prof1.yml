@@ -1,0 +1,282 @@
+{default: null, mapping: {? !!python/tuple [Both, Both, Husbend, Both, Both] : 0.3776041666666667,
+    ? !!python/tuple [Both, Both, Husbend, Both, Gardener] : 0.06510416666666667, ? !!python/tuple [Both, Both,
+      Husbend, Both, Husbend] : 0.1875, ? !!python/tuple [Both, Both, Husbend, Both, Wife] : 0.24739583333333334,
+    ? !!python/tuple [Both, Both, Husbend, Husbend, Both] : 0.25, ? !!python/tuple [Both, Both, Husbend, Husbend,
+      Gardener] : 0.0234375, ? !!python/tuple [Both, Both, Husbend, Husbend, Husbend] : 0.09635416666666667,
+    ? !!python/tuple [Both, Both, Husbend, Husbend, Wife] : 0.13020833333333334, ? !!python/tuple [Both, Both, Husbend,
+      Take-away food, Both] : 0.671875, ? !!python/tuple [Both, Both, Husbend, Take-away food, Gardener]
+    : 0.2526041666666667, ? !!python/tuple [Both, Both, Husbend, Take-away food, Husbend] : 0.4453125,
+    ? !!python/tuple [Both, Both, Husbend, Take-away food, Wife] : 0.5260416666666666, ? !!python/tuple [Both, Both,
+      Husbend, Wife, Both] : 0.5286458333333334, ? !!python/tuple [Both, Both, Husbend, Wife, Gardener]
+    : 0.140625, ? !!python/tuple [Both, Both, Husbend, Wife, Husbend] : 0.3020833333333333, ? !!python/tuple [Both,
+      Both, Husbend, Wife, Wife] : 0.3802083333333333, ? !!python/tuple [Both, Both, Wife, Both,
+      Both] : 0.6171875, ? !!python/tuple [Both, Both, Wife, Both, Gardener] : 0.20833333333333334,
+    ? !!python/tuple [Both, Both, Wife, Both, Husbend] : 0.3932291666666667, ? !!python/tuple [Both, Both, Wife,
+      Both, Wife] : 0.4713541666666667, ? !!python/tuple [Both, Both, Wife, Husbend, Both] : 0.4739583333333333,
+    ? !!python/tuple [Both, Both, Wife, Husbend, Gardener] : 0.11197916666666667, ? !!python/tuple [Both, Both,
+      Wife, Husbend, Husbend] : 0.2552083333333333, ? !!python/tuple [Both, Both, Wife, Husbend,
+      Wife] : 0.3307291666666667, ? !!python/tuple [Both, Both, Wife, Take-away food, Both] : 0.8489583333333334,
+    ? !!python/tuple [Both, Both, Wife, Take-away food, Gardener] : 0.4739583333333333, ? !!python/tuple [Both,
+      Both, Wife, Take-away food, Husbend] : 0.6744791666666666, ? !!python/tuple [Both, Both, Wife,
+      Take-away food, Wife] : 0.7421875, ? !!python/tuple [Both, Both, Wife, Wife, Both] : 0.7447916666666666,
+    ? !!python/tuple [Both, Both, Wife, Wife, Gardener] : 0.3333333333333333, ? !!python/tuple [Both, Both, Wife,
+      Wife, Husbend] : 0.53125, ? !!python/tuple [Both, Both, Wife, Wife, Wife] : 0.6067708333333334,
+    ? !!python/tuple [Both, Husbend, Husbend, Both, Both] : 0.2682291666666667, ? !!python/tuple [Both, Husbend,
+      Husbend, Both, Gardener] : 0.036458333333333336, ? !!python/tuple [Both, Husbend, Husbend,
+      Both, Husbend] : 0.1015625, ? !!python/tuple [Both, Husbend, Husbend, Both, Wife] : 0.15625,
+    ? !!python/tuple [Both, Husbend, Husbend, Husbend, Both] : 0.15885416666666666, ? !!python/tuple [Both, Husbend,
+      Husbend, Husbend, Gardener] : 0.010416666666666666, ? !!python/tuple [Both, Husbend, Husbend,
+      Husbend, Husbend] : 0.044270833333333336, ? !!python/tuple [Both, Husbend, Husbend, Husbend,
+      Wife] : 0.0703125, ? !!python/tuple [Both, Husbend, Husbend, Take-away food, Both] : 0.5520833333333334,
+    ? !!python/tuple [Both, Husbend, Husbend, Take-away food, Gardener] : 0.16145833333333334, ? !!python/tuple [
+      Both, Husbend, Husbend, Take-away food, Husbend] : 0.3125, ? !!python/tuple [Both, Husbend,
+      Husbend, Take-away food, Wife] : 0.4010416666666667, ? !!python/tuple [Both, Husbend, Husbend,
+      Wife, Both] : 0.4192708333333333, ? !!python/tuple [Both, Husbend, Husbend, Wife, Gardener]
+    : 0.08333333333333333, ? !!python/tuple [Both, Husbend, Husbend, Wife, Husbend] : 0.19270833333333334,
+    ? !!python/tuple [Both, Husbend, Husbend, Wife, Wife] : 0.2708333333333333, ? !!python/tuple [Both, Husbend,
+      Wife, Both, Both] : 0.4973958333333333, ? !!python/tuple [Both, Husbend, Wife, Both, Gardener]
+    : 0.125, ? !!python/tuple [Both, Husbend, Wife, Both, Husbend] : 0.296875, ? !!python/tuple [Both, Husbend,
+      Wife, Both, Wife] : 0.3697916666666667, ? !!python/tuple [Both, Husbend, Wife, Husbend, Both]
+    : 0.3723958333333333, ? !!python/tuple [Both, Husbend, Wife, Husbend, Gardener] : 0.057291666666666664,
+    ? !!python/tuple [Both, Husbend, Wife, Husbend, Husbend] : 0.18229166666666666, ? !!python/tuple [Both, Husbend,
+      Wife, Husbend, Wife] : 0.21614583333333334, ? !!python/tuple [Both, Husbend, Wife, Take-away
+        food, Both] : 0.7916666666666666, ? !!python/tuple [Both, Husbend, Wife, Take-away food,
+      Gardener] : 0.3723958333333333, ? !!python/tuple [Both, Husbend, Wife, Take-away food, Husbend]
+    : 0.5833333333333334, ? !!python/tuple [Both, Husbend, Wife, Take-away food, Wife] : 0.6432291666666666,
+    ? !!python/tuple [Both, Husbend, Wife, Wife, Both] : 0.6458333333333334, ? !!python/tuple [Both, Husbend, Wife,
+      Wife, Gardener] : 0.22916666666666666, ? !!python/tuple [Both, Husbend, Wife, Wife, Husbend]
+    : 0.421875, ? !!python/tuple [Both, Husbend, Wife, Wife, Wife] : 0.5, ? !!python/tuple [Both, Wife, Husbend,
+      Both, Both] : 0.4244791666666667, ? !!python/tuple [Both, Wife, Husbend, Both, Gardener] : 0.0859375,
+    ? !!python/tuple [Both, Wife, Husbend, Both, Husbend] : 0.1953125, ? !!python/tuple [Both, Wife, Husbend, Both,
+      Wife] : 0.2734375, ? !!python/tuple [Both, Wife, Husbend, Husbend, Both] : 0.2760416666666667,
+    ? !!python/tuple [Both, Wife, Husbend, Husbend, Gardener] : 0.028645833333333332, ? !!python/tuple [Both, Wife,
+      Husbend, Husbend, Husbend] : 0.10416666666666667, ? !!python/tuple [Both, Wife, Husbend, Husbend,
+      Wife] : 0.1484375, ? !!python/tuple [Both, Wife, Husbend, Take-away food, Both] : 0.7057291666666666,
+    ? !!python/tuple [Both, Wife, Husbend, Take-away food, Gardener] : 0.2786458333333333, ? !!python/tuple [Both,
+      Wife, Husbend, Take-away food, Husbend] : 0.4583333333333333, ? !!python/tuple [Both, Wife,
+      Husbend, Take-away food, Wife] : 0.5546875, ? !!python/tuple [Both, Wife, Husbend, Wife, Both]
+    : 0.5572916666666666, ? !!python/tuple [Both, Wife, Husbend, Wife, Gardener] : 0.1640625, ? !!python/tuple [
+      Both, Wife, Husbend, Wife, Husbend] : 0.3151041666666667, ? !!python/tuple [Both, Wife, Husbend,
+      Wife, Wife] : 0.4036458333333333, ? !!python/tuple [Both, Wife, Wife, Both, Both] : 0.6484375,
+    ? !!python/tuple [Both, Wife, Wife, Both, Gardener] : 0.23177083333333334, ? !!python/tuple [Both, Wife, Wife,
+      Both, Husbend] : 0.4270833333333333, ? !!python/tuple [Both, Wife, Wife, Both, Wife] : 0.5026041666666666,
+    ? !!python/tuple [Both, Wife, Wife, Husbend, Both] : 0.5052083333333334, ? !!python/tuple [Both, Wife, Wife,
+      Husbend, Gardener] : 0.125, ? !!python/tuple [Both, Wife, Wife, Husbend, Husbend] : 0.28125,
+    ? !!python/tuple [Both, Wife, Wife, Husbend, Wife] : 0.3541666666666667, ? !!python/tuple [Both, Wife, Wife,
+      Take-away food, Both] : 0.875, ? !!python/tuple [Both, Wife, Wife, Take-away food, Gardener]
+    : 0.4895833333333333, ? !!python/tuple [Both, Wife, Wife, Take-away food, Husbend] : 0.6927083333333334,
+    ? !!python/tuple [Both, Wife, Wife, Take-away food, Wife] : 0.7734375, ? !!python/tuple [Both, Wife, Wife, Wife,
+      Both] : 0.7760416666666666, ? !!python/tuple [Both, Wife, Wife, Wife, Gardener] : 0.3567708333333333,
+    ? !!python/tuple [Both, Wife, Wife, Wife, Husbend] : 0.5598958333333334, ? !!python/tuple [Both, Wife, Wife,
+      Wife, Wife] : 0.6510416666666666, ? !!python/tuple [Husbend, Both, Husbend, Both, Both] : 0.2552083333333333,
+    ? !!python/tuple [Husbend, Both, Husbend, Both, Gardener] : 0.0234375, ? !!python/tuple [Husbend, Both, Husbend,
+      Both, Husbend] : 0.09635416666666667, ? !!python/tuple [Husbend, Both, Husbend, Both, Wife]
+    : 0.1328125, ? !!python/tuple [Husbend, Both, Husbend, Husbend, Both] : 0.13541666666666666,
+    ? !!python/tuple [Husbend, Both, Husbend, Husbend, Gardener] : 0.005208333333333333, ? !!python/tuple [Husbend,
+      Both, Husbend, Husbend, Husbend] : 0.0390625, ? !!python/tuple [Husbend, Both, Husbend, Husbend,
+      Wife] : 0.0625, ? !!python/tuple [Husbend, Both, Husbend, Take-away food, Both] : 0.5338541666666666,
+    ? !!python/tuple [Husbend, Both, Husbend, Take-away food, Gardener] : 0.14322916666666666, ? !!python/tuple [
+      Husbend, Both, Husbend, Take-away food, Husbend] : 0.3046875, ? !!python/tuple [Husbend, Both,
+      Husbend, Take-away food, Wife] : 0.3828125, ? !!python/tuple [Husbend, Both, Husbend, Wife,
+      Both] : 0.3854166666666667, ? !!python/tuple [Husbend, Both, Husbend, Wife, Gardener] : 0.06510416666666667,
+    ? !!python/tuple [Husbend, Both, Husbend, Wife, Husbend] : 0.1875, ? !!python/tuple [Husbend, Both, Husbend,
+      Wife, Wife] : 0.23958333333333334, ? !!python/tuple [Husbend, Both, Wife, Both, Both] : 0.4635416666666667,
+    ? !!python/tuple [Husbend, Both, Wife, Both, Gardener] : 0.11197916666666667, ? !!python/tuple [Husbend, Both,
+      Wife, Both, Husbend] : 0.2421875, ? !!python/tuple [Husbend, Both, Wife, Both, Wife] : 0.3255208333333333,
+    ? !!python/tuple [Husbend, Both, Wife, Husbend, Both] : 0.328125, ? !!python/tuple [Husbend, Both, Wife, Husbend,
+      Gardener] : 0.049479166666666664, ? !!python/tuple [Husbend, Both, Wife, Husbend, Husbend]
+    : 0.13802083333333334, ? !!python/tuple [Husbend, Both, Wife, Husbend, Wife] : 0.20572916666666666,
+    ? !!python/tuple [Husbend, Both, Wife, Take-away food, Both] : 0.7473958333333334, ? !!python/tuple [Husbend,
+      Both, Wife, Take-away food, Gardener] : 0.3359375, ? !!python/tuple [Husbend, Both, Wife, Take-away
+        food, Husbend] : 0.5364583333333334, ? !!python/tuple [Husbend, Both, Wife, Take-away food,
+      Wife] : 0.609375, ? !!python/tuple [Husbend, Both, Wife, Wife, Both] : 0.6119791666666666,
+    ? !!python/tuple [Husbend, Both, Wife, Wife, Gardener] : 0.20833333333333334, ? !!python/tuple [Husbend, Both,
+      Wife, Wife, Husbend] : 0.3880208333333333, ? !!python/tuple [Husbend, Both, Wife, Wife, Wife]
+    : 0.4661458333333333, ? !!python/tuple [Husbend, Husbend, Husbend, Both, Both] : 0.16666666666666666,
+    ? !!python/tuple [Husbend, Husbend, Husbend, Both, Gardener] : 0.013020833333333334, ? !!python/tuple [Husbend,
+      Husbend, Husbend, Both, Husbend] : 0.046875, ? !!python/tuple [Husbend, Husbend, Husbend, Both,
+      Wife] : 0.07291666666666667, ? !!python/tuple [Husbend, Husbend, Husbend, Husbend, Both] : 0.07552083333333333,
+    ? !!python/tuple [Husbend, Husbend, Husbend, Husbend, Gardener] : 0.0026041666666666665, ? !!python/tuple [
+      Husbend, Husbend, Husbend, Husbend, Husbend] : 0.015625, ? !!python/tuple [Husbend, Husbend,
+      Husbend, Husbend, Wife] : 0.03125, ? !!python/tuple [Husbend, Husbend, Husbend, Take-away food,
+      Both] : 0.4296875, ? !!python/tuple [Husbend, Husbend, Husbend, Take-away food, Gardener] : 0.08854166666666667,
+    ? !!python/tuple [Husbend, Husbend, Husbend, Take-away food, Husbend] : 0.19791666666666666,
+    ? !!python/tuple [Husbend, Husbend, Husbend, Take-away food, Wife] : 0.2838541666666667, ? !!python/tuple [
+      Husbend, Husbend, Husbend, Wife, Both] : 0.2864583333333333, ? !!python/tuple [Husbend, Husbend,
+      Husbend, Wife, Gardener] : 0.033854166666666664, ? !!python/tuple [Husbend, Husbend, Husbend,
+      Wife, Husbend] : 0.10677083333333333, ? !!python/tuple [Husbend, Husbend, Husbend, Wife, Wife]
+    : 0.15104166666666666, ? !!python/tuple [Husbend, Husbend, Wife, Both, Both] : 0.359375, ? !!python/tuple [
+      Husbend, Husbend, Wife, Both, Gardener] : 0.057291666666666664, ? !!python/tuple [Husbend,
+      Husbend, Wife, Both, Husbend] : 0.16927083333333334, ? !!python/tuple [Husbend, Husbend, Wife,
+      Both, Wife] : 0.21875, ? !!python/tuple [Husbend, Husbend, Wife, Husbend, Both] : 0.22135416666666666,
+    ? !!python/tuple [Husbend, Husbend, Wife, Husbend, Gardener] : 0.018229166666666668, ? !!python/tuple [Husbend,
+      Husbend, Wife, Husbend, Husbend] : 0.078125, ? !!python/tuple [Husbend, Husbend, Wife, Husbend,
+      Wife] : 0.1171875, ? !!python/tuple [Husbend, Husbend, Wife, Take-away food, Both] : 0.6536458333333334,
+    ? !!python/tuple [Husbend, Husbend, Wife, Take-away food, Gardener] : 0.234375, ? !!python/tuple [Husbend, Husbend,
+      Wife, Take-away food, Husbend] : 0.4322916666666667, ? !!python/tuple [Husbend, Husbend, Wife,
+      Take-away food, Wife] : 0.5078125, ? !!python/tuple [Husbend, Husbend, Wife, Wife, Both] : 0.5104166666666666,
+    ? !!python/tuple [Husbend, Husbend, Wife, Wife, Gardener] : 0.11979166666666667, ? !!python/tuple [Husbend,
+      Husbend, Wife, Wife, Husbend] : 0.2604166666666667, ? !!python/tuple [Husbend, Husbend, Wife,
+      Wife, Wife] : 0.3463541666666667, ? !!python/tuple [Husbend, Wife, Husbend, Both, Both] : 0.2890625,
+    ? !!python/tuple [Husbend, Wife, Husbend, Both, Gardener] : 0.036458333333333336, ? !!python/tuple [Husbend,
+      Wife, Husbend, Both, Husbend] : 0.10677083333333333, ? !!python/tuple [Husbend, Wife, Husbend,
+      Both, Wife] : 0.171875, ? !!python/tuple [Husbend, Wife, Husbend, Husbend, Both] : 0.17447916666666666,
+    ? !!python/tuple [Husbend, Wife, Husbend, Husbend, Gardener] : 0.013020833333333334, ? !!python/tuple [Husbend,
+      Wife, Husbend, Husbend, Husbend] : 0.046875, ? !!python/tuple [Husbend, Wife, Husbend, Husbend,
+      Wife] : 0.08072916666666667, ? !!python/tuple [Husbend, Wife, Husbend, Take-away food, Both]
+    : 0.5625, ? !!python/tuple [Husbend, Wife, Husbend, Take-away food, Gardener] : 0.17708333333333334,
+    ? !!python/tuple [Husbend, Wife, Husbend, Take-away food, Husbend] : 0.3177083333333333, ? !!python/tuple [
+      Husbend, Wife, Husbend, Take-away food, Wife] : 0.40625, ? !!python/tuple [Husbend, Wife, Husbend,
+      Wife, Both] : 0.4348958333333333, ? !!python/tuple [Husbend, Wife, Husbend, Wife, Gardener]
+    : 0.09114583333333333, ? !!python/tuple [Husbend, Wife, Husbend, Wife, Husbend] : 0.20052083333333334,
+    ? !!python/tuple [Husbend, Wife, Husbend, Wife, Wife] : 0.2916666666666667, ? !!python/tuple [Husbend, Wife,
+      Wife, Both, Both] : 0.5130208333333334, ? !!python/tuple [Husbend, Wife, Wife, Both, Gardener]
+    : 0.12239583333333333, ? !!python/tuple [Husbend, Wife, Wife, Both, Husbend] : 0.2630208333333333,
+    ? !!python/tuple [Husbend, Wife, Wife, Both, Wife] : 0.3489583333333333, ? !!python/tuple [Husbend, Wife, Wife,
+      Husbend, Both] : 0.3515625, ? !!python/tuple [Husbend, Wife, Wife, Husbend, Gardener] : 0.0546875,
+    ? !!python/tuple [Husbend, Wife, Wife, Husbend, Husbend] : 0.15364583333333334, ? !!python/tuple [Husbend, Wife,
+      Wife, Husbend, Wife] : 0.22395833333333334, ? !!python/tuple [Husbend, Wife, Wife, Take-away
+        food, Both] : 0.7786458333333334, ? !!python/tuple [Husbend, Wife, Wife, Take-away food,
+      Gardener] : 0.3619791666666667, ? !!python/tuple [Husbend, Wife, Wife, Take-away food, Husbend]
+    : 0.5651041666666666, ? !!python/tuple [Husbend, Wife, Wife, Take-away food, Wife] : 0.65625,
+    ? !!python/tuple [Husbend, Wife, Wife, Wife, Both] : 0.6588541666666666, ? !!python/tuple [Husbend, Wife, Wife,
+      Wife, Gardener] : 0.2265625, ? !!python/tuple [Husbend, Wife, Wife, Wife, Husbend] : 0.4088541666666667,
+    ? !!python/tuple [Husbend, Wife, Wife, Wife, Wife] : 0.515625, ? !!python/tuple [Maid, Both, Husbend, Both,
+      Both] : 0.6770833333333334, ? !!python/tuple [Maid, Both, Husbend, Both, Gardener] : 0.24479166666666666,
+    ? !!python/tuple [Maid, Both, Husbend, Both, Husbend] : 0.4453125, ? !!python/tuple [Maid, Both, Husbend, Both,
+      Wife] : 0.5208333333333334, ? !!python/tuple [Maid, Both, Husbend, Husbend, Both] : 0.5390625,
+    ? !!python/tuple [Maid, Both, Husbend, Husbend, Gardener] : 0.14322916666666666, ? !!python/tuple [Maid, Both,
+      Husbend, Husbend, Husbend] : 0.3046875, ? !!python/tuple [Maid, Both, Husbend, Husbend, Wife]
+    : 0.390625, ? !!python/tuple [Maid, Both, Husbend, Take-away food, Both] : 0.8880208333333334,
+    ? !!python/tuple [Maid, Both, Husbend, Take-away food, Gardener] : 0.5234375, ? !!python/tuple [Maid, Both,
+      Husbend, Take-away food, Husbend] : 0.7109375, ? !!python/tuple [Maid, Both, Husbend, Take-away
+        food, Wife] : 0.796875, ? !!python/tuple [Maid, Both, Husbend, Wife, Both] : 0.7994791666666666,
+    ? !!python/tuple [Maid, Both, Husbend, Wife, Gardener] : 0.3932291666666667, ? !!python/tuple [Maid, Both, Husbend,
+      Wife, Husbend] : 0.5859375, ? !!python/tuple [Maid, Both, Husbend, Wife, Wife] : 0.6796875,
+    ? !!python/tuple [Maid, Both, Wife, Both, Both] : 0.8515625, ? !!python/tuple [Maid, Both, Wife, Both, Gardener]
+    : 0.46875, ? !!python/tuple [Maid, Both, Wife, Both, Husbend] : 0.6796875, ? !!python/tuple [Maid, Both, Wife,
+      Both, Wife] : 0.7369791666666666, ? !!python/tuple [Maid, Both, Wife, Husbend, Both] : 0.7473958333333334,
+    ? !!python/tuple [Maid, Both, Wife, Husbend, Gardener] : 0.3359375, ? !!python/tuple [Maid, Both, Wife, Husbend,
+      Husbend] : 0.5390625, ? !!python/tuple [Maid, Both, Wife, Husbend, Wife] : 0.6145833333333334,
+    ? !!python/tuple [Maid, Both, Wife, Take-away food, Both] : 0.9739583333333334, ? !!python/tuple [Maid, Both,
+      Wife, Take-away food, Gardener] : 0.7395833333333334, ? !!python/tuple [Maid, Both, Wife, Take-away
+        food, Husbend] : 0.8880208333333334, ? !!python/tuple [Maid, Both, Wife, Take-away food,
+      Wife] : 0.9296875, ? !!python/tuple [Maid, Both, Wife, Wife, Both] : 0.9296875, ? !!python/tuple [Maid, Both,
+      Wife, Wife, Gardener] : 0.6171875, ? !!python/tuple [Maid, Both, Wife, Wife, Husbend] : 0.7994791666666666,
+    ? !!python/tuple [Maid, Both, Wife, Wife, Wife] : 0.8515625, ? !!python/tuple [Maid, Husbend, Husbend, Both,
+      Both] : 0.5677083333333334, ? !!python/tuple [Maid, Husbend, Husbend, Both, Gardener] : 0.1796875,
+    ? !!python/tuple [Maid, Husbend, Husbend, Both, Husbend] : 0.3203125, ? !!python/tuple [Maid, Husbend, Husbend,
+      Both, Wife] : 0.4114583333333333, ? !!python/tuple [Maid, Husbend, Husbend, Husbend, Both]
+    : 0.4375, ? !!python/tuple [Maid, Husbend, Husbend, Husbend, Gardener] : 0.09114583333333333,
+    ? !!python/tuple [Maid, Husbend, Husbend, Husbend, Husbend] : 0.20052083333333334, ? !!python/tuple [Maid, Husbend,
+      Husbend, Husbend, Wife] : 0.2942708333333333, ? !!python/tuple [Maid, Husbend, Husbend, Take-away
+        food, Both] : 0.8229166666666666, ? !!python/tuple [Maid, Husbend, Husbend, Take-away food,
+      Gardener] : 0.4401041666666667, ? !!python/tuple [Maid, Husbend, Husbend, Take-away food, Husbend]
+    : 0.6015625, ? !!python/tuple [Maid, Husbend, Husbend, Take-away food, Wife] : 0.7083333333333334,
+    ? !!python/tuple [Maid, Husbend, Husbend, Wife, Both] : 0.7083333333333334, ? !!python/tuple [Maid, Husbend,
+      Husbend, Wife, Gardener] : 0.296875, ? !!python/tuple [Maid, Husbend, Husbend, Wife, Husbend]
+    : 0.4583333333333333, ? !!python/tuple [Maid, Husbend, Husbend, Wife, Wife] : 0.5703125, ? !!python/tuple [
+      Maid, Husbend, Wife, Both, Both] : 0.78125, ? !!python/tuple [Maid, Husbend, Wife, Both, Gardener]
+    : 0.3645833333333333, ? !!python/tuple [Maid, Husbend, Wife, Both, Husbend] : 0.5729166666666666,
+    ? !!python/tuple [Maid, Husbend, Wife, Both, Wife] : 0.6614583333333334, ? !!python/tuple [Maid, Husbend, Wife,
+      Husbend, Both] : 0.6640625, ? !!python/tuple [Maid, Husbend, Wife, Husbend, Gardener] : 0.234375,
+    ? !!python/tuple [Maid, Husbend, Wife, Husbend, Husbend] : 0.4401041666666667, ? !!python/tuple [Maid, Husbend,
+      Wife, Husbend, Wife] : 0.515625, ? !!python/tuple [Maid, Husbend, Wife, Take-away food, Both]
+    : 0.9505208333333334, ? !!python/tuple [Maid, Husbend, Wife, Take-away food, Gardener] : 0.6666666666666666,
+    ? !!python/tuple [Maid, Husbend, Wife, Take-away food, Husbend] : 0.8229166666666666, ? !!python/tuple [Maid,
+      Husbend, Wife, Take-away food, Wife] : 0.8828125, ? !!python/tuple [Maid, Husbend, Wife, Wife,
+      Both] : 0.8776041666666666, ? !!python/tuple [Maid, Husbend, Wife, Wife, Gardener] : 0.4921875,
+    ? !!python/tuple [Maid, Husbend, Wife, Wife, Husbend] : 0.6953125, ? !!python/tuple [Maid, Husbend, Wife, Wife,
+      Wife] : 0.7838541666666666, ? !!python/tuple [Maid, Wife, Husbend, Both, Both] : 0.6979166666666666,
+    ? !!python/tuple [Maid, Wife, Husbend, Both, Gardener] : 0.265625, ? !!python/tuple [Maid, Wife, Husbend, Both,
+      Husbend] : 0.4557291666666667, ? !!python/tuple [Maid, Wife, Husbend, Both, Wife] : 0.5755208333333334,
+    ? !!python/tuple [Maid, Wife, Husbend, Husbend, Both] : 0.578125, ? !!python/tuple [Maid, Wife, Husbend, Husbend,
+      Gardener] : 0.18229166666666666, ? !!python/tuple [Maid, Wife, Husbend, Husbend, Husbend] : 0.3203125,
+    ? !!python/tuple [Maid, Wife, Husbend, Husbend, Wife] : 0.4140625, ? !!python/tuple [Maid, Wife, Husbend, Take-away
+        food, Both] : 0.9036458333333334, ? !!python/tuple [Maid, Wife, Husbend, Take-away food,
+      Gardener] : 0.5807291666666666, ? !!python/tuple [Maid, Wife, Husbend, Take-away food, Husbend]
+    : 0.7317708333333334, ? !!python/tuple [Maid, Wife, Husbend, Take-away food, Wife] : 0.8177083333333334,
+    ? !!python/tuple [Maid, Wife, Husbend, Wife, Both] : 0.8203125, ? !!python/tuple [Maid, Wife, Husbend, Wife,
+      Gardener] : 0.4166666666666667, ? !!python/tuple [Maid, Wife, Husbend, Wife, Husbend] : 0.6015625,
+    ? !!python/tuple [Maid, Wife, Husbend, Wife, Wife] : 0.7005208333333334, ? !!python/tuple [Maid, Wife, Wife,
+      Both, Both] : 0.8802083333333334, ? !!python/tuple [Maid, Wife, Wife, Both, Gardener] : 0.4947916666666667,
+    ? !!python/tuple [Maid, Wife, Wife, Both, Husbend] : 0.703125, ? !!python/tuple [Maid, Wife, Wife, Both, Wife]
+    : 0.7864583333333334, ? !!python/tuple [Maid, Wife, Wife, Husbend, Both] : 0.7890625, ? !!python/tuple [Maid,
+      Wife, Wife, Husbend, Gardener] : 0.3671875, ? !!python/tuple [Maid, Wife, Wife, Husbend, Husbend]
+    : 0.5833333333333334, ? !!python/tuple [Maid, Wife, Wife, Husbend, Wife] : 0.6666666666666666,
+    ? !!python/tuple [Maid, Wife, Wife, Take-away food, Both] : 0.9817708333333334, ? !!python/tuple [Maid, Wife,
+      Wife, Take-away food, Gardener] : 0.7916666666666666, ? !!python/tuple [Maid, Wife, Wife, Take-away
+        food, Husbend] : 0.9036458333333334, ? !!python/tuple [Maid, Wife, Wife, Take-away food,
+      Wife] : 0.9505208333333334, ? !!python/tuple [Maid, Wife, Wife, Wife, Both] : 0.9479166666666666,
+    ? !!python/tuple [Maid, Wife, Wife, Wife, Gardener] : 0.640625, ? !!python/tuple [Maid, Wife, Wife, Wife, Husbend]
+    : 0.8151041666666666, ? !!python/tuple [Maid, Wife, Wife, Wife, Wife] : 0.8828125, ? !!python/tuple [Wife, Both,
+      Husbend, Both, Both] : 0.8411458333333334, ? !!python/tuple [Wife, Both, Husbend, Both, Gardener]
+    : 0.4505208333333333, ? !!python/tuple [Wife, Both, Husbend, Both, Husbend] : 0.6354166666666666,
+    ? !!python/tuple [Wife, Both, Husbend, Both, Wife] : 0.7265625, ? !!python/tuple [Wife, Both, Husbend, Husbend,
+      Both] : 0.7291666666666666, ? !!python/tuple [Wife, Both, Husbend, Husbend, Gardener] : 0.3072916666666667,
+    ? !!python/tuple [Wife, Both, Husbend, Husbend, Husbend] : 0.484375, ? !!python/tuple [Wife, Both, Husbend,
+      Husbend, Wife] : 0.5963541666666666, ? !!python/tuple [Wife, Both, Husbend, Take-away food,
+      Both] : 0.9713541666666666, ? !!python/tuple [Wife, Both, Husbend, Take-away food, Gardener]
+    : 0.7239583333333334, ? !!python/tuple [Wife, Both, Husbend, Take-away food, Husbend] : 0.8697916666666666,
+    ? !!python/tuple [Wife, Both, Husbend, Take-away food, Wife] : 0.921875, ? !!python/tuple [Wife, Both, Husbend,
+      Wife, Both] : 0.9244791666666666, ? !!python/tuple [Wife, Both, Husbend, Wife, Gardener] : 0.5963541666666666,
+    ? !!python/tuple [Wife, Both, Husbend, Wife, Husbend] : 0.7682291666666666, ? !!python/tuple [Wife, Both, Husbend,
+      Wife, Wife] : 0.84375, ? !!python/tuple [Wife, Both, Wife, Both, Both] : 0.9557291666666666,
+    ? !!python/tuple [Wife, Both, Wife, Both, Gardener] : 0.6875, ? !!python/tuple [Wife, Both, Wife, Both, Husbend]
+    : 0.84375, ? !!python/tuple [Wife, Both, Wife, Both, Wife] : 0.8984375, ? !!python/tuple [Wife, Both, Wife,
+      Husbend, Both] : 0.8984375, ? !!python/tuple [Wife, Both, Wife, Husbend, Gardener] : 0.546875,
+    ? !!python/tuple [Wife, Both, Wife, Husbend, Husbend] : 0.7291666666666666, ? !!python/tuple [Wife, Both, Wife,
+      Husbend, Wife] : 0.8098958333333334, ? !!python/tuple [Wife, Both, Wife, Take-away food, Both]
+    : 0.9973958333333334, ? !!python/tuple [Wife, Both, Wife, Take-away food, Gardener] : 0.8958333333333334,
+    ? !!python/tuple [Wife, Both, Wife, Take-away food, Husbend] : 0.9713541666666666, ? !!python/tuple [Wife, Both,
+      Wife, Take-away food, Wife] : 0.9869791666666666, ? !!python/tuple [Wife, Both, Wife, Wife,
+      Both] : 0.9869791666666666, ? !!python/tuple [Wife, Both, Wife, Wife, Gardener] : 0.8098958333333334,
+    ? !!python/tuple [Wife, Both, Wife, Wife, Husbend] : 0.9244791666666666, ? !!python/tuple [Wife, Both, Wife,
+      Wife, Wife] : 0.9557291666666666, ? !!python/tuple [Wife, Husbend, Husbend, Both, Both] : 0.7604166666666666,
+    ? !!python/tuple [Wife, Husbend, Husbend, Both, Gardener] : 0.3411458333333333, ? !!python/tuple [Wife, Husbend,
+      Husbend, Both, Husbend] : 0.5442708333333334, ? !!python/tuple [Wife, Husbend, Husbend, Both,
+      Wife] : 0.6223958333333334, ? !!python/tuple [Wife, Husbend, Husbend, Husbend, Both] : 0.625,
+    ? !!python/tuple [Wife, Husbend, Husbend, Husbend, Gardener] : 0.2109375, ? !!python/tuple [Wife, Husbend, Husbend,
+      Husbend, Husbend] : 0.3958333333333333, ? !!python/tuple [Wife, Husbend, Husbend, Husbend,
+      Wife] : 0.4791666666666667, ? !!python/tuple [Wife, Husbend, Husbend, Take-away food, Both]
+    : 0.9348958333333334, ? !!python/tuple [Wife, Husbend, Husbend, Take-away food, Gardener] : 0.6276041666666666,
+    ? !!python/tuple [Wife, Husbend, Husbend, Take-away food, Husbend] : 0.8046875, ? !!python/tuple [Wife, Husbend,
+      Husbend, Take-away food, Wife] : 0.8567708333333334, ? !!python/tuple [Wife, Husbend, Husbend,
+      Wife, Both] : 0.859375, ? !!python/tuple [Wife, Husbend, Husbend, Wife, Gardener] : 0.4817708333333333,
+    ? !!python/tuple [Wife, Husbend, Husbend, Wife, Husbend] : 0.6848958333333334, ? !!python/tuple [Wife, Husbend,
+      Husbend, Wife, Wife] : 0.7526041666666666, ? !!python/tuple [Wife, Husbend, Wife, Both, Both]
+    : 0.9140625, ? !!python/tuple [Wife, Husbend, Wife, Both, Gardener] : 0.5911458333333334, ? !!python/tuple [
+      Wife, Husbend, Wife, Both, Husbend] : 0.7630208333333334, ? !!python/tuple [Wife, Husbend,
+      Wife, Both, Wife] : 0.828125, ? !!python/tuple [Wife, Husbend, Wife, Husbend, Both] : 0.8307291666666666,
+    ? !!python/tuple [Wife, Husbend, Wife, Husbend, Gardener] : 0.4479166666666667, ? !!python/tuple [Wife, Husbend,
+      Wife, Husbend, Husbend] : 0.6302083333333334, ? !!python/tuple [Wife, Husbend, Wife, Husbend,
+      Wife] : 0.7161458333333334, ? !!python/tuple [Wife, Husbend, Wife, Take-away food, Both] : 0.9921875,
+    ? !!python/tuple [Wife, Husbend, Wife, Take-away food, Gardener] : 0.8333333333333334, ? !!python/tuple [Wife,
+      Husbend, Wife, Take-away food, Husbend] : 0.9375, ? !!python/tuple [Wife, Husbend, Wife, Take-away
+        food, Wife] : 0.9609375, ? !!python/tuple [Wife, Husbend, Wife, Wife, Both] : 0.9635416666666666,
+    ? !!python/tuple [Wife, Husbend, Wife, Wife, Gardener] : 0.71875, ? !!python/tuple [Wife, Husbend, Wife, Wife,
+      Husbend] : 0.8619791666666666, ? !!python/tuple [Wife, Husbend, Wife, Wife, Wife] : 0.9088541666666666,
+    ? !!python/tuple [Wife, Wife, Husbend, Both, Both] : 0.8645833333333334, ? !!python/tuple [Wife, Wife, Husbend,
+      Both, Gardener] : 0.4817708333333333, ? !!python/tuple [Wife, Wife, Husbend, Both, Husbend]
+    : 0.6848958333333334, ? !!python/tuple [Wife, Wife, Husbend, Both, Wife] : 0.7552083333333334,
+    ? !!python/tuple [Wife, Wife, Husbend, Husbend, Both] : 0.765625, ? !!python/tuple [Wife, Wife, Husbend, Husbend,
+      Gardener] : 0.3411458333333333, ? !!python/tuple [Wife, Wife, Husbend, Husbend, Husbend] : 0.5442708333333334,
+    ? !!python/tuple [Wife, Wife, Husbend, Husbend, Wife] : 0.6328125, ? !!python/tuple [Wife, Wife, Husbend, Take-away
+        food, Both] : 0.9791666666666666, ? !!python/tuple [Wife, Wife, Husbend, Take-away food,
+      Gardener] : 0.7578125, ? !!python/tuple [Wife, Wife, Husbend, Take-away food, Husbend] : 0.890625,
+    ? !!python/tuple [Wife, Wife, Husbend, Take-away food, Wife] : 0.9401041666666666, ? !!python/tuple [Wife, Wife,
+      Husbend, Wife, Both] : 0.9427083333333334, ? !!python/tuple [Wife, Wife, Husbend, Wife, Gardener]
+    : 0.6328125, ? !!python/tuple [Wife, Wife, Husbend, Wife, Husbend] : 0.8046875, ? !!python/tuple [Wife, Wife,
+      Husbend, Wife, Wife] : 0.8671875, ? !!python/tuple [Wife, Wife, Wife, Both, Both] : 0.9661458333333334,
+    ? !!python/tuple [Wife, Wife, Wife, Both, Gardener] : 0.71875, ? !!python/tuple [Wife, Wife, Wife, Both, Husbend]
+    : 0.8671875, ? !!python/tuple [Wife, Wife, Wife, Both, Wife] : 0.9166666666666666, ? !!python/tuple [Wife, Wife,
+      Wife, Husbend, Both] : 0.9166666666666666, ? !!python/tuple [Wife, Wife, Wife, Husbend, Gardener]
+    : 0.5911458333333334, ? !!python/tuple [Wife, Wife, Wife, Husbend, Husbend] : 0.765625, ? !!python/tuple [Wife,
+      Wife, Wife, Husbend, Wife] : 0.8359375, ? !!python/tuple [Wife, Wife, Wife, Take-away food,
+      Both] : 1.0, ? !!python/tuple [Wife, Wife, Wife, Take-away food, Gardener] : 0.9114583333333334,
+    ? !!python/tuple [Wife, Wife, Wife, Take-away food, Husbend] : 0.9791666666666666, ? !!python/tuple [Wife, Wife,
+      Wife, Take-away food, Wife] : 0.9947916666666666, ? !!python/tuple [Wife, Wife, Wife, Wife,
+      Both] : 0.9947916666666666, ? !!python/tuple [Wife, Wife, Wife, Wife, Gardener] : 0.8359375,
+    ? !!python/tuple [Wife, Wife, Wife, Wife, Husbend] : 0.9427083333333334, ? !!python/tuple [Wife, Wife, Wife,
+      Wife, Wife] : 0.9661458333333334}, name: HouseKeeping-prof1, reserved_value: 0.0,
+  type: MappingUtilityFunction}

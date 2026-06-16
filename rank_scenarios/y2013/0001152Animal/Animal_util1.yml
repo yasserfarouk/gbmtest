@@ -1,0 +1,942 @@
+{default: null, mapping: {? !!python/tuple [Cow, Eagle, Crocodile, Frog, Chimpanzee] : 0.0720486111111111,
+    ? !!python/tuple [Cow, Eagle, Crocodile, Frog, Gorilla] : 0.1779513888888889, ? !!python/tuple [Cow, Eagle,
+      Crocodile, Frog, Human] : 0.5416666666666666, ? !!python/tuple [Cow, Eagle, Crocodile, Frog,
+      Orangutan] : 0.4079861111111111, ? !!python/tuple [Cow, Eagle, Crocodile, Newt, Chimpanzee]
+    : 0.17708333333333334, ? !!python/tuple [Cow, Eagle, Crocodile, Newt, Gorilla] : 0.3385416666666667,
+    ? !!python/tuple [Cow, Eagle, Crocodile, Newt, Human] : 0.7309027777777778, ? !!python/tuple [Cow, Eagle, Crocodile,
+      Newt, Orangutan] : 0.6102430555555556, ? !!python/tuple [Cow, Eagle, Crocodile, Salamander,
+      Chimpanzee] : 0.12760416666666666, ? !!python/tuple [Cow, Eagle, Crocodile, Salamander, Gorilla]
+    : 0.2708333333333333, ? !!python/tuple [Cow, Eagle, Crocodile, Salamander, Human] : 0.6684027777777778,
+    ? !!python/tuple [Cow, Eagle, Crocodile, Salamander, Orangutan] : 0.5390625, ? !!python/tuple [Cow, Eagle, Lizard,
+      Frog, Chimpanzee] : 0.019097222222222224, ? !!python/tuple [Cow, Eagle, Lizard, Frog, Gorilla]
+    : 0.07552083333333333, ? !!python/tuple [Cow, Eagle, Lizard, Frog, Human] : 0.3524305555555556,
+    ? !!python/tuple [Cow, Eagle, Lizard, Frog, Orangutan] : 0.23697916666666666, ? !!python/tuple [Cow, Eagle,
+      Lizard, Newt, Chimpanzee] : 0.07465277777777778, ? !!python/tuple [Cow, Eagle, Lizard, Newt,
+      Gorilla] : 0.1840277777777778, ? !!python/tuple [Cow, Eagle, Lizard, Newt, Human] : 0.5538194444444444,
+    ? !!python/tuple [Cow, Eagle, Lizard, Newt, Orangutan] : 0.4184027777777778, ? !!python/tuple [Cow, Eagle, Lizard,
+      Salamander, Chimpanzee] : 0.04513888888888889, ? !!python/tuple [Cow, Eagle, Lizard, Salamander,
+      Gorilla] : 0.1345486111111111, ? !!python/tuple [Cow, Eagle, Lizard, Salamander, Human] : 0.4782986111111111,
+    ? !!python/tuple [Cow, Eagle, Lizard, Salamander, Orangutan] : 0.3498263888888889, ? !!python/tuple [Cow, Eagle,
+      Snake, Frog, Chimpanzee] : 0.025173611111111112, ? !!python/tuple [Cow, Eagle, Snake, Frog,
+      Gorilla] : 0.08854166666666667, ? !!python/tuple [Cow, Eagle, Snake, Frog, Human] : 0.3845486111111111,
+    ? !!python/tuple [Cow, Eagle, Snake, Frog, Orangutan] : 0.2543402777777778, ? !!python/tuple [Cow, Eagle, Snake,
+      Newt, Chimpanzee] : 0.0876736111111111, ? !!python/tuple [Cow, Eagle, Snake, Newt, Gorilla]
+    : 0.20572916666666666, ? !!python/tuple [Cow, Eagle, Snake, Newt, Human] : 0.5850694444444444,
+    ? !!python/tuple [Cow, Eagle, Snake, Newt, Orangutan] : 0.4409722222222222, ? !!python/tuple [Cow, Eagle, Snake,
+      Salamander, Chimpanzee] : 0.05555555555555555, ? !!python/tuple [Cow, Eagle, Snake, Salamander,
+      Gorilla] : 0.1527777777777778, ? !!python/tuple [Cow, Eagle, Snake, Salamander, Human] : 0.5112847222222222,
+    ? !!python/tuple [Cow, Eagle, Snake, Salamander, Orangutan] : 0.3819444444444444, ? !!python/tuple [Cow, Eagle,
+      Tortoise, Frog, Chimpanzee] : 0.028645833333333332, ? !!python/tuple [Cow, Eagle, Tortoise,
+      Frog, Gorilla] : 0.09722222222222222, ? !!python/tuple [Cow, Eagle, Tortoise, Frog, Human]
+    : 0.4019097222222222, ? !!python/tuple [Cow, Eagle, Tortoise, Frog, Orangutan] : 0.2647569444444444,
+    ? !!python/tuple [Cow, Eagle, Tortoise, Newt, Chimpanzee] : 0.09635416666666667, ? !!python/tuple [Cow, Eagle,
+      Tortoise, Newt, Gorilla] : 0.21961805555555555, ? !!python/tuple [Cow, Eagle, Tortoise, Newt,
+      Human] : 0.6041666666666666, ? !!python/tuple [Cow, Eagle, Tortoise, Newt, Orangutan] : 0.4548611111111111,
+    ? !!python/tuple [Cow, Eagle, Tortoise, Salamander, Chimpanzee] : 0.06510416666666667, ? !!python/tuple [Cow,
+      Eagle, Tortoise, Salamander, Gorilla] : 0.1684027777777778, ? !!python/tuple [Cow, Eagle, Tortoise,
+      Salamander, Human] : 0.53125, ? !!python/tuple [Cow, Eagle, Tortoise, Salamander, Orangutan]
+    : 0.3993055555555556, ? !!python/tuple [Cow, Pelican, Crocodile, Frog, Chimpanzee] : 0.18663194444444445,
+    ? !!python/tuple [Cow, Pelican, Crocodile, Frog, Gorilla] : 0.3541666666666667, ? !!python/tuple [Cow, Pelican,
+      Crocodile, Frog, Human] : 0.75, ? !!python/tuple [Cow, Pelican, Crocodile, Frog, Orangutan]
+    : 0.6293402777777778, ? !!python/tuple [Cow, Pelican, Crocodile, Newt, Chimpanzee] : 0.3532986111111111,
+    ? !!python/tuple [Cow, Pelican, Crocodile, Newt, Gorilla] : 0.5555555555555556, ? !!python/tuple [Cow, Pelican,
+      Crocodile, Newt, Human] : 0.8862847222222222, ? !!python/tuple [Cow, Pelican, Crocodile, Newt,
+      Orangutan] : 0.8012152777777778, ? !!python/tuple [Cow, Pelican, Crocodile, Salamander, Chimpanzee]
+    : 0.2847222222222222, ? !!python/tuple [Cow, Pelican, Crocodile, Salamander, Gorilla] : 0.4826388888888889,
+    ? !!python/tuple [Cow, Pelican, Crocodile, Salamander, Human] : 0.8454861111111112, ? !!python/tuple [Cow, Pelican,
+      Crocodile, Salamander, Orangutan] : 0.7473958333333334, ? !!python/tuple [Cow, Pelican, Lizard,
+      Frog, Chimpanzee] : 0.08159722222222222, ? !!python/tuple [Cow, Pelican, Lizard, Frog, Gorilla]
+    : 0.19791666666666666, ? !!python/tuple [Cow, Pelican, Lizard, Frog, Human] : 0.5720486111111112,
+    ? !!python/tuple [Cow, Pelican, Lizard, Frog, Orangutan] : 0.4305555555555556, ? !!python/tuple [Cow, Pelican,
+      Lizard, Newt, Chimpanzee] : 0.1970486111111111, ? !!python/tuple [Cow, Pelican, Lizard, Newt,
+      Gorilla] : 0.3663194444444444, ? !!python/tuple [Cow, Pelican, Lizard, Newt, Human] : 0.7630208333333334,
+    ? !!python/tuple [Cow, Pelican, Lizard, Newt, Orangutan] : 0.6397569444444444, ? !!python/tuple [Cow, Pelican,
+      Lizard, Salamander, Chimpanzee] : 0.1423611111111111, ? !!python/tuple [Cow, Pelican, Lizard,
+      Salamander, Gorilla] : 0.2942708333333333, ? !!python/tuple [Cow, Pelican, Lizard, Salamander,
+      Human] : 0.6970486111111112, ? !!python/tuple [Cow, Pelican, Lizard, Salamander, Orangutan]
+    : 0.5694444444444444, ? !!python/tuple [Cow, Pelican, Snake, Frog, Chimpanzee] : 0.0920138888888889,
+    ? !!python/tuple [Cow, Pelican, Snake, Frog, Gorilla] : 0.2144097222222222, ? !!python/tuple [Cow, Pelican,
+      Snake, Frog, Human] : 0.5946180555555556, ? !!python/tuple [Cow, Pelican, Snake, Frog, Orangutan]
+    : 0.4479166666666667, ? !!python/tuple [Cow, Pelican, Snake, Newt, Chimpanzee] : 0.21354166666666666,
+    ? !!python/tuple [Cow, Pelican, Snake, Newt, Gorilla] : 0.3888888888888889, ? !!python/tuple [Cow, Pelican,
+      Snake, Newt, Human] : 0.7786458333333334, ? !!python/tuple [Cow, Pelican, Snake, Newt, Orangutan]
+    : 0.6536458333333334, ? !!python/tuple [Cow, Pelican, Snake, Salamander, Chimpanzee] : 0.1623263888888889,
+    ? !!python/tuple [Cow, Pelican, Snake, Salamander, Gorilla] : 0.3203125, ? !!python/tuple [Cow, Pelican, Snake,
+      Salamander, Human] : 0.7170138888888888, ? !!python/tuple [Cow, Pelican, Snake, Salamander,
+      Orangutan] : 0.5920138888888888, ? !!python/tuple [Cow, Pelican, Tortoise, Frog, Chimpanzee]
+    : 0.1015625, ? !!python/tuple [Cow, Pelican, Tortoise, Frog, Gorilla] : 0.2300347222222222, ? !!python/tuple [
+      Cow, Pelican, Tortoise, Frog, Human] : 0.6171875, ? !!python/tuple [Cow, Pelican, Tortoise,
+      Frog, Orangutan] : 0.4678819444444444, ? !!python/tuple [Cow, Pelican, Tortoise, Newt, Chimpanzee]
+    : 0.22916666666666666, ? !!python/tuple [Cow, Pelican, Tortoise, Newt, Gorilla] : 0.4088541666666667,
+    ? !!python/tuple [Cow, Pelican, Tortoise, Newt, Human] : 0.7934027777777778, ? !!python/tuple [Cow, Pelican,
+      Tortoise, Newt, Orangutan] : 0.671875, ? !!python/tuple [Cow, Pelican, Tortoise, Salamander,
+      Chimpanzee] : 0.1796875, ? !!python/tuple [Cow, Pelican, Tortoise, Salamander, Gorilla] : 0.3428819444444444,
+    ? !!python/tuple [Cow, Pelican, Tortoise, Salamander, Human] : 0.7369791666666666, ? !!python/tuple [Cow, Pelican,
+      Tortoise, Salamander, Orangutan] : 0.6145833333333334, ? !!python/tuple [Cow, Penguin, Crocodile,
+      Frog, Chimpanzee] : 0.11024305555555555, ? !!python/tuple [Cow, Penguin, Crocodile, Frog, Gorilla]
+    : 0.24479166666666666, ? !!python/tuple [Cow, Penguin, Crocodile, Frog, Human] : 0.6380208333333334,
+    ? !!python/tuple [Cow, Penguin, Crocodile, Frog, Orangutan] : 0.4895833333333333, ? !!python/tuple [Cow, Penguin,
+      Crocodile, Newt, Chimpanzee] : 0.2439236111111111, ? !!python/tuple [Cow, Penguin, Crocodile,
+      Newt, Gorilla] : 0.4262152777777778, ? !!python/tuple [Cow, Penguin, Crocodile, Newt, Human]
+    : 0.8072916666666666, ? !!python/tuple [Cow, Penguin, Crocodile, Newt, Orangutan] : 0.6901041666666666,
+    ? !!python/tuple [Cow, Penguin, Crocodile, Salamander, Chimpanzee] : 0.19444444444444445, ? !!python/tuple [
+      Cow, Penguin, Crocodile, Salamander, Gorilla] : 0.3637152777777778, ? !!python/tuple [Cow,
+      Penguin, Crocodile, Salamander, Human] : 0.7586805555555556, ? !!python/tuple [Cow, Penguin,
+      Crocodile, Salamander, Orangutan] : 0.6354166666666666, ? !!python/tuple [Cow, Penguin, Lizard,
+      Frog, Chimpanzee] : 0.035590277777777776, ? !!python/tuple [Cow, Penguin, Lizard, Frog, Gorilla]
+    : 0.11458333333333333, ? !!python/tuple [Cow, Penguin, Lizard, Frog, Human] : 0.4392361111111111,
+    ? !!python/tuple [Cow, Penguin, Lizard, Frog, Orangutan] : 0.3046875, ? !!python/tuple [Cow, Penguin, Lizard,
+      Newt, Chimpanzee] : 0.11371527777777778, ? !!python/tuple [Cow, Penguin, Lizard, Newt, Gorilla]
+    : 0.25, ? !!python/tuple [Cow, Penguin, Lizard, Newt, Human] : 0.6467013888888888, ? !!python/tuple [Cow, Penguin,
+      Lizard, Newt, Orangutan] : 0.5043402777777778, ? !!python/tuple [Cow, Penguin, Lizard, Salamander,
+      Chimpanzee] : 0.08506944444444445, ? !!python/tuple [Cow, Penguin, Lizard, Salamander, Gorilla]
+    : 0.203125, ? !!python/tuple [Cow, Penguin, Lizard, Salamander, Human] : 0.5807291666666666,
+    ? !!python/tuple [Cow, Penguin, Lizard, Salamander, Orangutan] : 0.4366319444444444, ? !!python/tuple [Cow,
+      Penguin, Snake, Frog, Chimpanzee] : 0.0390625, ? !!python/tuple [Cow, Penguin, Snake, Frog,
+      Gorilla] : 0.12152777777777778, ? !!python/tuple [Cow, Penguin, Snake, Frog, Human] : 0.453125,
+    ? !!python/tuple [Cow, Penguin, Snake, Frog, Orangutan] : 0.3246527777777778, ? !!python/tuple [Cow, Penguin,
+      Snake, Newt, Chimpanzee] : 0.12065972222222222, ? !!python/tuple [Cow, Penguin, Snake, Newt,
+      Gorilla] : 0.2604166666666667, ? !!python/tuple [Cow, Penguin, Snake, Newt, Human] : 0.6579861111111112,
+    ? !!python/tuple [Cow, Penguin, Snake, Newt, Orangutan] : 0.5243055555555556, ? !!python/tuple [Cow, Penguin,
+      Snake, Salamander, Chimpanzee] : 0.09375, ? !!python/tuple [Cow, Penguin, Snake, Salamander,
+      Gorilla] : 0.2170138888888889, ? !!python/tuple [Cow, Penguin, Snake, Salamander, Human] : 0.5998263888888888,
+    ? !!python/tuple [Cow, Penguin, Snake, Salamander, Orangutan] : 0.4505208333333333, ? !!python/tuple [Cow, Penguin,
+      Tortoise, Frog, Chimpanzee] : 0.043402777777777776, ? !!python/tuple [Cow, Penguin, Tortoise,
+      Frog, Gorilla] : 0.13194444444444445, ? !!python/tuple [Cow, Penguin, Tortoise, Frog, Human]
+    : 0.4730902777777778, ? !!python/tuple [Cow, Penguin, Tortoise, Frog, Orangutan] : 0.3472222222222222,
+    ? !!python/tuple [Cow, Penguin, Tortoise, Newt, Chimpanzee] : 0.1310763888888889, ? !!python/tuple [Cow, Penguin,
+      Tortoise, Newt, Gorilla] : 0.2751736111111111, ? !!python/tuple [Cow, Penguin, Tortoise, Newt,
+      Human] : 0.6762152777777778, ? !!python/tuple [Cow, Penguin, Tortoise, Newt, Orangutan] : 0.5494791666666666,
+    ? !!python/tuple [Cow, Penguin, Tortoise, Salamander, Chimpanzee] : 0.1032986111111111, ? !!python/tuple [Cow,
+      Penguin, Tortoise, Salamander, Gorilla] : 0.2326388888888889, ? !!python/tuple [Cow, Penguin,
+      Tortoise, Salamander, Human] : 0.6223958333333334, ? !!python/tuple [Cow, Penguin, Tortoise,
+      Salamander, Orangutan] : 0.4704861111111111, ? !!python/tuple [Cow, Swallow, Crocodile, Frog,
+      Chimpanzee] : 0.0234375, ? !!python/tuple [Cow, Swallow, Crocodile, Frog, Gorilla] : 0.08333333333333333,
+    ? !!python/tuple [Cow, Swallow, Crocodile, Frog, Human] : 0.3732638888888889, ? !!python/tuple [Cow, Swallow,
+      Crocodile, Frog, Orangutan] : 0.24913194444444445, ? !!python/tuple [Cow, Swallow, Crocodile,
+      Newt, Chimpanzee] : 0.08246527777777778, ? !!python/tuple [Cow, Swallow, Crocodile, Newt, Gorilla]
+    : 0.1987847222222222, ? !!python/tuple [Cow, Swallow, Crocodile, Newt, Human] : 0.5746527777777778,
+    ? !!python/tuple [Cow, Swallow, Crocodile, Newt, Orangutan] : 0.4322916666666667, ? !!python/tuple [Cow, Swallow,
+      Crocodile, Salamander, Chimpanzee] : 0.051215277777777776, ? !!python/tuple [Cow, Swallow,
+      Crocodile, Salamander, Gorilla] : 0.1467013888888889, ? !!python/tuple [Cow, Swallow, Crocodile,
+      Salamander, Human] : 0.5008680555555556, ? !!python/tuple [Cow, Swallow, Crocodile, Salamander,
+      Orangutan] : 0.3706597222222222, ? !!python/tuple [Cow, Swallow, Lizard, Frog, Chimpanzee]
+    : 0.003472222222222222, ? !!python/tuple [Cow, Swallow, Lizard, Frog, Gorilla] : 0.026909722222222224,
+    ? !!python/tuple [Cow, Swallow, Lizard, Frog, Human] : 0.2126736111111111, ? !!python/tuple [Cow, Swallow, Lizard,
+      Frog, Orangutan] : 0.1189236111111111, ? !!python/tuple [Cow, Swallow, Lizard, Newt, Chimpanzee]
+    : 0.026041666666666668, ? !!python/tuple [Cow, Swallow, Lizard, Newt, Gorilla] : 0.08940972222222222,
+    ? !!python/tuple [Cow, Swallow, Lizard, Newt, Human] : 0.3871527777777778, ? !!python/tuple [Cow, Swallow, Lizard,
+      Newt, Orangutan] : 0.2560763888888889, ? !!python/tuple [Cow, Swallow, Lizard, Salamander,
+      Chimpanzee] : 0.012152777777777778, ? !!python/tuple [Cow, Swallow, Lizard, Salamander, Gorilla]
+    : 0.059895833333333336, ? !!python/tuple [Cow, Swallow, Lizard, Salamander, Human] : 0.3159722222222222,
+    ? !!python/tuple [Cow, Swallow, Lizard, Salamander, Orangutan] : 0.21006944444444445, ? !!python/tuple [Cow,
+      Swallow, Snake, Frog, Chimpanzee] : 0.004340277777777778, ? !!python/tuple [Cow, Swallow, Snake,
+      Frog, Gorilla] : 0.030381944444444444, ? !!python/tuple [Cow, Swallow, Snake, Frog, Human]
+    : 0.2265625, ? !!python/tuple [Cow, Swallow, Snake, Frog, Orangutan] : 0.12586805555555555, ? !!python/tuple [
+      Cow, Swallow, Snake, Newt, Chimpanzee] : 0.029513888888888888, ? !!python/tuple [Cow, Swallow,
+      Snake, Newt, Gorilla] : 0.09809027777777778, ? !!python/tuple [Cow, Swallow, Snake, Newt, Human]
+    : 0.4045138888888889, ? !!python/tuple [Cow, Swallow, Snake, Newt, Orangutan] : 0.2664930555555556,
+    ? !!python/tuple [Cow, Swallow, Snake, Salamander, Chimpanzee] : 0.016493055555555556, ? !!python/tuple [Cow,
+      Swallow, Snake, Salamander, Gorilla] : 0.06944444444444445, ? !!python/tuple [Cow, Swallow,
+      Snake, Salamander, Human] : 0.3359375, ? !!python/tuple [Cow, Swallow, Snake, Salamander, Orangutan]
+    : 0.22395833333333334, ? !!python/tuple [Cow, Swallow, Tortoise, Frog, Chimpanzee] : 0.005208333333333333,
+    ? !!python/tuple [Cow, Swallow, Tortoise, Frog, Gorilla] : 0.033854166666666664, ? !!python/tuple [Cow, Swallow,
+      Tortoise, Frog, Human] : 0.24305555555555555, ? !!python/tuple [Cow, Swallow, Tortoise, Frog,
+      Orangutan] : 0.13975694444444445, ? !!python/tuple [Cow, Swallow, Tortoise, Newt, Chimpanzee]
+    : 0.03298611111111111, ? !!python/tuple [Cow, Swallow, Tortoise, Newt, Gorilla] : 0.1076388888888889,
+    ? !!python/tuple [Cow, Swallow, Tortoise, Newt, Human] : 0.4244791666666667, ? !!python/tuple [Cow, Swallow,
+      Tortoise, Newt, Orangutan] : 0.2881944444444444, ? !!python/tuple [Cow, Swallow, Tortoise,
+      Salamander, Chimpanzee] : 0.020833333333333332, ? !!python/tuple [Cow, Swallow, Tortoise, Salamander,
+      Gorilla] : 0.078125, ? !!python/tuple [Cow, Swallow, Tortoise, Salamander, Human] : 0.359375,
+    ? !!python/tuple [Cow, Swallow, Tortoise, Salamander, Orangutan] : 0.2404513888888889, ? !!python/tuple [Dolphin,
+      Eagle, Crocodile, Frog, Chimpanzee] : 0.3394097222222222, ? !!python/tuple [Dolphin, Eagle,
+      Crocodile, Frog, Gorilla] : 0.5399305555555556, ? !!python/tuple [Dolphin, Eagle, Crocodile,
+      Frog, Human] : 0.8767361111111112, ? !!python/tuple [Dolphin, Eagle, Crocodile, Frog, Orangutan]
+    : 0.7907986111111112, ? !!python/tuple [Dolphin, Eagle, Crocodile, Newt, Chimpanzee] : 0.5373263888888888,
+    ? !!python/tuple [Dolphin, Eagle, Crocodile, Newt, Gorilla] : 0.7291666666666666, ? !!python/tuple [Dolphin,
+      Eagle, Crocodile, Newt, Human] : 0.9618055555555556, ? !!python/tuple [Dolphin, Eagle, Crocodile,
+      Newt, Orangutan] : 0.9114583333333334, ? !!python/tuple [Dolphin, Eagle, Crocodile, Salamander,
+      Chimpanzee] : 0.4618055555555556, ? !!python/tuple [Dolphin, Eagle, Crocodile, Salamander,
+      Gorilla] : 0.6657986111111112, ? !!python/tuple [Dolphin, Eagle, Crocodile, Salamander, Human]
+    : 0.9383680555555556, ? !!python/tuple [Dolphin, Eagle, Crocodile, Salamander, Orangutan] : 0.875,
+    ? !!python/tuple [Dolphin, Eagle, Lizard, Frog, Chimpanzee] : 0.18489583333333334, ? !!python/tuple [Dolphin,
+      Eagle, Lizard, Frog, Gorilla] : 0.3506944444444444, ? !!python/tuple [Dolphin, Eagle, Lizard,
+      Frog, Human] : 0.7447916666666666, ? !!python/tuple [Dolphin, Eagle, Lizard, Frog, Orangutan]
+    : 0.6267361111111112, ? !!python/tuple [Dolphin, Eagle, Lizard, Newt, Chimpanzee] : 0.3480902777777778,
+    ? !!python/tuple [Dolphin, Eagle, Lizard, Newt, Gorilla] : 0.5520833333333334, ? !!python/tuple [Dolphin, Eagle,
+      Lizard, Newt, Human] : 0.8836805555555556, ? !!python/tuple [Dolphin, Eagle, Lizard, Newt,
+      Orangutan] : 0.7986111111111112, ? !!python/tuple [Dolphin, Eagle, Lizard, Salamander, Chimpanzee]
+    : 0.2795138888888889, ? !!python/tuple [Dolphin, Eagle, Lizard, Salamander, Gorilla] : 0.4756944444444444,
+    ? !!python/tuple [Dolphin, Eagle, Lizard, Salamander, Human] : 0.8394097222222222, ? !!python/tuple [Dolphin,
+      Eagle, Lizard, Salamander, Orangutan] : 0.7430555555555556, ? !!python/tuple [Dolphin, Eagle,
+      Snake, Frog, Chimpanzee] : 0.2065972222222222, ? !!python/tuple [Dolphin, Eagle, Snake, Frog,
+      Gorilla] : 0.3828125, ? !!python/tuple [Dolphin, Eagle, Snake, Frog, Human] : 0.7743055555555556,
+    ? !!python/tuple [Dolphin, Eagle, Snake, Frog, Orangutan] : 0.6501736111111112, ? !!python/tuple [Dolphin, Eagle,
+      Snake, Newt, Chimpanzee] : 0.3802083333333333, ? !!python/tuple [Dolphin, Eagle, Snake, Newt,
+      Gorilla] : 0.5833333333333334, ? !!python/tuple [Dolphin, Eagle, Snake, Newt, Human] : 0.9019097222222222,
+    ? !!python/tuple [Dolphin, Eagle, Snake, Newt, Orangutan] : 0.8168402777777778, ? !!python/tuple [Dolphin, Eagle,
+      Snake, Salamander, Chimpanzee] : 0.3072916666666667, ? !!python/tuple [Dolphin, Eagle, Snake,
+      Salamander, Gorilla] : 0.5086805555555556, ? !!python/tuple [Dolphin, Eagle, Snake, Salamander,
+      Human] : 0.8619791666666666, ? !!python/tuple [Dolphin, Eagle, Snake, Salamander, Orangutan]
+    : 0.7725694444444444, ? !!python/tuple [Dolphin, Eagle, Tortoise, Frog, Chimpanzee] : 0.2204861111111111,
+    ? !!python/tuple [Dolphin, Eagle, Tortoise, Frog, Gorilla] : 0.4001736111111111, ? !!python/tuple [Dolphin,
+      Eagle, Tortoise, Frog, Human] : 0.7864583333333334, ? !!python/tuple [Dolphin, Eagle, Tortoise,
+      Frog, Orangutan] : 0.6614583333333334, ? !!python/tuple [Dolphin, Eagle, Tortoise, Newt, Chimpanzee]
+    : 0.3975694444444444, ? !!python/tuple [Dolphin, Eagle, Tortoise, Newt, Gorilla] : 0.6024305555555556,
+    ? !!python/tuple [Dolphin, Eagle, Tortoise, Newt, Human] : 0.9105902777777778, ? !!python/tuple [Dolphin, Eagle,
+      Tortoise, Newt, Orangutan] : 0.8255208333333334, ? !!python/tuple [Dolphin, Eagle, Tortoise,
+      Salamander, Chimpanzee] : 0.3272569444444444, ? !!python/tuple [Dolphin, Eagle, Tortoise, Salamander,
+      Gorilla] : 0.5286458333333334, ? !!python/tuple [Dolphin, Eagle, Tortoise, Salamander, Human]
+    : 0.8715277777777778, ? !!python/tuple [Dolphin, Eagle, Tortoise, Salamander, Orangutan] : 0.7847222222222222,
+    ? !!python/tuple [Dolphin, Pelican, Crocodile, Frog, Chimpanzee] : 0.5564236111111112, ? !!python/tuple [Dolphin,
+      Pelican, Crocodile, Frog, Gorilla] : 0.7482638888888888, ? !!python/tuple [Dolphin, Pelican,
+      Crocodile, Frog, Human] : 0.9696180555555556, ? !!python/tuple [Dolphin, Pelican, Crocodile,
+      Frog, Orangutan] : 0.9227430555555556, ? !!python/tuple [Dolphin, Pelican, Crocodile, Newt,
+      Chimpanzee] : 0.7456597222222222, ? !!python/tuple [Dolphin, Pelican, Crocodile, Newt, Gorilla]
+    : 0.8845486111111112, ? !!python/tuple [Dolphin, Pelican, Crocodile, Newt, Human] : 0.9973958333333334,
+    ? !!python/tuple [Dolphin, Pelican, Crocodile, Newt, Orangutan] : 0.9826388888888888, ? !!python/tuple [Dolphin,
+      Pelican, Crocodile, Salamander, Chimpanzee] : 0.6831597222222222, ? !!python/tuple [Dolphin,
+      Pelican, Crocodile, Salamander, Gorilla] : 0.8428819444444444, ? !!python/tuple [Dolphin, Pelican,
+      Crocodile, Salamander, Human] : 0.9913194444444444, ? !!python/tuple [Dolphin, Pelican, Crocodile,
+      Salamander, Orangutan] : 0.9678819444444444, ? !!python/tuple [Dolphin, Pelican, Lizard, Frog,
+      Chimpanzee] : 0.3671875, ? !!python/tuple [Dolphin, Pelican, Lizard, Frog, Gorilla] : 0.5703125,
+    ? !!python/tuple [Dolphin, Pelican, Lizard, Frog, Human] : 0.8949652777777778, ? !!python/tuple [Dolphin, Pelican,
+      Lizard, Frog, Orangutan] : 0.8107638888888888, ? !!python/tuple [Dolphin, Pelican, Lizard,
+      Newt, Chimpanzee] : 0.5677083333333334, ? !!python/tuple [Dolphin, Pelican, Lizard, Newt, Gorilla]
+    : 0.7612847222222222, ? !!python/tuple [Dolphin, Pelican, Lizard, Newt, Human] : 0.9748263888888888,
+    ? !!python/tuple [Dolphin, Pelican, Lizard, Newt, Orangutan] : 0.9270833333333334, ? !!python/tuple [Dolphin,
+      Pelican, Lizard, Salamander, Chimpanzee] : 0.4921875, ? !!python/tuple [Dolphin, Pelican, Lizard,
+      Salamander, Gorilla] : 0.6944444444444444, ? !!python/tuple [Dolphin, Pelican, Lizard, Salamander,
+      Human] : 0.9513888888888888, ? !!python/tuple [Dolphin, Pelican, Lizard, Salamander, Orangutan]
+    : 0.8932291666666666, ? !!python/tuple [Dolphin, Pelican, Snake, Frog, Chimpanzee] : 0.3897569444444444,
+    ? !!python/tuple [Dolphin, Pelican, Snake, Frog, Gorilla] : 0.5928819444444444, ? !!python/tuple [Dolphin, Pelican,
+      Snake, Frog, Human] : 0.9053819444444444, ? !!python/tuple [Dolphin, Pelican, Snake, Frog,
+      Orangutan] : 0.8211805555555556, ? !!python/tuple [Dolphin, Pelican, Snake, Newt, Chimpanzee]
+    : 0.5902777777777778, ? !!python/tuple [Dolphin, Pelican, Snake, Newt, Gorilla] : 0.7769097222222222,
+    ? !!python/tuple [Dolphin, Pelican, Snake, Newt, Human] : 0.9774305555555556, ? !!python/tuple [Dolphin, Pelican,
+      Snake, Newt, Orangutan] : 0.9322916666666666, ? !!python/tuple [Dolphin, Pelican, Snake, Salamander,
+      Chimpanzee] : 0.5190972222222222, ? !!python/tuple [Dolphin, Pelican, Snake, Salamander, Gorilla]
+    : 0.7144097222222222, ? !!python/tuple [Dolphin, Pelican, Snake, Salamander, Human] : 0.9574652777777778,
+    ? !!python/tuple [Dolphin, Pelican, Snake, Salamander, Orangutan] : 0.9036458333333334, ? !!python/tuple [Dolphin,
+      Pelican, Tortoise, Frog, Chimpanzee] : 0.4097222222222222, ? !!python/tuple [Dolphin, Pelican,
+      Tortoise, Frog, Gorilla] : 0.6154513888888888, ? !!python/tuple [Dolphin, Pelican, Tortoise,
+      Frog, Human] : 0.9157986111111112, ? !!python/tuple [Dolphin, Pelican, Tortoise, Frog, Orangutan]
+    : 0.8333333333333334, ? !!python/tuple [Dolphin, Pelican, Tortoise, Newt, Chimpanzee] : 0.6128472222222222,
+    ? !!python/tuple [Dolphin, Pelican, Tortoise, Newt, Gorilla] : 0.7916666666666666, ? !!python/tuple [Dolphin,
+      Pelican, Tortoise, Newt, Human] : 0.9809027777777778, ? !!python/tuple [Dolphin, Pelican, Tortoise,
+      Newt, Orangutan] : 0.9401041666666666, ? !!python/tuple [Dolphin, Pelican, Tortoise, Salamander,
+      Chimpanzee] : 0.5442708333333334, ? !!python/tuple [Dolphin, Pelican, Tortoise, Salamander,
+      Gorilla] : 0.734375, ? !!python/tuple [Dolphin, Pelican, Tortoise, Salamander, Human] : 0.9644097222222222,
+    ? !!python/tuple [Dolphin, Pelican, Tortoise, Salamander, Orangutan] : 0.9140625, ? !!python/tuple [Dolphin,
+      Penguin, Crocodile, Frog, Chimpanzee] : 0.4270833333333333, ? !!python/tuple [Dolphin, Penguin,
+      Crocodile, Frog, Gorilla] : 0.6362847222222222, ? !!python/tuple [Dolphin, Penguin, Crocodile,
+      Frog, Human] : 0.9262152777777778, ? !!python/tuple [Dolphin, Penguin, Crocodile, Frog, Orangutan]
+    : 0.8506944444444444, ? !!python/tuple [Dolphin, Penguin, Crocodile, Newt, Chimpanzee] : 0.6336805555555556,
+    ? !!python/tuple [Dolphin, Penguin, Crocodile, Newt, Gorilla] : 0.8055555555555556, ? !!python/tuple [Dolphin,
+      Penguin, Crocodile, Newt, Human] : 0.9852430555555556, ? !!python/tuple [Dolphin, Penguin,
+      Crocodile, Newt, Orangutan] : 0.9479166666666666, ? !!python/tuple [Dolphin, Penguin, Crocodile,
+      Salamander, Chimpanzee] : 0.5633680555555556, ? !!python/tuple [Dolphin, Penguin, Crocodile,
+      Salamander, Gorilla] : 0.7560763888888888, ? !!python/tuple [Dolphin, Penguin, Crocodile, Salamander,
+      Human] : 0.9722222222222222, ? !!python/tuple [Dolphin, Penguin, Crocodile, Salamander, Orangutan]
+    : 0.9244791666666666, ? !!python/tuple [Dolphin, Penguin, Lizard, Frog, Chimpanzee] : 0.2508680555555556,
+    ? !!python/tuple [Dolphin, Penguin, Lizard, Frog, Gorilla] : 0.4375, ? !!python/tuple [Dolphin, Penguin, Lizard,
+      Frog, Human] : 0.8159722222222222, ? !!python/tuple [Dolphin, Penguin, Lizard, Frog, Orangutan]
+    : 0.7048611111111112, ? !!python/tuple [Dolphin, Penguin, Lizard, Newt, Chimpanzee] : 0.4348958333333333,
+    ? !!python/tuple [Dolphin, Penguin, Lizard, Newt, Gorilla] : 0.6449652777777778, ? !!python/tuple [Dolphin,
+      Penguin, Lizard, Newt, Human] : 0.9305555555555556, ? !!python/tuple [Dolphin, Penguin, Lizard,
+      Newt, Orangutan] : 0.8585069444444444, ? !!python/tuple [Dolphin, Penguin, Lizard, Salamander,
+      Chimpanzee] : 0.3758680555555556, ? !!python/tuple [Dolphin, Penguin, Lizard, Salamander, Gorilla]
+    : 0.578125, ? !!python/tuple [Dolphin, Penguin, Lizard, Salamander, Human] : 0.8993055555555556,
+    ? !!python/tuple [Dolphin, Penguin, Lizard, Salamander, Orangutan] : 0.8142361111111112, ? !!python/tuple [
+      Dolphin, Penguin, Snake, Frog, Chimpanzee] : 0.2612847222222222, ? !!python/tuple [Dolphin,
+      Penguin, Snake, Frog, Gorilla] : 0.4513888888888889, ? !!python/tuple [Dolphin, Penguin, Snake,
+      Frog, Human] : 0.8246527777777778, ? !!python/tuple [Dolphin, Penguin, Snake, Frog, Orangutan]
+    : 0.7213541666666666, ? !!python/tuple [Dolphin, Penguin, Snake, Newt, Chimpanzee] : 0.4487847222222222,
+    ? !!python/tuple [Dolphin, Penguin, Snake, Newt, Gorilla] : 0.65625, ? !!python/tuple [Dolphin, Penguin, Snake,
+      Newt, Human] : 0.9348958333333334, ? !!python/tuple [Dolphin, Penguin, Snake, Newt, Orangutan]
+    : 0.8680555555555556, ? !!python/tuple [Dolphin, Penguin, Snake, Salamander, Chimpanzee] : 0.3932291666666667,
+    ? !!python/tuple [Dolphin, Penguin, Snake, Salamander, Gorilla] : 0.5972222222222222, ? !!python/tuple [Dolphin,
+      Penguin, Snake, Salamander, Human] : 0.9079861111111112, ? !!python/tuple [Dolphin, Penguin,
+      Snake, Salamander, Orangutan] : 0.8229166666666666, ? !!python/tuple [Dolphin, Penguin, Tortoise,
+      Frog, Chimpanzee] : 0.2760416666666667, ? !!python/tuple [Dolphin, Penguin, Tortoise, Frog,
+      Gorilla] : 0.4713541666666667, ? !!python/tuple [Dolphin, Penguin, Tortoise, Frog, Human] : 0.8368055555555556,
+    ? !!python/tuple [Dolphin, Penguin, Tortoise, Frog, Orangutan] : 0.7413194444444444, ? !!python/tuple [Dolphin,
+      Penguin, Tortoise, Newt, Chimpanzee] : 0.46875, ? !!python/tuple [Dolphin, Penguin, Tortoise,
+      Newt, Gorilla] : 0.6744791666666666, ? !!python/tuple [Dolphin, Penguin, Tortoise, Newt, Human]
+    : 0.9427083333333334, ? !!python/tuple [Dolphin, Penguin, Tortoise, Newt, Orangutan] : 0.8810763888888888,
+    ? !!python/tuple [Dolphin, Penguin, Tortoise, Salamander, Chimpanzee] : 0.4131944444444444, ? !!python/tuple [
+      Dolphin, Penguin, Tortoise, Salamander, Gorilla] : 0.6197916666666666, ? !!python/tuple [Dolphin,
+      Penguin, Tortoise, Salamander, Human] : 0.9184027777777778, ? !!python/tuple [Dolphin, Penguin,
+      Tortoise, Salamander, Orangutan] : 0.8350694444444444, ? !!python/tuple [Dolphin, Swallow,
+      Crocodile, Frog, Chimpanzee] : 0.1996527777777778, ? !!python/tuple [Dolphin, Swallow, Crocodile,
+      Frog, Gorilla] : 0.3715277777777778, ? !!python/tuple [Dolphin, Swallow, Crocodile, Frog, Human]
+    : 0.7673611111111112, ? !!python/tuple [Dolphin, Swallow, Crocodile, Frog, Orangutan] : 0.6440972222222222,
+    ? !!python/tuple [Dolphin, Swallow, Crocodile, Newt, Chimpanzee] : 0.3689236111111111, ? !!python/tuple [Dolphin,
+      Swallow, Crocodile, Newt, Gorilla] : 0.5729166666666666, ? !!python/tuple [Dolphin, Swallow,
+      Crocodile, Newt, Human] : 0.8967013888888888, ? !!python/tuple [Dolphin, Swallow, Crocodile,
+      Newt, Orangutan] : 0.8116319444444444, ? !!python/tuple [Dolphin, Swallow, Crocodile, Salamander,
+      Chimpanzee] : 0.2986111111111111, ? !!python/tuple [Dolphin, Swallow, Crocodile, Salamander,
+      Gorilla] : 0.4982638888888889, ? !!python/tuple [Dolphin, Swallow, Crocodile, Salamander, Human]
+    : 0.8567708333333334, ? !!python/tuple [Dolphin, Swallow, Crocodile, Salamander, Orangutan] : 0.765625,
+    ? !!python/tuple [Dolphin, Swallow, Lizard, Frog, Chimpanzee] : 0.09027777777777778, ? !!python/tuple [Dolphin,
+      Swallow, Lizard, Frog, Gorilla] : 0.2109375, ? !!python/tuple [Dolphin, Swallow, Lizard, Frog,
+      Human] : 0.5894097222222222, ? !!python/tuple [Dolphin, Swallow, Lizard, Frog, Orangutan] : 0.4453125,
+    ? !!python/tuple [Dolphin, Swallow, Lizard, Newt, Chimpanzee] : 0.20833333333333334, ? !!python/tuple [Dolphin,
+      Swallow, Lizard, Newt, Gorilla] : 0.3854166666666667, ? !!python/tuple [Dolphin, Swallow, Lizard,
+      Newt, Human] : 0.7760416666666666, ? !!python/tuple [Dolphin, Swallow, Lizard, Newt, Orangutan]
+    : 0.6510416666666666, ? !!python/tuple [Dolphin, Swallow, Lizard, Salamander, Chimpanzee] : 0.15711805555555555,
+    ? !!python/tuple [Dolphin, Swallow, Lizard, Salamander, Gorilla] : 0.3133680555555556, ? !!python/tuple [Dolphin,
+      Swallow, Lizard, Salamander, Human] : 0.7109375, ? !!python/tuple [Dolphin, Swallow, Lizard,
+      Salamander, Orangutan] : 0.5876736111111112, ? !!python/tuple [Dolphin, Swallow, Snake, Frog,
+      Chimpanzee] : 0.09895833333333333, ? !!python/tuple [Dolphin, Swallow, Snake, Frog, Gorilla]
+    : 0.2248263888888889, ? !!python/tuple [Dolphin, Swallow, Snake, Frog, Human] : 0.6085069444444444,
+    ? !!python/tuple [Dolphin, Swallow, Snake, Frog, Orangutan] : 0.4592013888888889, ? !!python/tuple [Dolphin,
+      Swallow, Snake, Newt, Chimpanzee] : 0.2222222222222222, ? !!python/tuple [Dolphin, Swallow,
+      Snake, Newt, Gorilla] : 0.4027777777777778, ? !!python/tuple [Dolphin, Swallow, Snake, Newt,
+      Human] : 0.7881944444444444, ? !!python/tuple [Dolphin, Swallow, Snake, Newt, Orangutan] : 0.6623263888888888,
+    ? !!python/tuple [Dolphin, Swallow, Snake, Salamander, Chimpanzee] : 0.17274305555555555, ? !!python/tuple [
+      Dolphin, Swallow, Snake, Salamander, Gorilla] : 0.3333333333333333, ? !!python/tuple [Dolphin,
+      Swallow, Snake, Salamander, Human] : 0.7274305555555556, ? !!python/tuple [Dolphin, Swallow,
+      Snake, Salamander, Orangutan] : 0.6067708333333334, ? !!python/tuple [Dolphin, Swallow, Tortoise,
+      Frog, Chimpanzee] : 0.10850694444444445, ? !!python/tuple [Dolphin, Swallow, Tortoise, Frog,
+      Gorilla] : 0.24131944444444445, ? !!python/tuple [Dolphin, Swallow, Tortoise, Frog, Human]
+    : 0.6328125, ? !!python/tuple [Dolphin, Swallow, Tortoise, Frog, Orangutan] : 0.4869791666666667,
+    ? !!python/tuple [Dolphin, Swallow, Tortoise, Newt, Chimpanzee] : 0.2387152777777778, ? !!python/tuple [Dolphin,
+      Swallow, Tortoise, Newt, Gorilla] : 0.4227430555555556, ? !!python/tuple [Dolphin, Swallow,
+      Tortoise, Newt, Human] : 0.8046875, ? !!python/tuple [Dolphin, Swallow, Tortoise, Newt, Orangutan]
+    : 0.6875, ? !!python/tuple [Dolphin, Swallow, Tortoise, Salamander, Chimpanzee] : 0.1892361111111111,
+    ? !!python/tuple [Dolphin, Swallow, Tortoise, Salamander, Gorilla] : 0.3567708333333333, ? !!python/tuple [
+      Dolphin, Swallow, Tortoise, Salamander, Human] : 0.7526041666666666, ? !!python/tuple [Dolphin,
+      Swallow, Tortoise, Salamander, Orangutan] : 0.6310763888888888, ? !!python/tuple [Elephant,
+      Eagle, Crocodile, Frog, Chimpanzee] : 0.1284722222222222, ? !!python/tuple [Elephant, Eagle,
+      Crocodile, Frog, Gorilla] : 0.2725694444444444, ? !!python/tuple [Elephant, Eagle, Crocodile,
+      Frog, Human] : 0.6701388888888888, ? !!python/tuple [Elephant, Eagle, Crocodile, Frog, Orangutan]
+    : 0.5407986111111112, ? !!python/tuple [Elephant, Eagle, Crocodile, Newt, Chimpanzee] : 0.2690972222222222,
+    ? !!python/tuple [Elephant, Eagle, Crocodile, Newt, Gorilla] : 0.4609375, ? !!python/tuple [Elephant, Eagle,
+      Crocodile, Newt, Human] : 0.8289930555555556, ? !!python/tuple [Elephant, Eagle, Crocodile,
+      Newt, Orangutan] : 0.7300347222222222, ? !!python/tuple [Elephant, Eagle, Crocodile, Salamander,
+      Chimpanzee] : 0.22743055555555555, ? !!python/tuple [Elephant, Eagle, Crocodile, Salamander,
+      Gorilla] : 0.4071180555555556, ? !!python/tuple [Elephant, Eagle, Crocodile, Salamander, Human]
+    : 0.7899305555555556, ? !!python/tuple [Elephant, Eagle, Crocodile, Salamander, Orangutan] : 0.6675347222222222,
+    ? !!python/tuple [Elephant, Eagle, Lizard, Frog, Chimpanzee] : 0.04600694444444445, ? !!python/tuple [Elephant,
+      Eagle, Lizard, Frog, Gorilla] : 0.1362847222222222, ? !!python/tuple [Elephant, Eagle, Lizard,
+      Frog, Human] : 0.4800347222222222, ? !!python/tuple [Elephant, Eagle, Lizard, Frog, Orangutan]
+    : 0.3515625, ? !!python/tuple [Elephant, Eagle, Lizard, Newt, Chimpanzee] : 0.1328125, ? !!python/tuple [Elephant,
+      Eagle, Lizard, Newt, Gorilla] : 0.2786458333333333, ? !!python/tuple [Elephant, Eagle, Lizard,
+      Newt, Human] : 0.6788194444444444, ? !!python/tuple [Elephant, Eagle, Lizard, Newt, Orangutan]
+    : 0.5529513888888888, ? !!python/tuple [Elephant, Eagle, Lizard, Salamander, Chimpanzee] : 0.10590277777777778,
+    ? !!python/tuple [Elephant, Eagle, Lizard, Salamander, Gorilla] : 0.2361111111111111, ? !!python/tuple [Elephant,
+      Eagle, Lizard, Salamander, Human] : 0.6258680555555556, ? !!python/tuple [Elephant, Eagle,
+      Lizard, Salamander, Orangutan] : 0.4774305555555556, ? !!python/tuple [Elephant, Eagle, Snake,
+      Frog, Chimpanzee] : 0.05642361111111111, ? !!python/tuple [Elephant, Eagle, Snake, Frog, Gorilla]
+    : 0.1545138888888889, ? !!python/tuple [Elephant, Eagle, Snake, Frog, Human] : 0.5130208333333334,
+    ? !!python/tuple [Elephant, Eagle, Snake, Frog, Orangutan] : 0.3836805555555556, ? !!python/tuple [Elephant,
+      Eagle, Snake, Newt, Chimpanzee] : 0.15104166666666666, ? !!python/tuple [Elephant, Eagle, Snake,
+      Newt, Gorilla] : 0.3064236111111111, ? !!python/tuple [Elephant, Eagle, Snake, Newt, Human]
+    : 0.7065972222222222, ? !!python/tuple [Elephant, Eagle, Snake, Newt, Orangutan] : 0.5842013888888888,
+    ? !!python/tuple [Elephant, Eagle, Snake, Salamander, Chimpanzee] : 0.1154513888888889, ? !!python/tuple [Elephant,
+      Eagle, Snake, Salamander, Gorilla] : 0.2534722222222222, ? !!python/tuple [Elephant, Eagle,
+      Snake, Salamander, Human] : 0.6493055555555556, ? !!python/tuple [Elephant, Eagle, Snake, Salamander,
+      Orangutan] : 0.5104166666666666, ? !!python/tuple [Elephant, Eagle, Tortoise, Frog, Chimpanzee]
+    : 0.06597222222222222, ? !!python/tuple [Elephant, Eagle, Tortoise, Frog, Gorilla] : 0.1701388888888889,
+    ? !!python/tuple [Elephant, Eagle, Tortoise, Frog, Human] : 0.5329861111111112, ? !!python/tuple [Elephant,
+      Eagle, Tortoise, Frog, Orangutan] : 0.4010416666666667, ? !!python/tuple [Elephant, Eagle,
+      Tortoise, Newt, Chimpanzee] : 0.16666666666666666, ? !!python/tuple [Elephant, Eagle, Tortoise,
+      Newt, Gorilla] : 0.3263888888888889, ? !!python/tuple [Elephant, Eagle, Tortoise, Newt, Human]
+    : 0.7230902777777778, ? !!python/tuple [Elephant, Eagle, Tortoise, Newt, Orangutan] : 0.6032986111111112,
+    ? !!python/tuple [Elephant, Eagle, Tortoise, Salamander, Chimpanzee] : 0.12239583333333333, ? !!python/tuple [
+      Elephant, Eagle, Tortoise, Salamander, Gorilla] : 0.2638888888888889, ? !!python/tuple [Elephant,
+      Eagle, Tortoise, Salamander, Human] : 0.6605902777777778, ? !!python/tuple [Elephant, Eagle,
+      Tortoise, Salamander, Orangutan] : 0.5303819444444444, ? !!python/tuple [Elephant, Pelican,
+      Crocodile, Frog, Chimpanzee] : 0.2855902777777778, ? !!python/tuple [Elephant, Pelican, Crocodile,
+      Frog, Gorilla] : 0.484375, ? !!python/tuple [Elephant, Pelican, Crocodile, Frog, Human] : 0.8472222222222222,
+    ? !!python/tuple [Elephant, Pelican, Crocodile, Frog, Orangutan] : 0.7491319444444444, ? !!python/tuple [Elephant,
+      Pelican, Crocodile, Newt, Chimpanzee] : 0.4809027777777778, ? !!python/tuple [Elephant, Pelican,
+      Crocodile, Newt, Gorilla] : 0.6822916666666666, ? !!python/tuple [Elephant, Pelican, Crocodile,
+      Newt, Human] : 0.9453125, ? !!python/tuple [Elephant, Pelican, Crocodile, Newt, Orangutan]
+    : 0.8854166666666666, ? !!python/tuple [Elephant, Pelican, Crocodile, Salamander, Chimpanzee]
+    : 0.4210069444444444, ? !!python/tuple [Elephant, Pelican, Crocodile, Salamander, Gorilla] : 0.6284722222222222,
+    ? !!python/tuple [Elephant, Pelican, Crocodile, Salamander, Human] : 0.921875, ? !!python/tuple [Elephant, Pelican,
+      Crocodile, Salamander, Orangutan] : 0.8446180555555556, ? !!python/tuple [Elephant, Pelican,
+      Lizard, Frog, Chimpanzee] : 0.14322916666666666, ? !!python/tuple [Elephant, Pelican, Lizard,
+      Frog, Gorilla] : 0.2960069444444444, ? !!python/tuple [Elephant, Pelican, Lizard, Frog, Human]
+    : 0.6987847222222222, ? !!python/tuple [Elephant, Pelican, Lizard, Frog, Orangutan] : 0.5711805555555556,
+    ? !!python/tuple [Elephant, Pelican, Lizard, Newt, Chimpanzee] : 0.2925347222222222, ? !!python/tuple [Elephant,
+      Pelican, Lizard, Newt, Gorilla] : 0.4913194444444444, ? !!python/tuple [Elephant, Pelican,
+      Lizard, Newt, Human] : 0.8524305555555556, ? !!python/tuple [Elephant, Pelican, Lizard, Newt,
+      Orangutan] : 0.7621527777777778, ? !!python/tuple [Elephant, Pelican, Lizard, Salamander, Chimpanzee]
+    : 0.2456597222222222, ? !!python/tuple [Elephant, Pelican, Lizard, Salamander, Gorilla] : 0.4296875,
+    ? !!python/tuple [Elephant, Pelican, Lizard, Salamander, Human] : 0.8098958333333334, ? !!python/tuple [Elephant,
+      Pelican, Lizard, Salamander, Orangutan] : 0.6961805555555556, ? !!python/tuple [Elephant, Pelican,
+      Snake, Frog, Chimpanzee] : 0.16319444444444445, ? !!python/tuple [Elephant, Pelican, Snake,
+      Frog, Gorilla] : 0.3220486111111111, ? !!python/tuple [Elephant, Pelican, Snake, Frog, Human]
+    : 0.71875, ? !!python/tuple [Elephant, Pelican, Snake, Frog, Orangutan] : 0.59375, ? !!python/tuple [Elephant,
+      Pelican, Snake, Newt, Chimpanzee] : 0.3185763888888889, ? !!python/tuple [Elephant, Pelican,
+      Snake, Newt, Gorilla] : 0.5182291666666666, ? !!python/tuple [Elephant, Pelican, Snake, Newt,
+      Human] : 0.8654513888888888, ? !!python/tuple [Elephant, Pelican, Snake, Newt, Orangutan] : 0.7777777777777778,
+    ? !!python/tuple [Elephant, Pelican, Snake, Salamander, Chimpanzee] : 0.2586805555555556, ? !!python/tuple [
+      Elephant, Pelican, Snake, Salamander, Gorilla] : 0.4470486111111111, ? !!python/tuple [Elephant,
+      Pelican, Snake, Salamander, Human] : 0.8203125, ? !!python/tuple [Elephant, Pelican, Snake,
+      Salamander, Orangutan] : 0.7161458333333334, ? !!python/tuple [Elephant, Pelican, Tortoise,
+      Frog, Chimpanzee] : 0.18055555555555555, ? !!python/tuple [Elephant, Pelican, Tortoise, Frog,
+      Gorilla] : 0.3446180555555556, ? !!python/tuple [Elephant, Pelican, Tortoise, Frog, Human]
+    : 0.7387152777777778, ? !!python/tuple [Elephant, Pelican, Tortoise, Frog, Orangutan] : 0.6163194444444444,
+    ? !!python/tuple [Elephant, Pelican, Tortoise, Newt, Chimpanzee] : 0.3411458333333333, ? !!python/tuple [Elephant,
+      Pelican, Tortoise, Newt, Gorilla] : 0.5434027777777778, ? !!python/tuple [Elephant, Pelican,
+      Tortoise, Newt, Human] : 0.8784722222222222, ? !!python/tuple [Elephant, Pelican, Tortoise,
+      Newt, Orangutan] : 0.7925347222222222, ? !!python/tuple [Elephant, Pelican, Tortoise, Salamander,
+      Chimpanzee] : 0.2734375, ? !!python/tuple [Elephant, Pelican, Tortoise, Salamander, Gorilla]
+    : 0.4670138888888889, ? !!python/tuple [Elephant, Pelican, Tortoise, Salamander, Human] : 0.8324652777777778,
+    ? !!python/tuple [Elephant, Pelican, Tortoise, Salamander, Orangutan] : 0.7361111111111112, ? !!python/tuple [
+      Elephant, Penguin, Crocodile, Frog, Chimpanzee] : 0.1953125, ? !!python/tuple [Elephant, Penguin,
+      Crocodile, Frog, Gorilla] : 0.3654513888888889, ? !!python/tuple [Elephant, Penguin, Crocodile,
+      Frog, Human] : 0.7604166666666666, ? !!python/tuple [Elephant, Penguin, Crocodile, Frog, Orangutan]
+    : 0.6371527777777778, ? !!python/tuple [Elephant, Penguin, Crocodile, Newt, Chimpanzee] : 0.3619791666666667,
+    ? !!python/tuple [Elephant, Penguin, Crocodile, Newt, Gorilla] : 0.5625, ? !!python/tuple [Elephant, Penguin,
+      Crocodile, Newt, Human] : 0.8897569444444444, ? !!python/tuple [Elephant, Penguin, Crocodile,
+      Newt, Orangutan] : 0.8064236111111112, ? !!python/tuple [Elephant, Penguin, Crocodile, Salamander,
+      Chimpanzee] : 0.2907986111111111, ? !!python/tuple [Elephant, Penguin, Crocodile, Salamander,
+      Gorilla] : 0.4887152777777778, ? !!python/tuple [Elephant, Penguin, Crocodile, Salamander,
+      Human] : 0.8498263888888888, ? !!python/tuple [Elephant, Penguin, Crocodile, Salamander, Orangutan]
+    : 0.7578125, ? !!python/tuple [Elephant, Penguin, Lizard, Frog, Chimpanzee] : 0.0859375, ? !!python/tuple [
+      Elephant, Penguin, Lizard, Frog, Gorilla] : 0.2048611111111111, ? !!python/tuple [Elephant,
+      Penguin, Lizard, Frog, Human] : 0.5824652777777778, ? !!python/tuple [Elephant, Penguin, Lizard,
+      Frog, Orangutan] : 0.4383680555555556, ? !!python/tuple [Elephant, Penguin, Lizard, Newt, Chimpanzee]
+    : 0.2013888888888889, ? !!python/tuple [Elephant, Penguin, Lizard, Newt, Gorilla] : 0.375, ? !!python/tuple [
+      Elephant, Penguin, Lizard, Newt, Human] : 0.7690972222222222, ? !!python/tuple [Elephant, Penguin,
+      Lizard, Newt, Orangutan] : 0.6458333333333334, ? !!python/tuple [Elephant, Penguin, Lizard,
+      Salamander, Chimpanzee] : 0.14930555555555555, ? !!python/tuple [Elephant, Penguin, Lizard,
+      Salamander, Gorilla] : 0.3038194444444444, ? !!python/tuple [Elephant, Penguin, Lizard, Salamander,
+      Human] : 0.7039930555555556, ? !!python/tuple [Elephant, Penguin, Lizard, Salamander, Orangutan]
+    : 0.5798611111111112, ? !!python/tuple [Elephant, Penguin, Snake, Frog, Chimpanzee] : 0.09461805555555555,
+    ? !!python/tuple [Elephant, Penguin, Snake, Frog, Gorilla] : 0.21875, ? !!python/tuple [Elephant, Penguin, Snake,
+      Frog, Human] : 0.6015625, ? !!python/tuple [Elephant, Penguin, Snake, Frog, Orangutan] : 0.4522569444444444,
+    ? !!python/tuple [Elephant, Penguin, Snake, Newt, Chimpanzee] : 0.2152777777777778, ? !!python/tuple [Elephant,
+      Penguin, Snake, Newt, Gorilla] : 0.3923611111111111, ? !!python/tuple [Elephant, Penguin, Snake,
+      Newt, Human] : 0.78125, ? !!python/tuple [Elephant, Penguin, Snake, Newt, Orangutan] : 0.6571180555555556,
+    ? !!python/tuple [Elephant, Penguin, Snake, Salamander, Chimpanzee] : 0.16493055555555555, ? !!python/tuple [
+      Elephant, Penguin, Snake, Salamander, Gorilla] : 0.3237847222222222, ? !!python/tuple [Elephant,
+      Penguin, Snake, Salamander, Human] : 0.7204861111111112, ? !!python/tuple [Elephant, Penguin,
+      Snake, Salamander, Orangutan] : 0.5989583333333334, ? !!python/tuple [Elephant, Penguin, Tortoise,
+      Frog, Chimpanzee] : 0.10416666666666667, ? !!python/tuple [Elephant, Penguin, Tortoise, Frog,
+      Gorilla] : 0.234375, ? !!python/tuple [Elephant, Penguin, Tortoise, Frog, Human] : 0.6241319444444444,
+    ? !!python/tuple [Elephant, Penguin, Tortoise, Frog, Orangutan] : 0.4722222222222222, ? !!python/tuple [Elephant,
+      Penguin, Tortoise, Newt, Chimpanzee] : 0.2309027777777778, ? !!python/tuple [Elephant, Penguin,
+      Tortoise, Newt, Gorilla] : 0.4123263888888889, ? !!python/tuple [Elephant, Penguin, Tortoise,
+      Newt, Human] : 0.7960069444444444, ? !!python/tuple [Elephant, Penguin, Tortoise, Newt, Orangutan]
+    : 0.6753472222222222, ? !!python/tuple [Elephant, Penguin, Tortoise, Salamander, Chimpanzee]
+    : 0.18229166666666666, ? !!python/tuple [Elephant, Penguin, Tortoise, Salamander, Gorilla] : 0.3463541666666667,
+    ? !!python/tuple [Elephant, Penguin, Tortoise, Salamander, Human] : 0.7404513888888888, ? !!python/tuple [Elephant,
+      Penguin, Tortoise, Salamander, Orangutan] : 0.6215277777777778, ? !!python/tuple [Elephant,
+      Swallow, Crocodile, Frog, Chimpanzee] : 0.052083333333333336, ? !!python/tuple [Elephant, Swallow,
+      Crocodile, Frog, Gorilla] : 0.1484375, ? !!python/tuple [Elephant, Swallow, Crocodile, Frog,
+      Human] : 0.5026041666666666, ? !!python/tuple [Elephant, Swallow, Crocodile, Frog, Orangutan]
+    : 0.3723958333333333, ? !!python/tuple [Elephant, Swallow, Crocodile, Newt, Chimpanzee] : 0.1449652777777778,
+    ? !!python/tuple [Elephant, Swallow, Crocodile, Newt, Gorilla] : 0.2977430555555556, ? !!python/tuple [Elephant,
+      Swallow, Crocodile, Newt, Human] : 0.7005208333333334, ? !!python/tuple [Elephant, Swallow,
+      Crocodile, Newt, Orangutan] : 0.5737847222222222, ? !!python/tuple [Elephant, Swallow, Crocodile,
+      Salamander, Chimpanzee] : 0.11197916666666667, ? !!python/tuple [Elephant, Swallow, Crocodile,
+      Salamander, Gorilla] : 0.2482638888888889, ? !!python/tuple [Elephant, Swallow, Crocodile,
+      Salamander, Human] : 0.6432291666666666, ? !!python/tuple [Elephant, Swallow, Crocodile, Salamander,
+      Orangutan] : 0.5, ? !!python/tuple [Elephant, Swallow, Lizard, Frog, Chimpanzee] : 0.013020833333333334,
+    ? !!python/tuple [Elephant, Swallow, Lizard, Frog, Gorilla] : 0.06163194444444445, ? !!python/tuple [Elephant,
+      Swallow, Lizard, Frog, Human] : 0.3177083333333333, ? !!python/tuple [Elephant, Swallow, Lizard,
+      Frog, Orangutan] : 0.21180555555555555, ? !!python/tuple [Elephant, Swallow, Lizard, Newt,
+      Chimpanzee] : 0.058159722222222224, ? !!python/tuple [Elephant, Swallow, Lizard, Newt, Gorilla]
+    : 0.15625, ? !!python/tuple [Elephant, Swallow, Lizard, Newt, Human] : 0.5147569444444444, ? !!python/tuple [
+      Elephant, Swallow, Lizard, Newt, Orangutan] : 0.3862847222222222, ? !!python/tuple [Elephant,
+      Swallow, Lizard, Salamander, Chimpanzee] : 0.03732638888888889, ? !!python/tuple [Elephant,
+      Swallow, Lizard, Salamander, Gorilla] : 0.11805555555555555, ? !!python/tuple [Elephant, Swallow,
+      Lizard, Salamander, Human] : 0.4444444444444444, ? !!python/tuple [Elephant, Swallow, Lizard,
+      Salamander, Orangutan] : 0.3151041666666667, ? !!python/tuple [Elephant, Swallow, Snake, Frog,
+      Chimpanzee] : 0.017361111111111112, ? !!python/tuple [Elephant, Swallow, Snake, Frog, Gorilla]
+    : 0.07118055555555555, ? !!python/tuple [Elephant, Swallow, Snake, Frog, Human] : 0.3376736111111111,
+    ? !!python/tuple [Elephant, Swallow, Snake, Frog, Orangutan] : 0.22569444444444445, ? !!python/tuple [Elephant,
+      Swallow, Snake, Newt, Chimpanzee] : 0.06770833333333333, ? !!python/tuple [Elephant, Swallow,
+      Snake, Newt, Gorilla] : 0.171875, ? !!python/tuple [Elephant, Swallow, Snake, Newt, Human]
+    : 0.5347222222222222, ? !!python/tuple [Elephant, Swallow, Snake, Newt, Orangutan] : 0.4036458333333333,
+    ? !!python/tuple [Elephant, Swallow, Snake, Salamander, Chimpanzee] : 0.04079861111111111, ? !!python/tuple [
+      Elephant, Swallow, Snake, Salamander, Gorilla] : 0.125, ? !!python/tuple [Elephant, Swallow,
+      Snake, Salamander, Human] : 0.4583333333333333, ? !!python/tuple [Elephant, Swallow, Snake,
+      Salamander, Orangutan] : 0.3350694444444444, ? !!python/tuple [Elephant, Swallow, Tortoise,
+      Frog, Chimpanzee] : 0.021701388888888888, ? !!python/tuple [Elephant, Swallow, Tortoise, Frog,
+      Gorilla] : 0.0798611111111111, ? !!python/tuple [Elephant, Swallow, Tortoise, Frog, Human]
+    : 0.3611111111111111, ? !!python/tuple [Elephant, Swallow, Tortoise, Frog, Orangutan] : 0.2421875,
+    ? !!python/tuple [Elephant, Swallow, Tortoise, Newt, Chimpanzee] : 0.0763888888888889, ? !!python/tuple [Elephant,
+      Swallow, Tortoise, Newt, Gorilla] : 0.18836805555555555, ? !!python/tuple [Elephant, Swallow,
+      Tortoise, Newt, Human] : 0.5590277777777778, ? !!python/tuple [Elephant, Swallow, Tortoise,
+      Newt, Orangutan] : 0.4236111111111111, ? !!python/tuple [Elephant, Swallow, Tortoise, Salamander,
+      Chimpanzee] : 0.04774305555555555, ? !!python/tuple [Elephant, Swallow, Tortoise, Salamander,
+      Gorilla] : 0.1388888888888889, ? !!python/tuple [Elephant, Swallow, Tortoise, Salamander, Human]
+    : 0.4861111111111111, ? !!python/tuple [Elephant, Swallow, Tortoise, Salamander, Orangutan] : 0.3585069444444444,
+    ? !!python/tuple [Kangaroo, Eagle, Crocodile, Frog, Chimpanzee] : 0.2717013888888889, ? !!python/tuple [Kangaroo,
+      Eagle, Crocodile, Frog, Gorilla] : 0.4644097222222222, ? !!python/tuple [Kangaroo, Eagle, Crocodile,
+      Frog, Human] : 0.8307291666666666, ? !!python/tuple [Kangaroo, Eagle, Crocodile, Frog, Orangutan]
+    : 0.7317708333333334, ? !!python/tuple [Kangaroo, Eagle, Crocodile, Newt, Chimpanzee] : 0.4600694444444444,
+    ? !!python/tuple [Kangaroo, Eagle, Crocodile, Newt, Gorilla] : 0.6649305555555556, ? !!python/tuple [Kangaroo,
+      Eagle, Crocodile, Newt, Human] : 0.9366319444444444, ? !!python/tuple [Kangaroo, Eagle, Crocodile,
+      Newt, Orangutan] : 0.8741319444444444, ? !!python/tuple [Kangaroo, Eagle, Crocodile, Salamander,
+      Chimpanzee] : 0.40625, ? !!python/tuple [Kangaroo, Eagle, Crocodile, Salamander, Gorilla] : 0.6111111111111112,
+    ? !!python/tuple [Kangaroo, Eagle, Crocodile, Salamander, Human] : 0.9123263888888888, ? !!python/tuple [Kangaroo,
+      Eagle, Crocodile, Salamander, Orangutan] : 0.8298611111111112, ? !!python/tuple [Kangaroo,
+      Eagle, Lizard, Frog, Chimpanzee] : 0.13541666666666666, ? !!python/tuple [Kangaroo, Eagle,
+      Lizard, Frog, Gorilla] : 0.2821180555555556, ? !!python/tuple [Kangaroo, Eagle, Lizard, Frog,
+      Human] : 0.6805555555555556, ? !!python/tuple [Kangaroo, Eagle, Lizard, Frog, Orangutan] : 0.5546875,
+    ? !!python/tuple [Kangaroo, Eagle, Lizard, Newt, Chimpanzee] : 0.2777777777777778, ? !!python/tuple [Kangaroo,
+      Eagle, Lizard, Newt, Gorilla] : 0.4748263888888889, ? !!python/tuple [Kangaroo, Eagle, Lizard,
+      Newt, Human] : 0.8376736111111112, ? !!python/tuple [Kangaroo, Eagle, Lizard, Newt, Orangutan]
+    : 0.7421875, ? !!python/tuple [Kangaroo, Eagle, Lizard, Salamander, Chimpanzee] : 0.23524305555555555,
+    ? !!python/tuple [Kangaroo, Eagle, Lizard, Salamander, Gorilla] : 0.4192708333333333, ? !!python/tuple [Kangaroo,
+      Eagle, Lizard, Salamander, Human] : 0.7994791666666666, ? !!python/tuple [Kangaroo, Eagle,
+      Lizard, Salamander, Orangutan] : 0.6796875, ? !!python/tuple [Kangaroo, Eagle, Snake, Frog,
+      Chimpanzee] : 0.15364583333333334, ? !!python/tuple [Kangaroo, Eagle, Snake, Frog, Gorilla]
+    : 0.3098958333333333, ? !!python/tuple [Kangaroo, Eagle, Snake, Frog, Human] : 0.7083333333333334,
+    ? !!python/tuple [Kangaroo, Eagle, Snake, Frog, Orangutan] : 0.5859375, ? !!python/tuple [Kangaroo, Eagle, Snake,
+      Newt, Chimpanzee] : 0.3055555555555556, ? !!python/tuple [Kangaroo, Eagle, Snake, Newt, Gorilla]
+    : 0.5078125, ? !!python/tuple [Kangaroo, Eagle, Snake, Newt, Human] : 0.8602430555555556, ? !!python/tuple [
+      Kangaroo, Eagle, Snake, Newt, Orangutan] : 0.7717013888888888, ? !!python/tuple [Kangaroo,
+      Eagle, Snake, Salamander, Chimpanzee] : 0.2526041666666667, ? !!python/tuple [Kangaroo, Eagle,
+      Snake, Salamander, Gorilla] : 0.4418402777777778, ? !!python/tuple [Kangaroo, Eagle, Snake,
+      Salamander, Human] : 0.8177083333333334, ? !!python/tuple [Kangaroo, Eagle, Snake, Salamander,
+      Orangutan] : 0.7074652777777778, ? !!python/tuple [Kangaroo, Eagle, Tortoise, Frog, Chimpanzee]
+    : 0.16927083333333334, ? !!python/tuple [Kangaroo, Eagle, Tortoise, Frog, Gorilla] : 0.3298611111111111,
+    ? !!python/tuple [Kangaroo, Eagle, Tortoise, Frog, Human] : 0.7248263888888888, ? !!python/tuple [Kangaroo,
+      Eagle, Tortoise, Frog, Orangutan] : 0.6050347222222222, ? !!python/tuple [Kangaroo, Eagle,
+      Tortoise, Newt, Chimpanzee] : 0.3255208333333333, ? !!python/tuple [Kangaroo, Eagle, Tortoise,
+      Newt, Gorilla] : 0.5277777777777778, ? !!python/tuple [Kangaroo, Eagle, Tortoise, Newt, Human]
+    : 0.8697916666666666, ? !!python/tuple [Kangaroo, Eagle, Tortoise, Newt, Orangutan] : 0.7838541666666666,
+    ? !!python/tuple [Kangaroo, Eagle, Tortoise, Salamander, Chimpanzee] : 0.2630208333333333, ? !!python/tuple [
+      Kangaroo, Eagle, Tortoise, Salamander, Gorilla] : 0.4557291666666667, ? !!python/tuple [Kangaroo,
+      Eagle, Tortoise, Salamander, Human] : 0.8263888888888888, ? !!python/tuple [Kangaroo, Eagle,
+      Tortoise, Salamander, Orangutan] : 0.7239583333333334, ? !!python/tuple [Kangaroo, Pelican,
+      Crocodile, Frog, Chimpanzee] : 0.4835069444444444, ? !!python/tuple [Kangaroo, Pelican, Crocodile,
+      Frog, Gorilla] : 0.6857638888888888, ? !!python/tuple [Kangaroo, Pelican, Crocodile, Frog,
+      Human] : 0.9470486111111112, ? !!python/tuple [Kangaroo, Pelican, Crocodile, Frog, Orangutan]
+    : 0.8871527777777778, ? !!python/tuple [Kangaroo, Pelican, Crocodile, Newt, Chimpanzee] : 0.6814236111111112,
+    ? !!python/tuple [Kangaroo, Pelican, Crocodile, Newt, Gorilla] : 0.8420138888888888, ? !!python/tuple [Kangaroo,
+      Pelican, Crocodile, Newt, Human] : 0.9895833333333334, ? !!python/tuple [Kangaroo, Pelican,
+      Crocodile, Newt, Orangutan] : 0.9670138888888888, ? !!python/tuple [Kangaroo, Pelican, Crocodile,
+      Salamander, Chimpanzee] : 0.6276041666666666, ? !!python/tuple [Kangaroo, Pelican, Crocodile,
+      Salamander, Gorilla] : 0.8020833333333334, ? !!python/tuple [Kangaroo, Pelican, Crocodile,
+      Salamander, Human] : 0.9835069444444444, ? !!python/tuple [Kangaroo, Pelican, Crocodile, Salamander,
+      Orangutan] : 0.9461805555555556, ? !!python/tuple [Kangaroo, Pelican, Lizard, Frog, Chimpanzee]
+    : 0.2951388888888889, ? !!python/tuple [Kangaroo, Pelican, Lizard, Frog, Gorilla] : 0.4947916666666667,
+    ? !!python/tuple [Kangaroo, Pelican, Lizard, Frog, Human] : 0.8541666666666666, ? !!python/tuple [Kangaroo,
+      Pelican, Lizard, Frog, Orangutan] : 0.7638888888888888, ? !!python/tuple [Kangaroo, Pelican,
+      Lizard, Newt, Chimpanzee] : 0.4904513888888889, ? !!python/tuple [Kangaroo, Pelican, Lizard,
+      Newt, Gorilla] : 0.6935763888888888, ? !!python/tuple [Kangaroo, Pelican, Lizard, Newt, Human]
+    : 0.9496527777777778, ? !!python/tuple [Kangaroo, Pelican, Lizard, Newt, Orangutan] : 0.8923611111111112,
+    ? !!python/tuple [Kangaroo, Pelican, Lizard, Salamander, Chimpanzee] : 0.4288194444444444, ? !!python/tuple [
+      Kangaroo, Pelican, Lizard, Salamander, Gorilla] : 0.640625, ? !!python/tuple [Kangaroo, Pelican,
+      Lizard, Salamander, Human] : 0.9279513888888888, ? !!python/tuple [Kangaroo, Pelican, Lizard,
+      Salamander, Orangutan] : 0.8532986111111112, ? !!python/tuple [Kangaroo, Pelican, Snake, Frog,
+      Chimpanzee] : 0.3211805555555556, ? !!python/tuple [Kangaroo, Pelican, Snake, Frog, Gorilla]
+    : 0.5217013888888888, ? !!python/tuple [Kangaroo, Pelican, Snake, Frog, Human] : 0.8671875, ? !!python/tuple [
+      Kangaroo, Pelican, Snake, Frog, Orangutan] : 0.7795138888888888, ? !!python/tuple [Kangaroo,
+      Pelican, Snake, Newt, Chimpanzee] : 0.5173611111111112, ? !!python/tuple [Kangaroo, Pelican,
+      Snake, Newt, Gorilla] : 0.7135416666666666, ? !!python/tuple [Kangaroo, Pelican, Snake, Newt,
+      Human] : 0.9557291666666666, ? !!python/tuple [Kangaroo, Pelican, Snake, Newt, Orangutan] : 0.9027777777777778,
+    ? !!python/tuple [Kangaroo, Pelican, Snake, Salamander, Chimpanzee] : 0.4461805555555556, ? !!python/tuple [
+      Kangaroo, Pelican, Snake, Salamander, Gorilla] : 0.6545138888888888, ? !!python/tuple [Kangaroo,
+      Pelican, Snake, Salamander, Human] : 0.9331597222222222, ? !!python/tuple [Kangaroo, Pelican,
+      Snake, Salamander, Orangutan] : 0.8663194444444444, ? !!python/tuple [Kangaroo, Pelican, Tortoise,
+      Frog, Chimpanzee] : 0.34375, ? !!python/tuple [Kangaroo, Pelican, Tortoise, Frog, Gorilla]
+    : 0.546875, ? !!python/tuple [Kangaroo, Pelican, Tortoise, Frog, Human] : 0.8802083333333334,
+    ? !!python/tuple [Kangaroo, Pelican, Tortoise, Frog, Orangutan] : 0.7942708333333334, ? !!python/tuple [Kangaroo,
+      Pelican, Tortoise, Newt, Chimpanzee] : 0.5425347222222222, ? !!python/tuple [Kangaroo, Pelican,
+      Tortoise, Newt, Gorilla] : 0.7335069444444444, ? !!python/tuple [Kangaroo, Pelican, Tortoise,
+      Newt, Human] : 0.9626736111111112, ? !!python/tuple [Kangaroo, Pelican, Tortoise, Newt, Orangutan]
+    : 0.9131944444444444, ? !!python/tuple [Kangaroo, Pelican, Tortoise, Salamander, Chimpanzee]
+    : 0.4661458333333333, ? !!python/tuple [Kangaroo, Pelican, Tortoise, Salamander, Gorilla] : 0.6727430555555556,
+    ? !!python/tuple [Kangaroo, Pelican, Tortoise, Salamander, Human] : 0.9409722222222222, ? !!python/tuple [Kangaroo,
+      Pelican, Tortoise, Salamander, Orangutan] : 0.8793402777777778, ? !!python/tuple [Kangaroo,
+      Penguin, Crocodile, Frog, Chimpanzee] : 0.3645833333333333, ? !!python/tuple [Kangaroo, Penguin,
+      Crocodile, Frog, Gorilla] : 0.5659722222222222, ? !!python/tuple [Kangaroo, Penguin, Crocodile,
+      Frog, Human] : 0.8914930555555556, ? !!python/tuple [Kangaroo, Penguin, Crocodile, Frog, Orangutan]
+    : 0.8081597222222222, ? !!python/tuple [Kangaroo, Penguin, Crocodile, Newt, Chimpanzee] : 0.5616319444444444,
+    ? !!python/tuple [Kangaroo, Penguin, Crocodile, Newt, Gorilla] : 0.7552083333333334, ? !!python/tuple [Kangaroo,
+      Penguin, Crocodile, Newt, Human] : 0.9704861111111112, ? !!python/tuple [Kangaroo, Penguin,
+      Crocodile, Newt, Orangutan] : 0.9236111111111112, ? !!python/tuple [Kangaroo, Penguin, Crocodile,
+      Salamander, Chimpanzee] : 0.4878472222222222, ? !!python/tuple [Kangaroo, Penguin, Crocodile,
+      Salamander, Gorilla] : 0.6909722222222222, ? !!python/tuple [Kangaroo, Penguin, Crocodile,
+      Salamander, Human] : 0.9487847222222222, ? !!python/tuple [Kangaroo, Penguin, Crocodile, Salamander,
+      Orangutan] : 0.890625, ? !!python/tuple [Kangaroo, Penguin, Lizard, Frog, Chimpanzee] : 0.20399305555555555,
+    ? !!python/tuple [Kangaroo, Penguin, Lizard, Frog, Gorilla] : 0.3784722222222222, ? !!python/tuple [Kangaroo,
+      Penguin, Lizard, Frog, Human] : 0.7708333333333334, ? !!python/tuple [Kangaroo, Penguin, Lizard,
+      Frog, Orangutan] : 0.6475694444444444, ? !!python/tuple [Kangaroo, Penguin, Lizard, Newt, Chimpanzee]
+    : 0.3741319444444444, ? !!python/tuple [Kangaroo, Penguin, Lizard, Newt, Gorilla] : 0.5772569444444444,
+    ? !!python/tuple [Kangaroo, Penguin, Lizard, Newt, Human] : 0.8975694444444444, ? !!python/tuple [Kangaroo,
+      Penguin, Lizard, Newt, Orangutan] : 0.8133680555555556, ? !!python/tuple [Kangaroo, Penguin,
+      Lizard, Salamander, Chimpanzee] : 0.3029513888888889, ? !!python/tuple [Kangaroo, Penguin,
+      Lizard, Salamander, Gorilla] : 0.5052083333333334, ? !!python/tuple [Kangaroo, Penguin, Lizard,
+      Salamander, Human] : 0.859375, ? !!python/tuple [Kangaroo, Penguin, Lizard, Salamander, Orangutan]
+    : 0.7699652777777778, ? !!python/tuple [Kangaroo, Penguin, Snake, Frog, Chimpanzee] : 0.21788194444444445,
+    ? !!python/tuple [Kangaroo, Penguin, Snake, Frog, Gorilla] : 0.3958333333333333, ? !!python/tuple [Kangaroo,
+      Penguin, Snake, Frog, Human] : 0.7829861111111112, ? !!python/tuple [Kangaroo, Penguin, Snake,
+      Frog, Orangutan] : 0.6588541666666666, ? !!python/tuple [Kangaroo, Penguin, Snake, Newt, Chimpanzee]
+    : 0.3914930555555556, ? !!python/tuple [Kangaroo, Penguin, Snake, Newt, Gorilla] : 0.5963541666666666,
+    ? !!python/tuple [Kangaroo, Penguin, Snake, Newt, Human] : 0.90625, ? !!python/tuple [Kangaroo, Penguin, Snake,
+      Newt, Orangutan] : 0.8220486111111112, ? !!python/tuple [Kangaroo, Penguin, Snake, Salamander,
+      Chimpanzee] : 0.3229166666666667, ? !!python/tuple [Kangaroo, Penguin, Snake, Salamander, Gorilla]
+    : 0.5251736111111112, ? !!python/tuple [Kangaroo, Penguin, Snake, Salamander, Human] : 0.8689236111111112,
+    ? !!python/tuple [Kangaroo, Penguin, Snake, Salamander, Orangutan] : 0.7821180555555556, ? !!python/tuple [
+      Kangaroo, Penguin, Tortoise, Frog, Chimpanzee] : 0.23350694444444445, ? !!python/tuple [Kangaroo,
+      Penguin, Tortoise, Frog, Gorilla] : 0.4157986111111111, ? !!python/tuple [Kangaroo, Penguin,
+      Tortoise, Frog, Human] : 0.7977430555555556, ? !!python/tuple [Kangaroo, Penguin, Tortoise,
+      Frog, Orangutan] : 0.6770833333333334, ? !!python/tuple [Kangaroo, Penguin, Tortoise, Newt,
+      Chimpanzee] : 0.4114583333333333, ? !!python/tuple [Kangaroo, Penguin, Tortoise, Newt, Gorilla]
+    : 0.6189236111111112, ? !!python/tuple [Kangaroo, Penguin, Tortoise, Newt, Human] : 0.9166666666666666,
+    ? !!python/tuple [Kangaroo, Penguin, Tortoise, Newt, Orangutan] : 0.8342013888888888, ? !!python/tuple [Kangaroo,
+      Penguin, Tortoise, Salamander, Chimpanzee] : 0.3454861111111111, ? !!python/tuple [Kangaroo,
+      Penguin, Tortoise, Salamander, Gorilla] : 0.5503472222222222, ? !!python/tuple [Kangaroo, Penguin,
+      Tortoise, Salamander, Human] : 0.8819444444444444, ? !!python/tuple [Kangaroo, Penguin, Tortoise,
+      Salamander, Orangutan] : 0.796875, ? !!python/tuple [Kangaroo, Swallow, Crocodile, Frog, Chimpanzee]
+    : 0.14756944444444445, ? !!python/tuple [Kangaroo, Swallow, Crocodile, Frog, Gorilla] : 0.3012152777777778,
+    ? !!python/tuple [Kangaroo, Swallow, Crocodile, Frog, Human] : 0.7022569444444444, ? !!python/tuple [Kangaroo,
+      Swallow, Crocodile, Frog, Orangutan] : 0.5755208333333334, ? !!python/tuple [Kangaroo, Swallow,
+      Crocodile, Newt, Chimpanzee] : 0.296875, ? !!python/tuple [Kangaroo, Swallow, Crocodile, Newt,
+      Gorilla] : 0.4973958333333333, ? !!python/tuple [Kangaroo, Swallow, Crocodile, Newt, Human]
+    : 0.8550347222222222, ? !!python/tuple [Kangaroo, Swallow, Crocodile, Newt, Orangutan] : 0.7647569444444444,
+    ? !!python/tuple [Kangaroo, Swallow, Crocodile, Salamander, Chimpanzee] : 0.24739583333333334,
+    ? !!python/tuple [Kangaroo, Swallow, Crocodile, Salamander, Gorilla] : 0.4331597222222222, ? !!python/tuple [
+      Kangaroo, Swallow, Crocodile, Salamander, Human] : 0.8125, ? !!python/tuple [Kangaroo, Swallow,
+      Crocodile, Salamander, Orangutan] : 0.7013888888888888, ? !!python/tuple [Kangaroo, Swallow,
+      Lizard, Frog, Chimpanzee] : 0.06076388888888889, ? !!python/tuple [Kangaroo, Swallow, Lizard,
+      Frog, Gorilla] : 0.1597222222222222, ? !!python/tuple [Kangaroo, Swallow, Lizard, Frog, Human]
+    : 0.5164930555555556, ? !!python/tuple [Kangaroo, Swallow, Lizard, Frog, Orangutan] : 0.3880208333333333,
+    ? !!python/tuple [Kangaroo, Swallow, Lizard, Newt, Chimpanzee] : 0.15538194444444445, ? !!python/tuple [Kangaroo,
+      Swallow, Lizard, Newt, Gorilla] : 0.3125, ? !!python/tuple [Kangaroo, Swallow, Lizard, Newt,
+      Human] : 0.7092013888888888, ? !!python/tuple [Kangaroo, Swallow, Lizard, Newt, Orangutan]
+    : 0.5868055555555556, ? !!python/tuple [Kangaroo, Swallow, Lizard, Salamander, Chimpanzee] : 0.1171875,
+    ? !!python/tuple [Kangaroo, Swallow, Lizard, Salamander, Gorilla] : 0.2569444444444444, ? !!python/tuple [Kangaroo,
+      Swallow, Lizard, Salamander, Human] : 0.6519097222222222, ? !!python/tuple [Kangaroo, Swallow,
+      Lizard, Salamander, Orangutan] : 0.515625, ? !!python/tuple [Kangaroo, Swallow, Snake, Frog,
+      Chimpanzee] : 0.0703125, ? !!python/tuple [Kangaroo, Swallow, Snake, Frog, Gorilla] : 0.1753472222222222,
+    ? !!python/tuple [Kangaroo, Swallow, Snake, Frog, Human] : 0.5364583333333334, ? !!python/tuple [Kangaroo, Swallow,
+      Snake, Frog, Orangutan] : 0.4053819444444444, ? !!python/tuple [Kangaroo, Swallow, Snake, Newt,
+      Chimpanzee] : 0.17100694444444445, ? !!python/tuple [Kangaroo, Swallow, Snake, Newt, Gorilla]
+    : 0.3324652777777778, ? !!python/tuple [Kangaroo, Swallow, Snake, Newt, Human] : 0.7256944444444444,
+    ? !!python/tuple [Kangaroo, Swallow, Snake, Newt, Orangutan] : 0.6059027777777778, ? !!python/tuple [Kangaroo,
+      Swallow, Snake, Salamander, Chimpanzee] : 0.12413194444444445, ? !!python/tuple [Kangaroo,
+      Swallow, Snake, Salamander, Gorilla] : 0.2673611111111111, ? !!python/tuple [Kangaroo, Swallow,
+      Snake, Salamander, Human] : 0.6631944444444444, ? !!python/tuple [Kangaroo, Swallow, Snake,
+      Salamander, Orangutan] : 0.5355902777777778, ? !!python/tuple [Kangaroo, Swallow, Tortoise,
+      Frog, Chimpanzee] : 0.07899305555555555, ? !!python/tuple [Kangaroo, Swallow, Tortoise, Frog,
+      Gorilla] : 0.1918402777777778, ? !!python/tuple [Kangaroo, Swallow, Tortoise, Frog, Human]
+    : 0.5607638888888888, ? !!python/tuple [Kangaroo, Swallow, Tortoise, Frog, Orangutan] : 0.4253472222222222,
+    ? !!python/tuple [Kangaroo, Swallow, Tortoise, Newt, Chimpanzee] : 0.1875, ? !!python/tuple [Kangaroo, Swallow,
+      Tortoise, Newt, Gorilla] : 0.3559027777777778, ? !!python/tuple [Kangaroo, Swallow, Tortoise,
+      Newt, Human] : 0.7508680555555556, ? !!python/tuple [Kangaroo, Swallow, Tortoise, Newt, Orangutan]
+    : 0.6302083333333334, ? !!python/tuple [Kangaroo, Swallow, Tortoise, Salamander, Chimpanzee]
+    : 0.13802083333333334, ? !!python/tuple [Kangaroo, Swallow, Tortoise, Salamander, Gorilla] : 0.2890625,
+    ? !!python/tuple [Kangaroo, Swallow, Tortoise, Salamander, Human] : 0.6883680555555556, ? !!python/tuple [Kangaroo,
+      Swallow, Tortoise, Salamander, Orangutan] : 0.5598958333333334, ? !!python/tuple [Lion, Eagle,
+      Crocodile, Frog, Chimpanzee] : 0.4635416666666667, ? !!python/tuple [Lion, Eagle, Crocodile,
+      Frog, Gorilla] : 0.6692708333333334, ? !!python/tuple [Lion, Eagle, Crocodile, Frog, Human]
+    : 0.9392361111111112, ? !!python/tuple [Lion, Eagle, Crocodile, Frog, Orangutan] : 0.8758680555555556,
+    ? !!python/tuple [Lion, Eagle, Crocodile, Newt, Chimpanzee] : 0.6640625, ? !!python/tuple [Lion, Eagle, Crocodile,
+      Newt, Gorilla] : 0.828125, ? !!python/tuple [Lion, Eagle, Crocodile, Newt, Human] : 0.9878472222222222,
+    ? !!python/tuple [Lion, Eagle, Crocodile, Newt, Orangutan] : 0.9609375, ? !!python/tuple [Lion, Eagle, Crocodile,
+      Salamander, Chimpanzee] : 0.609375, ? !!python/tuple [Lion, Eagle, Crocodile, Salamander, Gorilla]
+    : 0.7890625, ? !!python/tuple [Lion, Eagle, Crocodile, Salamander, Human] : 0.9791666666666666,
+    ? !!python/tuple [Lion, Eagle, Crocodile, Salamander, Orangutan] : 0.9375, ? !!python/tuple [Lion, Eagle, Lizard,
+      Frog, Chimpanzee] : 0.28125, ? !!python/tuple [Lion, Eagle, Lizard, Frog, Gorilla] : 0.4791666666666667,
+    ? !!python/tuple [Lion, Eagle, Lizard, Frog, Human] : 0.8402777777777778, ? !!python/tuple [Lion, Eagle, Lizard,
+      Frog, Orangutan] : 0.7439236111111112, ? !!python/tuple [Lion, Eagle, Lizard, Newt, Chimpanzee]
+    : 0.4739583333333333, ? !!python/tuple [Lion, Eagle, Lizard, Newt, Gorilla] : 0.6779513888888888,
+    ? !!python/tuple [Lion, Eagle, Lizard, Newt, Human] : 0.9435763888888888, ? !!python/tuple [Lion, Eagle, Lizard,
+      Newt, Orangutan] : 0.8828125, ? !!python/tuple [Lion, Eagle, Lizard, Salamander, Chimpanzee]
+    : 0.4175347222222222, ? !!python/tuple [Lion, Eagle, Lizard, Salamander, Gorilla] : 0.625, ? !!python/tuple [
+      Lion, Eagle, Lizard, Salamander, Human] : 0.9201388888888888, ? !!python/tuple [Lion, Eagle,
+      Lizard, Salamander, Orangutan] : 0.8385416666666666, ? !!python/tuple [Lion, Eagle, Snake,
+      Frog, Chimpanzee] : 0.3090277777777778, ? !!python/tuple [Lion, Eagle, Snake, Frog, Gorilla]
+    : 0.5121527777777778, ? !!python/tuple [Lion, Eagle, Snake, Frog, Human] : 0.8628472222222222,
+    ? !!python/tuple [Lion, Eagle, Snake, Frog, Orangutan] : 0.7734375, ? !!python/tuple [Lion, Eagle, Snake, Newt,
+      Chimpanzee] : 0.5069444444444444, ? !!python/tuple [Lion, Eagle, Snake, Newt, Gorilla] : 0.7057291666666666,
+    ? !!python/tuple [Lion, Eagle, Snake, Newt, Human] : 0.9548611111111112, ? !!python/tuple [Lion, Eagle, Snake,
+      Newt, Orangutan] : 0.9010416666666666, ? !!python/tuple [Lion, Eagle, Snake, Salamander, Chimpanzee]
+    : 0.4401041666666667, ? !!python/tuple [Lion, Eagle, Snake, Salamander, Gorilla] : 0.6484375,
+    ? !!python/tuple [Lion, Eagle, Snake, Salamander, Human] : 0.9314236111111112, ? !!python/tuple [Lion, Eagle,
+      Snake, Salamander, Orangutan] : 0.8611111111111112, ? !!python/tuple [Lion, Eagle, Tortoise,
+      Frog, Chimpanzee] : 0.3289930555555556, ? !!python/tuple [Lion, Eagle, Tortoise, Frog, Gorilla]
+    : 0.5321180555555556, ? !!python/tuple [Lion, Eagle, Tortoise, Frog, Human] : 0.8723958333333334,
+    ? !!python/tuple [Lion, Eagle, Tortoise, Frog, Orangutan] : 0.7855902777777778, ? !!python/tuple [Lion, Eagle,
+      Tortoise, Newt, Chimpanzee] : 0.5269097222222222, ? !!python/tuple [Lion, Eagle, Tortoise,
+      Newt, Gorilla] : 0.7222222222222222, ? !!python/tuple [Lion, Eagle, Tortoise, Newt, Human]
+    : 0.9600694444444444, ? !!python/tuple [Lion, Eagle, Tortoise, Newt, Orangutan] : 0.9097222222222222,
+    ? !!python/tuple [Lion, Eagle, Tortoise, Salamander, Chimpanzee] : 0.4539930555555556, ? !!python/tuple [Lion,
+      Eagle, Tortoise, Salamander, Gorilla] : 0.6597222222222222, ? !!python/tuple [Lion, Eagle,
+      Tortoise, Salamander, Human] : 0.9357638888888888, ? !!python/tuple [Lion, Eagle, Tortoise,
+      Salamander, Orangutan] : 0.8706597222222222, ? !!python/tuple [Lion, Pelican, Crocodile, Frog,
+      Chimpanzee] : 0.6848958333333334, ? !!python/tuple [Lion, Pelican, Crocodile, Frog, Gorilla]
+    : 0.8463541666666666, ? !!python/tuple [Lion, Pelican, Crocodile, Frog, Human] : 0.9921875, ? !!python/tuple [
+      Lion, Pelican, Crocodile, Frog, Orangutan] : 0.96875, ? !!python/tuple [Lion, Pelican, Crocodile,
+      Newt, Chimpanzee] : 0.8411458333333334, ? !!python/tuple [Lion, Pelican, Crocodile, Newt, Gorilla]
+    : 0.9444444444444444, ? !!python/tuple [Lion, Pelican, Crocodile, Newt, Human] : 1.0, ? !!python/tuple [Lion,
+      Pelican, Crocodile, Newt, Orangutan] : 0.9965277777777778, ? !!python/tuple [Lion, Pelican,
+      Crocodile, Salamander, Chimpanzee] : 0.8003472222222222, ? !!python/tuple [Lion, Pelican, Crocodile,
+      Salamander, Gorilla] : 0.9210069444444444, ? !!python/tuple [Lion, Pelican, Crocodile, Salamander,
+      Human] : 0.9991319444444444, ? !!python/tuple [Lion, Pelican, Crocodile, Salamander, Orangutan]
+    : 0.9904513888888888, ? !!python/tuple [Lion, Pelican, Lizard, Frog, Chimpanzee] : 0.4939236111111111,
+    ? !!python/tuple [Lion, Pelican, Lizard, Frog, Gorilla] : 0.6979166666666666, ? !!python/tuple [Lion, Pelican,
+      Lizard, Frog, Human] : 0.9522569444444444, ? !!python/tuple [Lion, Pelican, Lizard, Frog, Orangutan]
+    : 0.8940972222222222, ? !!python/tuple [Lion, Pelican, Lizard, Newt, Chimpanzee] : 0.6927083333333334,
+    ? !!python/tuple [Lion, Pelican, Lizard, Newt, Gorilla] : 0.8515625, ? !!python/tuple [Lion, Pelican, Lizard,
+      Newt, Human] : 0.9939236111111112, ? !!python/tuple [Lion, Pelican, Lizard, Newt, Orangutan]
+    : 0.9739583333333334, ? !!python/tuple [Lion, Pelican, Lizard, Salamander, Chimpanzee] : 0.6388888888888888,
+    ? !!python/tuple [Lion, Pelican, Lizard, Salamander, Gorilla] : 0.8090277777777778, ? !!python/tuple [Lion,
+      Pelican, Lizard, Salamander, Human] : 0.9861111111111112, ? !!python/tuple [Lion, Pelican,
+      Lizard, Salamander, Orangutan] : 0.9505208333333334, ? !!python/tuple [Lion, Pelican, Snake,
+      Frog, Chimpanzee] : 0.5208333333333334, ? !!python/tuple [Lion, Pelican, Snake, Frog, Gorilla]
+    : 0.7178819444444444, ? !!python/tuple [Lion, Pelican, Snake, Frog, Human] : 0.9583333333333334,
+    ? !!python/tuple [Lion, Pelican, Snake, Frog, Orangutan] : 0.9045138888888888, ? !!python/tuple [Lion, Pelican,
+      Snake, Newt, Chimpanzee] : 0.7126736111111112, ? !!python/tuple [Lion, Pelican, Snake, Newt,
+      Gorilla] : 0.8645833333333334, ? !!python/tuple [Lion, Pelican, Snake, Newt, Human] : 0.9947916666666666,
+    ? !!python/tuple [Lion, Pelican, Snake, Newt, Orangutan] : 0.9765625, ? !!python/tuple [Lion, Pelican, Snake,
+      Salamander, Chimpanzee] : 0.6527777777777778, ? !!python/tuple [Lion, Pelican, Snake, Salamander,
+      Gorilla] : 0.8194444444444444, ? !!python/tuple [Lion, Pelican, Snake, Salamander, Human] : 0.9869791666666666,
+    ? !!python/tuple [Lion, Pelican, Snake, Salamander, Orangutan] : 0.9565972222222222, ? !!python/tuple [Lion,
+      Pelican, Tortoise, Frog, Chimpanzee] : 0.5460069444444444, ? !!python/tuple [Lion, Pelican,
+      Tortoise, Frog, Gorilla] : 0.7378472222222222, ? !!python/tuple [Lion, Pelican, Tortoise, Frog,
+      Human] : 0.9652777777777778, ? !!python/tuple [Lion, Pelican, Tortoise, Frog, Orangutan] : 0.9149305555555556,
+    ? !!python/tuple [Lion, Pelican, Tortoise, Newt, Chimpanzee] : 0.7326388888888888, ? !!python/tuple [Lion, Pelican,
+      Tortoise, Newt, Gorilla] : 0.8776041666666666, ? !!python/tuple [Lion, Pelican, Tortoise, Newt,
+      Human] : 0.9956597222222222, ? !!python/tuple [Lion, Pelican, Tortoise, Newt, Orangutan] : 0.9800347222222222,
+    ? !!python/tuple [Lion, Pelican, Tortoise, Salamander, Chimpanzee] : 0.6710069444444444, ? !!python/tuple [
+      Lion, Pelican, Tortoise, Salamander, Gorilla] : 0.8315972222222222, ? !!python/tuple [Lion,
+      Pelican, Tortoise, Salamander, Human] : 0.9887152777777778, ? !!python/tuple [Lion, Pelican,
+      Tortoise, Salamander, Orangutan] : 0.9635416666666666, ? !!python/tuple [Lion, Penguin, Crocodile,
+      Frog, Chimpanzee] : 0.5651041666666666, ? !!python/tuple [Lion, Penguin, Crocodile, Frog, Gorilla]
+    : 0.7595486111111112, ? !!python/tuple [Lion, Penguin, Crocodile, Frog, Human] : 0.9730902777777778,
+    ? !!python/tuple [Lion, Penguin, Crocodile, Frog, Orangutan] : 0.9253472222222222, ? !!python/tuple [Lion, Penguin,
+      Crocodile, Newt, Chimpanzee] : 0.7543402777777778, ? !!python/tuple [Lion, Penguin, Crocodile,
+      Newt, Gorilla] : 0.8888888888888888, ? !!python/tuple [Lion, Penguin, Crocodile, Newt, Human]
+    : 0.9982638888888888, ? !!python/tuple [Lion, Penguin, Crocodile, Newt, Orangutan] : 0.984375,
+    ? !!python/tuple [Lion, Penguin, Crocodile, Salamander, Chimpanzee] : 0.6892361111111112, ? !!python/tuple [
+      Lion, Penguin, Crocodile, Salamander, Gorilla] : 0.8489583333333334, ? !!python/tuple [Lion,
+      Penguin, Crocodile, Salamander, Human] : 0.9930555555555556, ? !!python/tuple [Lion, Penguin,
+      Crocodile, Salamander, Orangutan] : 0.9713541666666666, ? !!python/tuple [Lion, Penguin, Lizard,
+      Frog, Chimpanzee] : 0.3776041666666667, ? !!python/tuple [Lion, Penguin, Lizard, Frog, Gorilla]
+    : 0.5815972222222222, ? !!python/tuple [Lion, Penguin, Lizard, Frog, Human] : 0.9001736111111112,
+    ? !!python/tuple [Lion, Penguin, Lizard, Frog, Orangutan] : 0.8151041666666666, ? !!python/tuple [Lion, Penguin,
+      Lizard, Newt, Chimpanzee] : 0.5763888888888888, ? !!python/tuple [Lion, Penguin, Lizard, Newt,
+      Gorilla] : 0.7682291666666666, ? !!python/tuple [Lion, Penguin, Lizard, Newt, Human] : 0.9756944444444444,
+    ? !!python/tuple [Lion, Penguin, Lizard, Newt, Orangutan] : 0.9296875, ? !!python/tuple [Lion, Penguin, Lizard,
+      Salamander, Chimpanzee] : 0.5034722222222222, ? !!python/tuple [Lion, Penguin, Lizard, Salamander,
+      Gorilla] : 0.703125, ? !!python/tuple [Lion, Penguin, Lizard, Salamander, Human] : 0.9539930555555556,
+    ? !!python/tuple [Lion, Penguin, Lizard, Salamander, Orangutan] : 0.8984375, ? !!python/tuple [Lion, Penguin,
+      Snake, Frog, Chimpanzee] : 0.3949652777777778, ? !!python/tuple [Lion, Penguin, Snake, Frog,
+      Gorilla] : 0.6006944444444444, ? !!python/tuple [Lion, Penguin, Snake, Frog, Human] : 0.9088541666666666,
+    ? !!python/tuple [Lion, Penguin, Snake, Frog, Orangutan] : 0.8237847222222222, ? !!python/tuple [Lion, Penguin,
+      Snake, Newt, Chimpanzee] : 0.5954861111111112, ? !!python/tuple [Lion, Penguin, Snake, Newt,
+      Gorilla] : 0.7803819444444444, ? !!python/tuple [Lion, Penguin, Snake, Newt, Human] : 0.9782986111111112,
+    ? !!python/tuple [Lion, Penguin, Snake, Newt, Orangutan] : 0.9340277777777778, ? !!python/tuple [Lion, Penguin,
+      Snake, Salamander, Chimpanzee] : 0.5234375, ? !!python/tuple [Lion, Penguin, Snake, Salamander,
+      Gorilla] : 0.7196180555555556, ? !!python/tuple [Lion, Penguin, Snake, Salamander, Human] : 0.9592013888888888,
+    ? !!python/tuple [Lion, Penguin, Snake, Salamander, Orangutan] : 0.9071180555555556, ? !!python/tuple [Lion,
+      Penguin, Tortoise, Frog, Chimpanzee] : 0.4149305555555556, ? !!python/tuple [Lion, Penguin,
+      Tortoise, Frog, Gorilla] : 0.6232638888888888, ? !!python/tuple [Lion, Penguin, Tortoise, Frog,
+      Human] : 0.9192708333333334, ? !!python/tuple [Lion, Penguin, Tortoise, Frog, Orangutan] : 0.8359375,
+    ? !!python/tuple [Lion, Penguin, Tortoise, Newt, Chimpanzee] : 0.6180555555555556, ? !!python/tuple [Lion, Penguin,
+      Tortoise, Newt, Gorilla] : 0.7951388888888888, ? !!python/tuple [Lion, Penguin, Tortoise, Newt,
+      Human] : 0.9817708333333334, ? !!python/tuple [Lion, Penguin, Tortoise, Newt, Orangutan] : 0.9418402777777778,
+    ? !!python/tuple [Lion, Penguin, Tortoise, Salamander, Chimpanzee] : 0.5486111111111112, ? !!python/tuple [
+      Lion, Penguin, Tortoise, Salamander, Gorilla] : 0.7395833333333334, ? !!python/tuple [Lion,
+      Penguin, Tortoise, Salamander, Human] : 0.9661458333333334, ? !!python/tuple [Lion, Penguin,
+      Tortoise, Salamander, Orangutan] : 0.9175347222222222, ? !!python/tuple [Lion, Swallow, Crocodile,
+      Frog, Chimpanzee] : 0.3003472222222222, ? !!python/tuple [Lion, Swallow, Crocodile, Frog, Gorilla]
+    : 0.5017361111111112, ? !!python/tuple [Lion, Swallow, Crocodile, Frog, Human] : 0.8576388888888888,
+    ? !!python/tuple [Lion, Swallow, Crocodile, Frog, Orangutan] : 0.7664930555555556, ? !!python/tuple [Lion, Swallow,
+      Crocodile, Newt, Chimpanzee] : 0.4965277777777778, ? !!python/tuple [Lion, Swallow, Crocodile,
+      Newt, Gorilla] : 0.6996527777777778, ? !!python/tuple [Lion, Swallow, Crocodile, Newt, Human]
+    : 0.953125, ? !!python/tuple [Lion, Swallow, Crocodile, Newt, Orangutan] : 0.8958333333333334,
+    ? !!python/tuple [Lion, Swallow, Crocodile, Salamander, Chimpanzee] : 0.4314236111111111, ? !!python/tuple [
+      Lion, Swallow, Crocodile, Salamander, Gorilla] : 0.6423611111111112, ? !!python/tuple [Lion,
+      Swallow, Crocodile, Salamander, Human] : 0.9288194444444444, ? !!python/tuple [Lion, Swallow,
+      Crocodile, Salamander, Orangutan] : 0.8559027777777778, ? !!python/tuple [Lion, Swallow, Lizard,
+      Frog, Chimpanzee] : 0.15885416666666666, ? !!python/tuple [Lion, Swallow, Lizard, Frog, Gorilla]
+    : 0.3168402777777778, ? !!python/tuple [Lion, Swallow, Lizard, Frog, Human] : 0.7118055555555556,
+    ? !!python/tuple [Lion, Swallow, Lizard, Frog, Orangutan] : 0.5885416666666666, ? !!python/tuple [Lion, Swallow,
+      Lizard, Newt, Chimpanzee] : 0.3116319444444444, ? !!python/tuple [Lion, Swallow, Lizard, Newt,
+      Gorilla] : 0.5138888888888888, ? !!python/tuple [Lion, Swallow, Lizard, Newt, Human] : 0.8637152777777778,
+    ? !!python/tuple [Lion, Swallow, Lizard, Newt, Orangutan] : 0.7751736111111112, ? !!python/tuple [Lion, Swallow,
+      Lizard, Salamander, Chimpanzee] : 0.2552083333333333, ? !!python/tuple [Lion, Swallow, Lizard,
+      Salamander, Gorilla] : 0.4435763888888889, ? !!python/tuple [Lion, Swallow, Lizard, Salamander,
+      Human] : 0.8185763888888888, ? !!python/tuple [Lion, Swallow, Lizard, Salamander, Orangutan]
+    : 0.7100694444444444, ? !!python/tuple [Lion, Swallow, Snake, Frog, Chimpanzee] : 0.17447916666666666,
+    ? !!python/tuple [Lion, Swallow, Snake, Frog, Gorilla] : 0.3368055555555556, ? !!python/tuple [Lion, Swallow,
+      Snake, Frog, Human] : 0.7282986111111112, ? !!python/tuple [Lion, Swallow, Snake, Frog, Orangutan]
+    : 0.6076388888888888, ? !!python/tuple [Lion, Swallow, Snake, Newt, Chimpanzee] : 0.3315972222222222,
+    ? !!python/tuple [Lion, Swallow, Snake, Newt, Gorilla] : 0.5338541666666666, ? !!python/tuple [Lion, Swallow,
+      Snake, Newt, Human] : 0.8732638888888888, ? !!python/tuple [Lion, Swallow, Snake, Newt, Orangutan]
+    : 0.7873263888888888, ? !!python/tuple [Lion, Swallow, Snake, Salamander, Chimpanzee] : 0.265625,
+    ? !!python/tuple [Lion, Swallow, Snake, Salamander, Gorilla] : 0.4574652777777778, ? !!python/tuple [Lion, Swallow,
+      Snake, Salamander, Human] : 0.8272569444444444, ? !!python/tuple [Lion, Swallow, Snake, Salamander,
+      Orangutan] : 0.7265625, ? !!python/tuple [Lion, Swallow, Tortoise, Frog, Chimpanzee] : 0.1909722222222222,
+    ? !!python/tuple [Lion, Swallow, Tortoise, Frog, Gorilla] : 0.3602430555555556, ? !!python/tuple [Lion, Swallow,
+      Tortoise, Frog, Human] : 0.7534722222222222, ? !!python/tuple [Lion, Swallow, Tortoise, Frog,
+      Orangutan] : 0.6319444444444444, ? !!python/tuple [Lion, Swallow, Tortoise, Newt, Chimpanzee]
+    : 0.3550347222222222, ? !!python/tuple [Lion, Swallow, Tortoise, Newt, Gorilla] : 0.5581597222222222,
+    ? !!python/tuple [Lion, Swallow, Tortoise, Newt, Human] : 0.8880208333333334, ? !!python/tuple [Lion, Swallow,
+      Tortoise, Newt, Orangutan] : 0.8038194444444444, ? !!python/tuple [Lion, Swallow, Tortoise,
+      Salamander, Chimpanzee] : 0.2873263888888889, ? !!python/tuple [Lion, Swallow, Tortoise, Salamander,
+      Gorilla] : 0.4852430555555556, ? !!python/tuple [Lion, Swallow, Tortoise, Salamander, Human]
+    : 0.8480902777777778, ? !!python/tuple [Lion, Swallow, Tortoise, Salamander, Orangutan] : 0.7517361111111112,
+    ? !!python/tuple [Mouse, Eagle, Crocodile, Frog, Chimpanzee] : 0.042534722222222224, ? !!python/tuple [Mouse,
+      Eagle, Crocodile, Frog, Gorilla] : 0.1293402777777778, ? !!python/tuple [Mouse, Eagle, Crocodile,
+      Frog, Human] : 0.4652777777777778, ? !!python/tuple [Mouse, Eagle, Crocodile, Frog, Orangutan]
+    : 0.3402777777777778, ? !!python/tuple [Mouse, Eagle, Crocodile, Newt, Chimpanzee] : 0.1267361111111111,
+    ? !!python/tuple [Mouse, Eagle, Crocodile, Newt, Gorilla] : 0.2699652777777778, ? !!python/tuple [Mouse, Eagle,
+      Crocodile, Newt, Human] : 0.6666666666666666, ? !!python/tuple [Mouse, Eagle, Crocodile, Newt,
+      Orangutan] : 0.5381944444444444, ? !!python/tuple [Mouse, Eagle, Crocodile, Salamander, Chimpanzee]
+    : 0.10069444444444445, ? !!python/tuple [Mouse, Eagle, Crocodile, Salamander, Gorilla] : 0.2282986111111111,
+    ? !!python/tuple [Mouse, Eagle, Crocodile, Salamander, Human] : 0.6119791666666666, ? !!python/tuple [Mouse,
+      Eagle, Crocodile, Salamander, Orangutan] : 0.4626736111111111, ? !!python/tuple [Mouse, Eagle,
+      Lizard, Frog, Chimpanzee] : 0.0078125, ? !!python/tuple [Mouse, Eagle, Lizard, Frog, Gorilla]
+    : 0.046875, ? !!python/tuple [Mouse, Eagle, Lizard, Frog, Human] : 0.2829861111111111, ? !!python/tuple [Mouse,
+      Eagle, Lizard, Frog, Orangutan] : 0.1857638888888889, ? !!python/tuple [Mouse, Eagle, Lizard,
+      Newt, Chimpanzee] : 0.044270833333333336, ? !!python/tuple [Mouse, Eagle, Lizard, Newt, Gorilla]
+    : 0.13368055555555555, ? !!python/tuple [Mouse, Eagle, Lizard, Newt, Human] : 0.4765625, ? !!python/tuple [
+      Mouse, Eagle, Lizard, Newt, Orangutan] : 0.3489583333333333, ? !!python/tuple [Mouse, Eagle,
+      Lizard, Salamander, Chimpanzee] : 0.03211805555555555, ? !!python/tuple [Mouse, Eagle, Lizard,
+      Salamander, Gorilla] : 0.10677083333333333, ? !!python/tuple [Mouse, Eagle, Lizard, Salamander,
+      Human] : 0.4201388888888889, ? !!python/tuple [Mouse, Eagle, Lizard, Salamander, Orangutan]
+    : 0.2803819444444444, ? !!python/tuple [Mouse, Eagle, Snake, Frog, Chimpanzee] : 0.010416666666666666,
+    ? !!python/tuple [Mouse, Eagle, Snake, Frog, Gorilla] : 0.057291666666666664, ? !!python/tuple [Mouse, Eagle,
+      Snake, Frog, Human] : 0.3107638888888889, ? !!python/tuple [Mouse, Eagle, Snake, Frog, Orangutan]
+    : 0.2074652777777778, ? !!python/tuple [Mouse, Eagle, Snake, Newt, Chimpanzee] : 0.0546875, ? !!python/tuple [
+      Mouse, Eagle, Snake, Newt, Gorilla] : 0.1519097222222222, ? !!python/tuple [Mouse, Eagle, Snake,
+      Newt, Human] : 0.5095486111111112, ? !!python/tuple [Mouse, Eagle, Snake, Newt, Orangutan]
+    : 0.3810763888888889, ? !!python/tuple [Mouse, Eagle, Snake, Salamander, Chimpanzee] : 0.036458333333333336,
+    ? !!python/tuple [Mouse, Eagle, Snake, Salamander, Gorilla] : 0.11631944444444445, ? !!python/tuple [Mouse,
+      Eagle, Snake, Salamander, Human] : 0.4427083333333333, ? !!python/tuple [Mouse, Eagle, Snake,
+      Salamander, Orangutan] : 0.3081597222222222, ? !!python/tuple [Mouse, Eagle, Tortoise, Frog,
+      Chimpanzee] : 0.014756944444444444, ? !!python/tuple [Mouse, Eagle, Tortoise, Frog, Gorilla]
+    : 0.06684027777777778, ? !!python/tuple [Mouse, Eagle, Tortoise, Frog, Human] : 0.3307291666666667,
+    ? !!python/tuple [Mouse, Eagle, Tortoise, Frog, Orangutan] : 0.22135416666666666, ? !!python/tuple [Mouse, Eagle,
+      Tortoise, Newt, Chimpanzee] : 0.0642361111111111, ? !!python/tuple [Mouse, Eagle, Tortoise,
+      Newt, Gorilla] : 0.1675347222222222, ? !!python/tuple [Mouse, Eagle, Tortoise, Newt, Human]
+    : 0.5295138888888888, ? !!python/tuple [Mouse, Eagle, Tortoise, Newt, Orangutan] : 0.3984375,
+    ? !!python/tuple [Mouse, Eagle, Tortoise, Salamander, Chimpanzee] : 0.03993055555555555, ? !!python/tuple [
+      Mouse, Eagle, Tortoise, Salamander, Gorilla] : 0.1232638888888889, ? !!python/tuple [Mouse,
+      Eagle, Tortoise, Salamander, Human] : 0.4565972222222222, ? !!python/tuple [Mouse, Eagle, Tortoise,
+      Salamander, Orangutan] : 0.328125, ? !!python/tuple [Mouse, Pelican, Crocodile, Frog, Chimpanzee]
+    : 0.1371527777777778, ? !!python/tuple [Mouse, Pelican, Crocodile, Frog, Gorilla] : 0.2864583333333333,
+    ? !!python/tuple [Mouse, Pelican, Crocodile, Frog, Human] : 0.6866319444444444, ? !!python/tuple [Mouse, Pelican,
+      Crocodile, Frog, Orangutan] : 0.5572916666666666, ? !!python/tuple [Mouse, Pelican, Crocodile,
+      Newt, Chimpanzee] : 0.2838541666666667, ? !!python/tuple [Mouse, Pelican, Crocodile, Newt,
+      Gorilla] : 0.4817708333333333, ? !!python/tuple [Mouse, Pelican, Crocodile, Newt, Human] : 0.84375,
+    ? !!python/tuple [Mouse, Pelican, Crocodile, Newt, Orangutan] : 0.7465277777777778, ? !!python/tuple [Mouse,
+      Pelican, Crocodile, Salamander, Chimpanzee] : 0.2378472222222222, ? !!python/tuple [Mouse,
+      Pelican, Crocodile, Salamander, Gorilla] : 0.421875, ? !!python/tuple [Mouse, Pelican, Crocodile,
+      Salamander, Human] : 0.8029513888888888, ? !!python/tuple [Mouse, Pelican, Crocodile, Salamander,
+      Orangutan] : 0.6840277777777778, ? !!python/tuple [Mouse, Pelican, Lizard, Frog, Chimpanzee]
+    : 0.049479166666666664, ? !!python/tuple [Mouse, Pelican, Lizard, Frog, Gorilla] : 0.1440972222222222,
+    ? !!python/tuple [Mouse, Pelican, Lizard, Frog, Human] : 0.4956597222222222, ? !!python/tuple [Mouse, Pelican,
+      Lizard, Frog, Orangutan] : 0.3680555555555556, ? !!python/tuple [Mouse, Pelican, Lizard, Newt,
+      Chimpanzee] : 0.14149305555555555, ? !!python/tuple [Mouse, Pelican, Lizard, Newt, Gorilla]
+    : 0.2934027777777778, ? !!python/tuple [Mouse, Pelican, Lizard, Newt, Human] : 0.6953125, ? !!python/tuple [
+      Mouse, Pelican, Lizard, Newt, Orangutan] : 0.5685763888888888, ? !!python/tuple [Mouse, Pelican,
+      Lizard, Salamander, Chimpanzee] : 0.1111111111111111, ? !!python/tuple [Mouse, Pelican, Lizard,
+      Salamander, Gorilla] : 0.2465277777777778, ? !!python/tuple [Mouse, Pelican, Lizard, Salamander,
+      Human] : 0.6414930555555556, ? !!python/tuple [Mouse, Pelican, Lizard, Salamander, Orangutan]
+    : 0.4930555555555556, ? !!python/tuple [Mouse, Pelican, Snake, Frog, Chimpanzee] : 0.0625, ? !!python/tuple [
+      Mouse, Pelican, Snake, Frog, Gorilla] : 0.1640625, ? !!python/tuple [Mouse, Pelican, Snake,
+      Frog, Human] : 0.5225694444444444, ? !!python/tuple [Mouse, Pelican, Snake, Frog, Orangutan]
+    : 0.390625, ? !!python/tuple [Mouse, Pelican, Snake, Newt, Chimpanzee] : 0.16145833333333334,
+    ? !!python/tuple [Mouse, Pelican, Snake, Newt, Gorilla] : 0.3194444444444444, ? !!python/tuple [Mouse, Pelican,
+      Snake, Newt, Human] : 0.7152777777777778, ? !!python/tuple [Mouse, Pelican, Snake, Newt, Orangutan]
+    : 0.5911458333333334, ? !!python/tuple [Mouse, Pelican, Snake, Salamander, Chimpanzee] : 0.11979166666666667,
+    ? !!python/tuple [Mouse, Pelican, Snake, Salamander, Gorilla] : 0.2595486111111111, ? !!python/tuple [Mouse,
+      Pelican, Snake, Salamander, Human] : 0.6553819444444444, ? !!python/tuple [Mouse, Pelican,
+      Snake, Salamander, Orangutan] : 0.5199652777777778, ? !!python/tuple [Mouse, Pelican, Tortoise,
+      Frog, Chimpanzee] : 0.07291666666666667, ? !!python/tuple [Mouse, Pelican, Tortoise, Frog,
+      Gorilla] : 0.1814236111111111, ? !!python/tuple [Mouse, Pelican, Tortoise, Frog, Human] : 0.5477430555555556,
+    ? !!python/tuple [Mouse, Pelican, Tortoise, Frog, Orangutan] : 0.4105902777777778, ? !!python/tuple [Mouse,
+      Pelican, Tortoise, Newt, Chimpanzee] : 0.17881944444444445, ? !!python/tuple [Mouse, Pelican,
+      Tortoise, Newt, Gorilla] : 0.3420138888888889, ? !!python/tuple [Mouse, Pelican, Tortoise,
+      Newt, Human] : 0.7352430555555556, ? !!python/tuple [Mouse, Pelican, Tortoise, Newt, Orangutan]
+    : 0.6137152777777778, ? !!python/tuple [Mouse, Pelican, Tortoise, Salamander, Chimpanzee] : 0.13020833333333334,
+    ? !!python/tuple [Mouse, Pelican, Tortoise, Salamander, Gorilla] : 0.2743055555555556, ? !!python/tuple [Mouse,
+      Pelican, Tortoise, Salamander, Human] : 0.6736111111111112, ? !!python/tuple [Mouse, Pelican,
+      Tortoise, Salamander, Orangutan] : 0.5451388888888888, ? !!python/tuple [Mouse, Penguin, Crocodile,
+      Frog, Chimpanzee] : 0.08072916666666667, ? !!python/tuple [Mouse, Penguin, Crocodile, Frog,
+      Gorilla] : 0.19618055555555555, ? !!python/tuple [Mouse, Penguin, Crocodile, Frog, Human] : 0.5668402777777778,
+    ? !!python/tuple [Mouse, Penguin, Crocodile, Frog, Orangutan] : 0.4279513888888889, ? !!python/tuple [Mouse,
+      Penguin, Crocodile, Newt, Chimpanzee] : 0.1935763888888889, ? !!python/tuple [Mouse, Penguin,
+      Crocodile, Newt, Gorilla] : 0.3628472222222222, ? !!python/tuple [Mouse, Penguin, Crocodile,
+      Newt, Human] : 0.7569444444444444, ? !!python/tuple [Mouse, Penguin, Crocodile, Newt, Orangutan]
+    : 0.6345486111111112, ? !!python/tuple [Mouse, Penguin, Crocodile, Salamander, Chimpanzee] : 0.140625,
+    ? !!python/tuple [Mouse, Penguin, Crocodile, Salamander, Gorilla] : 0.2916666666666667, ? !!python/tuple [Mouse,
+      Penguin, Crocodile, Salamander, Human] : 0.6918402777777778, ? !!python/tuple [Mouse, Penguin,
+      Crocodile, Salamander, Orangutan] : 0.5642361111111112, ? !!python/tuple [Mouse, Penguin, Lizard,
+      Frog, Chimpanzee] : 0.024305555555555556, ? !!python/tuple [Mouse, Penguin, Lizard, Frog, Gorilla]
+    : 0.08680555555555555, ? !!python/tuple [Mouse, Penguin, Lizard, Frog, Human] : 0.3793402777777778,
+    ? !!python/tuple [Mouse, Penguin, Lizard, Frog, Orangutan] : 0.2517361111111111, ? !!python/tuple [Mouse, Penguin,
+      Lizard, Newt, Chimpanzee] : 0.0842013888888889, ? !!python/tuple [Mouse, Penguin, Lizard, Newt,
+      Gorilla] : 0.20225694444444445, ? !!python/tuple [Mouse, Penguin, Lizard, Newt, Human] : 0.5789930555555556,
+    ? !!python/tuple [Mouse, Penguin, Lizard, Newt, Orangutan] : 0.4357638888888889, ? !!python/tuple [Mouse, Penguin,
+      Lizard, Salamander, Chimpanzee] : 0.05381944444444445, ? !!python/tuple [Mouse, Penguin, Lizard,
+      Salamander, Gorilla] : 0.1501736111111111, ? !!python/tuple [Mouse, Penguin, Lizard, Salamander,
+      Human] : 0.5060763888888888, ? !!python/tuple [Mouse, Penguin, Lizard, Salamander, Orangutan]
+    : 0.3767361111111111, ? !!python/tuple [Mouse, Penguin, Snake, Frog, Chimpanzee] : 0.027777777777777776,
+    ? !!python/tuple [Mouse, Penguin, Snake, Frog, Gorilla] : 0.0954861111111111, ? !!python/tuple [Mouse, Penguin,
+      Snake, Frog, Human] : 0.3967013888888889, ? !!python/tuple [Mouse, Penguin, Snake, Frog, Orangutan]
+    : 0.2621527777777778, ? !!python/tuple [Mouse, Penguin, Snake, Newt, Chimpanzee] : 0.09288194444444445,
+    ? !!python/tuple [Mouse, Penguin, Snake, Newt, Gorilla] : 0.21614583333333334, ? !!python/tuple [Mouse, Penguin,
+      Snake, Newt, Human] : 0.5980902777777778, ? !!python/tuple [Mouse, Penguin, Snake, Newt, Orangutan]
+    : 0.4496527777777778, ? !!python/tuple [Mouse, Penguin, Snake, Salamander, Chimpanzee] : 0.06336805555555555,
+    ? !!python/tuple [Mouse, Penguin, Snake, Salamander, Gorilla] : 0.1657986111111111, ? !!python/tuple [Mouse,
+      Penguin, Snake, Salamander, Human] : 0.5260416666666666, ? !!python/tuple [Mouse, Penguin,
+      Snake, Salamander, Orangutan] : 0.3940972222222222, ? !!python/tuple [Mouse, Penguin, Tortoise,
+      Frog, Chimpanzee] : 0.03125, ? !!python/tuple [Mouse, Penguin, Tortoise, Frog, Gorilla] : 0.10503472222222222,
+    ? !!python/tuple [Mouse, Penguin, Tortoise, Frog, Human] : 0.4166666666666667, ? !!python/tuple [Mouse, Penguin,
+      Tortoise, Frog, Orangutan] : 0.2769097222222222, ? !!python/tuple [Mouse, Penguin, Tortoise,
+      Newt, Chimpanzee] : 0.10243055555555555, ? !!python/tuple [Mouse, Penguin, Tortoise, Newt,
+      Gorilla] : 0.23177083333333334, ? !!python/tuple [Mouse, Penguin, Tortoise, Newt, Human] : 0.6206597222222222,
+    ? !!python/tuple [Mouse, Penguin, Tortoise, Newt, Orangutan] : 0.4696180555555556, ? !!python/tuple [Mouse,
+      Penguin, Tortoise, Salamander, Chimpanzee] : 0.07378472222222222, ? !!python/tuple [Mouse,
+      Penguin, Tortoise, Salamander, Gorilla] : 0.1831597222222222, ? !!python/tuple [Mouse, Penguin,
+      Tortoise, Salamander, Human] : 0.5512152777777778, ? !!python/tuple [Mouse, Penguin, Tortoise,
+      Salamander, Orangutan] : 0.4140625, ? !!python/tuple [Mouse, Swallow, Crocodile, Frog, Chimpanzee]
+    : 0.009548611111111112, ? !!python/tuple [Mouse, Swallow, Crocodile, Frog, Gorilla] : 0.05295138888888889,
+    ? !!python/tuple [Mouse, Swallow, Crocodile, Frog, Human] : 0.3020833333333333, ? !!python/tuple [Mouse, Swallow,
+      Crocodile, Frog, Orangutan] : 0.20052083333333334, ? !!python/tuple [Mouse, Swallow, Crocodile,
+      Newt, Chimpanzee] : 0.050347222222222224, ? !!python/tuple [Mouse, Swallow, Crocodile, Newt,
+      Gorilla] : 0.14583333333333334, ? !!python/tuple [Mouse, Swallow, Crocodile, Newt, Human] : 0.4991319444444444,
+    ? !!python/tuple [Mouse, Swallow, Crocodile, Newt, Orangutan] : 0.3697916666666667, ? !!python/tuple [Mouse,
+      Swallow, Crocodile, Salamander, Chimpanzee] : 0.034722222222222224, ? !!python/tuple [Mouse,
+      Swallow, Crocodile, Salamander, Gorilla] : 0.11284722222222222, ? !!python/tuple [Mouse, Swallow,
+      Crocodile, Salamander, Human] : 0.4340277777777778, ? !!python/tuple [Mouse, Swallow, Crocodile,
+      Salamander, Orangutan] : 0.2994791666666667, ? !!python/tuple [Mouse, Swallow, Lizard, Frog,
+      Chimpanzee] : 0.0008680555555555555, ? !!python/tuple [Mouse, Swallow, Lizard, Frog, Gorilla]
+    : 0.013888888888888888, ? !!python/tuple [Mouse, Swallow, Lizard, Frog, Human] : 0.1605902777777778,
+    ? !!python/tuple [Mouse, Swallow, Lizard, Frog, Orangutan] : 0.09114583333333333, ? !!python/tuple [Mouse, Swallow,
+      Lizard, Newt, Chimpanzee] : 0.011284722222222222, ? !!python/tuple [Mouse, Swallow, Lizard,
+      Newt, Gorilla] : 0.059027777777777776, ? !!python/tuple [Mouse, Swallow, Lizard, Newt, Human]
+    : 0.3142361111111111, ? !!python/tuple [Mouse, Swallow, Lizard, Newt, Orangutan] : 0.2092013888888889,
+    ? !!python/tuple [Mouse, Swallow, Lizard, Salamander, Chimpanzee] : 0.006076388888888889, ? !!python/tuple [
+      Mouse, Swallow, Lizard, Salamander, Gorilla] : 0.03819444444444445, ? !!python/tuple [Mouse,
+      Swallow, Lizard, Salamander, Human] : 0.2578125, ? !!python/tuple [Mouse, Swallow, Lizard,
+      Salamander, Orangutan] : 0.1579861111111111, ? !!python/tuple [Mouse, Swallow, Snake, Frog,
+      Chimpanzee] : 0.001736111111111111, ? !!python/tuple [Mouse, Swallow, Snake, Frog, Gorilla]
+    : 0.018229166666666668, ? !!python/tuple [Mouse, Swallow, Snake, Frog, Human] : 0.1762152777777778,
+    ? !!python/tuple [Mouse, Swallow, Snake, Frog, Orangutan] : 0.0998263888888889, ? !!python/tuple [Mouse, Swallow,
+      Snake, Newt, Chimpanzee] : 0.015625, ? !!python/tuple [Mouse, Swallow, Snake, Newt, Gorilla]
+    : 0.0685763888888889, ? !!python/tuple [Mouse, Swallow, Snake, Newt, Human] : 0.3342013888888889,
+    ? !!python/tuple [Mouse, Swallow, Snake, Newt, Orangutan] : 0.2230902777777778, ? !!python/tuple [Mouse, Swallow,
+      Snake, Salamander, Chimpanzee] : 0.006944444444444444, ? !!python/tuple [Mouse, Swallow, Snake,
+      Salamander, Gorilla] : 0.041666666666666664, ? !!python/tuple [Mouse, Swallow, Snake, Salamander,
+      Human] : 0.2682291666666667, ? !!python/tuple [Mouse, Swallow, Snake, Salamander, Orangutan]
+    : 0.1736111111111111, ? !!python/tuple [Mouse, Swallow, Tortoise, Frog, Chimpanzee] : 0.0026041666666666665,
+    ? !!python/tuple [Mouse, Swallow, Tortoise, Frog, Gorilla] : 0.022569444444444444, ? !!python/tuple [Mouse,
+      Swallow, Tortoise, Frog, Human] : 0.19270833333333334, ? !!python/tuple [Mouse, Swallow, Tortoise,
+      Frog, Orangutan] : 0.109375, ? !!python/tuple [Mouse, Swallow, Tortoise, Newt, Chimpanzee]
+    : 0.019965277777777776, ? !!python/tuple [Mouse, Swallow, Tortoise, Newt, Gorilla] : 0.07725694444444445,
+    ? !!python/tuple [Mouse, Swallow, Tortoise, Newt, Human] : 0.3576388888888889, ? !!python/tuple [Mouse, Swallow,
+      Tortoise, Newt, Orangutan] : 0.23958333333333334, ? !!python/tuple [Mouse, Swallow, Tortoise,
+      Salamander, Chimpanzee] : 0.008680555555555556, ? !!python/tuple [Mouse, Swallow, Tortoise,
+      Salamander, Gorilla] : 0.04861111111111111, ? !!python/tuple [Mouse, Swallow, Tortoise, Salamander,
+      Human] : 0.2899305555555556, ? !!python/tuple [Mouse, Swallow, Tortoise, Salamander, Orangutan]
+    : 0.19010416666666666}, name: Animal_util1, reserved_value: 0.0008680555555555555,
+  type: MappingUtilityFunction}

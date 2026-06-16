@@ -1,0 +1,114 @@
+{
+  "size": 2392,
+  "opposition": 0.09133503721762265,
+  "nash": {
+    "bid": {
+      "issueA": "valueB",
+      "issueB": "valueB",
+      "issueC": "valueA",
+      "issueD": "valueT"
+    },
+    "utility": [
+      0.9645100342999999,
+      0.9158421046
+    ]
+  },
+  "kalai": {
+    "bid": {
+      "issueA": "valueB",
+      "issueB": "valueB",
+      "issueC": "valueA",
+      "issueD": "valueT"
+    },
+    "utility": [
+      0.9645100342999999,
+      0.9158421046
+    ]
+  },
+  "pareto_front": [
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueB",
+        "issueC": "valueQ",
+        "issueD": "valueI"
+      },
+      "utility": [
+        0.42205559859999997,
+        1.0
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueB",
+        "issueC": "valueA",
+        "issueD": "valueI"
+      },
+      "utility": [
+        0.6671072385,
+        0.998614172
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueB",
+        "issueC": "valueA",
+        "issueD": "valueK"
+      },
+      "utility": [
+        0.6728729115,
+        0.967474217
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueB",
+        "issueC": "valueA",
+        "issueD": "valueN"
+      },
+      "utility": [
+        0.6938563293,
+        0.9361940648
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueB",
+        "issueC": "valueQ",
+        "issueD": "valueT"
+      },
+      "utility": [
+        0.7194583943999999,
+        0.9172279326
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueB",
+        "issueC": "valueA",
+        "issueD": "valueT"
+      },
+      "utility": [
+        0.9645100342999999,
+        0.9158421046
+      ]
+    },
+    {
+      "bid": {
+        "issueA": "valueB",
+        "issueB": "valueB",
+        "issueC": "valueN",
+        "issueD": "valueT"
+      },
+      "utility": [
+        1.0,
+        0.7640008606
+      ]
+    }
+  ]
+}

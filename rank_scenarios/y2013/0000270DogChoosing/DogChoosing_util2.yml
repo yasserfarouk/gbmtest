@@ -1,0 +1,218 @@
+{default: null, mapping: {? !!python/tuple [Long_fur, Big, Calm, Independent, Black] : 0.7962962962962963,
+    ? !!python/tuple [Long_fur, Big, Calm, Independent, Brown] : 0.8, ? !!python/tuple [Long_fur, Big, Calm, Independent,
+      Golden] : 0.8037037037037037, ? !!python/tuple [Long_fur, Big, Calm, Independent, Spotted]
+    : 0.8074074074074075, ? !!python/tuple [Long_fur, Big, Calm, Independent, White] : 0.9962962962962963,
+    ? !!python/tuple [Long_fur, Big, Calm, Needy, Black] : 0.7074074074074074, ? !!python/tuple [Long_fur, Big,
+      Calm, Needy, Brown] : 0.7111111111111111, ? !!python/tuple [Long_fur, Big, Calm, Needy, Golden]
+    : 0.7148148148148148, ? !!python/tuple [Long_fur, Big, Calm, Needy, Spotted] : 0.7185185185185186,
+    ? !!python/tuple [Long_fur, Big, Calm, Needy, White] : 0.9740740740740741, ? !!python/tuple [Long_fur, Big,
+      Calm, numb, Black] : 0.7518518518518519, ? !!python/tuple [Long_fur, Big, Calm, numb, Brown]
+    : 0.7555555555555555, ? !!python/tuple [Long_fur, Big, Calm, numb, Golden] : 0.7592592592592593,
+    ? !!python/tuple [Long_fur, Big, Calm, numb, Spotted] : 0.762962962962963, ? !!python/tuple [Long_fur, Big,
+      Calm, numb, White] : 0.9851851851851852, ? !!python/tuple [Long_fur, Big, Playful, Independent,
+      Black] : 0.6296296296296297, ? !!python/tuple [Long_fur, Big, Playful, Independent, Brown]
+    : 0.6333333333333333, ? !!python/tuple [Long_fur, Big, Playful, Independent, Golden] : 0.6370370370370371,
+    ? !!python/tuple [Long_fur, Big, Playful, Independent, Spotted] : 0.6407407407407407, ? !!python/tuple [Long_fur,
+      Big, Playful, Independent, White] : 0.9629629629629629, ? !!python/tuple [Long_fur, Big, Playful,
+      Needy, Black] : 0.5407407407407407, ? !!python/tuple [Long_fur, Big, Playful, Needy, Brown]
+    : 0.5444444444444444, ? !!python/tuple [Long_fur, Big, Playful, Needy, Golden] : 0.5481481481481482,
+    ? !!python/tuple [Long_fur, Big, Playful, Needy, Spotted] : 0.5518518518518518, ? !!python/tuple [Long_fur,
+      Big, Playful, Needy, White] : 0.9407407407407408, ? !!python/tuple [Long_fur, Big, Playful,
+      numb, Black] : 0.5851851851851851, ? !!python/tuple [Long_fur, Big, Playful, numb, Brown] : 0.5888888888888889,
+    ? !!python/tuple [Long_fur, Big, Playful, numb, Golden] : 0.5925925925925926, ? !!python/tuple [Long_fur, Big,
+      Playful, numb, Spotted] : 0.5962962962962963, ? !!python/tuple [Long_fur, Big, Playful, numb,
+      White] : 0.9518518518518518, ? !!python/tuple [Long_fur, Medium, Calm, Independent, Black]
+    : 0.22962962962962963, ? !!python/tuple [Long_fur, Medium, Calm, Independent, Brown] : 0.23333333333333334,
+    ? !!python/tuple [Long_fur, Medium, Calm, Independent, Golden] : 0.23703703703703705, ? !!python/tuple [Long_fur,
+      Medium, Calm, Independent, Spotted] : 0.24074074074074073, ? !!python/tuple [Long_fur, Medium,
+      Calm, Independent, White] : 0.8629629629629629, ? !!python/tuple [Long_fur, Medium, Calm, Needy,
+      Black] : 0.14074074074074075, ? !!python/tuple [Long_fur, Medium, Calm, Needy, Brown] : 0.14444444444444443,
+    ? !!python/tuple [Long_fur, Medium, Calm, Needy, Golden] : 0.14814814814814814, ? !!python/tuple [Long_fur,
+      Medium, Calm, Needy, Spotted] : 0.15185185185185185, ? !!python/tuple [Long_fur, Medium, Calm,
+      Needy, White] : 0.8407407407407408, ? !!python/tuple [Long_fur, Medium, Calm, numb, Black]
+    : 0.18518518518518517, ? !!python/tuple [Long_fur, Medium, Calm, numb, Brown] : 0.18888888888888888,
+    ? !!python/tuple [Long_fur, Medium, Calm, numb, Golden] : 0.1925925925925926, ? !!python/tuple [Long_fur, Medium,
+      Calm, numb, Spotted] : 0.1962962962962963, ? !!python/tuple [Long_fur, Medium, Calm, numb,
+      White] : 0.8518518518518519, ? !!python/tuple [Long_fur, Medium, Playful, Independent, Black]
+    : 0.0962962962962963, ? !!python/tuple [Long_fur, Medium, Playful, Independent, Brown] : 0.1,
+    ? !!python/tuple [Long_fur, Medium, Playful, Independent, Golden] : 0.1037037037037037, ? !!python/tuple [Long_fur,
+      Medium, Playful, Independent, Spotted] : 0.10740740740740741, ? !!python/tuple [Long_fur, Medium,
+      Playful, Independent, White] : 0.6962962962962963, ? !!python/tuple [Long_fur, Medium, Playful,
+      Needy, Black] : 0.007407407407407408, ? !!python/tuple [Long_fur, Medium, Playful, Needy, Brown]
+    : 0.011111111111111112, ? !!python/tuple [Long_fur, Medium, Playful, Needy, Golden] : 0.014814814814814815,
+    ? !!python/tuple [Long_fur, Medium, Playful, Needy, Spotted] : 0.018518518518518517, ? !!python/tuple [Long_fur,
+      Medium, Playful, Needy, White] : 0.674074074074074, ? !!python/tuple [Long_fur, Medium, Playful,
+      numb, Black] : 0.05185185185185185, ? !!python/tuple [Long_fur, Medium, Playful, numb, Brown]
+    : 0.05555555555555555, ? !!python/tuple [Long_fur, Medium, Playful, numb, Golden] : 0.05925925925925926,
+    ? !!python/tuple [Long_fur, Medium, Playful, numb, Spotted] : 0.06296296296296296, ? !!python/tuple [Long_fur,
+      Medium, Playful, numb, White] : 0.6851851851851852, ? !!python/tuple [Long_fur, Small, Calm,
+      Independent, Black] : 0.4962962962962963, ? !!python/tuple [Long_fur, Small, Calm, Independent,
+      Brown] : 0.5, ? !!python/tuple [Long_fur, Small, Calm, Independent, Golden] : 0.5037037037037037,
+    ? !!python/tuple [Long_fur, Small, Calm, Independent, Spotted] : 0.5074074074074074, ? !!python/tuple [Long_fur,
+      Small, Calm, Independent, White] : 0.9296296296296296, ? !!python/tuple [Long_fur, Small, Calm,
+      Needy, Black] : 0.4074074074074074, ? !!python/tuple [Long_fur, Small, Calm, Needy, Brown]
+    : 0.4111111111111111, ? !!python/tuple [Long_fur, Small, Calm, Needy, Golden] : 0.4148148148148148,
+    ? !!python/tuple [Long_fur, Small, Calm, Needy, Spotted] : 0.4185185185185185, ? !!python/tuple [Long_fur, Small,
+      Calm, Needy, White] : 0.9074074074074074, ? !!python/tuple [Long_fur, Small, Calm, numb, Black]
+    : 0.45185185185185184, ? !!python/tuple [Long_fur, Small, Calm, numb, Brown] : 0.45555555555555555,
+    ? !!python/tuple [Long_fur, Small, Calm, numb, Golden] : 0.45925925925925926, ? !!python/tuple [Long_fur, Small,
+      Calm, numb, Spotted] : 0.46296296296296297, ? !!python/tuple [Long_fur, Small, Calm, numb,
+      White] : 0.9185185185185185, ? !!python/tuple [Long_fur, Small, Playful, Independent, Black]
+    : 0.362962962962963, ? !!python/tuple [Long_fur, Small, Playful, Independent, Brown] : 0.36666666666666664,
+    ? !!python/tuple [Long_fur, Small, Playful, Independent, Golden] : 0.37037037037037035, ? !!python/tuple [Long_fur,
+      Small, Playful, Independent, Spotted] : 0.37407407407407406, ? !!python/tuple [Long_fur, Small,
+      Playful, Independent, White] : 0.8962962962962963, ? !!python/tuple [Long_fur, Small, Playful,
+      Needy, Black] : 0.2740740740740741, ? !!python/tuple [Long_fur, Small, Playful, Needy, Brown]
+    : 0.2777777777777778, ? !!python/tuple [Long_fur, Small, Playful, Needy, Golden] : 0.2814814814814815,
+    ? !!python/tuple [Long_fur, Small, Playful, Needy, Spotted] : 0.2851851851851852, ? !!python/tuple [Long_fur,
+      Small, Playful, Needy, White] : 0.8740740740740741, ? !!python/tuple [Long_fur, Small, Playful,
+      numb, Black] : 0.31851851851851853, ? !!python/tuple [Long_fur, Small, Playful, numb, Brown]
+    : 0.32222222222222224, ? !!python/tuple [Long_fur, Small, Playful, numb, Golden] : 0.32592592592592595,
+    ? !!python/tuple [Long_fur, Small, Playful, numb, Spotted] : 0.3296296296296296, ? !!python/tuple [Long_fur,
+      Small, Playful, numb, White] : 0.8851851851851852, ? !!python/tuple [Medium_fur, Big, Calm,
+      Independent, Black] : 0.8111111111111111, ? !!python/tuple [Medium_fur, Big, Calm, Independent,
+      Brown] : 0.8148148148148148, ? !!python/tuple [Medium_fur, Big, Calm, Independent, Golden]
+    : 0.8185185185185185, ? !!python/tuple [Medium_fur, Big, Calm, Independent, Spotted] : 0.8222222222222222,
+    ? !!python/tuple [Medium_fur, Big, Calm, Independent, White] : 1.0, ? !!python/tuple [Medium_fur, Big, Calm,
+      Needy, Black] : 0.7222222222222222, ? !!python/tuple [Medium_fur, Big, Calm, Needy, Brown]
+    : 0.725925925925926, ? !!python/tuple [Medium_fur, Big, Calm, Needy, Golden] : 0.7296296296296296,
+    ? !!python/tuple [Medium_fur, Big, Calm, Needy, Spotted] : 0.7333333333333333, ? !!python/tuple [Medium_fur,
+      Big, Calm, Needy, White] : 0.9777777777777777, ? !!python/tuple [Medium_fur, Big, Calm, numb,
+      Black] : 0.7666666666666667, ? !!python/tuple [Medium_fur, Big, Calm, numb, Brown] : 0.7703703703703704,
+    ? !!python/tuple [Medium_fur, Big, Calm, numb, Golden] : 0.774074074074074, ? !!python/tuple [Medium_fur, Big,
+      Calm, numb, Spotted] : 0.7777777777777778, ? !!python/tuple [Medium_fur, Big, Calm, numb, White]
+    : 0.9888888888888889, ? !!python/tuple [Medium_fur, Big, Playful, Independent, Black] : 0.6444444444444445,
+    ? !!python/tuple [Medium_fur, Big, Playful, Independent, Brown] : 0.6481481481481481, ? !!python/tuple [Medium_fur,
+      Big, Playful, Independent, Golden] : 0.6518518518518519, ? !!python/tuple [Medium_fur, Big,
+      Playful, Independent, Spotted] : 0.6555555555555556, ? !!python/tuple [Medium_fur, Big, Playful,
+      Independent, White] : 0.9666666666666667, ? !!python/tuple [Medium_fur, Big, Playful, Needy,
+      Black] : 0.5555555555555556, ? !!python/tuple [Medium_fur, Big, Playful, Needy, Brown] : 0.5592592592592592,
+    ? !!python/tuple [Medium_fur, Big, Playful, Needy, Golden] : 0.562962962962963, ? !!python/tuple [Medium_fur,
+      Big, Playful, Needy, Spotted] : 0.5666666666666667, ? !!python/tuple [Medium_fur, Big, Playful,
+      Needy, White] : 0.9444444444444444, ? !!python/tuple [Medium_fur, Big, Playful, numb, Black]
+    : 0.6, ? !!python/tuple [Medium_fur, Big, Playful, numb, Brown] : 0.6037037037037037, ? !!python/tuple [Medium_fur,
+      Big, Playful, numb, Golden] : 0.6074074074074074, ? !!python/tuple [Medium_fur, Big, Playful,
+      numb, Spotted] : 0.6111111111111112, ? !!python/tuple [Medium_fur, Big, Playful, numb, White]
+    : 0.9555555555555556, ? !!python/tuple [Medium_fur, Medium, Calm, Independent, Black] : 0.24444444444444444,
+    ? !!python/tuple [Medium_fur, Medium, Calm, Independent, Brown] : 0.24814814814814815, ? !!python/tuple [Medium_fur,
+      Medium, Calm, Independent, Golden] : 0.2518518518518518, ? !!python/tuple [Medium_fur, Medium,
+      Calm, Independent, Spotted] : 0.25555555555555554, ? !!python/tuple [Medium_fur, Medium, Calm,
+      Independent, White] : 0.8666666666666667, ? !!python/tuple [Medium_fur, Medium, Calm, Needy,
+      Black] : 0.15555555555555556, ? !!python/tuple [Medium_fur, Medium, Calm, Needy, Brown] : 0.15925925925925927,
+    ? !!python/tuple [Medium_fur, Medium, Calm, Needy, Golden] : 0.16296296296296298, ? !!python/tuple [Medium_fur,
+      Medium, Calm, Needy, Spotted] : 0.16666666666666666, ? !!python/tuple [Medium_fur, Medium,
+      Calm, Needy, White] : 0.8444444444444444, ? !!python/tuple [Medium_fur, Medium, Calm, numb,
+      Black] : 0.2, ? !!python/tuple [Medium_fur, Medium, Calm, numb, Brown] : 0.2037037037037037,
+    ? !!python/tuple [Medium_fur, Medium, Calm, numb, Golden] : 0.2074074074074074, ? !!python/tuple [Medium_fur,
+      Medium, Calm, numb, Spotted] : 0.2111111111111111, ? !!python/tuple [Medium_fur, Medium, Calm,
+      numb, White] : 0.8555555555555555, ? !!python/tuple [Medium_fur, Medium, Playful, Independent,
+      Black] : 0.1111111111111111, ? !!python/tuple [Medium_fur, Medium, Playful, Independent, Brown]
+    : 0.11481481481481481, ? !!python/tuple [Medium_fur, Medium, Playful, Independent, Golden] : 0.11851851851851852,
+    ? !!python/tuple [Medium_fur, Medium, Playful, Independent, Spotted] : 0.12222222222222222, ? !!python/tuple [
+      Medium_fur, Medium, Playful, Independent, White] : 0.7, ? !!python/tuple [Medium_fur, Medium,
+      Playful, Needy, Black] : 0.022222222222222223, ? !!python/tuple [Medium_fur, Medium, Playful,
+      Needy, Brown] : 0.025925925925925925, ? !!python/tuple [Medium_fur, Medium, Playful, Needy,
+      Golden] : 0.02962962962962963, ? !!python/tuple [Medium_fur, Medium, Playful, Needy, Spotted]
+    : 0.03333333333333333, ? !!python/tuple [Medium_fur, Medium, Playful, Needy, White] : 0.6777777777777778,
+    ? !!python/tuple [Medium_fur, Medium, Playful, numb, Black] : 0.06666666666666667, ? !!python/tuple [Medium_fur,
+      Medium, Playful, numb, Brown] : 0.07037037037037037, ? !!python/tuple [Medium_fur, Medium,
+      Playful, numb, Golden] : 0.07407407407407407, ? !!python/tuple [Medium_fur, Medium, Playful,
+      numb, Spotted] : 0.07777777777777778, ? !!python/tuple [Medium_fur, Medium, Playful, numb,
+      White] : 0.6888888888888889, ? !!python/tuple [Medium_fur, Small, Calm, Independent, Black]
+    : 0.5111111111111111, ? !!python/tuple [Medium_fur, Small, Calm, Independent, Brown] : 0.5148148148148148,
+    ? !!python/tuple [Medium_fur, Small, Calm, Independent, Golden] : 0.5185185185185185, ? !!python/tuple [Medium_fur,
+      Small, Calm, Independent, Spotted] : 0.5222222222222223, ? !!python/tuple [Medium_fur, Small,
+      Calm, Independent, White] : 0.9333333333333333, ? !!python/tuple [Medium_fur, Small, Calm,
+      Needy, Black] : 0.4222222222222222, ? !!python/tuple [Medium_fur, Small, Calm, Needy, Brown]
+    : 0.42592592592592593, ? !!python/tuple [Medium_fur, Small, Calm, Needy, Golden] : 0.42962962962962964,
+    ? !!python/tuple [Medium_fur, Small, Calm, Needy, Spotted] : 0.43333333333333335, ? !!python/tuple [Medium_fur,
+      Small, Calm, Needy, White] : 0.9111111111111111, ? !!python/tuple [Medium_fur, Small, Calm,
+      numb, Black] : 0.4666666666666667, ? !!python/tuple [Medium_fur, Small, Calm, numb, Brown]
+    : 0.4703703703703704, ? !!python/tuple [Medium_fur, Small, Calm, numb, Golden] : 0.4740740740740741,
+    ? !!python/tuple [Medium_fur, Small, Calm, numb, Spotted] : 0.4777777777777778, ? !!python/tuple [Medium_fur,
+      Small, Calm, numb, White] : 0.9222222222222223, ? !!python/tuple [Medium_fur, Small, Playful,
+      Independent, Black] : 0.37777777777777777, ? !!python/tuple [Medium_fur, Small, Playful, Independent,
+      Brown] : 0.3814814814814815, ? !!python/tuple [Medium_fur, Small, Playful, Independent, Golden]
+    : 0.3851851851851852, ? !!python/tuple [Medium_fur, Small, Playful, Independent, Spotted] : 0.3888888888888889,
+    ? !!python/tuple [Medium_fur, Small, Playful, Independent, White] : 0.9, ? !!python/tuple [Medium_fur, Small,
+      Playful, Needy, Black] : 0.28888888888888886, ? !!python/tuple [Medium_fur, Small, Playful,
+      Needy, Brown] : 0.29259259259259257, ? !!python/tuple [Medium_fur, Small, Playful, Needy, Golden]
+    : 0.2962962962962963, ? !!python/tuple [Medium_fur, Small, Playful, Needy, Spotted] : 0.3, ? !!python/tuple [
+      Medium_fur, Small, Playful, Needy, White] : 0.8777777777777778, ? !!python/tuple [Medium_fur,
+      Small, Playful, numb, Black] : 0.3333333333333333, ? !!python/tuple [Medium_fur, Small, Playful,
+      numb, Brown] : 0.337037037037037, ? !!python/tuple [Medium_fur, Small, Playful, numb, Golden]
+    : 0.34074074074074073, ? !!python/tuple [Medium_fur, Small, Playful, numb, Spotted] : 0.34444444444444444,
+    ? !!python/tuple [Medium_fur, Small, Playful, numb, White] : 0.8888888888888888, ? !!python/tuple [Short_fur,
+      Big, Calm, Independent, Black] : 0.825925925925926, ? !!python/tuple [Short_fur, Big, Calm,
+      Independent, Brown] : 0.8296296296296296, ? !!python/tuple [Short_fur, Big, Calm, Independent,
+      Golden] : 0.8333333333333334, ? !!python/tuple [Short_fur, Big, Calm, Independent, Spotted]
+    : 0.8333333333333334, ? !!python/tuple [Short_fur, Big, Calm, Independent, White] : 1.0, ? !!python/tuple [
+      Short_fur, Big, Calm, Needy, Black] : 0.737037037037037, ? !!python/tuple [Short_fur, Big,
+      Calm, Needy, Brown] : 0.7407407407407407, ? !!python/tuple [Short_fur, Big, Calm, Needy, Golden]
+    : 0.7444444444444445, ? !!python/tuple [Short_fur, Big, Calm, Needy, Spotted] : 0.7444444444444445,
+    ? !!python/tuple [Short_fur, Big, Calm, Needy, White] : 0.9777777777777777, ? !!python/tuple [Short_fur, Big,
+      Calm, numb, Black] : 0.7814814814814814, ? !!python/tuple [Short_fur, Big, Calm, numb, Brown]
+    : 0.7851851851851852, ? !!python/tuple [Short_fur, Big, Calm, numb, Golden] : 0.7888888888888889,
+    ? !!python/tuple [Short_fur, Big, Calm, numb, Spotted] : 0.7888888888888889, ? !!python/tuple [Short_fur, Big,
+      Calm, numb, White] : 0.9888888888888889, ? !!python/tuple [Short_fur, Big, Playful, Independent,
+      Black] : 0.6592592592592592, ? !!python/tuple [Short_fur, Big, Playful, Independent, Brown]
+    : 0.662962962962963, ? !!python/tuple [Short_fur, Big, Playful, Independent, Golden] : 0.6666666666666666,
+    ? !!python/tuple [Short_fur, Big, Playful, Independent, Spotted] : 0.6666666666666666, ? !!python/tuple [Short_fur,
+      Big, Playful, Independent, White] : 0.9666666666666667, ? !!python/tuple [Short_fur, Big, Playful,
+      Needy, Black] : 0.5703703703703704, ? !!python/tuple [Short_fur, Big, Playful, Needy, Brown]
+    : 0.5740740740740741, ? !!python/tuple [Short_fur, Big, Playful, Needy, Golden] : 0.5777777777777777,
+    ? !!python/tuple [Short_fur, Big, Playful, Needy, Spotted] : 0.5777777777777777, ? !!python/tuple [Short_fur,
+      Big, Playful, Needy, White] : 0.9444444444444444, ? !!python/tuple [Short_fur, Big, Playful,
+      numb, Black] : 0.6148148148148148, ? !!python/tuple [Short_fur, Big, Playful, numb, Brown]
+    : 0.6185185185185185, ? !!python/tuple [Short_fur, Big, Playful, numb, Golden] : 0.6222222222222222,
+    ? !!python/tuple [Short_fur, Big, Playful, numb, Spotted] : 0.6222222222222222, ? !!python/tuple [Short_fur,
+      Big, Playful, numb, White] : 0.9555555555555556, ? !!python/tuple [Short_fur, Medium, Calm,
+      Independent, Black] : 0.25925925925925924, ? !!python/tuple [Short_fur, Medium, Calm, Independent,
+      Brown] : 0.26296296296296295, ? !!python/tuple [Short_fur, Medium, Calm, Independent, Golden]
+    : 0.26666666666666666, ? !!python/tuple [Short_fur, Medium, Calm, Independent, Spotted] : 0.26666666666666666,
+    ? !!python/tuple [Short_fur, Medium, Calm, Independent, White] : 0.8666666666666667, ? !!python/tuple [Short_fur,
+      Medium, Calm, Needy, Black] : 0.17037037037037037, ? !!python/tuple [Short_fur, Medium, Calm,
+      Needy, Brown] : 0.17407407407407408, ? !!python/tuple [Short_fur, Medium, Calm, Needy, Golden]
+    : 0.17777777777777778, ? !!python/tuple [Short_fur, Medium, Calm, Needy, Spotted] : 0.17777777777777778,
+    ? !!python/tuple [Short_fur, Medium, Calm, Needy, White] : 0.8444444444444444, ? !!python/tuple [Short_fur,
+      Medium, Calm, numb, Black] : 0.21481481481481482, ? !!python/tuple [Short_fur, Medium, Calm,
+      numb, Brown] : 0.21851851851851853, ? !!python/tuple [Short_fur, Medium, Calm, numb, Golden]
+    : 0.2222222222222222, ? !!python/tuple [Short_fur, Medium, Calm, numb, Spotted] : 0.2222222222222222,
+    ? !!python/tuple [Short_fur, Medium, Calm, numb, White] : 0.8555555555555555, ? !!python/tuple [Short_fur, Medium,
+      Playful, Independent, Black] : 0.1259259259259259, ? !!python/tuple [Short_fur, Medium, Playful,
+      Independent, Brown] : 0.12962962962962962, ? !!python/tuple [Short_fur, Medium, Playful, Independent,
+      Golden] : 0.13333333333333333, ? !!python/tuple [Short_fur, Medium, Playful, Independent, Spotted]
+    : 0.13333333333333333, ? !!python/tuple [Short_fur, Medium, Playful, Independent, White] : 0.7,
+    ? !!python/tuple [Short_fur, Medium, Playful, Needy, Black] : 0.037037037037037035, ? !!python/tuple [Short_fur,
+      Medium, Playful, Needy, Brown] : 0.040740740740740744, ? !!python/tuple [Short_fur, Medium,
+      Playful, Needy, Golden] : 0.044444444444444446, ? !!python/tuple [Short_fur, Medium, Playful,
+      Needy, Spotted] : 0.044444444444444446, ? !!python/tuple [Short_fur, Medium, Playful, Needy,
+      White] : 0.6777777777777778, ? !!python/tuple [Short_fur, Medium, Playful, numb, Black] : 0.08148148148148149,
+    ? !!python/tuple [Short_fur, Medium, Playful, numb, Brown] : 0.08518518518518518, ? !!python/tuple [Short_fur,
+      Medium, Playful, numb, Golden] : 0.08888888888888889, ? !!python/tuple [Short_fur, Medium,
+      Playful, numb, Spotted] : 0.08888888888888889, ? !!python/tuple [Short_fur, Medium, Playful,
+      numb, White] : 0.6888888888888889, ? !!python/tuple [Short_fur, Small, Calm, Independent, Black]
+    : 0.5259259259259259, ? !!python/tuple [Short_fur, Small, Calm, Independent, Brown] : 0.5296296296296297,
+    ? !!python/tuple [Short_fur, Small, Calm, Independent, Golden] : 0.5333333333333333, ? !!python/tuple [Short_fur,
+      Small, Calm, Independent, Spotted] : 0.5333333333333333, ? !!python/tuple [Short_fur, Small,
+      Calm, Independent, White] : 0.9333333333333333, ? !!python/tuple [Short_fur, Small, Calm, Needy,
+      Black] : 0.43703703703703706, ? !!python/tuple [Short_fur, Small, Calm, Needy, Brown] : 0.44074074074074077,
+    ? !!python/tuple [Short_fur, Small, Calm, Needy, Golden] : 0.4444444444444444, ? !!python/tuple [Short_fur,
+      Small, Calm, Needy, Spotted] : 0.4444444444444444, ? !!python/tuple [Short_fur, Small, Calm,
+      Needy, White] : 0.9111111111111111, ? !!python/tuple [Short_fur, Small, Calm, numb, Black]
+    : 0.48148148148148145, ? !!python/tuple [Short_fur, Small, Calm, numb, Brown] : 0.48518518518518516,
+    ? !!python/tuple [Short_fur, Small, Calm, numb, Golden] : 0.4888888888888889, ? !!python/tuple [Short_fur, Small,
+      Calm, numb, Spotted] : 0.4888888888888889, ? !!python/tuple [Short_fur, Small, Calm, numb,
+      White] : 0.9222222222222223, ? !!python/tuple [Short_fur, Small, Playful, Independent, Black]
+    : 0.3925925925925926, ? !!python/tuple [Short_fur, Small, Playful, Independent, Brown] : 0.3962962962962963,
+    ? !!python/tuple [Short_fur, Small, Playful, Independent, Golden] : 0.4, ? !!python/tuple [Short_fur, Small,
+      Playful, Independent, Spotted] : 0.4, ? !!python/tuple [Short_fur, Small, Playful, Independent,
+      White] : 0.9, ? !!python/tuple [Short_fur, Small, Playful, Needy, Black] : 0.3037037037037037,
+    ? !!python/tuple [Short_fur, Small, Playful, Needy, Brown] : 0.3074074074074074, ? !!python/tuple [Short_fur,
+      Small, Playful, Needy, Golden] : 0.3111111111111111, ? !!python/tuple [Short_fur, Small, Playful,
+      Needy, Spotted] : 0.3111111111111111, ? !!python/tuple [Short_fur, Small, Playful, Needy, White]
+    : 0.8777777777777778, ? !!python/tuple [Short_fur, Small, Playful, numb, Black] : 0.34814814814814815,
+    ? !!python/tuple [Short_fur, Small, Playful, numb, Brown] : 0.35185185185185186, ? !!python/tuple [Short_fur,
+      Small, Playful, numb, Golden] : 0.35555555555555557, ? !!python/tuple [Short_fur, Small, Playful,
+      numb, Spotted] : 0.35555555555555557, ? !!python/tuple [Short_fur, Small, Playful, numb, White]
+    : 0.8888888888888888}, name: DogChoosing_util2, reserved_value: 0.0, type: MappingUtilityFunction}

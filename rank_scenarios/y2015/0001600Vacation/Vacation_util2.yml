@@ -1,0 +1,1035 @@
+{default: null, mapping: {? !!python/tuple [Dubai, Airplane, '1', Beach, Appartment] : 0.773125,
+    ? !!python/tuple [Dubai, Airplane, '1', Beach, Cabin] : 0.894375, ? !!python/tuple [Dubai, Airplane, '1', Beach,
+      Camping] : 0.93625, ? !!python/tuple [Dubai, Airplane, '1', Beach, Hostel] : 0.843125, ? !!python/tuple [
+      Dubai, Airplane, '1', Beach, Hotel] : 0.69625, ? !!python/tuple [Dubai, Airplane, '1', Nothing,
+      Appartment] : 0.286875, ? !!python/tuple [Dubai, Airplane, '1', Nothing, Cabin] : 0.468125,
+    ? !!python/tuple [Dubai, Airplane, '1', Nothing, Camping] : 0.564375, ? !!python/tuple [Dubai, Airplane, '1',
+      Nothing, Hostel] : 0.376875, ? !!python/tuple [Dubai, Airplane, '1', Nothing, Hotel] : 0.2125,
+    ? !!python/tuple [Dubai, Airplane, '1', Sightseeing, Appartment] : 0.62125, ? !!python/tuple [Dubai, Airplane,
+      '1', Sightseeing, Cabin] : 0.78625, ? !!python/tuple [Dubai, Airplane, '1', Sightseeing, Camping]
+    : 0.853125, ? !!python/tuple [Dubai, Airplane, '1', Sightseeing, Hostel] : 0.71125, ? !!python/tuple [Dubai,
+      Airplane, '1', Sightseeing, Hotel] : 0.53, ? !!python/tuple [Dubai, Airplane, '1', Walking,
+      Appartment] : 0.450625, ? !!python/tuple [Dubai, Airplane, '1', Walking, Cabin] : 0.638125,
+    ? !!python/tuple [Dubai, Airplane, '1', Walking, Camping] : 0.725625, ? !!python/tuple [Dubai, Airplane, '1',
+      Walking, Hostel] : 0.548125, ? !!python/tuple [Dubai, Airplane, '1', Walking, Hotel] : 0.36,
+    ? !!python/tuple [Dubai, Airplane, '2', Beach, Appartment] : 0.74875, ? !!python/tuple [Dubai, Airplane, '2',
+      Beach, Cabin] : 0.879375, ? !!python/tuple [Dubai, Airplane, '2', Beach, Camping] : 0.925625,
+    ? !!python/tuple [Dubai, Airplane, '2', Beach, Hostel] : 0.821875, ? !!python/tuple [Dubai, Airplane, '2', Beach,
+      Hotel] : 0.666875, ? !!python/tuple [Dubai, Airplane, '2', Nothing, Appartment] : 0.26375,
+    ? !!python/tuple [Dubai, Airplane, '2', Nothing, Cabin] : 0.439375, ? !!python/tuple [Dubai, Airplane, '2',
+      Nothing, Camping] : 0.53625, ? !!python/tuple [Dubai, Airplane, '2', Nothing, Hostel] : 0.349375,
+    ? !!python/tuple [Dubai, Airplane, '2', Nothing, Hotel] : 0.19125, ? !!python/tuple [Dubai, Airplane, '2', Sightseeing,
+      Appartment] : 0.593125, ? !!python/tuple [Dubai, Airplane, '2', Sightseeing, Cabin] : 0.764375,
+    ? !!python/tuple [Dubai, Airplane, '2', Sightseeing, Camping] : 0.835625, ? !!python/tuple [Dubai, Airplane,
+      '2', Sightseeing, Hostel] : 0.684375, ? !!python/tuple [Dubai, Airplane, '2', Sightseeing,
+      Hotel] : 0.499375, ? !!python/tuple [Dubai, Airplane, '2', Walking, Appartment] : 0.4225, ? !!python/tuple [
+      Dubai, Airplane, '2', Walking, Cabin] : 0.610625, ? !!python/tuple [Dubai, Airplane, '2', Walking,
+      Camping] : 0.70125, ? !!python/tuple [Dubai, Airplane, '2', Walking, Hostel] : 0.51875, ? !!python/tuple [
+      Dubai, Airplane, '2', Walking, Hotel] : 0.331875, ? !!python/tuple [Dubai, Airplane, '3', Beach,
+      Appartment] : 0.72625, ? !!python/tuple [Dubai, Airplane, '3', Beach, Cabin] : 0.863125, ? !!python/tuple [
+      Dubai, Airplane, '3', Beach, Camping] : 0.91125, ? !!python/tuple [Dubai, Airplane, '3', Beach,
+      Hostel] : 0.799375, ? !!python/tuple [Dubai, Airplane, '3', Beach, Hotel] : 0.63875, ? !!python/tuple [Dubai,
+      Airplane, '3', Nothing, Appartment] : 0.24, ? !!python/tuple [Dubai, Airplane, '3', Nothing,
+      Cabin] : 0.41125, ? !!python/tuple [Dubai, Airplane, '3', Nothing, Camping] : 0.505625, ? !!python/tuple [
+      Dubai, Airplane, '3', Nothing, Hostel] : 0.32, ? !!python/tuple [Dubai, Airplane, '3', Nothing,
+      Hotel] : 0.16875, ? !!python/tuple [Dubai, Airplane, '3', Sightseeing, Appartment] : 0.565,
+    ? !!python/tuple [Dubai, Airplane, '3', Sightseeing, Cabin] : 0.74, ? !!python/tuple [Dubai, Airplane, '3',
+      Sightseeing, Camping] : 0.8125, ? !!python/tuple [Dubai, Airplane, '3', Sightseeing, Hostel]
+    : 0.654375, ? !!python/tuple [Dubai, Airplane, '3', Sightseeing, Hotel] : 0.46875, ? !!python/tuple [Dubai,
+      Airplane, '3', Walking, Appartment] : 0.39375, ? !!python/tuple [Dubai, Airplane, '3', Walking,
+      Cabin] : 0.581875, ? !!python/tuple [Dubai, Airplane, '3', Walking, Camping] : 0.6725, ? !!python/tuple [
+      Dubai, Airplane, '3', Walking, Hostel] : 0.48625, ? !!python/tuple [Dubai, Airplane, '3', Walking,
+      Hotel] : 0.303125, ? !!python/tuple [Dubai, Airplane, '4', Beach, Appartment] : 0.701875, ? !!python/tuple [
+      Dubai, Airplane, '4', Beach, Cabin] : 0.848125, ? !!python/tuple [Dubai, Airplane, '4', Beach,
+      Camping] : 0.898125, ? !!python/tuple [Dubai, Airplane, '4', Beach, Hostel] : 0.77875, ? !!python/tuple [
+      Dubai, Airplane, '4', Beach, Hotel] : 0.61125, ? !!python/tuple [Dubai, Airplane, '4', Nothing,
+      Appartment] : 0.216875, ? !!python/tuple [Dubai, Airplane, '4', Nothing, Cabin] : 0.3825, ? !!python/tuple [
+      Dubai, Airplane, '4', Nothing, Camping] : 0.474375, ? !!python/tuple [Dubai, Airplane, '4',
+      Nothing, Hostel] : 0.291875, ? !!python/tuple [Dubai, Airplane, '4', Nothing, Hotel] : 0.149375,
+    ? !!python/tuple [Dubai, Airplane, '4', Sightseeing, Appartment] : 0.536875, ? !!python/tuple [Dubai, Airplane,
+      '4', Sightseeing, Cabin] : 0.7175, ? !!python/tuple [Dubai, Airplane, '4', Sightseeing, Camping]
+    : 0.791875, ? !!python/tuple [Dubai, Airplane, '4', Sightseeing, Hostel] : 0.6275, ? !!python/tuple [Dubai,
+      Airplane, '4', Sightseeing, Hotel] : 0.44, ? !!python/tuple [Dubai, Airplane, '4', Walking,
+      Appartment] : 0.36625, ? !!python/tuple [Dubai, Airplane, '4', Walking, Cabin] : 0.554375,
+    ? !!python/tuple [Dubai, Airplane, '4', Walking, Camping] : 0.645, ? !!python/tuple [Dubai, Airplane, '4', Walking,
+      Hostel] : 0.456875, ? !!python/tuple [Dubai, Airplane, '4', Walking, Hotel] : 0.2775, ? !!python/tuple [Dubai,
+      Boat, '1', Beach, Appartment] : 0.4425, ? !!python/tuple [Dubai, Boat, '1', Beach, Cabin] : 0.630625,
+    ? !!python/tuple [Dubai, Boat, '1', Beach, Camping] : 0.72, ? !!python/tuple [Dubai, Boat, '1', Beach, Hostel]
+    : 0.54, ? !!python/tuple [Dubai, Boat, '1', Beach, Hotel] : 0.3525, ? !!python/tuple [Dubai, Boat, '1', Nothing,
+      Appartment] : 0.065625, ? !!python/tuple [Dubai, Boat, '1', Nothing, Cabin] : 0.16125, ? !!python/tuple [
+      Dubai, Boat, '1', Nothing, Camping] : 0.231875, ? !!python/tuple [Dubai, Boat, '1', Nothing,
+      Hostel] : 0.109375, ? !!python/tuple [Dubai, Boat, '1', Nothing, Hotel] : 0.039375, ? !!python/tuple [Dubai,
+      Boat, '1', Sightseeing, Appartment] : 0.279375, ? !!python/tuple [Dubai, Boat, '1', Sightseeing,
+      Cabin] : 0.459375, ? !!python/tuple [Dubai, Boat, '1', Sightseeing, Camping] : 0.556875, ? !!python/tuple [
+      Dubai, Boat, '1', Sightseeing, Hostel] : 0.36875, ? !!python/tuple [Dubai, Boat, '1', Sightseeing,
+      Hotel] : 0.20625, ? !!python/tuple [Dubai, Boat, '1', Walking, Appartment] : 0.150625, ? !!python/tuple [
+      Dubai, Boat, '1', Walking, Cabin] : 0.294375, ? !!python/tuple [Dubai, Boat, '1', Walking,
+      Camping] : 0.385, ? !!python/tuple [Dubai, Boat, '1', Walking, Hostel] : 0.219375, ? !!python/tuple [Dubai,
+      Boat, '1', Walking, Hotel] : 0.10125, ? !!python/tuple [Dubai, Boat, '2', Beach, Appartment]
+    : 0.414375, ? !!python/tuple [Dubai, Boat, '2', Beach, Cabin] : 0.603125, ? !!python/tuple [Dubai, Boat, '2',
+      Beach, Camping] : 0.69375, ? !!python/tuple [Dubai, Boat, '2', Beach, Hostel] : 0.51, ? !!python/tuple [Dubai,
+      Boat, '2', Beach, Hotel] : 0.32375, ? !!python/tuple [Dubai, Boat, '2', Nothing, Appartment]
+    : 0.0575, ? !!python/tuple [Dubai, Boat, '2', Nothing, Cabin] : 0.144375, ? !!python/tuple [Dubai, Boat, '2',
+      Nothing, Camping] : 0.21, ? !!python/tuple [Dubai, Boat, '2', Nothing, Hostel] : 0.09625, ? !!python/tuple [
+      Dubai, Boat, '2', Nothing, Hotel] : 0.0325, ? !!python/tuple [Dubai, Boat, '2', Sightseeing,
+      Appartment] : 0.256875, ? !!python/tuple [Dubai, Boat, '2', Sightseeing, Cabin] : 0.431875,
+    ? !!python/tuple [Dubai, Boat, '2', Sightseeing, Camping] : 0.528125, ? !!python/tuple [Dubai, Boat, '2', Sightseeing,
+      Hostel] : 0.341875, ? !!python/tuple [Dubai, Boat, '2', Sightseeing, Hotel] : 0.185, ? !!python/tuple [Dubai,
+      Boat, '2', Walking, Appartment] : 0.135, ? !!python/tuple [Dubai, Boat, '2', Walking, Cabin]
+    : 0.270625, ? !!python/tuple [Dubai, Boat, '2', Walking, Camping] : 0.3575, ? !!python/tuple [Dubai, Boat, '2',
+      Walking, Hostel] : 0.19875, ? !!python/tuple [Dubai, Boat, '2', Walking, Hotel] : 0.0875, ? !!python/tuple [
+      Dubai, Boat, '3', Beach, Appartment] : 0.38625, ? !!python/tuple [Dubai, Boat, '3', Beach,
+      Cabin] : 0.575, ? !!python/tuple [Dubai, Boat, '3', Beach, Camping] : 0.665, ? !!python/tuple [Dubai, Boat,
+      '3', Beach, Hostel] : 0.47875, ? !!python/tuple [Dubai, Boat, '3', Beach, Hotel] : 0.295625,
+    ? !!python/tuple [Dubai, Boat, '3', Nothing, Appartment] : 0.04875, ? !!python/tuple [Dubai, Boat, '3', Nothing,
+      Cabin] : 0.13, ? !!python/tuple [Dubai, Boat, '3', Nothing, Camping] : 0.189375, ? !!python/tuple [Dubai,
+      Boat, '3', Nothing, Hostel] : 0.081875, ? !!python/tuple [Dubai, Boat, '3', Nothing, Hotel]
+    : 0.025, ? !!python/tuple [Dubai, Boat, '3', Sightseeing, Appartment] : 0.233125, ? !!python/tuple [Dubai, Boat,
+      '3', Sightseeing, Cabin] : 0.40375, ? !!python/tuple [Dubai, Boat, '3', Sightseeing, Camping]
+    : 0.4975, ? !!python/tuple [Dubai, Boat, '3', Sightseeing, Hostel] : 0.3125, ? !!python/tuple [Dubai, Boat,
+      '3', Sightseeing, Hotel] : 0.1625, ? !!python/tuple [Dubai, Boat, '3', Walking, Appartment]
+    : 0.118125, ? !!python/tuple [Dubai, Boat, '3', Walking, Cabin] : 0.248125, ? !!python/tuple [Dubai, Boat, '3',
+      Walking, Camping] : 0.33, ? !!python/tuple [Dubai, Boat, '3', Walking, Hostel] : 0.175625,
+    ? !!python/tuple [Dubai, Boat, '3', Walking, Hotel] : 0.0725, ? !!python/tuple [Dubai, Boat, '4', Beach, Appartment]
+    : 0.358125, ? !!python/tuple [Dubai, Boat, '4', Beach, Cabin] : 0.54625, ? !!python/tuple [Dubai, Boat, '4',
+      Beach, Camping] : 0.63625, ? !!python/tuple [Dubai, Boat, '4', Beach, Hostel] : 0.44875, ? !!python/tuple [
+      Dubai, Boat, '4', Beach, Hotel] : 0.27125, ? !!python/tuple [Dubai, Boat, '4', Nothing, Appartment]
+    : 0.04125, ? !!python/tuple [Dubai, Boat, '4', Nothing, Cabin] : 0.113125, ? !!python/tuple [Dubai, Boat, '4',
+      Nothing, Camping] : 0.16625, ? !!python/tuple [Dubai, Boat, '4', Nothing, Hostel] : 0.06875,
+    ? !!python/tuple [Dubai, Boat, '4', Nothing, Hotel] : 0.020625, ? !!python/tuple [Dubai, Boat, '4', Sightseeing,
+      Appartment] : 0.210625, ? !!python/tuple [Dubai, Boat, '4', Sightseeing, Cabin] : 0.375, ? !!python/tuple [
+      Dubai, Boat, '4', Sightseeing, Camping] : 0.46625, ? !!python/tuple [Dubai, Boat, '4', Sightseeing,
+      Hostel] : 0.285, ? !!python/tuple [Dubai, Boat, '4', Sightseeing, Hotel] : 0.145, ? !!python/tuple [Dubai,
+      Boat, '4', Walking, Appartment] : 0.10375, ? !!python/tuple [Dubai, Boat, '4', Walking, Cabin]
+    : 0.224375, ? !!python/tuple [Dubai, Boat, '4', Walking, Camping] : 0.30125, ? !!python/tuple [Dubai, Boat,
+      '4', Walking, Hostel] : 0.155, ? !!python/tuple [Dubai, Boat, '4', Walking, Hotel] : 0.0625,
+    ? !!python/tuple [Dubai, Car, '1', Beach, Appartment] : 0.618125, ? !!python/tuple [Dubai, Car, '1', Beach,
+      Cabin] : 0.78375, ? !!python/tuple [Dubai, Car, '1', Beach, Camping] : 0.85125, ? !!python/tuple [Dubai, Car,
+      '1', Beach, Hostel] : 0.70875, ? !!python/tuple [Dubai, Car, '1', Beach, Hotel] : 0.52625,
+    ? !!python/tuple [Dubai, Car, '1', Nothing, Appartment] : 0.1525, ? !!python/tuple [Dubai, Car, '1', Nothing,
+      Cabin] : 0.29875, ? !!python/tuple [Dubai, Car, '1', Nothing, Camping] : 0.389375, ? !!python/tuple [Dubai,
+      Car, '1', Nothing, Hostel] : 0.221875, ? !!python/tuple [Dubai, Car, '1', Nothing, Hotel] : 0.1025,
+    ? !!python/tuple [Dubai, Car, '1', Sightseeing, Appartment] : 0.44625, ? !!python/tuple [Dubai, Car, '1', Sightseeing,
+      Cabin] : 0.634375, ? !!python/tuple [Dubai, Car, '1', Sightseeing, Camping] : 0.723125, ? !!python/tuple [
+      Dubai, Car, '1', Sightseeing, Hostel] : 0.54375, ? !!python/tuple [Dubai, Car, '1', Sightseeing,
+      Hotel] : 0.355625, ? !!python/tuple [Dubai, Car, '1', Walking, Appartment] : 0.283125, ? !!python/tuple [
+      Dubai, Car, '1', Walking, Cabin] : 0.46375, ? !!python/tuple [Dubai, Car, '1', Walking, Camping]
+    : 0.560625, ? !!python/tuple [Dubai, Car, '1', Walking, Hostel] : 0.373125, ? !!python/tuple [Dubai, Car, '1',
+      Walking, Hotel] : 0.20875, ? !!python/tuple [Dubai, Car, '2', Beach, Appartment] : 0.589375,
+    ? !!python/tuple [Dubai, Car, '2', Beach, Cabin] : 0.760625, ? !!python/tuple [Dubai, Car, '2', Beach, Camping]
+    : 0.831875, ? !!python/tuple [Dubai, Car, '2', Beach, Hostel] : 0.680625, ? !!python/tuple [Dubai, Car, '2',
+      Beach, Hotel] : 0.495, ? !!python/tuple [Dubai, Car, '2', Nothing, Appartment] : 0.1375, ? !!python/tuple [
+      Dubai, Car, '2', Nothing, Cabin] : 0.274375, ? !!python/tuple [Dubai, Car, '2', Nothing, Camping]
+    : 0.361875, ? !!python/tuple [Dubai, Car, '2', Nothing, Hostel] : 0.20125, ? !!python/tuple [Dubai, Car, '2',
+      Nothing, Hotel] : 0.089375, ? !!python/tuple [Dubai, Car, '2', Sightseeing, Appartment] : 0.41875,
+    ? !!python/tuple [Dubai, Car, '2', Sightseeing, Cabin] : 0.606875, ? !!python/tuple [Dubai, Car, '2', Sightseeing,
+      Camping] : 0.6975, ? !!python/tuple [Dubai, Car, '2', Sightseeing, Hostel] : 0.514375, ? !!python/tuple [
+      Dubai, Car, '2', Sightseeing, Hotel] : 0.328125, ? !!python/tuple [Dubai, Car, '2', Walking,
+      Appartment] : 0.260625, ? !!python/tuple [Dubai, Car, '2', Walking, Cabin] : 0.435625, ? !!python/tuple [
+      Dubai, Car, '2', Walking, Camping] : 0.531875, ? !!python/tuple [Dubai, Car, '2', Walking,
+      Hostel] : 0.34625, ? !!python/tuple [Dubai, Car, '2', Walking, Hotel] : 0.188125, ? !!python/tuple [Dubai,
+      Car, '3', Beach, Appartment] : 0.56125, ? !!python/tuple [Dubai, Car, '3', Beach, Cabin] : 0.736875,
+    ? !!python/tuple [Dubai, Car, '3', Beach, Camping] : 0.809375, ? !!python/tuple [Dubai, Car, '3', Beach, Hostel]
+    : 0.65125, ? !!python/tuple [Dubai, Car, '3', Beach, Hotel] : 0.464375, ? !!python/tuple [Dubai, Car, '3', Nothing,
+      Appartment] : 0.12125, ? !!python/tuple [Dubai, Car, '3', Nothing, Cabin] : 0.251875, ? !!python/tuple [Dubai,
+      Car, '3', Nothing, Camping] : 0.33375, ? !!python/tuple [Dubai, Car, '3', Nothing, Hostel]
+    : 0.17875, ? !!python/tuple [Dubai, Car, '3', Nothing, Hotel] : 0.075, ? !!python/tuple [Dubai, Car, '3', Sightseeing,
+      Appartment] : 0.39, ? !!python/tuple [Dubai, Car, '3', Sightseeing, Cabin] : 0.578125, ? !!python/tuple [
+      Dubai, Car, '3', Sightseeing, Camping] : 0.66875, ? !!python/tuple [Dubai, Car, '3', Sightseeing,
+      Hostel] : 0.481875, ? !!python/tuple [Dubai, Car, '3', Sightseeing, Hotel] : 0.299375, ? !!python/tuple [
+      Dubai, Car, '3', Walking, Appartment] : 0.23625, ? !!python/tuple [Dubai, Car, '3', Walking,
+      Cabin] : 0.4075, ? !!python/tuple [Dubai, Car, '3', Walking, Camping] : 0.50125, ? !!python/tuple [Dubai,
+      Car, '3', Walking, Hostel] : 0.31625, ? !!python/tuple [Dubai, Car, '3', Walking, Hotel] : 0.165,
+    ? !!python/tuple [Dubai, Car, '4', Beach, Appartment] : 0.5325, ? !!python/tuple [Dubai, Car, '4', Beach, Cabin]
+    : 0.71375, ? !!python/tuple [Dubai, Car, '4', Beach, Camping] : 0.788125, ? !!python/tuple [Dubai, Car, '4',
+      Beach, Hostel] : 0.62375, ? !!python/tuple [Dubai, Car, '4', Beach, Hotel] : 0.43625, ? !!python/tuple [Dubai,
+      Car, '4', Nothing, Appartment] : 0.10625, ? !!python/tuple [Dubai, Car, '4', Nothing, Cabin]
+    : 0.2275, ? !!python/tuple [Dubai, Car, '4', Nothing, Camping] : 0.304375, ? !!python/tuple [Dubai, Car, '4',
+      Nothing, Hostel] : 0.1575, ? !!python/tuple [Dubai, Car, '4', Nothing, Hotel] : 0.064375, ? !!python/tuple [
+      Dubai, Car, '4', Sightseeing, Appartment] : 0.3625, ? !!python/tuple [Dubai, Car, '4', Sightseeing,
+      Cabin] : 0.55, ? !!python/tuple [Dubai, Car, '4', Sightseeing, Camping] : 0.640625, ? !!python/tuple [Dubai,
+      Car, '4', Sightseeing, Hostel] : 0.4525, ? !!python/tuple [Dubai, Car, '4', Sightseeing, Hotel]
+    : 0.275, ? !!python/tuple [Dubai, Car, '4', Walking, Appartment] : 0.214375, ? !!python/tuple [Dubai, Car, '4',
+      Walking, Cabin] : 0.379375, ? !!python/tuple [Dubai, Car, '4', Walking, Camping] : 0.470625,
+    ? !!python/tuple [Dubai, Car, '4', Walking, Hostel] : 0.289375, ? !!python/tuple [Dubai, Car, '4', Walking,
+      Hotel] : 0.1475, ? !!python/tuple [Dubai, Train, '1', Beach, Appartment] : 0.8875, ? !!python/tuple [Dubai,
+      Train, '1', Beach, Cabin] : 0.959375, ? !!python/tuple [Dubai, Train, '1', Beach, Camping]
+    : 0.98, ? !!python/tuple [Dubai, Train, '1', Beach, Hostel] : 0.931875, ? !!python/tuple [Dubai, Train, '1',
+      Beach, Hotel] : 0.834375, ? !!python/tuple [Dubai, Train, '1', Nothing, Appartment] : 0.454375,
+    ? !!python/tuple [Dubai, Train, '1', Nothing, Cabin] : 0.6425, ? !!python/tuple [Dubai, Train, '1', Nothing,
+      Camping] : 0.729375, ? !!python/tuple [Dubai, Train, '1', Nothing, Hostel] : 0.551875, ? !!python/tuple [
+      Dubai, Train, '1', Nothing, Hotel] : 0.364375, ? !!python/tuple [Dubai, Train, '1', Sightseeing,
+      Appartment] : 0.77625, ? !!python/tuple [Dubai, Train, '1', Sightseeing, Cabin] : 0.896875,
+    ? !!python/tuple [Dubai, Train, '1', Sightseeing, Camping] : 0.938125, ? !!python/tuple [Dubai, Train, '1',
+      Sightseeing, Hostel] : 0.845625, ? !!python/tuple [Dubai, Train, '1', Sightseeing, Hotel] : 0.699375,
+    ? !!python/tuple [Dubai, Train, '1', Walking, Appartment] : 0.625625, ? !!python/tuple [Dubai, Train, '1', Walking,
+      Cabin] : 0.79, ? !!python/tuple [Dubai, Train, '1', Walking, Camping] : 0.855625, ? !!python/tuple [Dubai,
+      Train, '1', Walking, Hostel] : 0.715625, ? !!python/tuple [Dubai, Train, '1', Walking, Hotel]
+    : 0.534375, ? !!python/tuple [Dubai, Train, '2', Beach, Appartment] : 0.870625, ? !!python/tuple [Dubai, Train,
+      '2', Beach, Cabin] : 0.951875, ? !!python/tuple [Dubai, Train, '2', Beach, Camping] : 0.975625,
+    ? !!python/tuple [Dubai, Train, '2', Beach, Hostel] : 0.91875, ? !!python/tuple [Dubai, Train, '2', Beach, Hotel]
+    : 0.81125, ? !!python/tuple [Dubai, Train, '2', Nothing, Appartment] : 0.425625, ? !!python/tuple [Dubai, Train,
+      '2', Nothing, Cabin] : 0.614375, ? !!python/tuple [Dubai, Train, '2', Nothing, Camping] : 0.705,
+    ? !!python/tuple [Dubai, Train, '2', Nothing, Hostel] : 0.521875, ? !!python/tuple [Dubai, Train, '2', Nothing,
+      Hotel] : 0.335625, ? !!python/tuple [Dubai, Train, '2', Sightseeing, Appartment] : 0.7525,
+    ? !!python/tuple [Dubai, Train, '2', Sightseeing, Cabin] : 0.8825, ? !!python/tuple [Dubai, Train, '2', Sightseeing,
+      Camping] : 0.928125, ? !!python/tuple [Dubai, Train, '2', Sightseeing, Hostel] : 0.825, ? !!python/tuple [
+      Dubai, Train, '2', Sightseeing, Hotel] : 0.670625, ? !!python/tuple [Dubai, Train, '2', Walking,
+      Appartment] : 0.596875, ? !!python/tuple [Dubai, Train, '2', Walking, Cabin] : 0.7675, ? !!python/tuple [
+      Dubai, Train, '2', Walking, Camping] : 0.838125, ? !!python/tuple [Dubai, Train, '2', Walking,
+      Hostel] : 0.688125, ? !!python/tuple [Dubai, Train, '2', Walking, Hotel] : 0.503125, ? !!python/tuple [Dubai,
+      Train, '3', Beach, Appartment] : 0.85625, ? !!python/tuple [Dubai, Train, '3', Beach, Cabin]
+    : 0.943125, ? !!python/tuple [Dubai, Train, '3', Beach, Camping] : 0.968125, ? !!python/tuple [Dubai, Train,
+      '3', Beach, Hostel] : 0.904375, ? !!python/tuple [Dubai, Train, '3', Beach, Hotel] : 0.790625,
+    ? !!python/tuple [Dubai, Train, '3', Nothing, Appartment] : 0.3975, ? !!python/tuple [Dubai, Train, '3', Nothing,
+      Cabin] : 0.58625, ? !!python/tuple [Dubai, Train, '3', Nothing, Camping] : 0.676875, ? !!python/tuple [Dubai,
+      Train, '3', Nothing, Hostel] : 0.490625, ? !!python/tuple [Dubai, Train, '3', Nothing, Hotel]
+    : 0.306875, ? !!python/tuple [Dubai, Train, '3', Sightseeing, Appartment] : 0.73, ? !!python/tuple [Dubai, Train,
+      '3', Sightseeing, Cabin] : 0.865625, ? !!python/tuple [Dubai, Train, '3', Sightseeing, Camping]
+    : 0.913125, ? !!python/tuple [Dubai, Train, '3', Sightseeing, Hostel] : 0.801875, ? !!python/tuple [Dubai, Train,
+      '3', Sightseeing, Hotel] : 0.643125, ? !!python/tuple [Dubai, Train, '3', Walking, Appartment]
+    : 0.56875, ? !!python/tuple [Dubai, Train, '3', Walking, Cabin] : 0.74375, ? !!python/tuple [Dubai, Train, '3',
+      Walking, Camping] : 0.815625, ? !!python/tuple [Dubai, Train, '3', Walking, Hostel] : 0.65875,
+    ? !!python/tuple [Dubai, Train, '3', Walking, Hotel] : 0.4725, ? !!python/tuple [Dubai, Train, '4', Beach, Appartment]
+    : 0.839375, ? !!python/tuple [Dubai, Train, '4', Beach, Cabin] : 0.935, ? !!python/tuple [Dubai, Train, '4',
+      Beach, Camping] : 0.96125, ? !!python/tuple [Dubai, Train, '4', Beach, Hostel] : 0.89125, ? !!python/tuple [
+      Dubai, Train, '4', Beach, Hotel] : 0.76875, ? !!python/tuple [Dubai, Train, '4', Nothing, Appartment]
+    : 0.37, ? !!python/tuple [Dubai, Train, '4', Nothing, Cabin] : 0.558125, ? !!python/tuple [Dubai, Train, '4',
+      Nothing, Camping] : 0.648125, ? !!python/tuple [Dubai, Train, '4', Nothing, Hostel] : 0.460625,
+    ? !!python/tuple [Dubai, Train, '4', Nothing, Hotel] : 0.280625, ? !!python/tuple [Dubai, Train, '4', Sightseeing,
+      Appartment] : 0.70625, ? !!python/tuple [Dubai, Train, '4', Sightseeing, Cabin] : 0.85, ? !!python/tuple [
+      Dubai, Train, '4', Sightseeing, Camping] : 0.899375, ? !!python/tuple [Dubai, Train, '4', Sightseeing,
+      Hostel] : 0.78125, ? !!python/tuple [Dubai, Train, '4', Sightseeing, Hotel] : 0.615625, ? !!python/tuple [
+      Dubai, Train, '4', Walking, Appartment] : 0.54125, ? !!python/tuple [Dubai, Train, '4', Walking,
+      Cabin] : 0.72125, ? !!python/tuple [Dubai, Train, '4', Walking, Camping] : 0.794375, ? !!python/tuple [Dubai,
+      Train, '4', Walking, Hostel] : 0.631875, ? !!python/tuple [Dubai, Train, '4', Walking, Hotel]
+    : 0.44375, ? !!python/tuple [Istanbul, Airplane, '1', Beach, Appartment] : 0.6375, ? !!python/tuple [Istanbul,
+      Airplane, '1', Beach, Cabin] : 0.798125, ? !!python/tuple [Istanbul, Airplane, '1', Beach,
+      Camping] : 0.86125, ? !!python/tuple [Istanbul, Airplane, '1', Beach, Hostel] : 0.725, ? !!python/tuple [
+      Istanbul, Airplane, '1', Beach, Hotel] : 0.5475, ? !!python/tuple [Istanbul, Airplane, '1',
+      Nothing, Appartment] : 0.166875, ? !!python/tuple [Istanbul, Airplane, '1', Nothing, Cabin]
+    : 0.318125, ? !!python/tuple [Istanbul, Airplane, '1', Nothing, Camping] : 0.40875, ? !!python/tuple [Istanbul,
+      Airplane, '1', Nothing, Hostel] : 0.238125, ? !!python/tuple [Istanbul, Airplane, '1', Nothing,
+      Hotel] : 0.11375, ? !!python/tuple [Istanbul, Airplane, '1', Sightseeing, Appartment] : 0.466875,
+    ? !!python/tuple [Istanbul, Airplane, '1', Sightseeing, Cabin] : 0.653125, ? !!python/tuple [Istanbul, Airplane,
+      '1', Sightseeing, Camping] : 0.738125, ? !!python/tuple [Istanbul, Airplane, '1', Sightseeing,
+      Hostel] : 0.563125, ? !!python/tuple [Istanbul, Airplane, '1', Sightseeing, Hotel] : 0.375625,
+    ? !!python/tuple [Istanbul, Airplane, '1', Walking, Appartment] : 0.301875, ? !!python/tuple [Istanbul, Airplane,
+      '1', Walking, Cabin] : 0.484375, ? !!python/tuple [Istanbul, Airplane, '1', Walking, Camping]
+    : 0.579375, ? !!python/tuple [Istanbul, Airplane, '1', Walking, Hostel] : 0.3925, ? !!python/tuple [Istanbul,
+      Airplane, '1', Walking, Hotel] : 0.225, ? !!python/tuple [Istanbul, Airplane, '2', Beach, Appartment]
+    : 0.609375, ? !!python/tuple [Istanbul, Airplane, '2', Beach, Cabin] : 0.776875, ? !!python/tuple [Istanbul,
+      Airplane, '2', Beach, Camping] : 0.84625, ? !!python/tuple [Istanbul, Airplane, '2', Beach,
+      Hostel] : 0.7, ? !!python/tuple [Istanbul, Airplane, '2', Beach, Hotel] : 0.5175, ? !!python/tuple [Istanbul,
+      Airplane, '2', Nothing, Appartment] : 0.148125, ? !!python/tuple [Istanbul, Airplane, '2',
+      Nothing, Cabin] : 0.290625, ? !!python/tuple [Istanbul, Airplane, '2', Nothing, Camping] : 0.38125,
+    ? !!python/tuple [Istanbul, Airplane, '2', Nothing, Hostel] : 0.215625, ? !!python/tuple [Istanbul, Airplane,
+      '2', Nothing, Hotel] : 0.099375, ? !!python/tuple [Istanbul, Airplane, '2', Sightseeing, Appartment]
+    : 0.438125, ? !!python/tuple [Istanbul, Airplane, '2', Sightseeing, Cabin] : 0.62625, ? !!python/tuple [Istanbul,
+      Airplane, '2', Sightseeing, Camping] : 0.71625, ? !!python/tuple [Istanbul, Airplane, '2',
+      Sightseeing, Hostel] : 0.535, ? !!python/tuple [Istanbul, Airplane, '2', Sightseeing, Hotel]
+    : 0.348125, ? !!python/tuple [Istanbul, Airplane, '2', Walking, Appartment] : 0.27625, ? !!python/tuple [Istanbul,
+      Airplane, '2', Walking, Cabin] : 0.455, ? !!python/tuple [Istanbul, Airplane, '2', Walking,
+      Camping] : 0.5525, ? !!python/tuple [Istanbul, Airplane, '2', Walking, Hostel] : 0.365, ? !!python/tuple [
+      Istanbul, Airplane, '2', Walking, Hotel] : 0.203125, ? !!python/tuple [Istanbul, Airplane,
+      '3', Beach, Appartment] : 0.580625, ? !!python/tuple [Istanbul, Airplane, '3', Beach, Cabin]
+    : 0.753125, ? !!python/tuple [Istanbul, Airplane, '3', Beach, Camping] : 0.825625, ? !!python/tuple [Istanbul,
+      Airplane, '3', Beach, Hostel] : 0.67125, ? !!python/tuple [Istanbul, Airplane, '3', Beach,
+      Hotel] : 0.485, ? !!python/tuple [Istanbul, Airplane, '3', Nothing, Appartment] : 0.133125,
+    ? !!python/tuple [Istanbul, Airplane, '3', Nothing, Cabin] : 0.266875, ? !!python/tuple [Istanbul, Airplane,
+      '3', Nothing, Camping] : 0.353125, ? !!python/tuple [Istanbul, Airplane, '3', Nothing, Hostel]
+    : 0.194375, ? !!python/tuple [Istanbul, Airplane, '3', Nothing, Hotel] : 0.085625, ? !!python/tuple [Istanbul,
+      Airplane, '3', Sightseeing, Appartment] : 0.41, ? !!python/tuple [Istanbul, Airplane, '3',
+      Sightseeing, Cabin] : 0.5975, ? !!python/tuple [Istanbul, Airplane, '3', Sightseeing, Camping]
+    : 0.68875, ? !!python/tuple [Istanbul, Airplane, '3', Sightseeing, Hostel] : 0.50375, ? !!python/tuple [Istanbul,
+      Airplane, '3', Sightseeing, Hotel] : 0.31875, ? !!python/tuple [Istanbul, Airplane, '3', Walking,
+      Appartment] : 0.253125, ? !!python/tuple [Istanbul, Airplane, '3', Walking, Cabin] : 0.42625,
+    ? !!python/tuple [Istanbul, Airplane, '3', Walking, Camping] : 0.5225, ? !!python/tuple [Istanbul, Airplane,
+      '3', Walking, Hostel] : 0.33625, ? !!python/tuple [Istanbul, Airplane, '3', Walking, Hotel]
+    : 0.180625, ? !!python/tuple [Istanbul, Airplane, '4', Beach, Appartment] : 0.553125, ? !!python/tuple [Istanbul,
+      Airplane, '4', Beach, Cabin] : 0.730625, ? !!python/tuple [Istanbul, Airplane, '4', Beach,
+      Camping] : 0.803125, ? !!python/tuple [Istanbul, Airplane, '4', Beach, Hostel] : 0.64375, ? !!python/tuple [
+      Istanbul, Airplane, '4', Beach, Hotel] : 0.455625, ? !!python/tuple [Istanbul, Airplane, '4',
+      Nothing, Appartment] : 0.11625, ? !!python/tuple [Istanbul, Airplane, '4', Nothing, Cabin]
+    : 0.243125, ? !!python/tuple [Istanbul, Airplane, '4', Nothing, Camping] : 0.325, ? !!python/tuple [Istanbul,
+      Airplane, '4', Nothing, Hostel] : 0.17125, ? !!python/tuple [Istanbul, Airplane, '4', Nothing,
+      Hotel] : 0.07125, ? !!python/tuple [Istanbul, Airplane, '4', Sightseeing, Appartment] : 0.381875,
+    ? !!python/tuple [Istanbul, Airplane, '4', Sightseeing, Cabin] : 0.569375, ? !!python/tuple [Istanbul, Airplane,
+      '4', Sightseeing, Camping] : 0.66, ? !!python/tuple [Istanbul, Airplane, '4', Sightseeing,
+      Hostel] : 0.473125, ? !!python/tuple [Istanbul, Airplane, '4', Sightseeing, Hotel] : 0.29125,
+    ? !!python/tuple [Istanbul, Airplane, '4', Walking, Appartment] : 0.229375, ? !!python/tuple [Istanbul, Airplane,
+      '4', Walking, Cabin] : 0.398125, ? !!python/tuple [Istanbul, Airplane, '4', Walking, Camping]
+    : 0.491875, ? !!python/tuple [Istanbul, Airplane, '4', Walking, Hostel] : 0.3075, ? !!python/tuple [Istanbul,
+      Airplane, '4', Walking, Hotel] : 0.15875, ? !!python/tuple [Istanbul, Boat, '1', Beach, Appartment]
+    : 0.29375, ? !!python/tuple [Istanbul, Boat, '1', Beach, Cabin] : 0.47625, ? !!python/tuple [Istanbul, Boat,
+      '1', Beach, Camping] : 0.571875, ? !!python/tuple [Istanbul, Boat, '1', Beach, Hostel] : 0.384375,
+    ? !!python/tuple [Istanbul, Boat, '1', Beach, Hotel] : 0.218125, ? !!python/tuple [Istanbul, Boat, '1', Nothing,
+      Appartment] : 0.024375, ? !!python/tuple [Istanbul, Boat, '1', Nothing, Cabin] : 0.08, ? !!python/tuple [
+      Istanbul, Boat, '1', Nothing, Camping] : 0.1275, ? !!python/tuple [Istanbul, Boat, '1', Nothing,
+      Hostel] : 0.048125, ? !!python/tuple [Istanbul, Boat, '1', Nothing, Hotel] : 0.0125, ? !!python/tuple [Istanbul,
+      Boat, '1', Sightseeing, Appartment] : 0.160625, ? !!python/tuple [Istanbul, Boat, '1', Sightseeing,
+      Cabin] : 0.31, ? !!python/tuple [Istanbul, Boat, '1', Sightseeing, Camping] : 0.400625, ? !!python/tuple [
+      Istanbul, Boat, '1', Sightseeing, Hostel] : 0.23125, ? !!python/tuple [Istanbul, Boat, '1',
+      Sightseeing, Hotel] : 0.10875, ? !!python/tuple [Istanbul, Boat, '1', Walking, Appartment]
+    : 0.071875, ? !!python/tuple [Istanbul, Boat, '1', Walking, Cabin] : 0.173125, ? !!python/tuple [Istanbul, Boat,
+      '1', Walking, Camping] : 0.245, ? !!python/tuple [Istanbul, Boat, '1', Walking, Hostel] : 0.1175,
+    ? !!python/tuple [Istanbul, Boat, '1', Walking, Hotel] : 0.04375, ? !!python/tuple [Istanbul, Boat, '2', Beach,
+      Appartment] : 0.269375, ? !!python/tuple [Istanbul, Boat, '2', Beach, Cabin] : 0.446875, ? !!python/tuple [
+      Istanbul, Boat, '2', Beach, Camping] : 0.544375, ? !!python/tuple [Istanbul, Boat, '2', Beach,
+      Hostel] : 0.35625, ? !!python/tuple [Istanbul, Boat, '2', Beach, Hotel] : 0.196875, ? !!python/tuple [Istanbul,
+      Boat, '2', Nothing, Appartment] : 0.02, ? !!python/tuple [Istanbul, Boat, '2', Nothing, Cabin]
+    : 0.0675, ? !!python/tuple [Istanbul, Boat, '2', Nothing, Camping] : 0.111875, ? !!python/tuple [Istanbul, Boat,
+      '2', Nothing, Hostel] : 0.040625, ? !!python/tuple [Istanbul, Boat, '2', Nothing, Hotel] : 0.01,
+    ? !!python/tuple [Istanbul, Boat, '2', Sightseeing, Appartment] : 0.14375, ? !!python/tuple [Istanbul, Boat,
+      '2', Sightseeing, Cabin] : 0.28375, ? !!python/tuple [Istanbul, Boat, '2', Sightseeing, Camping]
+    : 0.37375, ? !!python/tuple [Istanbul, Boat, '2', Sightseeing, Hostel] : 0.209375, ? !!python/tuple [Istanbul,
+      Boat, '2', Sightseeing, Hotel] : 0.095625, ? !!python/tuple [Istanbul, Boat, '2', Walking,
+      Appartment] : 0.061875, ? !!python/tuple [Istanbul, Boat, '2', Walking, Cabin] : 0.153125,
+    ? !!python/tuple [Istanbul, Boat, '2', Walking, Camping] : 0.2225, ? !!python/tuple [Istanbul, Boat, '2', Walking,
+      Hostel] : 0.103125, ? !!python/tuple [Istanbul, Boat, '2', Walking, Hotel] : 0.036875, ? !!python/tuple [
+      Istanbul, Boat, '3', Beach, Appartment] : 0.246875, ? !!python/tuple [Istanbul, Boat, '3',
+      Beach, Cabin] : 0.419375, ? !!python/tuple [Istanbul, Boat, '3', Beach, Camping] : 0.515, ? !!python/tuple [
+      Istanbul, Boat, '3', Beach, Hostel] : 0.32875, ? !!python/tuple [Istanbul, Boat, '3', Beach,
+      Hotel] : 0.174375, ? !!python/tuple [Istanbul, Boat, '3', Nothing, Appartment] : 0.0175, ? !!python/tuple [
+      Istanbul, Boat, '3', Nothing, Cabin] : 0.06, ? !!python/tuple [Istanbul, Boat, '3', Nothing,
+      Camping] : 0.09875, ? !!python/tuple [Istanbul, Boat, '3', Nothing, Hostel] : 0.034375, ? !!python/tuple [
+      Istanbul, Boat, '3', Nothing, Hotel] : 0.0075, ? !!python/tuple [Istanbul, Boat, '3', Sightseeing,
+      Appartment] : 0.129375, ? !!python/tuple [Istanbul, Boat, '3', Sightseeing, Cabin] : 0.26125,
+    ? !!python/tuple [Istanbul, Boat, '3', Sightseeing, Camping] : 0.346875, ? !!python/tuple [Istanbul, Boat, '3',
+      Sightseeing, Hostel] : 0.18875, ? !!python/tuple [Istanbul, Boat, '3', Sightseeing, Hotel]
+    : 0.08125, ? !!python/tuple [Istanbul, Boat, '3', Walking, Appartment] : 0.054375, ? !!python/tuple [Istanbul,
+      Boat, '3', Walking, Cabin] : 0.138125, ? !!python/tuple [Istanbul, Boat, '3', Walking, Camping]
+    : 0.201875, ? !!python/tuple [Istanbul, Boat, '3', Walking, Hostel] : 0.09, ? !!python/tuple [Istanbul, Boat,
+      '3', Walking, Hotel] : 0.029375, ? !!python/tuple [Istanbul, Boat, '4', Beach, Appartment]
+    : 0.223125, ? !!python/tuple [Istanbul, Boat, '4', Beach, Cabin] : 0.390625, ? !!python/tuple [Istanbul, Boat,
+      '4', Beach, Camping] : 0.4825, ? !!python/tuple [Istanbul, Boat, '4', Beach, Hostel] : 0.3,
+    ? !!python/tuple [Istanbul, Boat, '4', Beach, Hotel] : 0.15375, ? !!python/tuple [Istanbul, Boat, '4', Nothing,
+      Appartment] : 0.01375, ? !!python/tuple [Istanbul, Boat, '4', Nothing, Cabin] : 0.05125, ? !!python/tuple [
+      Istanbul, Boat, '4', Nothing, Camping] : 0.084375, ? !!python/tuple [Istanbul, Boat, '4', Nothing,
+      Hostel] : 0.026875, ? !!python/tuple [Istanbul, Boat, '4', Nothing, Hotel] : 0.005, ? !!python/tuple [Istanbul,
+      Boat, '4', Sightseeing, Appartment] : 0.1125, ? !!python/tuple [Istanbul, Boat, '4', Sightseeing,
+      Cabin] : 0.236875, ? !!python/tuple [Istanbul, Boat, '4', Sightseeing, Camping] : 0.316875,
+    ? !!python/tuple [Istanbul, Boat, '4', Sightseeing, Hostel] : 0.165625, ? !!python/tuple [Istanbul, Boat, '4',
+      Sightseeing, Hotel] : 0.068125, ? !!python/tuple [Istanbul, Boat, '4', Walking, Appartment]
+    : 0.045625, ? !!python/tuple [Istanbul, Boat, '4', Walking, Cabin] : 0.121875, ? !!python/tuple [Istanbul, Boat,
+      '4', Walking, Camping] : 0.179375, ? !!python/tuple [Istanbul, Boat, '4', Walking, Hostel]
+    : 0.075625, ? !!python/tuple [Istanbul, Boat, '4', Walking, Hotel] : 0.0225, ? !!python/tuple [Istanbul, Car,
+      '1', Beach, Appartment] : 0.463125, ? !!python/tuple [Istanbul, Car, '1', Beach, Cabin] : 0.65,
+    ? !!python/tuple [Istanbul, Car, '1', Beach, Camping] : 0.735, ? !!python/tuple [Istanbul, Car, '1', Beach,
+      Hostel] : 0.56, ? !!python/tuple [Istanbul, Car, '1', Beach, Hotel] : 0.371875, ? !!python/tuple [Istanbul,
+      Car, '1', Nothing, Appartment] : 0.073125, ? !!python/tuple [Istanbul, Car, '1', Nothing, Cabin]
+    : 0.176875, ? !!python/tuple [Istanbul, Car, '1', Nothing, Camping] : 0.249375, ? !!python/tuple [Istanbul,
+      Car, '1', Nothing, Hostel] : 0.119375, ? !!python/tuple [Istanbul, Car, '1', Nothing, Hotel]
+    : 0.044375, ? !!python/tuple [Istanbul, Car, '1', Sightseeing, Appartment] : 0.2975, ? !!python/tuple [Istanbul,
+      Car, '1', Sightseeing, Cabin] : 0.480625, ? !!python/tuple [Istanbul, Car, '1', Sightseeing,
+      Camping] : 0.57625, ? !!python/tuple [Istanbul, Car, '1', Sightseeing, Hostel] : 0.388125,
+    ? !!python/tuple [Istanbul, Car, '1', Sightseeing, Hotel] : 0.220625, ? !!python/tuple [Istanbul, Car, '1',
+      Walking, Appartment] : 0.16375, ? !!python/tuple [Istanbul, Car, '1', Walking, Cabin] : 0.314375,
+    ? !!python/tuple [Istanbul, Car, '1', Walking, Camping] : 0.405, ? !!python/tuple [Istanbul, Car, '1', Walking,
+      Hostel] : 0.235, ? !!python/tuple [Istanbul, Car, '1', Walking, Hotel] : 0.110625, ? !!python/tuple [Istanbul,
+      Car, '2', Beach, Appartment] : 0.434375, ? !!python/tuple [Istanbul, Car, '2', Beach, Cabin]
+    : 0.621875, ? !!python/tuple [Istanbul, Car, '2', Beach, Camping] : 0.711875, ? !!python/tuple [Istanbul, Car,
+      '2', Beach, Hostel] : 0.530625, ? !!python/tuple [Istanbul, Car, '2', Beach, Hotel] : 0.344375,
+    ? !!python/tuple [Istanbul, Car, '2', Nothing, Appartment] : 0.063125, ? !!python/tuple [Istanbul, Car, '2',
+      Nothing, Cabin] : 0.15625, ? !!python/tuple [Istanbul, Car, '2', Nothing, Camping] : 0.22625,
+    ? !!python/tuple [Istanbul, Car, '2', Nothing, Hostel] : 0.105, ? !!python/tuple [Istanbul, Car, '2', Nothing,
+      Hotel] : 0.0375, ? !!python/tuple [Istanbul, Car, '2', Sightseeing, Appartment] : 0.273125,
+    ? !!python/tuple [Istanbul, Car, '2', Sightseeing, Cabin] : 0.45125, ? !!python/tuple [Istanbul, Car, '2', Sightseeing,
+      Camping] : 0.54875, ? !!python/tuple [Istanbul, Car, '2', Sightseeing, Hostel] : 0.360625,
+    ? !!python/tuple [Istanbul, Car, '2', Sightseeing, Hotel] : 0.2, ? !!python/tuple [Istanbul, Car, '2', Walking,
+      Appartment] : 0.14625, ? !!python/tuple [Istanbul, Car, '2', Walking, Cabin] : 0.2875, ? !!python/tuple [
+      Istanbul, Car, '2', Walking, Camping] : 0.3775, ? !!python/tuple [Istanbul, Car, '2', Walking,
+      Hostel] : 0.213125, ? !!python/tuple [Istanbul, Car, '2', Walking, Hotel] : 0.0975, ? !!python/tuple [Istanbul,
+      Car, '3', Beach, Appartment] : 0.40625, ? !!python/tuple [Istanbul, Car, '3', Beach, Cabin]
+    : 0.59375, ? !!python/tuple [Istanbul, Car, '3', Beach, Camping] : 0.685, ? !!python/tuple [Istanbul, Car, '3',
+      Beach, Hostel] : 0.5, ? !!python/tuple [Istanbul, Car, '3', Beach, Hotel] : 0.315, ? !!python/tuple [Istanbul,
+      Car, '3', Nothing, Appartment] : 0.055625, ? !!python/tuple [Istanbul, Car, '3', Nothing, Cabin]
+    : 0.140625, ? !!python/tuple [Istanbul, Car, '3', Nothing, Camping] : 0.204375, ? !!python/tuple [Istanbul,
+      Car, '3', Nothing, Hostel] : 0.091875, ? !!python/tuple [Istanbul, Car, '3', Nothing, Hotel]
+    : 0.030625, ? !!python/tuple [Istanbul, Car, '3', Sightseeing, Appartment] : 0.250625, ? !!python/tuple [Istanbul,
+      Car, '3', Sightseeing, Cabin] : 0.423125, ? !!python/tuple [Istanbul, Car, '3', Sightseeing,
+      Camping] : 0.519375, ? !!python/tuple [Istanbul, Car, '3', Sightseeing, Hostel] : 0.3325, ? !!python/tuple [
+      Istanbul, Car, '3', Sightseeing, Hotel] : 0.1775, ? !!python/tuple [Istanbul, Car, '3', Walking,
+      Appartment] : 0.13125, ? !!python/tuple [Istanbul, Car, '3', Walking, Cabin] : 0.264375, ? !!python/tuple [
+      Istanbul, Car, '3', Walking, Camping] : 0.35, ? !!python/tuple [Istanbul, Car, '3', Walking,
+      Hostel] : 0.191875, ? !!python/tuple [Istanbul, Car, '3', Walking, Hotel] : 0.083125, ? !!python/tuple [Istanbul,
+      Car, '4', Beach, Appartment] : 0.378125, ? !!python/tuple [Istanbul, Car, '4', Beach, Cabin]
+    : 0.565625, ? !!python/tuple [Istanbul, Car, '4', Beach, Camping] : 0.655625, ? !!python/tuple [Istanbul, Car,
+      '4', Beach, Hostel] : 0.469375, ? !!python/tuple [Istanbul, Car, '4', Beach, Hotel] : 0.288125,
+    ? !!python/tuple [Istanbul, Car, '4', Nothing, Appartment] : 0.046875, ? !!python/tuple [Istanbul, Car, '4',
+      Nothing, Cabin] : 0.124375, ? !!python/tuple [Istanbul, Car, '4', Nothing, Camping] : 0.1825,
+    ? !!python/tuple [Istanbul, Car, '4', Nothing, Hostel] : 0.0775, ? !!python/tuple [Istanbul, Car, '4', Nothing,
+      Hotel] : 0.02375, ? !!python/tuple [Istanbul, Car, '4', Sightseeing, Appartment] : 0.226875,
+    ? !!python/tuple [Istanbul, Car, '4', Sightseeing, Cabin] : 0.394375, ? !!python/tuple [Istanbul, Car, '4',
+      Sightseeing, Camping] : 0.4875, ? !!python/tuple [Istanbul, Car, '4', Sightseeing, Hostel]
+    : 0.30375, ? !!python/tuple [Istanbul, Car, '4', Sightseeing, Hotel] : 0.156875, ? !!python/tuple [Istanbul,
+      Car, '4', Walking, Appartment] : 0.115, ? !!python/tuple [Istanbul, Car, '4', Walking, Cabin]
+    : 0.240625, ? !!python/tuple [Istanbul, Car, '4', Walking, Camping] : 0.32125, ? !!python/tuple [Istanbul, Car,
+      '4', Walking, Hostel] : 0.169375, ? !!python/tuple [Istanbul, Car, '4', Walking, Hotel] : 0.07,
+    ? !!python/tuple [Istanbul, Train, '1', Beach, Appartment] : 0.789375, ? !!python/tuple [Istanbul, Train, '1',
+      Beach, Cabin] : 0.90375, ? !!python/tuple [Istanbul, Train, '1', Beach, Camping] : 0.941875,
+    ? !!python/tuple [Istanbul, Train, '1', Beach, Hostel] : 0.855, ? !!python/tuple [Istanbul, Train, '1', Beach,
+      Hotel] : 0.715, ? !!python/tuple [Istanbul, Train, '1', Nothing, Appartment] : 0.305, ? !!python/tuple [Istanbul,
+      Train, '1', Nothing, Cabin] : 0.48875, ? !!python/tuple [Istanbul, Train, '1', Nothing, Camping]
+    : 0.58375, ? !!python/tuple [Istanbul, Train, '1', Nothing, Hostel] : 0.395625, ? !!python/tuple [Istanbul,
+      Train, '1', Nothing, Hotel] : 0.228125, ? !!python/tuple [Istanbul, Train, '1', Sightseeing,
+      Appartment] : 0.64125, ? !!python/tuple [Istanbul, Train, '1', Sightseeing, Cabin] : 0.80125,
+    ? !!python/tuple [Istanbul, Train, '1', Sightseeing, Camping] : 0.864375, ? !!python/tuple [Istanbul, Train,
+      '1', Sightseeing, Hostel] : 0.728125, ? !!python/tuple [Istanbul, Train, '1', Sightseeing,
+      Hotel] : 0.550625, ? !!python/tuple [Istanbul, Train, '1', Walking, Appartment] : 0.47125,
+    ? !!python/tuple [Istanbul, Train, '1', Walking, Cabin] : 0.6575, ? !!python/tuple [Istanbul, Train, '1', Walking,
+      Camping] : 0.741875, ? !!python/tuple [Istanbul, Train, '1', Walking, Hostel] : 0.5675, ? !!python/tuple [
+      Istanbul, Train, '1', Walking, Hotel] : 0.38, ? !!python/tuple [Istanbul, Train, '2', Beach,
+      Appartment] : 0.766875, ? !!python/tuple [Istanbul, Train, '2', Beach, Cabin] : 0.890625, ? !!python/tuple [
+      Istanbul, Train, '2', Beach, Camping] : 0.934375, ? !!python/tuple [Istanbul, Train, '2', Beach,
+      Hostel] : 0.8375, ? !!python/tuple [Istanbul, Train, '2', Beach, Hotel] : 0.6875, ? !!python/tuple [Istanbul,
+      Train, '2', Nothing, Appartment] : 0.278125, ? !!python/tuple [Istanbul, Train, '2', Nothing,
+      Cabin] : 0.45875, ? !!python/tuple [Istanbul, Train, '2', Nothing, Camping] : 0.55625, ? !!python/tuple [
+      Istanbul, Train, '2', Nothing, Hostel] : 0.3675, ? !!python/tuple [Istanbul, Train, '2', Nothing,
+      Hotel] : 0.205, ? !!python/tuple [Istanbul, Train, '2', Sightseeing, Appartment] : 0.613125,
+    ? !!python/tuple [Istanbul, Train, '2', Sightseeing, Cabin] : 0.780625, ? !!python/tuple [Istanbul, Train, '2',
+      Sightseeing, Camping] : 0.849375, ? !!python/tuple [Istanbul, Train, '2', Sightseeing, Hostel]
+    : 0.70375, ? !!python/tuple [Istanbul, Train, '2', Sightseeing, Hotel] : 0.520625, ? !!python/tuple [Istanbul,
+      Train, '2', Walking, Appartment] : 0.44125, ? !!python/tuple [Istanbul, Train, '2', Walking,
+      Cabin] : 0.63, ? !!python/tuple [Istanbul, Train, '2', Walking, Camping] : 0.719375, ? !!python/tuple [Istanbul,
+      Train, '2', Walking, Hostel] : 0.53875, ? !!python/tuple [Istanbul, Train, '2', Walking, Hotel]
+    : 0.35125, ? !!python/tuple [Istanbul, Train, '3', Beach, Appartment] : 0.743125, ? !!python/tuple [Istanbul,
+      Train, '3', Beach, Cabin] : 0.874375, ? !!python/tuple [Istanbul, Train, '3', Beach, Camping]
+    : 0.921875, ? !!python/tuple [Istanbul, Train, '3', Beach, Hostel] : 0.815, ? !!python/tuple [Istanbul, Train,
+      '3', Beach, Hotel] : 0.658125, ? !!python/tuple [Istanbul, Train, '3', Nothing, Appartment]
+    : 0.255625, ? !!python/tuple [Istanbul, Train, '3', Nothing, Cabin] : 0.430625, ? !!python/tuple [Istanbul,
+      Train, '3', Nothing, Camping] : 0.526875, ? !!python/tuple [Istanbul, Train, '3', Nothing,
+      Hostel] : 0.34, ? !!python/tuple [Istanbul, Train, '3', Nothing, Hotel] : 0.18375, ? !!python/tuple [Istanbul,
+      Train, '3', Sightseeing, Appartment] : 0.585, ? !!python/tuple [Istanbul, Train, '3', Sightseeing,
+      Cabin] : 0.756875, ? !!python/tuple [Istanbul, Train, '3', Sightseeing, Camping] : 0.82875,
+    ? !!python/tuple [Istanbul, Train, '3', Sightseeing, Hostel] : 0.675, ? !!python/tuple [Istanbul, Train, '3',
+      Sightseeing, Hotel] : 0.489375, ? !!python/tuple [Istanbul, Train, '3', Walking, Appartment]
+    : 0.413125, ? !!python/tuple [Istanbul, Train, '3', Walking, Cabin] : 0.601875, ? !!python/tuple [Istanbul,
+      Train, '3', Walking, Camping] : 0.6925, ? !!python/tuple [Istanbul, Train, '3', Walking, Hostel]
+    : 0.508125, ? !!python/tuple [Istanbul, Train, '3', Walking, Hotel] : 0.3225, ? !!python/tuple [Istanbul, Train,
+      '4', Beach, Appartment] : 0.720625, ? !!python/tuple [Istanbul, Train, '4', Beach, Cabin] : 0.85875,
+    ? !!python/tuple [Istanbul, Train, '4', Beach, Camping] : 0.906875, ? !!python/tuple [Istanbul, Train, '4',
+      Beach, Hostel] : 0.79375, ? !!python/tuple [Istanbul, Train, '4', Beach, Hotel] : 0.63125,
+    ? !!python/tuple [Istanbul, Train, '4', Nothing, Appartment] : 0.2325, ? !!python/tuple [Istanbul, Train, '4',
+      Nothing, Cabin] : 0.4025, ? !!python/tuple [Istanbul, Train, '4', Nothing, Camping] : 0.49625,
+    ? !!python/tuple [Istanbul, Train, '4', Nothing, Hostel] : 0.31125, ? !!python/tuple [Istanbul, Train, '4',
+      Nothing, Hotel] : 0.161875, ? !!python/tuple [Istanbul, Train, '4', Sightseeing, Appartment]
+    : 0.5575, ? !!python/tuple [Istanbul, Train, '4', Sightseeing, Cabin] : 0.733125, ? !!python/tuple [Istanbul,
+      Train, '4', Sightseeing, Camping] : 0.805625, ? !!python/tuple [Istanbul, Train, '4', Sightseeing,
+      Hostel] : 0.646875, ? !!python/tuple [Istanbul, Train, '4', Sightseeing, Hotel] : 0.46, ? !!python/tuple [
+      Istanbul, Train, '4', Walking, Appartment] : 0.385625, ? !!python/tuple [Istanbul, Train, '4',
+      Walking, Cabin] : 0.57375, ? !!python/tuple [Istanbul, Train, '4', Walking, Camping] : 0.66375,
+    ? !!python/tuple [Istanbul, Train, '4', Walking, Hostel] : 0.4775, ? !!python/tuple [Istanbul, Train, '4', Walking,
+      Hotel] : 0.295, ? !!python/tuple [London, Airplane, '1', Beach, Appartment] : 0.48375, ? !!python/tuple [
+      London, Airplane, '1', Beach, Cabin] : 0.669375, ? !!python/tuple [London, Airplane, '1', Beach,
+      Camping] : 0.750625, ? !!python/tuple [London, Airplane, '1', Beach, Hostel] : 0.57875, ? !!python/tuple [
+      London, Airplane, '1', Beach, Hotel] : 0.391875, ? !!python/tuple [London, Airplane, '1', Nothing,
+      Appartment] : 0.085, ? !!python/tuple [London, Airplane, '1', Nothing, Cabin] : 0.193125, ? !!python/tuple [
+      London, Airplane, '1', Nothing, Camping] : 0.265, ? !!python/tuple [London, Airplane, '1',
+      Nothing, Hostel] : 0.1325, ? !!python/tuple [London, Airplane, '1', Nothing, Hotel] : 0.051875,
+    ? !!python/tuple [London, Airplane, '1', Sightseeing, Appartment] : 0.3175, ? !!python/tuple [London, Airplane,
+      '1', Sightseeing, Cabin] : 0.501875, ? !!python/tuple [London, Airplane, '1', Sightseeing,
+      Camping] : 0.595, ? !!python/tuple [London, Airplane, '1', Sightseeing, Hostel] : 0.408125,
+    ? !!python/tuple [London, Airplane, '1', Sightseeing, Hotel] : 0.2375, ? !!python/tuple [London, Airplane, '1',
+      Walking, Appartment] : 0.18, ? !!python/tuple [London, Airplane, '1', Walking, Cabin] : 0.334375,
+    ? !!python/tuple [London, Airplane, '1', Walking, Camping] : 0.42375, ? !!python/tuple [London, Airplane, '1',
+      Walking, Hostel] : 0.2525, ? !!python/tuple [London, Airplane, '1', Walking, Hotel] : 0.1225,
+    ? !!python/tuple [London, Airplane, '2', Beach, Appartment] : 0.45375, ? !!python/tuple [London, Airplane, '2',
+      Beach, Cabin] : 0.641875, ? !!python/tuple [London, Airplane, '2', Beach, Camping] : 0.72875,
+    ? !!python/tuple [London, Airplane, '2', Beach, Hostel] : 0.55125, ? !!python/tuple [London, Airplane, '2',
+      Beach, Hotel] : 0.36375, ? !!python/tuple [London, Airplane, '2', Nothing, Appartment] : 0.070625,
+    ? !!python/tuple [London, Airplane, '2', Nothing, Cabin] : 0.17, ? !!python/tuple [London, Airplane, '2', Nothing,
+      Camping] : 0.241875, ? !!python/tuple [London, Airplane, '2', Nothing, Hostel] : 0.115625,
+    ? !!python/tuple [London, Airplane, '2', Nothing, Hotel] : 0.043125, ? !!python/tuple [London, Airplane, '2',
+      Sightseeing, Appartment] : 0.29, ? !!python/tuple [London, Airplane, '2', Sightseeing, Cabin]
+    : 0.471875, ? !!python/tuple [London, Airplane, '2', Sightseeing, Camping] : 0.568125, ? !!python/tuple [London,
+      Airplane, '2', Sightseeing, Hostel] : 0.380625, ? !!python/tuple [London, Airplane, '2', Sightseeing,
+      Hotel] : 0.215, ? !!python/tuple [London, Airplane, '2', Walking, Appartment] : 0.158125, ? !!python/tuple [
+      London, Airplane, '2', Walking, Cabin] : 0.305625, ? !!python/tuple [London, Airplane, '2',
+      Walking, Camping] : 0.39625, ? !!python/tuple [London, Airplane, '2', Walking, Hostel] : 0.22875,
+    ? !!python/tuple [London, Airplane, '2', Walking, Hotel] : 0.106875, ? !!python/tuple [London, Airplane, '3',
+      Beach, Appartment] : 0.425, ? !!python/tuple [London, Airplane, '3', Beach, Cabin] : 0.61375,
+    ? !!python/tuple [London, Airplane, '3', Beach, Camping] : 0.704375, ? !!python/tuple [London, Airplane, '3',
+      Beach, Hostel] : 0.52125, ? !!python/tuple [London, Airplane, '3', Beach, Hotel] : 0.335, ? !!python/tuple [
+      London, Airplane, '3', Nothing, Appartment] : 0.06125, ? !!python/tuple [London, Airplane,
+      '3', Nothing, Cabin] : 0.15, ? !!python/tuple [London, Airplane, '3', Nothing, Camping] : 0.21875,
+    ? !!python/tuple [London, Airplane, '3', Nothing, Hostel] : 0.100625, ? !!python/tuple [London, Airplane, '3',
+      Nothing, Hotel] : 0.03625, ? !!python/tuple [London, Airplane, '3', Sightseeing, Appartment]
+    : 0.26625, ? !!python/tuple [London, Airplane, '3', Sightseeing, Cabin] : 0.441875, ? !!python/tuple [London,
+      Airplane, '3', Sightseeing, Camping] : 0.539375, ? !!python/tuple [London, Airplane, '3', Sightseeing,
+      Hostel] : 0.351875, ? !!python/tuple [London, Airplane, '3', Sightseeing, Hotel] : 0.19375,
+    ? !!python/tuple [London, Airplane, '3', Walking, Appartment] : 0.14125, ? !!python/tuple [London, Airplane,
+      '3', Walking, Cabin] : 0.27875, ? !!python/tuple [London, Airplane, '3', Walking, Camping]
+    : 0.368125, ? !!python/tuple [London, Airplane, '3', Walking, Hostel] : 0.205625, ? !!python/tuple [London,
+      Airplane, '3', Walking, Hotel] : 0.093125, ? !!python/tuple [London, Airplane, '4', Beach,
+      Appartment] : 0.396875, ? !!python/tuple [London, Airplane, '4', Beach, Cabin] : 0.585625,
+    ? !!python/tuple [London, Airplane, '4', Beach, Camping] : 0.67625, ? !!python/tuple [London, Airplane, '4',
+      Beach, Hostel] : 0.49, ? !!python/tuple [London, Airplane, '4', Beach, Hotel] : 0.30625, ? !!python/tuple [
+      London, Airplane, '4', Nothing, Appartment] : 0.053125, ? !!python/tuple [London, Airplane,
+      '4', Nothing, Cabin] : 0.134375, ? !!python/tuple [London, Airplane, '4', Nothing, Camping]
+    : 0.198125, ? !!python/tuple [London, Airplane, '4', Nothing, Hostel] : 0.086875, ? !!python/tuple [London,
+      Airplane, '4', Nothing, Hotel] : 0.028125, ? !!python/tuple [London, Airplane, '4', Sightseeing,
+      Appartment] : 0.2425, ? !!python/tuple [London, Airplane, '4', Sightseeing, Cabin] : 0.41375,
+    ? !!python/tuple [London, Airplane, '4', Sightseeing, Camping] : 0.509375, ? !!python/tuple [London, Airplane,
+      '4', Sightseeing, Hostel] : 0.323125, ? !!python/tuple [London, Airplane, '4', Sightseeing,
+      Hotel] : 0.170625, ? !!python/tuple [London, Airplane, '4', Walking, Appartment] : 0.125625,
+    ? !!python/tuple [London, Airplane, '4', Walking, Cabin] : 0.25625, ? !!python/tuple [London, Airplane, '4',
+      Walking, Camping] : 0.34125, ? !!python/tuple [London, Airplane, '4', Walking, Hostel] : 0.184375,
+    ? !!python/tuple [London, Airplane, '4', Walking, Hotel] : 0.078125, ? !!python/tuple [London, Boat, '1', Beach,
+      Appartment] : 0.1725, ? !!python/tuple [London, Boat, '1', Beach, Cabin] : 0.32625, ? !!python/tuple [London,
+      Boat, '1', Beach, Camping] : 0.41625, ? !!python/tuple [London, Boat, '1', Beach, Hostel] : 0.244375,
+    ? !!python/tuple [London, Boat, '1', Beach, Hotel] : 0.116875, ? !!python/tuple [London, Boat, '1', Nothing,
+      Appartment] : 0.006875, ? !!python/tuple [London, Boat, '1', Nothing, Cabin] : 0.033125, ? !!python/tuple [
+      London, Boat, '1', Nothing, Camping] : 0.058125, ? !!python/tuple [London, Boat, '1', Nothing,
+      Hostel] : 0.016875, ? !!python/tuple [London, Boat, '1', Nothing, Hotel] : 0.0025, ? !!python/tuple [London,
+      Boat, '1', Sightseeing, Appartment] : 0.079375, ? !!python/tuple [London, Boat, '1', Sightseeing,
+      Cabin] : 0.18625, ? !!python/tuple [London, Boat, '1', Sightseeing, Camping] : 0.258125, ? !!python/tuple [
+      London, Boat, '1', Sightseeing, Hostel] : 0.126875, ? !!python/tuple [London, Boat, '1', Sightseeing,
+      Hotel] : 0.0475, ? !!python/tuple [London, Boat, '1', Walking, Appartment] : 0.02875, ? !!python/tuple [London,
+      Boat, '1', Walking, Cabin] : 0.088125, ? !!python/tuple [London, Boat, '1', Walking, Camping]
+    : 0.135625, ? !!python/tuple [London, Boat, '1', Walking, Hostel] : 0.05375, ? !!python/tuple [London, Boat,
+      '1', Walking, Hotel] : 0.014375, ? !!python/tuple [London, Boat, '2', Beach, Appartment] : 0.151875,
+    ? !!python/tuple [London, Boat, '2', Beach, Cabin] : 0.298125, ? !!python/tuple [London, Boat, '2', Beach, Camping]
+    : 0.38875, ? !!python/tuple [London, Boat, '2', Beach, Hostel] : 0.22125, ? !!python/tuple [London, Boat, '2',
+      Beach, Hotel] : 0.101875, ? !!python/tuple [London, Boat, '2', Nothing, Appartment] : 0.004375,
+    ? !!python/tuple [London, Boat, '2', Nothing, Cabin] : 0.025625, ? !!python/tuple [London, Boat, '2', Nothing,
+      Camping] : 0.05, ? !!python/tuple [London, Boat, '2', Nothing, Hostel] : 0.013125, ? !!python/tuple [London,
+      Boat, '2', Nothing, Hotel] : 0.001875, ? !!python/tuple [London, Boat, '2', Sightseeing, Appartment]
+    : 0.066875, ? !!python/tuple [London, Boat, '2', Sightseeing, Cabin] : 0.164375, ? !!python/tuple [London, Boat,
+      '2', Sightseeing, Camping] : 0.235625, ? !!python/tuple [London, Boat, '2', Sightseeing, Hostel]
+    : 0.11125, ? !!python/tuple [London, Boat, '2', Sightseeing, Hotel] : 0.04, ? !!python/tuple [London, Boat,
+      '2', Walking, Appartment] : 0.021875, ? !!python/tuple [London, Boat, '2', Walking, Cabin]
+    : 0.07375, ? !!python/tuple [London, Boat, '2', Walking, Camping] : 0.12, ? !!python/tuple [London, Boat, '2',
+      Walking, Hostel] : 0.045, ? !!python/tuple [London, Boat, '2', Walking, Hotel] : 0.01125, ? !!python/tuple [
+      London, Boat, '3', Beach, Appartment] : 0.136875, ? !!python/tuple [London, Boat, '3', Beach,
+      Cabin] : 0.27375, ? !!python/tuple [London, Boat, '3', Beach, Camping] : 0.36125, ? !!python/tuple [London,
+      Boat, '3', Beach, Hostel] : 0.200625, ? !!python/tuple [London, Boat, '3', Beach, Hotel] : 0.08875,
+    ? !!python/tuple [London, Boat, '3', Nothing, Appartment] : 0.00375, ? !!python/tuple [London, Boat, '3', Nothing,
+      Cabin] : 0.02125, ? !!python/tuple [London, Boat, '3', Nothing, Camping] : 0.0425, ? !!python/tuple [London,
+      Boat, '3', Nothing, Hostel] : 0.010625, ? !!python/tuple [London, Boat, '3', Nothing, Hotel]
+    : 0.00125, ? !!python/tuple [London, Boat, '3', Sightseeing, Appartment] : 0.059375, ? !!python/tuple [London,
+      Boat, '3', Sightseeing, Cabin] : 0.146875, ? !!python/tuple [London, Boat, '3', Sightseeing,
+      Camping] : 0.21375, ? !!python/tuple [London, Boat, '3', Sightseeing, Hostel] : 0.098125, ? !!python/tuple [
+      London, Boat, '3', Sightseeing, Hotel] : 0.03375, ? !!python/tuple [London, Boat, '3', Walking,
+      Appartment] : 0.01875, ? !!python/tuple [London, Boat, '3', Walking, Cabin] : 0.06375, ? !!python/tuple [
+      London, Boat, '3', Walking, Camping] : 0.105625, ? !!python/tuple [London, Boat, '3', Walking,
+      Hostel] : 0.038125, ? !!python/tuple [London, Boat, '3', Walking, Hotel] : 0.00875, ? !!python/tuple [London,
+      Boat, '4', Beach, Appartment] : 0.120625, ? !!python/tuple [London, Boat, '4', Beach, Cabin]
+    : 0.25125, ? !!python/tuple [London, Boat, '4', Beach, Camping] : 0.333125, ? !!python/tuple [London, Boat,
+      '4', Beach, Hostel] : 0.178125, ? !!python/tuple [London, Boat, '4', Beach, Hotel] : 0.074375,
+    ? !!python/tuple [London, Boat, '4', Nothing, Appartment] : 0.003125, ? !!python/tuple [London, Boat, '4', Nothing,
+      Cabin] : 0.018125, ? !!python/tuple [London, Boat, '4', Nothing, Camping] : 0.035625, ? !!python/tuple [London,
+      Boat, '4', Nothing, Hostel] : 0.008125, ? !!python/tuple [London, Boat, '4', Nothing, Hotel]
+    : 0.000625, ? !!python/tuple [London, Boat, '4', Sightseeing, Appartment] : 0.050625, ? !!python/tuple [London,
+      Boat, '4', Sightseeing, Cabin] : 0.131875, ? !!python/tuple [London, Boat, '4', Sightseeing,
+      Camping] : 0.1925, ? !!python/tuple [London, Boat, '4', Sightseeing, Hostel] : 0.08375, ? !!python/tuple [
+      London, Boat, '4', Sightseeing, Hotel] : 0.02625, ? !!python/tuple [London, Boat, '4', Walking,
+      Appartment] : 0.015625, ? !!python/tuple [London, Boat, '4', Walking, Cabin] : 0.05625, ? !!python/tuple [
+      London, Boat, '4', Walking, Camping] : 0.0925, ? !!python/tuple [London, Boat, '4', Walking,
+      Hostel] : 0.03125, ? !!python/tuple [London, Boat, '4', Walking, Hotel] : 0.005625, ? !!python/tuple [London,
+      Car, '1', Beach, Appartment] : 0.31375, ? !!python/tuple [London, Car, '1', Beach, Cabin] : 0.498125,
+    ? !!python/tuple [London, Car, '1', Beach, Camping] : 0.59125, ? !!python/tuple [London, Car, '1', Beach, Hostel]
+    : 0.404375, ? !!python/tuple [London, Car, '1', Beach, Hotel] : 0.234375, ? !!python/tuple [London, Car, '1',
+      Nothing, Appartment] : 0.03, ? !!python/tuple [London, Car, '1', Nothing, Cabin] : 0.090625,
+    ? !!python/tuple [London, Car, '1', Nothing, Camping] : 0.13875, ? !!python/tuple [London, Car, '1', Nothing,
+      Hostel] : 0.055, ? !!python/tuple [London, Car, '1', Nothing, Hotel] : 0.015, ? !!python/tuple [London, Car,
+      '1', Sightseeing, Appartment] : 0.17625, ? !!python/tuple [London, Car, '1', Sightseeing, Cabin]
+    : 0.330625, ? !!python/tuple [London, Car, '1', Sightseeing, Camping] : 0.420625, ? !!python/tuple [London,
+      Car, '1', Sightseeing, Hostel] : 0.24875, ? !!python/tuple [London, Car, '1', Sightseeing,
+      Hotel] : 0.11875, ? !!python/tuple [London, Car, '1', Walking, Appartment] : 0.0825, ? !!python/tuple [London,
+      Car, '1', Walking, Cabin] : 0.19, ? !!python/tuple [London, Car, '1', Walking, Camping] : 0.261875,
+    ? !!python/tuple [London, Car, '1', Walking, Hostel] : 0.130625, ? !!python/tuple [London, Car, '1', Walking,
+      Hotel] : 0.049375, ? !!python/tuple [London, Car, '2', Beach, Appartment] : 0.28625, ? !!python/tuple [London,
+      Car, '2', Beach, Cabin] : 0.4675, ? !!python/tuple [London, Car, '2', Beach, Camping] : 0.56375,
+    ? !!python/tuple [London, Car, '2', Beach, Hostel] : 0.37625, ? !!python/tuple [London, Car, '2', Beach, Hotel]
+    : 0.211875, ? !!python/tuple [London, Car, '2', Nothing, Appartment] : 0.023125, ? !!python/tuple [London, Car,
+      '2', Nothing, Cabin] : 0.07625, ? !!python/tuple [London, Car, '2', Nothing, Camping] : 0.123125,
+    ? !!python/tuple [London, Car, '2', Nothing, Hostel] : 0.04625, ? !!python/tuple [London, Car, '2', Nothing,
+      Hotel] : 0.011875, ? !!python/tuple [London, Car, '2', Sightseeing, Appartment] : 0.155625,
+    ? !!python/tuple [London, Car, '2', Sightseeing, Cabin] : 0.3025, ? !!python/tuple [London, Car, '2', Sightseeing,
+      Camping] : 0.393125, ? !!python/tuple [London, Car, '2', Sightseeing, Hostel] : 0.225625, ? !!python/tuple [
+      London, Car, '2', Sightseeing, Hotel] : 0.104375, ? !!python/tuple [London, Car, '2', Walking,
+      Appartment] : 0.069375, ? !!python/tuple [London, Car, '2', Walking, Cabin] : 0.1675, ? !!python/tuple [London,
+      Car, '2', Walking, Camping] : 0.23875, ? !!python/tuple [London, Car, '2', Walking, Hostel]
+    : 0.114375, ? !!python/tuple [London, Car, '2', Walking, Hotel] : 0.041875, ? !!python/tuple [London, Car, '3',
+      Beach, Appartment] : 0.263125, ? !!python/tuple [London, Car, '3', Beach, Cabin] : 0.43875,
+    ? !!python/tuple [London, Car, '3', Beach, Camping] : 0.535625, ? !!python/tuple [London, Car, '3', Beach, Hostel]
+    : 0.34875, ? !!python/tuple [London, Car, '3', Beach, Hotel] : 0.190625, ? !!python/tuple [London, Car, '3',
+      Nothing, Appartment] : 0.019375, ? !!python/tuple [London, Car, '3', Nothing, Cabin] : 0.065,
+    ? !!python/tuple [London, Car, '3', Nothing, Camping] : 0.1075, ? !!python/tuple [London, Car, '3', Nothing,
+      Hostel] : 0.03875, ? !!python/tuple [London, Car, '3', Nothing, Hotel] : 0.009375, ? !!python/tuple [London,
+      Car, '3', Sightseeing, Appartment] : 0.14, ? !!python/tuple [London, Car, '3', Sightseeing,
+      Cabin] : 0.276875, ? !!python/tuple [London, Car, '3', Sightseeing, Camping] : 0.365625, ? !!python/tuple [
+      London, Car, '3', Sightseeing, Hostel] : 0.20375, ? !!python/tuple [London, Car, '3', Sightseeing,
+      Hotel] : 0.09125, ? !!python/tuple [London, Car, '3', Walking, Appartment] : 0.060625, ? !!python/tuple [
+      London, Car, '3', Walking, Cabin] : 0.14875, ? !!python/tuple [London, Car, '3', Walking, Camping]
+    : 0.21625, ? !!python/tuple [London, Car, '3', Walking, Hostel] : 0.1, ? !!python/tuple [London, Car, '3', Walking,
+      Hotel] : 0.035, ? !!python/tuple [London, Car, '4', Beach, Appartment] : 0.239375, ? !!python/tuple [London,
+      Car, '4', Beach, Cabin] : 0.410625, ? !!python/tuple [London, Car, '4', Beach, Camping] : 0.505,
+    ? !!python/tuple [London, Car, '4', Beach, Hostel] : 0.319375, ? !!python/tuple [London, Car, '4', Beach, Hotel]
+    : 0.168125, ? !!python/tuple [London, Car, '4', Nothing, Appartment] : 0.01625, ? !!python/tuple [London, Car,
+      '4', Nothing, Cabin] : 0.056875, ? !!python/tuple [London, Car, '4', Nothing, Camping] : 0.094375,
+    ? !!python/tuple [London, Car, '4', Nothing, Hostel] : 0.031875, ? !!python/tuple [London, Car, '4', Nothing,
+      Hotel] : 0.00625, ? !!python/tuple [London, Car, '4', Sightseeing, Appartment] : 0.12375, ? !!python/tuple [
+      London, Car, '4', Sightseeing, Cabin] : 0.25375, ? !!python/tuple [London, Car, '4', Sightseeing,
+      Camping] : 0.3375, ? !!python/tuple [London, Car, '4', Sightseeing, Hostel] : 0.18125, ? !!python/tuple [
+      London, Car, '4', Sightseeing, Hotel] : 0.076875, ? !!python/tuple [London, Car, '4', Walking,
+      Appartment] : 0.0525, ? !!python/tuple [London, Car, '4', Walking, Cabin] : 0.13375, ? !!python/tuple [London,
+      Car, '4', Walking, Camping] : 0.195625, ? !!python/tuple [London, Car, '4', Walking, Hostel]
+    : 0.08625, ? !!python/tuple [London, Car, '4', Walking, Hotel] : 0.0275, ? !!python/tuple [London, Train, '1',
+      Beach, Appartment] : 0.656875, ? !!python/tuple [London, Train, '1', Beach, Cabin] : 0.81375,
+    ? !!python/tuple [London, Train, '1', Beach, Camping] : 0.8725, ? !!python/tuple [London, Train, '1', Beach,
+      Hostel] : 0.74125, ? !!python/tuple [London, Train, '1', Beach, Hotel] : 0.566875, ? !!python/tuple [London,
+      Train, '1', Nothing, Appartment] : 0.183125, ? !!python/tuple [London, Train, '1', Nothing,
+      Cabin] : 0.33875, ? !!python/tuple [London, Train, '1', Nothing, Camping] : 0.428125, ? !!python/tuple [London,
+      Train, '1', Nothing, Hostel] : 0.255, ? !!python/tuple [London, Train, '1', Nothing, Hotel]
+    : 0.125, ? !!python/tuple [London, Train, '1', Sightseeing, Appartment] : 0.488125, ? !!python/tuple [London,
+      Train, '1', Sightseeing, Cabin] : 0.67375, ? !!python/tuple [London, Train, '1', Sightseeing,
+      Camping] : 0.755, ? !!python/tuple [London, Train, '1', Sightseeing, Hostel] : 0.583125, ? !!python/tuple [
+      London, Train, '1', Sightseeing, Hotel] : 0.395, ? !!python/tuple [London, Train, '1', Walking,
+      Appartment] : 0.321875, ? !!python/tuple [London, Train, '1', Walking, Cabin] : 0.506875, ? !!python/tuple [
+      London, Train, '1', Walking, Camping] : 0.599375, ? !!python/tuple [London, Train, '1', Walking,
+      Hostel] : 0.4125, ? !!python/tuple [London, Train, '1', Walking, Hotel] : 0.24125, ? !!python/tuple [London,
+      Train, '2', Beach, Appartment] : 0.629375, ? !!python/tuple [London, Train, '2', Beach, Cabin]
+    : 0.793125, ? !!python/tuple [London, Train, '2', Beach, Camping] : 0.858125, ? !!python/tuple [London, Train,
+      '2', Beach, Hostel] : 0.71875, ? !!python/tuple [London, Train, '2', Beach, Hotel] : 0.538125,
+    ? !!python/tuple [London, Train, '2', Nothing, Appartment] : 0.16, ? !!python/tuple [London, Train, '2', Nothing,
+      Cabin] : 0.309375, ? !!python/tuple [London, Train, '2', Nothing, Camping] : 0.4, ? !!python/tuple [London,
+      Train, '2', Nothing, Hostel] : 0.230625, ? !!python/tuple [London, Train, '2', Nothing, Hotel]
+    : 0.108125, ? !!python/tuple [London, Train, '2', Sightseeing, Appartment] : 0.458125, ? !!python/tuple [London,
+      Train, '2', Sightseeing, Cabin] : 0.64625, ? !!python/tuple [London, Train, '2', Sightseeing,
+      Camping] : 0.7325, ? !!python/tuple [London, Train, '2', Sightseeing, Hostel] : 0.555625, ? !!python/tuple [
+      London, Train, '2', Sightseeing, Hotel] : 0.366875, ? !!python/tuple [London, Train, '2', Walking,
+      Appartment] : 0.293125, ? !!python/tuple [London, Train, '2', Walking, Cabin] : 0.475625, ? !!python/tuple [
+      London, Train, '2', Walking, Camping] : 0.57125, ? !!python/tuple [London, Train, '2', Walking,
+      Hostel] : 0.38375, ? !!python/tuple [London, Train, '2', Walking, Hotel] : 0.2175, ? !!python/tuple [London,
+      Train, '3', Beach, Appartment] : 0.60125, ? !!python/tuple [London, Train, '3', Beach, Cabin]
+    : 0.770625, ? !!python/tuple [London, Train, '3', Beach, Camping] : 0.84125, ? !!python/tuple [London, Train,
+      '3', Beach, Hostel] : 0.691875, ? !!python/tuple [London, Train, '3', Beach, Hotel] : 0.5075,
+    ? !!python/tuple [London, Train, '3', Nothing, Appartment] : 0.143125, ? !!python/tuple [London, Train, '3',
+      Nothing, Cabin] : 0.2825, ? !!python/tuple [London, Train, '3', Nothing, Camping] : 0.3725,
+    ? !!python/tuple [London, Train, '3', Nothing, Hostel] : 0.208125, ? !!python/tuple [London, Train, '3', Nothing,
+      Hotel] : 0.095, ? !!python/tuple [London, Train, '3', Sightseeing, Appartment] : 0.43, ? !!python/tuple [
+      London, Train, '3', Sightseeing, Cabin] : 0.6175, ? !!python/tuple [London, Train, '3', Sightseeing,
+      Camping] : 0.708125, ? !!python/tuple [London, Train, '3', Sightseeing, Hostel] : 0.525625,
+    ? !!python/tuple [London, Train, '3', Sightseeing, Hotel] : 0.339375, ? !!python/tuple [London, Train, '3',
+      Walking, Appartment] : 0.26875, ? !!python/tuple [London, Train, '3', Walking, Cabin] : 0.445625,
+    ? !!python/tuple [London, Train, '3', Walking, Camping] : 0.543125, ? !!python/tuple [London, Train, '3', Walking,
+      Hostel] : 0.355, ? !!python/tuple [London, Train, '3', Walking, Hotel] : 0.19625, ? !!python/tuple [London,
+      Train, '4', Beach, Appartment] : 0.573125, ? !!python/tuple [London, Train, '4', Beach, Cabin]
+    : 0.74625, ? !!python/tuple [London, Train, '4', Beach, Camping] : 0.81875, ? !!python/tuple [London, Train,
+      '4', Beach, Hostel] : 0.6625, ? !!python/tuple [London, Train, '4', Beach, Hotel] : 0.476875,
+    ? !!python/tuple [London, Train, '4', Nothing, Appartment] : 0.12875, ? !!python/tuple [London, Train, '4',
+      Nothing, Cabin] : 0.26, ? !!python/tuple [London, Train, '4', Nothing, Camping] : 0.345625,
+    ? !!python/tuple [London, Train, '4', Nothing, Hostel] : 0.1875, ? !!python/tuple [London, Train, '4', Nothing,
+      Hotel] : 0.080625, ? !!python/tuple [London, Train, '4', Sightseeing, Appartment] : 0.401875,
+    ? !!python/tuple [London, Train, '4', Sightseeing, Cabin] : 0.58875, ? !!python/tuple [London, Train, '4', Sightseeing,
+      Camping] : 0.68, ? !!python/tuple [London, Train, '4', Sightseeing, Hostel] : 0.494375, ? !!python/tuple [
+      London, Train, '4', Sightseeing, Hotel] : 0.310625, ? !!python/tuple [London, Train, '4', Walking,
+      Appartment] : 0.24625, ? !!python/tuple [London, Train, '4', Walking, Cabin] : 0.418125, ? !!python/tuple [
+      London, Train, '4', Walking, Camping] : 0.51375, ? !!python/tuple [London, Train, '4', Walking,
+      Hostel] : 0.3275, ? !!python/tuple [London, Train, '4', Walking, Hotel] : 0.17375, ? !!python/tuple [Paris,
+      Airplane, '1', Beach, Appartment] : 0.87625, ? !!python/tuple [Paris, Airplane, '1', Beach,
+      Cabin] : 0.95375, ? !!python/tuple [Paris, Airplane, '1', Beach, Camping] : 0.976875, ? !!python/tuple [Paris,
+      Airplane, '1', Beach, Hostel] : 0.923125, ? !!python/tuple [Paris, Airplane, '1', Beach, Hotel]
+    : 0.818125, ? !!python/tuple [Paris, Airplane, '1', Nothing, Appartment] : 0.435, ? !!python/tuple [Paris, Airplane,
+      '1', Nothing, Cabin] : 0.6225, ? !!python/tuple [Paris, Airplane, '1', Nothing, Camping] : 0.7125,
+    ? !!python/tuple [Paris, Airplane, '1', Nothing, Hostel] : 0.53125, ? !!python/tuple [Paris, Airplane, '1',
+      Nothing, Hotel] : 0.345, ? !!python/tuple [Paris, Airplane, '1', Sightseeing, Appartment] : 0.76,
+    ? !!python/tuple [Paris, Airplane, '1', Sightseeing, Cabin] : 0.885625, ? !!python/tuple [Paris, Airplane, '1',
+      Sightseeing, Camping] : 0.930625, ? !!python/tuple [Paris, Airplane, '1', Sightseeing, Hostel]
+    : 0.83125, ? !!python/tuple [Paris, Airplane, '1', Sightseeing, Hotel] : 0.679375, ? !!python/tuple [Paris,
+      Airplane, '1', Walking, Appartment] : 0.60625, ? !!python/tuple [Paris, Airplane, '1', Walking,
+      Cabin] : 0.77375, ? !!python/tuple [Paris, Airplane, '1', Walking, Camping] : 0.84375, ? !!python/tuple [
+      Paris, Airplane, '1', Walking, Hostel] : 0.696875, ? !!python/tuple [Paris, Airplane, '1',
+      Walking, Hotel] : 0.513125, ? !!python/tuple [Paris, Airplane, '2', Beach, Appartment] : 0.86,
+    ? !!python/tuple [Paris, Airplane, '2', Beach, Cabin] : 0.945, ? !!python/tuple [Paris, Airplane, '2', Beach,
+      Camping] : 0.97, ? !!python/tuple [Paris, Airplane, '2', Beach, Hostel] : 0.90875, ? !!python/tuple [Paris,
+      Airplane, '2', Beach, Hotel] : 0.79625, ? !!python/tuple [Paris, Airplane, '2', Nothing, Appartment]
+    : 0.406875, ? !!python/tuple [Paris, Airplane, '2', Nothing, Cabin] : 0.594375, ? !!python/tuple [Paris, Airplane,
+      '2', Nothing, Camping] : 0.685625, ? !!python/tuple [Paris, Airplane, '2', Nothing, Hostel]
+    : 0.500625, ? !!python/tuple [Paris, Airplane, '2', Nothing, Hotel] : 0.315625, ? !!python/tuple [Paris, Airplane,
+      '2', Sightseeing, Appartment] : 0.73625, ? !!python/tuple [Paris, Airplane, '2', Sightseeing,
+      Cabin] : 0.869375, ? !!python/tuple [Paris, Airplane, '2', Sightseeing, Camping] : 0.9175,
+    ? !!python/tuple [Paris, Airplane, '2', Sightseeing, Hostel] : 0.80875, ? !!python/tuple [Paris, Airplane, '2',
+      Sightseeing, Hotel] : 0.650625, ? !!python/tuple [Paris, Airplane, '2', Walking, Appartment]
+    : 0.5775, ? !!python/tuple [Paris, Airplane, '2', Walking, Cabin] : 0.75, ? !!python/tuple [Paris, Airplane,
+      '2', Walking, Camping] : 0.823125, ? !!python/tuple [Paris, Airplane, '2', Walking, Hostel]
+    : 0.668125, ? !!python/tuple [Paris, Airplane, '2', Walking, Hotel] : 0.48125, ? !!python/tuple [Paris, Airplane,
+      '3', Beach, Appartment] : 0.844375, ? !!python/tuple [Paris, Airplane, '3', Beach, Cabin] : 0.9375,
+    ? !!python/tuple [Paris, Airplane, '3', Beach, Camping] : 0.963125, ? !!python/tuple [Paris, Airplane, '3',
+      Beach, Hostel] : 0.895625, ? !!python/tuple [Paris, Airplane, '3', Beach, Hotel] : 0.774375,
+    ? !!python/tuple [Paris, Airplane, '3', Nothing, Appartment] : 0.37875, ? !!python/tuple [Paris, Airplane, '3',
+      Nothing, Cabin] : 0.56625, ? !!python/tuple [Paris, Airplane, '3', Nothing, Camping] : 0.65625,
+    ? !!python/tuple [Paris, Airplane, '3', Nothing, Hostel] : 0.47, ? !!python/tuple [Paris, Airplane, '3', Nothing,
+      Hotel] : 0.28875, ? !!python/tuple [Paris, Airplane, '3', Sightseeing, Appartment] : 0.713125,
+    ? !!python/tuple [Paris, Airplane, '3', Sightseeing, Cabin] : 0.854375, ? !!python/tuple [Paris, Airplane, '3',
+      Sightseeing, Camping] : 0.903125, ? !!python/tuple [Paris, Airplane, '3', Sightseeing, Hostel]
+    : 0.7875, ? !!python/tuple [Paris, Airplane, '3', Sightseeing, Hotel] : 0.623125, ? !!python/tuple [Paris, Airplane,
+      '3', Walking, Appartment] : 0.549375, ? !!python/tuple [Paris, Airplane, '3', Walking, Cabin]
+    : 0.7275, ? !!python/tuple [Paris, Airplane, '3', Walking, Camping] : 0.800625, ? !!python/tuple [Paris, Airplane,
+      '3', Walking, Hostel] : 0.64, ? !!python/tuple [Paris, Airplane, '3', Walking, Hotel] : 0.451875,
+    ? !!python/tuple [Paris, Airplane, '4', Beach, Appartment] : 0.82375, ? !!python/tuple [Paris, Airplane, '4',
+      Beach, Cabin] : 0.9275, ? !!python/tuple [Paris, Airplane, '4', Beach, Camping] : 0.95625,
+    ? !!python/tuple [Paris, Airplane, '4', Beach, Hostel] : 0.88125, ? !!python/tuple [Paris, Airplane, '4', Beach,
+      Hotel] : 0.75125, ? !!python/tuple [Paris, Airplane, '4', Nothing, Appartment] : 0.350625,
+    ? !!python/tuple [Paris, Airplane, '4', Nothing, Cabin] : 0.5375, ? !!python/tuple [Paris, Airplane, '4', Nothing,
+      Camping] : 0.62875, ? !!python/tuple [Paris, Airplane, '4', Nothing, Hostel] : 0.440625, ? !!python/tuple [
+      Paris, Airplane, '4', Nothing, Hotel] : 0.265625, ? !!python/tuple [Paris, Airplane, '4', Sightseeing,
+      Appartment] : 0.68625, ? !!python/tuple [Paris, Airplane, '4', Sightseeing, Cabin] : 0.836875,
+    ? !!python/tuple [Paris, Airplane, '4', Sightseeing, Camping] : 0.89, ? !!python/tuple [Paris, Airplane, '4',
+      Sightseeing, Hostel] : 0.765625, ? !!python/tuple [Paris, Airplane, '4', Sightseeing, Hotel]
+    : 0.595625, ? !!python/tuple [Paris, Airplane, '4', Walking, Appartment] : 0.52, ? !!python/tuple [Paris, Airplane,
+      '4', Walking, Cabin] : 0.703125, ? !!python/tuple [Paris, Airplane, '4', Walking, Camping]
+    : 0.78, ? !!python/tuple [Paris, Airplane, '4', Walking, Hostel] : 0.6125, ? !!python/tuple [Paris, Airplane,
+      '4', Walking, Hotel] : 0.424375, ? !!python/tuple [Paris, Boat, '1', Beach, Appartment] : 0.598125,
+    ? !!python/tuple [Paris, Boat, '1', Beach, Cabin] : 0.768125, ? !!python/tuple [Paris, Boat, '1', Beach, Camping]
+    : 0.83875, ? !!python/tuple [Paris, Boat, '1', Beach, Hostel] : 0.689375, ? !!python/tuple [Paris, Boat, '1',
+      Beach, Hotel] : 0.504375, ? !!python/tuple [Paris, Boat, '1', Nothing, Appartment] : 0.141875,
+    ? !!python/tuple [Paris, Boat, '1', Nothing, Cabin] : 0.28, ? !!python/tuple [Paris, Boat, '1', Nothing, Camping]
+    : 0.369375, ? !!python/tuple [Paris, Boat, '1', Nothing, Hostel] : 0.206875, ? !!python/tuple [Paris, Boat,
+      '1', Nothing, Hotel] : 0.09375, ? !!python/tuple [Paris, Boat, '1', Sightseeing, Appartment]
+    : 0.426875, ? !!python/tuple [Paris, Boat, '1', Sightseeing, Cabin] : 0.615, ? !!python/tuple [Paris, Boat,
+      '1', Sightseeing, Camping] : 0.705625, ? !!python/tuple [Paris, Boat, '1', Sightseeing, Hostel]
+    : 0.523125, ? !!python/tuple [Paris, Boat, '1', Sightseeing, Hotel] : 0.336875, ? !!python/tuple [Paris, Boat,
+      '1', Walking, Appartment] : 0.2675, ? !!python/tuple [Paris, Boat, '1', Walking, Cabin] : 0.443125,
+    ? !!python/tuple [Paris, Boat, '1', Walking, Camping] : 0.540625, ? !!python/tuple [Paris, Boat, '1', Walking,
+      Hostel] : 0.35375, ? !!python/tuple [Paris, Boat, '1', Walking, Hotel] : 0.195, ? !!python/tuple [Paris, Boat,
+      '2', Beach, Appartment] : 0.57, ? !!python/tuple [Paris, Boat, '2', Beach, Cabin] : 0.745,
+    ? !!python/tuple [Paris, Boat, '2', Beach, Camping] : 0.816875, ? !!python/tuple [Paris, Boat, '2', Beach, Hostel]
+    : 0.660625, ? !!python/tuple [Paris, Boat, '2', Beach, Hotel] : 0.47375, ? !!python/tuple [Paris, Boat, '2',
+      Nothing, Appartment] : 0.12625, ? !!python/tuple [Paris, Boat, '2', Nothing, Cabin] : 0.2575,
+    ? !!python/tuple [Paris, Boat, '2', Nothing, Camping] : 0.3425, ? !!python/tuple [Paris, Boat, '2', Nothing,
+      Hostel] : 0.185625, ? !!python/tuple [Paris, Boat, '2', Nothing, Hotel] : 0.07875, ? !!python/tuple [Paris,
+      Boat, '2', Sightseeing, Appartment] : 0.39875, ? !!python/tuple [Paris, Boat, '2', Sightseeing,
+      Cabin] : 0.5875, ? !!python/tuple [Paris, Boat, '2', Sightseeing, Camping] : 0.678125, ? !!python/tuple [
+      Paris, Boat, '2', Sightseeing, Hostel] : 0.4925, ? !!python/tuple [Paris, Boat, '2', Sightseeing,
+      Hotel] : 0.308125, ? !!python/tuple [Paris, Boat, '2', Walking, Appartment] : 0.24375, ? !!python/tuple [
+      Paris, Boat, '2', Walking, Cabin] : 0.415625, ? !!python/tuple [Paris, Boat, '2', Walking,
+      Camping] : 0.51125, ? !!python/tuple [Paris, Boat, '2', Walking, Hostel] : 0.325625, ? !!python/tuple [Paris,
+      Boat, '2', Walking, Hotel] : 0.171875, ? !!python/tuple [Paris, Boat, '3', Beach, Appartment]
+    : 0.541875, ? !!python/tuple [Paris, Boat, '3', Beach, Cabin] : 0.7225, ? !!python/tuple [Paris, Boat, '3',
+      Beach, Camping] : 0.795625, ? !!python/tuple [Paris, Boat, '3', Beach, Hostel] : 0.633125,
+    ? !!python/tuple [Paris, Boat, '3', Beach, Hotel] : 0.444375, ? !!python/tuple [Paris, Boat, '3', Nothing, Appartment]
+    : 0.11, ? !!python/tuple [Paris, Boat, '3', Nothing, Cabin] : 0.23375, ? !!python/tuple [Paris, Boat, '3', Nothing,
+      Camping] : 0.313125, ? !!python/tuple [Paris, Boat, '3', Nothing, Hostel] : 0.163125, ? !!python/tuple [Paris,
+      Boat, '3', Nothing, Hotel] : 0.06625, ? !!python/tuple [Paris, Boat, '3', Sightseeing, Appartment]
+    : 0.370625, ? !!python/tuple [Paris, Boat, '3', Sightseeing, Cabin] : 0.559375, ? !!python/tuple [Paris, Boat,
+      '3', Sightseeing, Camping] : 0.649375, ? !!python/tuple [Paris, Boat, '3', Sightseeing, Hostel]
+    : 0.461875, ? !!python/tuple [Paris, Boat, '3', Sightseeing, Hotel] : 0.28125, ? !!python/tuple [Paris, Boat,
+      '3', Walking, Appartment] : 0.22, ? !!python/tuple [Paris, Boat, '3', Walking, Cabin] : 0.3875,
+    ? !!python/tuple [Paris, Boat, '3', Walking, Camping] : 0.48, ? !!python/tuple [Paris, Boat, '3', Walking, Hostel]
+    : 0.296875, ? !!python/tuple [Paris, Boat, '3', Walking, Hotel] : 0.15125, ? !!python/tuple [Paris, Boat, '4',
+      Beach, Appartment] : 0.511875, ? !!python/tuple [Paris, Boat, '4', Beach, Cabin] : 0.695625,
+    ? !!python/tuple [Paris, Boat, '4', Beach, Camping] : 0.7725, ? !!python/tuple [Paris, Boat, '4', Beach, Hostel]
+    : 0.605, ? !!python/tuple [Paris, Boat, '4', Beach, Hotel] : 0.416875, ? !!python/tuple [Paris, Boat, '4', Nothing,
+      Appartment] : 0.096875, ? !!python/tuple [Paris, Boat, '4', Nothing, Cabin] : 0.21125, ? !!python/tuple [
+      Paris, Boat, '4', Nothing, Camping] : 0.285625, ? !!python/tuple [Paris, Boat, '4', Nothing,
+      Hostel] : 0.145625, ? !!python/tuple [Paris, Boat, '4', Nothing, Hotel] : 0.05875, ? !!python/tuple [Paris,
+      Boat, '4', Sightseeing, Appartment] : 0.343125, ? !!python/tuple [Paris, Boat, '4', Sightseeing,
+      Cabin] : 0.529375, ? !!python/tuple [Paris, Boat, '4', Sightseeing, Camping] : 0.620625, ? !!python/tuple [
+      Paris, Boat, '4', Sightseeing, Hostel] : 0.433125, ? !!python/tuple [Paris, Boat, '4', Sightseeing,
+      Hotel] : 0.25875, ? !!python/tuple [Paris, Boat, '4', Walking, Appartment] : 0.199375, ? !!python/tuple [
+      Paris, Boat, '4', Walking, Cabin] : 0.359375, ? !!python/tuple [Paris, Boat, '4', Walking,
+      Camping] : 0.45, ? !!python/tuple [Paris, Boat, '4', Walking, Hostel] : 0.2725, ? !!python/tuple [Paris, Boat,
+      '4', Walking, Hotel] : 0.13625, ? !!python/tuple [Paris, Car, '1', Beach, Appartment] : 0.7575,
+    ? !!python/tuple [Paris, Car, '1', Beach, Cabin] : 0.884375, ? !!python/tuple [Paris, Car, '1', Beach, Camping]
+    : 0.929375, ? !!python/tuple [Paris, Car, '1', Beach, Hostel] : 0.829375, ? !!python/tuple [Paris, Car, '1',
+      Beach, Hotel] : 0.675625, ? !!python/tuple [Paris, Car, '1', Nothing, Appartment] : 0.27, ? !!python/tuple [
+      Paris, Car, '1', Nothing, Cabin] : 0.4475, ? !!python/tuple [Paris, Car, '1', Nothing, Camping]
+    : 0.545, ? !!python/tuple [Paris, Car, '1', Nothing, Hostel] : 0.356875, ? !!python/tuple [Paris, Car, '1',
+      Nothing, Hotel] : 0.1975, ? !!python/tuple [Paris, Car, '1', Sightseeing, Appartment] : 0.6025,
+    ? !!python/tuple [Paris, Car, '1', Sightseeing, Cabin] : 0.77125, ? !!python/tuple [Paris, Car, '1', Sightseeing,
+      Camping] : 0.841875, ? !!python/tuple [Paris, Car, '1', Sightseeing, Hostel] : 0.693125, ? !!python/tuple [
+      Paris, Car, '1', Sightseeing, Hotel] : 0.50875, ? !!python/tuple [Paris, Car, '1', Walking,
+      Appartment] : 0.43125, ? !!python/tuple [Paris, Car, '1', Walking, Cabin] : 0.61875, ? !!python/tuple [Paris,
+      Car, '1', Walking, Camping] : 0.709375, ? !!python/tuple [Paris, Car, '1', Walking, Hostel]
+    : 0.5275, ? !!python/tuple [Paris, Car, '1', Walking, Hotel] : 0.340625, ? !!python/tuple [Paris, Car, '2',
+      Beach, Appartment] : 0.73375, ? !!python/tuple [Paris, Car, '2', Beach, Cabin] : 0.8675, ? !!python/tuple [
+      Paris, Car, '2', Beach, Camping] : 0.915, ? !!python/tuple [Paris, Car, '2', Beach, Hostel]
+    : 0.80625, ? !!python/tuple [Paris, Car, '2', Beach, Hotel] : 0.6475, ? !!python/tuple [Paris, Car, '2', Nothing,
+      Appartment] : 0.2475, ? !!python/tuple [Paris, Car, '2', Nothing, Cabin] : 0.42, ? !!python/tuple [Paris,
+      Car, '2', Nothing, Camping] : 0.515625, ? !!python/tuple [Paris, Car, '2', Nothing, Hostel]
+    : 0.329375, ? !!python/tuple [Paris, Car, '2', Nothing, Hotel] : 0.175, ? !!python/tuple [Paris, Car, '2', Sightseeing,
+      Appartment] : 0.574375, ? !!python/tuple [Paris, Car, '2', Sightseeing, Cabin] : 0.7475, ? !!python/tuple [
+      Paris, Car, '2', Sightseeing, Camping] : 0.82, ? !!python/tuple [Paris, Car, '2', Sightseeing,
+      Hostel] : 0.664375, ? !!python/tuple [Paris, Car, '2', Sightseeing, Hotel] : 0.478125, ? !!python/tuple [
+      Paris, Car, '2', Walking, Appartment] : 0.403125, ? !!python/tuple [Paris, Car, '2', Walking,
+      Cabin] : 0.590625, ? !!python/tuple [Paris, Car, '2', Walking, Camping] : 0.681875, ? !!python/tuple [Paris,
+      Car, '2', Walking, Hostel] : 0.496875, ? !!python/tuple [Paris, Car, '2', Walking, Hotel] : 0.311875,
+    ? !!python/tuple [Paris, Car, '3', Beach, Appartment] : 0.71, ? !!python/tuple [Paris, Car, '3', Beach, Cabin]
+    : 0.8525, ? !!python/tuple [Paris, Car, '3', Beach, Camping] : 0.90125, ? !!python/tuple [Paris, Car, '3', Beach,
+      Hostel] : 0.785, ? !!python/tuple [Paris, Car, '3', Beach, Hotel] : 0.619375, ? !!python/tuple [Paris, Car,
+      '3', Nothing, Appartment] : 0.22375, ? !!python/tuple [Paris, Car, '3', Nothing, Cabin] : 0.39125,
+    ? !!python/tuple [Paris, Car, '3', Nothing, Camping] : 0.483125, ? !!python/tuple [Paris, Car, '3', Nothing,
+      Hostel] : 0.300625, ? !!python/tuple [Paris, Car, '3', Nothing, Hotel] : 0.154375, ? !!python/tuple [Paris,
+      Car, '3', Sightseeing, Appartment] : 0.545625, ? !!python/tuple [Paris, Car, '3', Sightseeing,
+      Cabin] : 0.724375, ? !!python/tuple [Paris, Car, '3', Sightseeing, Camping] : 0.7975, ? !!python/tuple [Paris,
+      Car, '3', Sightseeing, Hostel] : 0.635625, ? !!python/tuple [Paris, Car, '3', Sightseeing,
+      Hotel] : 0.448125, ? !!python/tuple [Paris, Car, '3', Walking, Appartment] : 0.374375, ? !!python/tuple [
+      Paris, Car, '3', Walking, Cabin] : 0.5625, ? !!python/tuple [Paris, Car, '3', Walking, Camping]
+    : 0.6525, ? !!python/tuple [Paris, Car, '3', Walking, Hostel] : 0.465625, ? !!python/tuple [Paris, Car, '3',
+      Walking, Hotel] : 0.284375, ? !!python/tuple [Paris, Car, '4', Beach, Appartment] : 0.6825,
+    ? !!python/tuple [Paris, Car, '4', Beach, Cabin] : 0.83375, ? !!python/tuple [Paris, Car, '4', Beach, Camping]
+    : 0.886875, ? !!python/tuple [Paris, Car, '4', Beach, Hostel] : 0.7625, ? !!python/tuple [Paris, Car, '4', Beach,
+      Hotel] : 0.591875, ? !!python/tuple [Paris, Car, '4', Nothing, Appartment] : 0.2025, ? !!python/tuple [Paris,
+      Car, '4', Nothing, Cabin] : 0.363125, ? !!python/tuple [Paris, Car, '4', Nothing, Camping]
+    : 0.453125, ? !!python/tuple [Paris, Car, '4', Nothing, Hostel] : 0.275625, ? !!python/tuple [Paris, Car, '4',
+      Nothing, Hotel] : 0.139375, ? !!python/tuple [Paris, Car, '4', Sightseeing, Appartment] : 0.51625,
+    ? !!python/tuple [Paris, Car, '4', Sightseeing, Cabin] : 0.69875, ? !!python/tuple [Paris, Car, '4', Sightseeing,
+      Camping] : 0.775625, ? !!python/tuple [Paris, Car, '4', Sightseeing, Hostel] : 0.608125, ? !!python/tuple [
+      Paris, Car, '4', Sightseeing, Hotel] : 0.42125, ? !!python/tuple [Paris, Car, '4', Walking,
+      Appartment] : 0.3475, ? !!python/tuple [Paris, Car, '4', Walking, Cabin] : 0.53375, ? !!python/tuple [Paris,
+      Car, '4', Walking, Camping] : 0.625, ? !!python/tuple [Paris, Car, '4', Walking, Hostel] : 0.4375,
+    ? !!python/tuple [Paris, Car, '4', Walking, Hotel] : 0.2625, ? !!python/tuple [Paris, Train, '1', Beach, Appartment]
+    : 0.949375, ? !!python/tuple [Paris, Train, '1', Beach, Cabin] : 0.986875, ? !!python/tuple [Paris, Train, '1',
+      Beach, Camping] : 0.995625, ? !!python/tuple [Paris, Train, '1', Beach, Hostel] : 0.97375,
+    ? !!python/tuple [Paris, Train, '1', Beach, Hotel] : 0.91625, ? !!python/tuple [Paris, Train, '1', Nothing,
+      Appartment] : 0.61, ? !!python/tuple [Paris, Train, '1', Nothing, Cabin] : 0.7775, ? !!python/tuple [Paris,
+      Train, '1', Nothing, Camping] : 0.846875, ? !!python/tuple [Paris, Train, '1', Nothing, Hostel]
+    : 0.700625, ? !!python/tuple [Paris, Train, '1', Nothing, Hotel] : 0.518125, ? !!python/tuple [Paris, Train,
+      '1', Sightseeing, Appartment] : 0.87875, ? !!python/tuple [Paris, Train, '1', Sightseeing,
+      Cabin] : 0.955, ? !!python/tuple [Paris, Train, '1', Sightseeing, Camping] : 0.978125, ? !!python/tuple [
+      Paris, Train, '1', Sightseeing, Hostel] : 0.925, ? !!python/tuple [Paris, Train, '1', Sightseeing,
+      Hotel] : 0.82125, ? !!python/tuple [Paris, Train, '1', Walking, Appartment] : 0.76375, ? !!python/tuple [
+      Paris, Train, '1', Walking, Cabin] : 0.888125, ? !!python/tuple [Paris, Train, '1', Walking,
+      Camping] : 0.9325, ? !!python/tuple [Paris, Train, '1', Walking, Hostel] : 0.835, ? !!python/tuple [Paris,
+      Train, '1', Walking, Hotel] : 0.68375, ? !!python/tuple [Paris, Train, '2', Beach, Appartment]
+    : 0.940625, ? !!python/tuple [Paris, Train, '2', Beach, Cabin] : 0.983125, ? !!python/tuple [Paris, Train, '2',
+      Beach, Camping] : 0.993125, ? !!python/tuple [Paris, Train, '2', Beach, Hostel] : 0.96625,
+    ? !!python/tuple [Paris, Train, '2', Beach, Hotel] : 0.901875, ? !!python/tuple [Paris, Train, '2', Nothing,
+      Appartment] : 0.58125, ? !!python/tuple [Paris, Train, '2', Nothing, Cabin] : 0.75375, ? !!python/tuple [
+      Paris, Train, '2', Nothing, Camping] : 0.82625, ? !!python/tuple [Paris, Train, '2', Nothing,
+      Hostel] : 0.671875, ? !!python/tuple [Paris, Train, '2', Nothing, Hotel] : 0.485625, ? !!python/tuple [Paris,
+      Train, '2', Sightseeing, Appartment] : 0.8625, ? !!python/tuple [Paris, Train, '2', Sightseeing,
+      Cabin] : 0.94625, ? !!python/tuple [Paris, Train, '2', Sightseeing, Camping] : 0.97125, ? !!python/tuple [
+      Paris, Train, '2', Sightseeing, Hostel] : 0.910625, ? !!python/tuple [Paris, Train, '2', Sightseeing,
+      Hotel] : 0.79875, ? !!python/tuple [Paris, Train, '2', Walking, Appartment] : 0.739375, ? !!python/tuple [
+      Paris, Train, '2', Walking, Cabin] : 0.87125, ? !!python/tuple [Paris, Train, '2', Walking,
+      Camping] : 0.919375, ? !!python/tuple [Paris, Train, '2', Walking, Hostel] : 0.811875, ? !!python/tuple [
+      Paris, Train, '2', Walking, Hotel] : 0.65375, ? !!python/tuple [Paris, Train, '3', Beach, Appartment]
+    : 0.933125, ? !!python/tuple [Paris, Train, '3', Beach, Cabin] : 0.980625, ? !!python/tuple [Paris, Train, '3',
+      Beach, Camping] : 0.990625, ? !!python/tuple [Paris, Train, '3', Beach, Hostel] : 0.96, ? !!python/tuple [
+      Paris, Train, '3', Beach, Hotel] : 0.88875, ? !!python/tuple [Paris, Train, '3', Nothing, Appartment]
+    : 0.55375, ? !!python/tuple [Paris, Train, '3', Nothing, Cabin] : 0.73125, ? !!python/tuple [Paris, Train, '3',
+      Nothing, Camping] : 0.80375, ? !!python/tuple [Paris, Train, '3', Nothing, Hostel] : 0.644375,
+    ? !!python/tuple [Paris, Train, '3', Nothing, Hotel] : 0.45625, ? !!python/tuple [Paris, Train, '3', Sightseeing,
+      Appartment] : 0.8475, ? !!python/tuple [Paris, Train, '3', Sightseeing, Cabin] : 0.93875, ? !!python/tuple [
+      Paris, Train, '3', Sightseeing, Camping] : 0.96375, ? !!python/tuple [Paris, Train, '3', Sightseeing,
+      Hostel] : 0.8975, ? !!python/tuple [Paris, Train, '3', Sightseeing, Hotel] : 0.778125, ? !!python/tuple [
+      Paris, Train, '3', Walking, Appartment] : 0.716875, ? !!python/tuple [Paris, Train, '3', Walking,
+      Cabin] : 0.856875, ? !!python/tuple [Paris, Train, '3', Walking, Camping] : 0.905, ? !!python/tuple [Paris,
+      Train, '3', Walking, Hostel] : 0.79125, ? !!python/tuple [Paris, Train, '3', Walking, Hotel]
+    : 0.626875, ? !!python/tuple [Paris, Train, '4', Beach, Appartment] : 0.920625, ? !!python/tuple [Paris, Train,
+      '4', Beach, Cabin] : 0.97625, ? !!python/tuple [Paris, Train, '4', Beach, Camping] : 0.988125,
+    ? !!python/tuple [Paris, Train, '4', Beach, Hostel] : 0.9525, ? !!python/tuple [Paris, Train, '4', Beach, Hotel]
+    : 0.873125, ? !!python/tuple [Paris, Train, '4', Nothing, Appartment] : 0.524375, ? !!python/tuple [Paris, Train,
+      '4', Nothing, Cabin] : 0.706875, ? !!python/tuple [Paris, Train, '4', Nothing, Camping] : 0.7825,
+    ? !!python/tuple [Paris, Train, '4', Nothing, Hostel] : 0.61625, ? !!python/tuple [Paris, Train, '4', Nothing,
+      Hotel] : 0.42875, ? !!python/tuple [Paris, Train, '4', Sightseeing, Appartment] : 0.8275, ? !!python/tuple [
+      Paris, Train, '4', Sightseeing, Cabin] : 0.92875, ? !!python/tuple [Paris, Train, '4', Sightseeing,
+      Camping] : 0.956875, ? !!python/tuple [Paris, Train, '4', Sightseeing, Hostel] : 0.883125,
+    ? !!python/tuple [Paris, Train, '4', Sightseeing, Hotel] : 0.755625, ? !!python/tuple [Paris, Train, '4', Walking,
+      Appartment] : 0.690625, ? !!python/tuple [Paris, Train, '4', Walking, Cabin] : 0.84, ? !!python/tuple [Paris,
+      Train, '4', Walking, Camping] : 0.891875, ? !!python/tuple [Paris, Train, '4', Walking, Hostel]
+    : 0.769375, ? !!python/tuple [Paris, Train, '4', Walking, Hotel] : 0.6, ? !!python/tuple [Rome, Airplane, '1',
+      Beach, Appartment] : 0.94375, ? !!python/tuple [Rome, Airplane, '1', Beach, Cabin] : 0.984375,
+    ? !!python/tuple [Rome, Airplane, '1', Beach, Camping] : 0.994375, ? !!python/tuple [Rome, Airplane, '1', Beach,
+      Hostel] : 0.96875, ? !!python/tuple [Rome, Airplane, '1', Beach, Hotel] : 0.90625, ? !!python/tuple [Rome,
+      Airplane, '1', Nothing, Appartment] : 0.59, ? !!python/tuple [Rome, Airplane, '1', Nothing,
+      Cabin] : 0.76125, ? !!python/tuple [Rome, Airplane, '1', Nothing, Camping] : 0.8325, ? !!python/tuple [Rome,
+      Airplane, '1', Nothing, Hostel] : 0.68125, ? !!python/tuple [Rome, Airplane, '1', Nothing,
+      Hotel] : 0.495625, ? !!python/tuple [Rome, Airplane, '1', Sightseeing, Appartment] : 0.866875,
+    ? !!python/tuple [Rome, Airplane, '1', Sightseeing, Cabin] : 0.948125, ? !!python/tuple [Rome, Airplane, '1',
+      Sightseeing, Camping] : 0.973125, ? !!python/tuple [Rome, Airplane, '1', Sightseeing, Hostel]
+    : 0.914375, ? !!python/tuple [Rome, Airplane, '1', Sightseeing, Hotel] : 0.805, ? !!python/tuple [Rome, Airplane,
+      '1', Walking, Appartment] : 0.746875, ? !!python/tuple [Rome, Airplane, '1', Walking, Cabin]
+    : 0.876875, ? !!python/tuple [Rome, Airplane, '1', Walking, Camping] : 0.92375, ? !!python/tuple [Rome, Airplane,
+      '1', Walking, Hostel] : 0.819375, ? !!python/tuple [Rome, Airplane, '1', Walking, Hotel] : 0.663125,
+    ? !!python/tuple [Rome, Airplane, '2', Beach, Appartment] : 0.935625, ? !!python/tuple [Rome, Airplane, '2',
+      Beach, Cabin] : 0.98125, ? !!python/tuple [Rome, Airplane, '2', Beach, Camping] : 0.99125,
+    ? !!python/tuple [Rome, Airplane, '2', Beach, Hostel] : 0.961875, ? !!python/tuple [Rome, Airplane, '2', Beach,
+      Hotel] : 0.893125, ? !!python/tuple [Rome, Airplane, '2', Nothing, Appartment] : 0.561875,
+    ? !!python/tuple [Rome, Airplane, '2', Nothing, Cabin] : 0.7375, ? !!python/tuple [Rome, Airplane, '2', Nothing,
+      Camping] : 0.81, ? !!python/tuple [Rome, Airplane, '2', Nothing, Hostel] : 0.651875, ? !!python/tuple [Rome,
+      Airplane, '2', Nothing, Hotel] : 0.465, ? !!python/tuple [Rome, Airplane, '2', Sightseeing,
+      Appartment] : 0.851875, ? !!python/tuple [Rome, Airplane, '2', Sightseeing, Cabin] : 0.94,
+    ? !!python/tuple [Rome, Airplane, '2', Sightseeing, Camping] : 0.965625, ? !!python/tuple [Rome, Airplane, '2',
+      Sightseeing, Hostel] : 0.900625, ? !!python/tuple [Rome, Airplane, '2', Sightseeing, Hotel]
+    : 0.784375, ? !!python/tuple [Rome, Airplane, '2', Walking, Appartment] : 0.72375, ? !!python/tuple [Rome, Airplane,
+      '2', Walking, Cabin] : 0.860625, ? !!python/tuple [Rome, Airplane, '2', Walking, Camping] : 0.909375,
+    ? !!python/tuple [Rome, Airplane, '2', Walking, Hostel] : 0.796875, ? !!python/tuple [Rome, Airplane, '2', Walking,
+      Hotel] : 0.635, ? !!python/tuple [Rome, Airplane, '3', Beach, Appartment] : 0.924375, ? !!python/tuple [Rome,
+      Airplane, '3', Beach, Cabin] : 0.9775, ? !!python/tuple [Rome, Airplane, '3', Beach, Camping]
+    : 0.98875, ? !!python/tuple [Rome, Airplane, '3', Beach, Hostel] : 0.954375, ? !!python/tuple [Rome, Airplane,
+      '3', Beach, Hotel] : 0.8775, ? !!python/tuple [Rome, Airplane, '3', Nothing, Appartment] : 0.533125,
+    ? !!python/tuple [Rome, Airplane, '3', Nothing, Cabin] : 0.714375, ? !!python/tuple [Rome, Airplane, '3', Nothing,
+      Camping] : 0.78875, ? !!python/tuple [Rome, Airplane, '3', Nothing, Hostel] : 0.624375, ? !!python/tuple [
+      Rome, Airplane, '3', Nothing, Hotel] : 0.436875, ? !!python/tuple [Rome, Airplane, '3', Sightseeing,
+      Appartment] : 0.833125, ? !!python/tuple [Rome, Airplane, '3', Sightseeing, Cabin] : 0.93125,
+    ? !!python/tuple [Rome, Airplane, '3', Sightseeing, Camping] : 0.95875, ? !!python/tuple [Rome, Airplane, '3',
+      Sightseeing, Hostel] : 0.88625, ? !!python/tuple [Rome, Airplane, '3', Sightseeing, Hotel]
+    : 0.761875, ? !!python/tuple [Rome, Airplane, '3', Walking, Appartment] : 0.698125, ? !!python/tuple [Rome,
+      Airplane, '3', Walking, Cabin] : 0.845, ? !!python/tuple [Rome, Airplane, '3', Walking, Camping]
+    : 0.89625, ? !!python/tuple [Rome, Airplane, '3', Walking, Hostel] : 0.775, ? !!python/tuple [Rome, Airplane,
+      '3', Walking, Hotel] : 0.6075, ? !!python/tuple [Rome, Airplane, '4', Beach, Appartment] : 0.91,
+    ? !!python/tuple [Rome, Airplane, '4', Beach, Cabin] : 0.970625, ? !!python/tuple [Rome, Airplane, '4', Beach,
+      Camping] : 0.985625, ? !!python/tuple [Rome, Airplane, '4', Beach, Hostel] : 0.945625, ? !!python/tuple [
+      Rome, Airplane, '4', Beach, Hotel] : 0.861875, ? !!python/tuple [Rome, Airplane, '4', Nothing,
+      Appartment] : 0.5025, ? !!python/tuple [Rome, Airplane, '4', Nothing, Cabin] : 0.686875, ? !!python/tuple [
+      Rome, Airplane, '4', Nothing, Camping] : 0.76625, ? !!python/tuple [Rome, Airplane, '4', Nothing,
+      Hostel] : 0.59625, ? !!python/tuple [Rome, Airplane, '4', Nothing, Hotel] : 0.409375, ? !!python/tuple [Rome,
+      Airplane, '4', Sightseeing, Appartment] : 0.810625, ? !!python/tuple [Rome, Airplane, '4',
+      Sightseeing, Cabin] : 0.918125, ? !!python/tuple [Rome, Airplane, '4', Sightseeing, Camping]
+    : 0.95125, ? !!python/tuple [Rome, Airplane, '4', Sightseeing, Hostel] : 0.87, ? !!python/tuple [Rome, Airplane,
+      '4', Sightseeing, Hotel] : 0.73875, ? !!python/tuple [Rome, Airplane, '4', Walking, Appartment]
+    : 0.67, ? !!python/tuple [Rome, Airplane, '4', Walking, Cabin] : 0.824375, ? !!python/tuple [Rome, Airplane,
+      '4', Walking, Camping] : 0.881875, ? !!python/tuple [Rome, Airplane, '4', Walking, Hostel]
+    : 0.751875, ? !!python/tuple [Rome, Airplane, '4', Walking, Hotel] : 0.58, ? !!python/tuple [Rome, Boat, '1',
+      Beach, Appartment] : 0.740625, ? !!python/tuple [Rome, Boat, '1', Beach, Cabin] : 0.871875,
+    ? !!python/tuple [Rome, Boat, '1', Beach, Camping] : 0.92, ? !!python/tuple [Rome, Boat, '1', Beach, Hostel]
+    : 0.813125, ? !!python/tuple [Rome, Boat, '1', Beach, Hotel] : 0.655, ? !!python/tuple [Rome, Boat, '1', Nothing,
+      Appartment] : 0.254375, ? !!python/tuple [Rome, Boat, '1', Nothing, Cabin] : 0.4275, ? !!python/tuple [Rome,
+      Boat, '1', Nothing, Camping] : 0.52375, ? !!python/tuple [Rome, Boat, '1', Nothing, Hostel]
+    : 0.338125, ? !!python/tuple [Rome, Boat, '1', Nothing, Hotel] : 0.181875, ? !!python/tuple [Rome, Boat, '1',
+      Sightseeing, Appartment] : 0.5825, ? !!python/tuple [Rome, Boat, '1', Sightseeing, Cabin] : 0.754375,
+    ? !!python/tuple [Rome, Boat, '1', Sightseeing, Camping] : 0.826875, ? !!python/tuple [Rome, Boat, '1', Sightseeing,
+      Hostel] : 0.673125, ? !!python/tuple [Rome, Boat, '1', Sightseeing, Hotel] : 0.486875, ? !!python/tuple [
+      Rome, Boat, '1', Walking, Appartment] : 0.411875, ? !!python/tuple [Rome, Boat, '1', Walking,
+      Cabin] : 0.59875, ? !!python/tuple [Rome, Boat, '1', Walking, Camping] : 0.69, ? !!python/tuple [Rome, Boat,
+      '1', Walking, Hostel] : 0.50625, ? !!python/tuple [Rome, Boat, '1', Walking, Hotel] : 0.320625,
+    ? !!python/tuple [Rome, Boat, '2', Beach, Appartment] : 0.718125, ? !!python/tuple [Rome, Boat, '2', Beach,
+      Cabin] : 0.8575, ? !!python/tuple [Rome, Boat, '2', Beach, Camping] : 0.905625, ? !!python/tuple [Rome, Boat,
+      '2', Beach, Hostel] : 0.7925, ? !!python/tuple [Rome, Boat, '2', Beach, Hotel] : 0.628125,
+    ? !!python/tuple [Rome, Boat, '2', Nothing, Appartment] : 0.23, ? !!python/tuple [Rome, Boat, '2', Nothing,
+      Cabin] : 0.399375, ? !!python/tuple [Rome, Boat, '2', Nothing, Camping] : 0.493125, ? !!python/tuple [Rome,
+      Boat, '2', Nothing, Hostel] : 0.30875, ? !!python/tuple [Rome, Boat, '2', Nothing, Hotel] : 0.159375,
+    ? !!python/tuple [Rome, Boat, '2', Sightseeing, Appartment] : 0.555, ? !!python/tuple [Rome, Boat, '2', Sightseeing,
+      Cabin] : 0.731875, ? !!python/tuple [Rome, Boat, '2', Sightseeing, Camping] : 0.804375, ? !!python/tuple [
+      Rome, Boat, '2', Sightseeing, Hostel] : 0.645625, ? !!python/tuple [Rome, Boat, '2', Sightseeing,
+      Hotel] : 0.4575, ? !!python/tuple [Rome, Boat, '2', Walking, Appartment] : 0.383125, ? !!python/tuple [Rome,
+      Boat, '2', Walking, Cabin] : 0.570625, ? !!python/tuple [Rome, Boat, '2', Walking, Camping]
+    : 0.66125, ? !!python/tuple [Rome, Boat, '2', Walking, Hostel] : 0.475, ? !!python/tuple [Rome, Boat, '2', Walking,
+      Hotel] : 0.2925, ? !!python/tuple [Rome, Boat, '3', Beach, Appartment] : 0.69125, ? !!python/tuple [Rome,
+      Boat, '3', Beach, Cabin] : 0.840625, ? !!python/tuple [Rome, Boat, '3', Beach, Camping] : 0.8925,
+    ? !!python/tuple [Rome, Boat, '3', Beach, Hostel] : 0.77, ? !!python/tuple [Rome, Boat, '3', Beach, Hotel] : 0.600625,
+    ? !!python/tuple [Rome, Boat, '3', Nothing, Appartment] : 0.2075, ? !!python/tuple [Rome, Boat, '3', Nothing,
+      Cabin] : 0.37125, ? !!python/tuple [Rome, Boat, '3', Nothing, Camping] : 0.4625, ? !!python/tuple [Rome, Boat,
+      '3', Nothing, Hostel] : 0.281875, ? !!python/tuple [Rome, Boat, '3', Nothing, Hotel] : 0.1425,
+    ? !!python/tuple [Rome, Boat, '3', Sightseeing, Appartment] : 0.525, ? !!python/tuple [Rome, Boat, '3', Sightseeing,
+      Cabin] : 0.7075, ? !!python/tuple [Rome, Boat, '3', Sightseeing, Camping] : 0.783125, ? !!python/tuple [Rome,
+      Boat, '3', Sightseeing, Hostel] : 0.616875, ? !!python/tuple [Rome, Boat, '3', Sightseeing,
+      Hotel] : 0.429375, ? !!python/tuple [Rome, Boat, '3', Walking, Appartment] : 0.354375, ? !!python/tuple [
+      Rome, Boat, '3', Walking, Cabin] : 0.5425, ? !!python/tuple [Rome, Boat, '3', Walking, Camping]
+    : 0.63375, ? !!python/tuple [Rome, Boat, '3', Walking, Hostel] : 0.445, ? !!python/tuple [Rome, Boat, '3', Walking,
+      Hotel] : 0.268125, ? !!python/tuple [Rome, Boat, '4', Beach, Appartment] : 0.661875, ? !!python/tuple [Rome,
+      Boat, '4', Beach, Cabin] : 0.8175, ? !!python/tuple [Rome, Boat, '4', Beach, Camping] : 0.875625,
+    ? !!python/tuple [Rome, Boat, '4', Beach, Hostel] : 0.745625, ? !!python/tuple [Rome, Boat, '4', Beach, Hotel]
+    : 0.5725, ? !!python/tuple [Rome, Boat, '4', Nothing, Appartment] : 0.186875, ? !!python/tuple [Rome, Boat,
+      '4', Nothing, Cabin] : 0.34375, ? !!python/tuple [Rome, Boat, '4', Nothing, Camping] : 0.43375,
+    ? !!python/tuple [Rome, Boat, '4', Nothing, Hostel] : 0.259375, ? !!python/tuple [Rome, Boat, '4', Nothing,
+      Hotel] : 0.128125, ? !!python/tuple [Rome, Boat, '4', Sightseeing, Appartment] : 0.49375, ? !!python/tuple [
+      Rome, Boat, '4', Sightseeing, Cabin] : 0.67875, ? !!python/tuple [Rome, Boat, '4', Sightseeing,
+      Camping] : 0.759375, ? !!python/tuple [Rome, Boat, '4', Sightseeing, Hostel] : 0.588125, ? !!python/tuple [
+      Rome, Boat, '4', Sightseeing, Hotel] : 0.40125, ? !!python/tuple [Rome, Boat, '4', Walking,
+      Appartment] : 0.326875, ? !!python/tuple [Rome, Boat, '4', Walking, Cabin] : 0.5125, ? !!python/tuple [Rome,
+      Boat, '4', Walking, Camping] : 0.605625, ? !!python/tuple [Rome, Boat, '4', Walking, Hostel]
+    : 0.4175, ? !!python/tuple [Rome, Boat, '4', Walking, Hotel] : 0.245625, ? !!python/tuple [Rome, Car, '1', Beach,
+      Appartment] : 0.86625, ? !!python/tuple [Rome, Car, '1', Beach, Cabin] : 0.9475, ? !!python/tuple [Rome, Car,
+      '1', Beach, Camping] : 0.9725, ? !!python/tuple [Rome, Car, '1', Beach, Hostel] : 0.91375,
+    ? !!python/tuple [Rome, Car, '1', Beach, Hotel] : 0.8025, ? !!python/tuple [Rome, Car, '1', Nothing, Appartment]
+    : 0.415, ? !!python/tuple [Rome, Car, '1', Nothing, Cabin] : 0.60375, ? !!python/tuple [Rome, Car, '1', Nothing,
+      Camping] : 0.694375, ? !!python/tuple [Rome, Car, '1', Nothing, Hostel] : 0.510625, ? !!python/tuple [Rome,
+      Car, '1', Nothing, Hotel] : 0.324375, ? !!python/tuple [Rome, Car, '1', Sightseeing, Appartment]
+    : 0.744375, ? !!python/tuple [Rome, Car, '1', Sightseeing, Cabin] : 0.875, ? !!python/tuple [Rome, Car, '1',
+      Sightseeing, Camping] : 0.9225, ? !!python/tuple [Rome, Car, '1', Sightseeing, Hostel] : 0.81625,
+    ? !!python/tuple [Rome, Car, '1', Sightseeing, Hotel] : 0.659375, ? !!python/tuple [Rome, Car, '1', Walking,
+      Appartment] : 0.586875, ? !!python/tuple [Rome, Car, '1', Walking, Cabin] : 0.758125, ? !!python/tuple [Rome,
+      Car, '1', Walking, Camping] : 0.83, ? !!python/tuple [Rome, Car, '1', Walking, Hostel] : 0.6775,
+    ? !!python/tuple [Rome, Car, '1', Walking, Hotel] : 0.49125, ? !!python/tuple [Rome, Car, '2', Beach, Appartment]
+    : 0.850625, ? !!python/tuple [Rome, Car, '2', Beach, Cabin] : 0.939375, ? !!python/tuple [Rome, Car, '2', Beach,
+      Camping] : 0.964375, ? !!python/tuple [Rome, Car, '2', Beach, Hostel] : 0.9, ? !!python/tuple [Rome, Car,
+      '2', Beach, Hotel] : 0.781875, ? !!python/tuple [Rome, Car, '2', Nothing, Appartment] : 0.386875,
+    ? !!python/tuple [Rome, Car, '2', Nothing, Cabin] : 0.575625, ? !!python/tuple [Rome, Car, '2', Nothing, Camping]
+    : 0.665625, ? !!python/tuple [Rome, Car, '2', Nothing, Hostel] : 0.479375, ? !!python/tuple [Rome, Car, '2',
+      Nothing, Hotel] : 0.29625, ? !!python/tuple [Rome, Car, '2', Sightseeing, Appartment] : 0.721875,
+    ? !!python/tuple [Rome, Car, '2', Sightseeing, Cabin] : 0.859375, ? !!python/tuple [Rome, Car, '2', Sightseeing,
+      Camping] : 0.9075, ? !!python/tuple [Rome, Car, '2', Sightseeing, Hostel] : 0.795, ? !!python/tuple [Rome,
+      Car, '2', Sightseeing, Hotel] : 0.6325, ? !!python/tuple [Rome, Car, '2', Walking, Appartment]
+    : 0.55875, ? !!python/tuple [Rome, Car, '2', Walking, Cabin] : 0.734375, ? !!python/tuple [Rome, Car, '2', Walking,
+      Camping] : 0.806875, ? !!python/tuple [Rome, Car, '2', Walking, Hostel] : 0.64875, ? !!python/tuple [Rome,
+      Car, '2', Walking, Hotel] : 0.46125, ? !!python/tuple [Rome, Car, '3', Beach, Appartment] : 0.830625,
+    ? !!python/tuple [Rome, Car, '3', Beach, Cabin] : 0.93, ? !!python/tuple [Rome, Car, '3', Beach, Camping] : 0.9575,
+    ? !!python/tuple [Rome, Car, '3', Beach, Hostel] : 0.885, ? !!python/tuple [Rome, Car, '3', Beach, Hotel] : 0.75875,
+    ? !!python/tuple [Rome, Car, '3', Nothing, Appartment] : 0.35875, ? !!python/tuple [Rome, Car, '3', Nothing,
+      Cabin] : 0.546875, ? !!python/tuple [Rome, Car, '3', Nothing, Camping] : 0.636875, ? !!python/tuple [Rome,
+      Car, '3', Nothing, Hostel] : 0.449375, ? !!python/tuple [Rome, Car, '3', Nothing, Hotel] : 0.271875,
+    ? !!python/tuple [Rome, Car, '3', Sightseeing, Appartment] : 0.695, ? !!python/tuple [Rome, Car, '3', Sightseeing,
+      Cabin] : 0.8425, ? !!python/tuple [Rome, Car, '3', Sightseeing, Camping] : 0.89375, ? !!python/tuple [Rome,
+      Car, '3', Sightseeing, Hostel] : 0.771875, ? !!python/tuple [Rome, Car, '3', Sightseeing, Hotel]
+    : 0.604375, ? !!python/tuple [Rome, Car, '3', Walking, Appartment] : 0.52875, ? !!python/tuple [Rome, Car, '3',
+      Walking, Cabin] : 0.710625, ? !!python/tuple [Rome, Car, '3', Walking, Camping] : 0.785625,
+    ? !!python/tuple [Rome, Car, '3', Walking, Hostel] : 0.62, ? !!python/tuple [Rome, Car, '3', Walking, Hotel]
+    : 0.4325, ? !!python/tuple [Rome, Car, '4', Beach, Appartment] : 0.8075, ? !!python/tuple [Rome, Car, '4', Beach,
+      Cabin] : 0.915625, ? !!python/tuple [Rome, Car, '4', Beach, Camping] : 0.94875, ? !!python/tuple [Rome, Car,
+      '4', Beach, Hostel] : 0.868125, ? !!python/tuple [Rome, Car, '4', Beach, Hotel] : 0.735625,
+    ? !!python/tuple [Rome, Car, '4', Nothing, Appartment] : 0.33125, ? !!python/tuple [Rome, Car, '4', Nothing,
+      Cabin] : 0.516875, ? !!python/tuple [Rome, Car, '4', Nothing, Camping] : 0.60875, ? !!python/tuple [Rome,
+      Car, '4', Nothing, Hostel] : 0.421875, ? !!python/tuple [Rome, Car, '4', Nothing, Hotel] : 0.25,
+    ? !!python/tuple [Rome, Car, '4', Sightseeing, Appartment] : 0.66625, ? !!python/tuple [Rome, Car, '4', Sightseeing,
+      Cabin] : 0.820625, ? !!python/tuple [Rome, Car, '4', Sightseeing, Camping] : 0.878125, ? !!python/tuple [
+      Rome, Car, '4', Sightseeing, Hostel] : 0.748125, ? !!python/tuple [Rome, Car, '4', Sightseeing,
+      Hotel] : 0.576875, ? !!python/tuple [Rome, Car, '4', Walking, Appartment] : 0.49875, ? !!python/tuple [Rome,
+      Car, '4', Walking, Cabin] : 0.683125, ? !!python/tuple [Rome, Car, '4', Walking, Camping] : 0.763125,
+    ? !!python/tuple [Rome, Car, '4', Walking, Hostel] : 0.5925, ? !!python/tuple [Rome, Car, '4', Walking, Hotel]
+    : 0.405625, ? !!python/tuple [Rome, Train, '1', Beach, Appartment] : 0.9825, ? !!python/tuple [Rome, Train,
+      '1', Beach, Cabin] : 0.9975, ? !!python/tuple [Rome, Train, '1', Beach, Camping] : 1.0, ? !!python/tuple [
+      Rome, Train, '1', Beach, Hostel] : 0.9925, ? !!python/tuple [Rome, Train, '1', Beach, Hotel]
+    : 0.965, ? !!python/tuple [Rome, Train, '1', Nothing, Appartment] : 0.749375, ? !!python/tuple [Rome, Train,
+      '1', Nothing, Cabin] : 0.88, ? !!python/tuple [Rome, Train, '1', Nothing, Camping] : 0.92625,
+    ? !!python/tuple [Rome, Train, '1', Nothing, Hostel] : 0.8225, ? !!python/tuple [Rome, Train, '1', Nothing,
+      Hotel] : 0.6675, ? !!python/tuple [Rome, Train, '1', Sightseeing, Appartment] : 0.944375, ? !!python/tuple [
+      Rome, Train, '1', Sightseeing, Cabin] : 0.985, ? !!python/tuple [Rome, Train, '1', Sightseeing,
+      Camping] : 0.995, ? !!python/tuple [Rome, Train, '1', Sightseeing, Hostel] : 0.969375, ? !!python/tuple [
+      Rome, Train, '1', Sightseeing, Hotel] : 0.908125, ? !!python/tuple [Rome, Train, '1', Walking,
+      Appartment] : 0.86875, ? !!python/tuple [Rome, Train, '1', Walking, Cabin] : 0.95, ? !!python/tuple [Rome,
+      Train, '1', Walking, Camping] : 0.974375, ? !!python/tuple [Rome, Train, '1', Walking, Hostel]
+    : 0.916875, ? !!python/tuple [Rome, Train, '1', Walking, Hotel] : 0.808125, ? !!python/tuple [Rome, Train, '2',
+      Beach, Appartment] : 0.979375, ? !!python/tuple [Rome, Train, '2', Beach, Cabin] : 0.996875,
+    ? !!python/tuple [Rome, Train, '2', Beach, Camping] : 0.999375, ? !!python/tuple [Rome, Train, '2', Beach, Hostel]
+    : 0.99, ? !!python/tuple [Rome, Train, '2', Beach, Hotel] : 0.958125, ? !!python/tuple [Rome, Train, '2', Nothing,
+      Appartment] : 0.726875, ? !!python/tuple [Rome, Train, '2', Nothing, Cabin] : 0.86375, ? !!python/tuple [
+      Rome, Train, '2', Nothing, Camping] : 0.911875, ? !!python/tuple [Rome, Train, '2', Nothing,
+      Hostel] : 0.8, ? !!python/tuple [Rome, Train, '2', Nothing, Hotel] : 0.639375, ? !!python/tuple [Rome, Train,
+      '2', Sightseeing, Appartment] : 0.936875, ? !!python/tuple [Rome, Train, '2', Sightseeing,
+      Cabin] : 0.981875, ? !!python/tuple [Rome, Train, '2', Sightseeing, Camping] : 0.991875, ? !!python/tuple [
+      Rome, Train, '2', Sightseeing, Hostel] : 0.9625, ? !!python/tuple [Rome, Train, '2', Sightseeing,
+      Hotel] : 0.895, ? !!python/tuple [Rome, Train, '2', Walking, Appartment] : 0.85375, ? !!python/tuple [Rome,
+      Train, '2', Walking, Cabin] : 0.94125, ? !!python/tuple [Rome, Train, '2', Walking, Camping]
+    : 0.966875, ? !!python/tuple [Rome, Train, '2', Walking, Hostel] : 0.9025, ? !!python/tuple [Rome, Train, '2',
+      Walking, Hotel] : 0.786875, ? !!python/tuple [Rome, Train, '3', Beach, Appartment] : 0.975,
+    ? !!python/tuple [Rome, Train, '3', Beach, Cabin] : 0.99625, ? !!python/tuple [Rome, Train, '3', Beach, Camping]
+    : 0.99875, ? !!python/tuple [Rome, Train, '3', Beach, Hostel] : 0.9875, ? !!python/tuple [Rome, Train, '3',
+      Beach, Hotel] : 0.950625, ? !!python/tuple [Rome, Train, '3', Nothing, Appartment] : 0.7025,
+    ? !!python/tuple [Rome, Train, '3', Nothing, Cabin] : 0.84875, ? !!python/tuple [Rome, Train, '3', Nothing,
+      Camping] : 0.89875, ? !!python/tuple [Rome, Train, '3', Nothing, Hostel] : 0.779375, ? !!python/tuple [Rome,
+      Train, '3', Nothing, Hotel] : 0.611875, ? !!python/tuple [Rome, Train, '3', Sightseeing, Appartment]
+    : 0.926875, ? !!python/tuple [Rome, Train, '3', Sightseeing, Cabin] : 0.97875, ? !!python/tuple [Rome, Train,
+      '3', Sightseeing, Camping] : 0.989375, ? !!python/tuple [Rome, Train, '3', Sightseeing, Hostel]
+    : 0.955625, ? !!python/tuple [Rome, Train, '3', Sightseeing, Hotel] : 0.880625, ? !!python/tuple [Rome, Train,
+      '3', Walking, Appartment] : 0.83625, ? !!python/tuple [Rome, Train, '3', Walking, Cabin] : 0.93375,
+    ? !!python/tuple [Rome, Train, '3', Walking, Camping] : 0.960625, ? !!python/tuple [Rome, Train, '3', Walking,
+      Hostel] : 0.889375, ? !!python/tuple [Rome, Train, '3', Walking, Hotel] : 0.765, ? !!python/tuple [Rome, Train,
+      '4', Beach, Appartment] : 0.9675, ? !!python/tuple [Rome, Train, '4', Beach, Cabin] : 0.99375,
+    ? !!python/tuple [Rome, Train, '4', Beach, Camping] : 0.998125, ? !!python/tuple [Rome, Train, '4', Beach, Hostel]
+    : 0.98375, ? !!python/tuple [Rome, Train, '4', Beach, Hotel] : 0.9425, ? !!python/tuple [Rome, Train, '4', Nothing,
+      Appartment] : 0.674375, ? !!python/tuple [Rome, Train, '4', Nothing, Cabin] : 0.828125, ? !!python/tuple [
+      Rome, Train, '4', Nothing, Camping] : 0.88375, ? !!python/tuple [Rome, Train, '4', Nothing,
+      Hostel] : 0.75625, ? !!python/tuple [Rome, Train, '4', Nothing, Hotel] : 0.584375, ? !!python/tuple [Rome,
+      Train, '4', Sightseeing, Appartment] : 0.9125, ? !!python/tuple [Rome, Train, '4', Sightseeing,
+      Cabin] : 0.971875, ? !!python/tuple [Rome, Train, '4', Sightseeing, Camping] : 0.98625, ? !!python/tuple [
+      Rome, Train, '4', Sightseeing, Hostel] : 0.946875, ? !!python/tuple [Rome, Train, '4', Sightseeing,
+      Hotel] : 0.865, ? !!python/tuple [Rome, Train, '4', Walking, Appartment] : 0.814375, ? !!python/tuple [Rome,
+      Train, '4', Walking, Cabin] : 0.92125, ? !!python/tuple [Rome, Train, '4', Walking, Camping]
+    : 0.953125, ? !!python/tuple [Rome, Train, '4', Walking, Hostel] : 0.87375, ? !!python/tuple [Rome, Train, '4',
+      Walking, Hotel] : 0.7425}, name: Vacation_util2, reserved_value: 0.0, type: MappingUtilityFunction}

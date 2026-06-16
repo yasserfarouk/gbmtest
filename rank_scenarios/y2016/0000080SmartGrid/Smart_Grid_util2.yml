@@ -1,0 +1,43 @@
+{default: null, mapping: {? !!python/tuple [0-10 cent, 0-50 kw, 00-06] : 0.675, ? !!python/tuple [0-10 cent, 0-50
+        kw, 06-12] : 0.3625, ? !!python/tuple [0-10 cent, 0-50 kw, 12-18] : 0.825, ? !!python/tuple [0-10 cent,
+      0-50 kw, 18-00] : 0.825, ? !!python/tuple [0-10 cent, 100-150 kw, 00-06] : 0.1, ? !!python/tuple [0-10 cent,
+      100-150 kw, 06-12] : 0.025, ? !!python/tuple [0-10 cent, 100-150 kw, 12-18] : 0.2625, ? !!python/tuple [0-10
+        cent, 100-150 kw, 18-00] : 0.275, ? !!python/tuple [0-10 cent, 150-200 kw, 00-06] : 0.1,
+    ? !!python/tuple [0-10 cent, 150-200 kw, 06-12] : 0.025, ? !!python/tuple [0-10 cent, 150-200 kw, 12-18] : 0.2875,
+    ? !!python/tuple [0-10 cent, 150-200 kw, 18-00] : 0.2875, ? !!python/tuple [0-10 cent, 50-100 kw, 00-06] : 0.3,
+    ? !!python/tuple [0-10 cent, 50-100 kw, 06-12] : 0.1125, ? !!python/tuple [0-10 cent, 50-100 kw, 12-18] : 0.5625,
+    ? !!python/tuple [0-10 cent, 50-100 kw, 18-00] : 0.5625, ? !!python/tuple [10-20 cent, 0-50 kw, 00-06] : 0.8,
+    ? !!python/tuple [10-20 cent, 0-50 kw, 06-12] : 0.5375, ? !!python/tuple [10-20 cent, 0-50 kw, 12-18] : 0.925,
+    ? !!python/tuple [10-20 cent, 0-50 kw, 18-00] : 0.9375, ? !!python/tuple [10-20 cent, 100-150 kw, 00-06] : 0.1875,
+    ? !!python/tuple [10-20 cent, 100-150 kw, 06-12] : 0.05, ? !!python/tuple [10-20 cent, 100-150 kw, 12-18] : 0.4125,
+    ? !!python/tuple [10-20 cent, 100-150 kw, 18-00] : 0.425, ? !!python/tuple [10-20 cent, 150-200 kw, 00-06] : 0.2,
+    ? !!python/tuple [10-20 cent, 150-200 kw, 06-12] : 0.0625, ? !!python/tuple [10-20 cent, 150-200 kw, 12-18]
+    : 0.4375, ? !!python/tuple [10-20 cent, 150-200 kw, 18-00] : 0.45, ? !!python/tuple [10-20 cent, 50-100 kw,
+      00-06] : 0.5125, ? !!python/tuple [10-20 cent, 50-100 kw, 06-12] : 0.2375, ? !!python/tuple [10-20 cent, 50-100
+        kw, 12-18] : 0.75, ? !!python/tuple [10-20 cent, 50-100 kw, 18-00] : 0.7625, ? !!python/tuple [20-30 cent,
+      0-50 kw, 00-06] : 0.8, ? !!python/tuple [20-30 cent, 0-50 kw, 06-12] : 0.5375, ? !!python/tuple [20-30 cent,
+      0-50 kw, 12-18] : 0.95, ? !!python/tuple [20-30 cent, 0-50 kw, 18-00] : 0.95, ? !!python/tuple [20-30 cent,
+      100-150 kw, 00-06] : 0.2125, ? !!python/tuple [20-30 cent, 100-150 kw, 06-12] : 0.075, ? !!python/tuple [
+      20-30 cent, 100-150 kw, 12-18] : 0.4625, ? !!python/tuple [20-30 cent, 100-150 kw, 18-00] : 0.475,
+    ? !!python/tuple [20-30 cent, 150-200 kw, 00-06] : 0.2125, ? !!python/tuple [20-30 cent, 150-200 kw, 06-12]
+    : 0.075, ? !!python/tuple [20-30 cent, 150-200 kw, 12-18] : 0.4875, ? !!python/tuple [20-30 cent, 150-200 kw,
+      18-00] : 0.4875, ? !!python/tuple [20-30 cent, 50-100 kw, 00-06] : 0.5125, ? !!python/tuple [20-30 cent, 50-100
+        kw, 06-12] : 0.2375, ? !!python/tuple [20-30 cent, 50-100 kw, 12-18] : 0.775, ? !!python/tuple [20-30 cent,
+      50-100 kw, 18-00] : 0.775, ? !!python/tuple [30-40 cent, 0-50 kw, 00-06] : 0.9, ? !!python/tuple [30-40 cent,
+      0-50 kw, 06-12] : 0.725, ? !!python/tuple [30-40 cent, 0-50 kw, 12-18] : 0.975, ? !!python/tuple [30-40 cent,
+      0-50 kw, 18-00] : 0.9875, ? !!python/tuple [30-40 cent, 100-150 kw, 00-06] : 0.325, ? !!python/tuple [30-40
+        cent, 100-150 kw, 06-12] : 0.1375, ? !!python/tuple [30-40 cent, 100-150 kw, 12-18] : 0.5875,
+    ? !!python/tuple [30-40 cent, 100-150 kw, 18-00] : 0.6, ? !!python/tuple [30-40 cent, 150-200 kw, 00-06] : 0.3375,
+    ? !!python/tuple [30-40 cent, 150-200 kw, 06-12] : 0.15, ? !!python/tuple [30-40 cent, 150-200 kw, 12-18] : 0.6125,
+    ? !!python/tuple [30-40 cent, 150-200 kw, 18-00] : 0.625, ? !!python/tuple [30-40 cent, 50-100 kw, 00-06] : 0.7,
+    ? !!python/tuple [30-40 cent, 50-100 kw, 06-12] : 0.3875, ? !!python/tuple [30-40 cent, 50-100 kw, 12-18] : 0.85,
+    ? !!python/tuple [30-40 cent, 50-100 kw, 18-00] : 0.8625, ? !!python/tuple [40-50 cent, 0-50 kw, 00-06] : 0.9,
+    ? !!python/tuple [40-50 cent, 0-50 kw, 06-12] : 0.725, ? !!python/tuple [40-50 cent, 0-50 kw, 12-18] : 1.0,
+    ? !!python/tuple [40-50 cent, 0-50 kw, 18-00] : 1.0, ? !!python/tuple [40-50 cent, 100-150 kw, 00-06] : 0.35,
+    ? !!python/tuple [40-50 cent, 100-150 kw, 06-12] : 0.1625, ? !!python/tuple [40-50 cent, 100-150 kw, 12-18]
+    : 0.6375, ? !!python/tuple [40-50 cent, 100-150 kw, 18-00] : 0.65, ? !!python/tuple [40-50 cent, 150-200 kw,
+      00-06] : 0.35, ? !!python/tuple [40-50 cent, 150-200 kw, 06-12] : 0.1625, ? !!python/tuple [40-50 cent, 150-200
+        kw, 12-18] : 0.6625, ? !!python/tuple [40-50 cent, 150-200 kw, 18-00] : 0.6625, ? !!python/tuple [40-50
+        cent, 50-100 kw, 00-06] : 0.7, ? !!python/tuple [40-50 cent, 50-100 kw, 06-12] : 0.3875,
+    ? !!python/tuple [40-50 cent, 50-100 kw, 12-18] : 0.875, ? !!python/tuple [40-50 cent, 50-100 kw, 18-00] : 0.875},
+  name: Smart_Grid_util2, reserved_value: 0.0, type: MappingUtilityFunction}
