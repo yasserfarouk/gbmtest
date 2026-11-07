@@ -2,4 +2,4 @@
         Documentary, FilmNoir, Animation]}, {name: Place, type: CategoricalIssue,
       values: [Home, Cinema]}, {name: Transportation, type: CategoricalIssue, values: [
         Car, Bus, Taxi]}, {name: Snack, type: CategoricalIssue, values: [PopCorn,
-        Nachos, IceCream, MilkShake]}], name: MovieTime, type: DiscreteCartesianOutcomeSpace}
+        Nachos, IceCream, MilkShake]}], name: MovieTime, type: EnumerableCartesianOutcomeSpace}

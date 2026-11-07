@@ -5,4 +5,4 @@
       values: [small, medium, large]}, {name: construction_time, type: CategoricalIssue,
       values: [short, medium, long]}, {name: internet_connection, type: CategoricalIssue,
       values: [satellite, phone_line, cable, fiberglass]}], name: building_construction,
-  type: DiscreteCartesianOutcomeSpace}
+  type: EnumerableCartesianOutcomeSpace}

@@ -5,4 +5,4 @@
         ~40km, ~80km]}, {name: intensity, type: CategoricalIssue, values: [light,
         moderate, as training, as boot-camp]}, {name: Price($), type: CategoricalIssue,
       values: ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']}], name: Fitness-domain,
-  type: DiscreteCartesianOutcomeSpace}
+  type: EnumerableCartesianOutcomeSpace}

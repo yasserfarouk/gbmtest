@@ -2,4 +2,4 @@
         55000yen, 60000yen]}, {name: Style, type: CategoricalIssue, values: [Japanese,
         Western]}, {name: AcceptableLocations, type: CategoricalIssue, values: [NearToFukiageStation,
         NearToTsrumaiStation, NearToGokisoStation]}, {name: WaterHeaterType, type: CategoricalIssue,
-      values: [Electric, Gas]}], name: RentalHouse-domain, type: DiscreteCartesianOutcomeSpace}
+      values: [Electric, Gas]}], name: RentalHouse-domain, type: EnumerableCartesianOutcomeSpace}

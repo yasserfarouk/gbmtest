@@ -5,4 +5,4 @@
     {name: Invitations, type: CategoricalIssue, values: [Plain, Photo, 'Custom, Handmade',
         'Custom, Printed']}, {name: Music, type: CategoricalIssue, values: [MP3, DJ,
         Band]}, {name: Cleanup, type: CategoricalIssue, values: [Water and Soap, Specialized
-          Materials, Special Equiment, Hired Help]}], name: party, type: DiscreteCartesianOutcomeSpace}
+          Materials, Special Equiment, Hired Help]}], name: party, type: EnumerableCartesianOutcomeSpace}

@@ -5,7 +5,7 @@ factor: step
 id: /Users/yasser/code/old/scenarios/scenarios/original/anac/y2011/Grocery/Grocery_domain_mary.xml-2d35b7ce-aa71-4a53-af96-2280803d7377
 name: /Users/yasser/code/old/scenarios/scenarios/original/anac/y2011/Grocery/Grocery_domain_mary.xml
 outcome_space:
-  __python_class__: negmas.outcomes.outcome_space.DiscreteCartesianOutcomeSpace
+  __python_class__: negmas.outcomes.outcome_space.EnumerableCartesianOutcomeSpace
   issues:
   - __python_class__: negmas.outcomes.categorical_issue.CategoricalIssue
     n_values: 4
@@ -56,7 +56,7 @@ ufun:
   id: 96be5832-33f2-4630-8d19-8795ed0674d0
   name: /Users/yasser/code/old/scenarios/scenarios/original/anac/y2011/Grocery/Grocery_domain_mary.xml
   outcome_space:
-    __python_class__: negmas.outcomes.outcome_space.DiscreteCartesianOutcomeSpace
+    __python_class__: negmas.outcomes.outcome_space.EnumerableCartesianOutcomeSpace
     issues:
     - __python_class__: negmas.outcomes.categorical_issue.CategoricalIssue
       n_values: 4

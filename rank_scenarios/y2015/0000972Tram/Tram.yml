@@ -5,4 +5,4 @@
         carriages, type: CategoricalIssue, values: [new, used]}, {name: Destination,
       type: CategoricalIssue, values: [TU Delft campus, Delft Zuid, Rotterdam]}, {
       name: Year of delivery, type: CategoricalIssue, values: ['2016', '2017', '2018']}],
-  name: Tram, type: DiscreteCartesianOutcomeSpace}
+  name: Tram, type: EnumerableCartesianOutcomeSpace}

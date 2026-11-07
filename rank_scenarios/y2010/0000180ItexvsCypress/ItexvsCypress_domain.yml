@@ -3,4 +3,4 @@
         30 days, 20 days]}, {name: Payment, type: CategoricalIssue, values: [Upon
           delivery, 30 days after delivery, 60 days after delivery]}, {name: Returns,
       type: CategoricalIssue, values: [Full price, 5% spoilage allowed, 10% spoilage
-          allowed]}], name: ItexvsCypress_domain, type: DiscreteCartesianOutcomeSpace}
+          allowed]}], name: ItexvsCypress_domain, type: EnumerableCartesianOutcomeSpace}

@@ -3,4 +3,4 @@
       values: [c1, c2, c3]}, {name: D, type: CategoricalIssue, values: [d1, d2, d3]},
     {name: E, type: CategoricalIssue, values: [e1, e2, e3, e4, e5]}, {name: F, type: CategoricalIssue,
       values: [f1, f2]}, {name: G, type: CategoricalIssue, values: [g1, g2]}], name: AlphabetMaze,
-  type: DiscreteCartesianOutcomeSpace}
+  type: EnumerableCartesianOutcomeSpace}

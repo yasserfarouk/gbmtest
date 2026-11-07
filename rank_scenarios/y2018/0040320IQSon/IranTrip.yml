@@ -6,4 +6,4 @@
       type: CategoricalIssue, values: [hotel, villa, local_houses, tent]}, {name: transportation_type,
       type: CategoricalIssue, values: [public_transportation, renting_a_car, motorcycle,
         Hitchhiking]}, {name: food, type: CategoricalIssue, values: [local_foods,
-        resturant, cooking, buying]}], name: IranTrip, type: DiscreteCartesianOutcomeSpace}
+        resturant, cooking, buying]}], name: IranTrip, type: EnumerableCartesianOutcomeSpace}

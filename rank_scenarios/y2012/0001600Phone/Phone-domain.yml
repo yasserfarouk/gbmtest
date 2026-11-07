@@ -3,4 +3,4 @@
     {name: Operating System, type: CategoricalIssue, values: [Windows Mobile, Android,
         Apple, BlackBerry]}, {name: Memory, type: CategoricalIssue, values: [510M,
         1G, 2G, 4G]}, {name: Screen Resolution, type: CategoricalIssue, values: [
-        240*400, 480*800, 600*1024, 800*1280, 1280*1280]}], name: Phone-domain, type: DiscreteCartesianOutcomeSpace}
+        240*400, 480*800, 600*1024, 800*1280, 1280*1280]}], name: Phone-domain, type: EnumerableCartesianOutcomeSpace}

@@ -4,4 +4,4 @@
     {name: Spreads, type: CategoricalIssue, values: [Butter, Cheese, Chocolate, Honey,
         Jam]}, {name: Vegetables, type: CategoricalIssue, values: [Cabbage, Carrots,
         Eggplants, Lettuce, Potatoes, Tomatos]}, {name: Drinks, type: CategoricalIssue,
-      values: [Coca Cola, Energy-Drinks, Juice, Nescafe]}], name: domain, type: DiscreteCartesianOutcomeSpace}
+      values: [Coca Cola, Energy-Drinks, Juice, Nescafe]}], name: domain, type: EnumerableCartesianOutcomeSpace}

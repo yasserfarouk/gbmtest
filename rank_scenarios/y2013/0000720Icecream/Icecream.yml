@@ -3,4 +3,4 @@
     {name: cone, type: CategoricalIssue, values: [waffle, standard, sandwiched, cup]},
     {name: taste, type: CategoricalIssue, values: [chocolate, mint, strawberry, Vanilla,
         mocha, caramel, green tea, cookie and cream, choco chips]}], name: Icecream,
-  type: DiscreteCartesianOutcomeSpace}
+  type: EnumerableCartesianOutcomeSpace}

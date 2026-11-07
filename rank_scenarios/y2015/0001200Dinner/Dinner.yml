@@ -5,4 +5,4 @@
           food, Greek food, Turkish food]}, {name: time, type: CategoricalIssue, values: [
         '18:00', '19:00', '20:00', '21:00', '22:00']}, {name: Spicyness, type: CategoricalIssue,
       values: [not spicy at all, somewhat spicy, pretty spicy, very spicy, HOT]}],
-  name: Dinner, type: DiscreteCartesianOutcomeSpace}
+  name: Dinner, type: EnumerableCartesianOutcomeSpace}

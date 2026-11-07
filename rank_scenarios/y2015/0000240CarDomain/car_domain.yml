@@ -2,4 +2,4 @@
     {name: Car Type, type: CategoricalIssue, values: [SUV, Station Wagon, Sedan, Convertible]},
     {name: Colour, type: CategoricalIssue, values: [Blue, Green, Red, Black, Gray]},
     {name: Additional Features, type: CategoricalIssue, values: [Basic, Sports, Luxury]}],
-  name: car_domain, type: DiscreteCartesianOutcomeSpace}
+  name: car_domain, type: EnumerableCartesianOutcomeSpace}

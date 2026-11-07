@@ -3,4 +3,4 @@
       name: Noise, type: CategoricalIssue, values: [LessThan10000, '10000', '20000',
         '30000', '40000', '50000', GreaterThan50000]}, {name: AccidentLevelPerMillionPassengerMiles,
       type: CategoricalIssue, values: [GreaterThanOrEqual0.1, '0.08', '0.06', '0.04',
-        '0.02', LessThan0.02]}], name: AirportSiteSelection-domain, type: DiscreteCartesianOutcomeSpace}
+        '0.02', LessThan0.02]}], name: AirportSiteSelection-domain, type: EnumerableCartesianOutcomeSpace}
