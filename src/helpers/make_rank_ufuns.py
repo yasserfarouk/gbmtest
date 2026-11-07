@@ -84,7 +84,7 @@ def process(
             yaml.safe_dump(u, f, default_flow_style=True, sort_keys=False)
     convert_keys_to_tuples(new_path)
     # dump(scenario.serialize(), new_path)
-    if f_checks > 1e-3 and scenario.outcome_space.is_discrete():
+    if f_checks > 1e-3 and scenario.outcome_space.is_finite():
         n_checks += min(1, int(0.5 + scenario.outcome_space.cardinality * f_checks))
     if not n_checks:
         return

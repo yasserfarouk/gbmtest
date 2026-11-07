@@ -1068,7 +1068,7 @@ def get_opponent_ufuns_for(
 
 def get_ranks(ufun: UtilityFunction, outcomes: list[Outcome | None]) -> list[float]:
     assert ufun.outcome_space is not None
-    assert ufun.outcome_space.is_discrete()
+    assert ufun.outcome_space.is_finite()
     alloutcomes = list(ufun.outcome_space.enumerate_or_sample())
     n = len(alloutcomes)
     vals: list[tuple[float, Outcome | None]]
