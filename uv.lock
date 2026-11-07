@@ -53,7 +53,7 @@ requires-dist = [
     { name = "gif" },
     { name = "joblib" },
     { name = "jupyter" },
-    { name = "negmas", editable = "../negmas" },
+    { name = "negmas", specifier = ">=0.17.0" },
     { name = "prettytable" },
     { name = "streamlit" },
     { name = "tqdm" },
